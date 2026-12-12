@@ -1418,3 +1418,46 @@ Astrid se levantó temprano y preparó el desayuno. Después sacó su espada y s
 Mientras tanto, en Kattegat, Ragnar seguía reuniendo posibles compañeros para su viaje. Einar había conseguido el respaldo de Leif y otros dos guerreros, pero Hakon había decidido abandonar el grupo.
 
 En la granja familiar, Freydis recibió la visita de Ragnhild, la madre de Astrid, que traía una invitación para que el matrimonio comiera aquella tarde con ella y Sten.
+
+
+Turno 22 — Capítulo II
+
+Rubén salió de la vivienda con Astrid y tomó su hacha. La brisa del fiordo era fresca y todavía quedaba rocío sobre la hierba.
+
+**Rubén:** —Está bien. Mi lesión ha mejorado. Ahora estoy más fuerte que antes.
+
+Se acercó a un grueso tronco que tenían reservado para la leña y descargó un hachazo. La madera se abrió de golpe y las dos mitades cayeron a ambos lados.
+
+Astrid se quedó mirando el tronco partido.
+
+**Astrid:** —Por Thor... ¿Desde cuándo puedes hacer eso?
+
+Rubén levantó el hacha y sonrió. Su hombro no le causaba el menor dolor. La fuerza del cuerpo que había heredado superaba incluso la que recordaba de sus mejores años.
+
+**Astrid:** —Hace unos días necesitabas ayuda hasta para vestirte. Ahora parece que tendrás que tener cuidado de no romper todas nuestras herramientas.
+
+Recogió su escudo y lo desafió con una sonrisa competitiva.
+
+Durante la siguiente hora, ambos entrenaron. Astrid demostró que seguía siendo una guerrera competente, pero la velocidad, la fuerza y los reflejos de Rubén marcaron una diferencia evidente. Ella perdió la mayoría de los intercambios y, lejos de abandonar, insistió en continuar hasta quedar exhausta.
+
+**Astrid:** —Bien. Admito que estás más fuerte. Aunque me irrita que apenas hayas empezado a sudar.
+
+Una carcajada llegó desde el sendero. Freydis se acercaba con una cesta vacía bajo el brazo.
+
+**Freydis:** —¡Mira quién ha vuelto a entrenar! Astrid, tu madre estuvo en nuestra granja. Os espera para comer.
+
+**Astrid:** —Entonces será mejor que nos preparemos.
+
+Después de lavarse y cambiarse de ropa, el matrimonio emprendió el camino hacia la propiedad de los padres de Astrid.
+
+Sten estaba sentado frente a su vivienda, reparando una herramienta. Al verlos llegar, dejó su trabajo a un lado. Ragnhild salió a recibirlos.
+
+**Ragnhild:** —Ifyum, me alegra verte recuperado. Entra, la comida está casi lista.
+
+Sten se puso en pie y estrechó el antebrazo de su yerno.
+
+**Sten:** —He oído muchas versiones de lo ocurrido. Prefiero escuchar la vuestra antes de creer lo que cuentan los comerciantes de Kattegat.
+
+Miró a su hija y después a Rubén.
+
+**Sten:** —Decidme una cosa. ¿Seguís juntos porque ambos queréis conservar vuestro matrimonio?
