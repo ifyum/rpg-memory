@@ -2647,3 +2647,108 @@ Céfiro se deslizó entre las hojas, provocando una ligera brisa.
 **Lily:** —Y parece que también tenemos un nuevo ayudante para la ventilación.
 
 Continuidad: Ifyum pregunta por invernaderos. Desde inspección del turno 19 transcurrieron 3+4 semanas y 15 días (9 semanas y 1 día). Avance autónomo original de campaña: primer invernadero terminado hace varias semanas, operativo sin espíritus, madera reforzada y vidrio, ventilación manual superior, riego conectado a depósito con asistencia de Viktor y Elias, lechugas, rábanos, espinacas y aromáticas, primeras cosechas y resiembras para consumo doméstico; segundo en instalación de paneles. Conservación nocturna de calor en estudio, ventas no iniciadas, áreas, rendimientos y gastos no cuantificados. Helena conoce descubrimiento de aceleración floral, no identidad de Gaia ni métodos secretos por esta conversación. Propone comparar cultivo ordinario y asistido; experimento aún no iniciado ni autorizado expresamente. Lily sugiere ayuda alimentaria futura, no compromiso nuevo. Céfiro presente. Referencia técnica externa consultada: https://extension.colostate.edu/resource/growing-vegetables-in-a-hobby-greenhouse/ y https://www.rhs.org.uk/vegetables/growing-in-greenhouse ; los avances descritos son originales de campaña, no canon.
+
+HISTORIAL NARRATIVO — Turno archivado 36
+Capítulo: El oro negro de los Hicaruz. Fecha interna: desde día 15 hasta día 57 posterior al cierre de fisura (seis semanas). Ubicación: residencia, talleres y colinas del ducado.
+
+# El oro negro de los Hicaruz
+
+Ifyum contempló las estructuras del invernadero unos instantes antes de recordar otro problema pendiente.
+
+**Ifyum:** —Ahora necesitamos plástico para aislar mejor el cableado eléctrico.
+
+**Helena:** —¿Plástico, excelencia?
+
+**Ifyum:** —Un material moldeable que pueda recubrir el cobre sin conducir la electricidad. Para fabricarlo necesitaremos una materia prima diferente de los minerales que hemos utilizado hasta ahora.
+
+Se comunicó mentalmente con Gaia.
+
+**Ifyum (mentalmente):** —Gaia, necesito petróleo. Es un líquido aceitoso, normalmente oscuro, que puede encontrarse a gran profundidad entre las rocas. ¿Puedes buscarlo en nuestras tierras?
+
+**Gaia (mentalmente):** —Examinaré las formaciones subterráneas. Si existe algo semejante, intentaré localizarlo.
+
+Aquella tarde, Ifyum reunió a Clara, Viktor, Elias, Marcus, Adrian y Sophia. Les explicó el objetivo general: obtener petróleo, estudiar sus componentes y desarrollar un material aislante que pudiera fabricarse sin depender permanentemente de los espíritus.
+
+**Ifyum:** —No necesito que conozcáis todas las respuestas desde el principio. Para eso os contraté: quiero que investiguéis, experimentéis y compartáis los resultados entre vosotros.
+
+**Clara:** —Si podemos conseguir muestras de esa sustancia, me ocuparé de descubrir cómo transformarla.
+
+**Viktor:** —Y nosotros estudiaremos cómo extraerla de manera regular.
+
+Lily encargó a Mathias coordinar los trabajos, a Elise registrar los gastos y a los responsables de las minas proporcionar personal. El proyecto quedó bajo la misma reserva que los demás inventos de la casa.
+
+## Primera y segunda semana — El descubrimiento
+
+Gaia regresó con noticias alentadoras. Bajo una zona de colinas del ducado, alejada de los cultivos y de los cursos de agua, había localizado una formación rocosa impregnada de un líquido oscuro.
+
+Ifyum acudió personalmente. Con ayuda de Gaia obtuvo una pequeña muestra y comprobó que presentaba las características generales que buscaba.
+
+**Ifyum:** —Parece que acabamos de encontrar otra fuente de riqueza.
+
+Los investigadores no tardaron en organizarse. Marcus fabricó las tuberías de hierro y acero necesarias; Viktor y Elias diseñaron el sistema hidráulico de extracción; Adrian colaboró con los mecanismos de bombeo. Gaia facilitó la apertura inicial del terreno y el equipo humano se ocupó de instalar y asegurar el conjunto.
+
+En lugar de construir una gran explotación inmediatamente, comenzaron con un pozo piloto y depósitos protegidos. El personal recibió instrucciones para controlar las emanaciones, evitar incendios y mantener el petróleo lejos de las aguas y tierras agrícolas.
+
+Al terminar la segunda semana, los primeros recipientes de petróleo crudo llegaron al recinto de investigación de Clara.
+
+**Marcus:** —Ya podemos extraerlo mediante nuestros propios mecanismos, excelencia. No tendremos que llamaros cada vez que necesitemos llenar un recipiente.
+
+Ifyum sonrió satisfecho. Aquello era precisamente lo que pretendía conseguir.
+
+## Tercera a sexta semana — El nacimiento de un nuevo material
+
+Clara descubrió pronto que el petróleo no era una sustancia uniforme. Mediante sus instrumentos alquímicos y la asistencia térmica controlada de Uriel cuando Ifyum estaba presente, consiguió separar distintas fracciones y estudiar sus propiedades.
+
+El proyecto de aislamiento avanzó por dos caminos. Primero, Clara obtuvo compuestos resinosos que, combinados con materiales conocidos por los artesanos, permitieron fabricar una cubierta protectora provisional. Paralelamente, investigó cómo transformar derivados del petróleo en sustancias sintéticas moldeables.
+
+Sophia organizó los registros comparativos; Helena preparó los instrumentos de observación y Marcus desarrolló muestras de cable de cobre recubierto.
+
+No todas las pruebas dieron el mismo resultado. Algunas cubiertas eran demasiado quebradizas y otras perdían consistencia con el calor. Pero Clara fue descartando las formulaciones inadecuadas hasta conseguir, mediante procedimientos alquímicos propios de aquel mundo, una pequeña partida de resina sintética flexible.
+
+Al concluir la sexta semana, convocó a Ifyum y Lily al taller.
+
+**Clara:** —Creo que esto es lo que buscabais.
+
+Sobre una mesa había varios cables de cobre revestidos de una capa oscura y flexible. Marcus conectó una muestra a un circuito de ensayo alimentado por uno de los cristales eléctricos. La bombilla se encendió y permaneció iluminada.
+
+**Clara:** —El recubrimiento ha superado nuestras primeras pruebas de aislamiento y flexión. Todavía debemos comprobar su durabilidad y su comportamiento durante periodos prolongados, pero ya sabemos reproducir pequeñas cantidades.
+
+Ifyum tomó uno de los cables y lo examinó.
+
+**Ifyum:** —Perfecto. El siguiente objetivo será fabricarlos regularmente, sin depender de mi presencia ni de Uriel.
+
+**Lily:** —Y conservar los registros de fabricación. No quiero que alguien compre una lámpara y termine apropiándose de todo nuestro trabajo.
+
+Los talleres registraron el nuevo material como resina aislante Hicaruz. No era todavía un plástico industrial moderno de composición identificada, pero cumplía una primera parte de la función que Ifyum buscaba.
+
+Durante esas seis semanas, los demás proyectos tampoco se detuvieron. El segundo invernadero entró en funcionamiento, y las primeras instalaciones de agua e iluminación de la marquesa quedaron entregadas conforme al encargo previo. Clara continuó, en paralelo, la investigación de baterías y de las muestras de monstruos, sin anunciar aún resultados definitivos.
+
+En la aldea afectada, las dos viviendas destruidas fueron reconstruidas y las otras dos reparadas. Las doce familias recibieron ayuda según sus pérdidas; Greta mantuvo el seguimiento de los hogares que habían perdido a familiares. La guardia permaneció allí y no detectó nuevas criaturas. Aún faltaban unos días para completar los dos meses de vigilancia ordenados.
+
+## La sombra de los Valentino
+
+Aquella noche, mientras Ifyum revisaba con Lily los informes consolidados, Mathias solicitó permiso para entrar.
+
+**Mathias:** —Excelencia, el capitán ha remitido una actualización sobre el carruaje que se oyó la noche de la fisura. Un registro de paso confirma que hubo un vehículo de alquiler en aquella región. No hemos podido identificar a sus pasajeros. Además, vuestra tía, lady Anabelle Seymour, ha solicitado una audiencia privada.
+
+Lily dejó los documentos que estaba leyendo.
+
+**Lily:** —¿Anabelle? ¿Ha dicho para qué?
+
+**Mathias:** —Afirma que quiere hablar de los antiguos Valentino. En particular, de lord Camillus y de las circunstancias de la muerte de los anteriores duques.
+
+Uriel se manifestó junto a Ifyum. Su habitual expresión tranquila cambió al escuchar el nombre de su antiguo contratante.
+
+**Uriel (mentalmente):** —Ella conoció a tu hermano y a tus padres. Recuerda que los tres murieron a causa de fisuras. Si desea hablar de aquello, merece la pena escuchar qué tiene que decir, sin dar por ciertas sus conclusiones.
+
+Lily permaneció pensativa. La rivalidad entre los Everett y los Valentino había marcado su matrimonio desde mucho antes de que Ifyum despertara sin recuerdos. Aunque ahora ambos habían construido su propia casa, el pasado seguía perteneciendo a sus vidas.
+
+**Lily:** —No quiero que vuelva a utilizar el recuerdo de tu familia para enfrentarnos. Pero tampoco quiero que ignoremos lo que pudo sucederles.
+
+Mathias entregó la carta de Anabelle. La audiencia solicitada era para la mañana siguiente.
+
+**Lily:** —Si decides recibirla, me gustaría estar contigo.
+
+Sobre el escritorio quedaron, uno junto al otro, el primer cable aislado de los Hicaruz y la carta sellada de la antigua familia Valentino.
+
+Continuidad: jugador autoriza proyecto de petróleo y plástico y delega narración en bloque. Gaia localiza yacimiento original en colinas del ducado; primera muestra y apertura asistidas; extracción piloto regular por mecanismos humanos con tuberías hierro/acero y bombeo, sin cantidades ni reservas verificadas. Clara dirige investigación de fracciones y resinas; Uriel da asistencia térmica en presencia de Ifyum, sin revelar su identidad a terceros no autorizados. Prototipo reproducible a pequeña escala de resina sintética flexible mediante alquimia original, recubrimiento de cobre supera ensayos preliminares, duración y fabricación humana regular pendientes; no identificar polímero moderno concreto. Personal asignado y costes sin cuantificar. Segundo invernadero operativo; primer encargo marquesa entregado, saldo no cuantificado, demás negociaciones previas pendientes. Baterías y restos de monstruos siguen investigación. Cuatro viviendas reconstruidas/reparadas, doce hogares ayudados, seguimiento de familias de fallecidos, guardia día 57 sin detección de nuevas criaturas y debe completar mínimo dos meses. Contratos anteriores liquidados. Pista carruaje: registro confirma vehículo de alquiler en región, no identidad ni conexión probada. Anabelle solicita audiencia privada mañana sobre Camillus y antiguos duques; Ifyum no ha aceptado, Lily desea acompañarlo. Canon contrastado mediante sinopsis oficial Tappytoon y cap. 10 https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-10 y cap. 14 https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-14 (muertes familiares asociadas a fisuras, espíritu anterior de Camillus); carta y pista originales adaptadas al canon sin adelantar revelaciones. Referencia técnica EIA https://www.eia.gov/tools/faqs/faq.php?id=34&t=6 y https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php ; alquimia y ritmo industrial ficción.
