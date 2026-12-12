@@ -3687,3 +3687,92 @@ Le tomó la mano bajo la mesa.
 
 
 **Azula:** —Admito que estoy disfrutando muchísimo de esto.
+
+TURNO 030
+# Capítulo XXXII — Humo y sombra
+
+**Día 597 · Yu Dao, durante el receso de la conferencia**
+
+Mientras Kuei y Aang discutían en privado, Rubén abandonó momentáneamente el salón para conversar con los comerciantes y los representantes de los habitantes.
+
+Kori lo acompañó hasta el patio de la residencia municipal, donde varios vecinos aguardaban noticias.
+
+**Comerciante:** —General, ¿el rey ha aceptado devolvernos la ciudad?
+
+Rubén suspiró, fingiendo cierta decepción.
+
+**Rubén:** —Lamentablemente, todavía no. Hemos solicitado que Yu Dao vuelva a pertenecer a la Nación del Fuego, pero el rey se niega.
+
+Aquello provocó varios murmullos de indignación.
+
+**Rubén:** —Por mi parte, ya he destinado recursos personales y de mi familia a comprar mercancías que no habéis podido vender. Sin embargo, nuestros recursos particulares tienen un límite.
+
+**Comerciante:** —Lo comprendemos, general. Ya ha hecho bastante por nosotros.
+
+**Rubén:** —Aunque quizá podamos hacer algo más. La Nación del Fuego dispone de fondos para abastecer a otras poblaciones. Hablaré con Azula para que podamos adquirir parte de vuestras mercancías al mismo precio que pagasteis por ellas.
+
+Una mujer que hasta entonces había permanecido en silencio levantó la mirada.
+
+**Mujer:** —¿Sin descontarnos nada por el tiempo que llevan almacenadas?
+
+**Rubén:** —La intención es que recuperéis vuestra inversión.
+
+Kori sonrió, visiblemente satisfecha.
+
+**Kori:** —Se lo agradecemos, general.
+
+Rubén observó los documentos comerciales que uno de los hombres llevaba consigo.
+
+**Rubén:** —Lo que sinceramente no entiendo es qué dificultad existe en concederos los permisos. No me parece una cuestión tan complicada. Debe de haber algún problema interno que desconocemos.
+
+**Comerciante:** —El funcionario encargado de los permisos dice que necesita instrucciones de Ba Sing Se. Cuando preguntamos a sus superiores, nos remiten nuevamente a la oficina local.
+
+**Rubén:** —¿Lleváis semanas recibiendo esa misma respuesta?
+
+**Comerciante:** —Exactamente.
+
+Morishita, que acababa de incorporarse a la conversación, confirmó aquella información.
+
+**Morishita:** —Desde que cambió nuestra administración, algunos registros comerciales antiguos dejaron de ser reconocidos por los nuevos funcionarios. También existen disputas sobre quién tiene autoridad para aprobarlos. He enviado varias solicitudes de aclaración, pero todavía no recibimos una resolución definitiva.
+
+Rubén comprendió que el problema merecía una investigación más profunda. La situación podía deberse a incompetencia administrativa, a discrepancias entre funcionarios o a intereses políticos todavía desconocidos.
+
+---
+
+**Día 597 · Salón de la conferencia**
+
+Cuando Rubén regresó junto a Azula y le explicó su propuesta comercial, la soberana escuchó con atención.
+
+**Azula:** —Si necesitamos esas mercancías para abastecer nuestras propias ciudades, no veo por qué deberíamos comprarlas en otro lugar. Que nuestros encargados de suministros revisen qué productos pueden adquirir con los fondos disponibles.
+
+Se inclinó hacia él.
+
+**Azula:** —Y deja de vaciar los bolsillos de tu madre, querido. No somos precisamente una familia de mendigos.
+
+Poco después regresaron Kuei y Aang. El rey traía consigo a uno de sus funcionarios.
+
+**Kuei:** —He decidido autorizar provisionalmente los permisos comerciales anteriores mientras se revisa la situación.
+
+Morishita pareció aliviado, pero Kori no compartió del todo su entusiasmo.
+
+**Kori:** —¿Y después? ¿Volveremos a tener los mismos problemas dentro de un mes?
+
+**Kuei:** —No debería suceder.
+
+**Azula:** —Una respuesta extraordinariamente tranquilizadora.
+
+Rubén planteó entonces sus dudas acerca de la demora. El funcionario del Reino Tierra explicó que existía una disputa entre la administración provincial y las autoridades centrales sobre la validez de los antiguos registros.
+
+**Azula:** —¿Semanas de dificultades para resolver una cuestión que acabas de solucionar con una orden, Kuei?
+
+El rey miró al funcionario con creciente irritación.
+
+**Kuei:** —Quiero todos los informes relacionados con esas decisiones.
+
+**Morishita:** —Majestad, agradecemos la autorización. Pero la petición de nuestros vecinos sigue vigente.
+
+Kori sostuvo la mirada del rey.
+
+**Kori:** —Queremos regresar a la Nación del Fuego. No hemos cambiado de opinión.
+
+Azula se acomodó en su asiento con una sonrisa satisfecha. La autorización comercial suponía un avance para los habitantes, pero no resolvía la cuestión de su pertenencia política. Kuei tendría que seguir respondiendo por ella.
