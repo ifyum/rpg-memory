@@ -2395,3 +2395,50 @@ Lily sonrió y entrelazó sus dedos con los de su esposo.
 
 
 Continuidad: Ifyum autoriza convocatoria para delegar gestión, Lily y administrador seleccionan cuatro nuevos empleados originales en periodo de prueba: Mathias Adler (42, coordinación), Elise Hartmann (31, contabilidad), Greta Vogel (34, bienestar y ayuda), Konrad Stein (46, reconstrucción). Sin parentesco inferido por apellidos con otros personajes. Administrador veterano y Lily conservan funciones; informes consolidados. Reconstrucción y ayuda a doce familias en marcha, cuatro hogares con alojamiento provisional, no se afirma obra concluida. Guardia lleva catorce días desde cierre sin nuevos monstruos detectados, vigilancia mínima de dos meses continúa. Antiguas deudas financieras liquidadas mediante lingotes de Gaia, cartas de cancelación recibidas; reservas restantes y saldo exacto pendientes de cuantificación contable, no eliminar obligaciones corrientes ni contratos comerciales. Acreedor vinculado a Everett pierde presión por préstamo liquidado. Lily retoma voluntariamente búsqueda de espíritu de agua; Gaia percibe presencia espiritual en tramo tranquilo, sin identidad ni contrato confirmado. Ifyum y Lily están en jardín, aún no han partido. Contexto matrimonial cotejado en sinopsis oficial Tappytoon https://www.tappytoon.com/en/book/my-husband-who-hates-me-has-lost-his-memories ; cargos, empleados, sucesos y presencia espiritual locales son originales de campaña.
+
+HISTORIAL NARRATIVO — Turno archivado 30
+Capítulo: Una presencia en el jardín. Fecha interna: tarde, catorce días después del cierre de la fisura. Ubicación: jardines de la residencia Hicaruz, junto a la piscina.
+
+**Ifyum:** —Bueno, querida, cierra los ojos y concéntrate. ¿Por qué no vamos a la piscina? Tenemos una piscina hermosa en nuestro jardín. Quizá algún espíritu de agua se acerque allí, o tal vez otra clase de espíritu.
+
+Mientras caminaban hacia la piscina, Ifyum continuó explicándole su idea.
+
+**Ifyum:** —Busca algo compatible contigo, con lo que te gusta y con tu personalidad. No pienses necesariamente en el agua porque yo lo haya sugerido. Esa es mi visión de ti, pero no es tu propia visión de ti misma.
+
+Lily lo miró con ternura.
+
+**Lily:** —Supongo que todavía estoy descubriendo quién soy cuando nadie más decide por mí.
+
+Al llegar, se quitó los zapatos y se sentó en el borde de la piscina, sumergiendo los pies en el agua. Cerró los ojos y respiró tranquilamente.
+
+Uriel y Gaia permanecieron junto a Ifyum, observando en silencio.
+
+Pasaron varios minutos. Lily dejó de concentrarse exclusivamente en el agua y permitió que su atención se extendiera hacia el jardín, los árboles y los sonidos de la naturaleza.
+
+De pronto, abrió los ojos.
+
+**Lily:** —Qué extraño…
+
+**Gaia (mentalmente):** —Ifyum, permanece en silencio. Creo que está percibiendo algo.
+
+Lily retiró los pies de la piscina y se acercó a uno de los árboles del jardín. Extendió la mano hacia sus ramas.
+
+Una diminuta esfera de luz verdosa apareció entre las hojas y descendió lentamente hasta situarse frente a ella.
+
+**Lily:** —¿Puedes entenderme?
+
+La pequeña luz revoloteó alrededor de sus dedos. Lily permaneció inmóvil durante unos segundos, hasta que una expresión de asombro apareció en su rostro.
+
+**Lily:** —¡Ifyum! ¡Creo que me está hablando! No utiliza palabras, pero puedo comprender lo que quiere transmitirme.
+
+Uriel contempló la escena con evidente interés.
+
+**Uriel (mentalmente):** —Tu esposa posee sensibilidad espiritual. Quizá no la tuviera cuando nació, pero ahora resulta indudable.
+
+Lily volvió a cerrar los ojos. Esta vez sonreía.
+
+**Lily:** —Dice que le gusta este jardín… y que siente curiosidad por mí.
+
+La pequeña presencia se posó sobre su hombro. Todavía no existía un contrato entre ambos, pero, por primera vez en su vida, Lily había conseguido comunicarse conscientemente con un espíritu por sus propios medios.
+
+Continuidad: Ifyum invita a Lily a explorar su propia compatibilidad espiritual, sin imponer la afinidad acuática que él había sugerido como posibilidad. Lily demuestra sensibilidad espiritual y comunicación no verbal con una pequeña presencia luminosa verdosa que apareció entre las ramas de un árbol del jardín, cerca de la piscina. La presencia expresa que le gusta el jardín y siente curiosidad por Lily; se posa en su hombro. No se conoce su nombre, naturaleza, elemento, capacidades ni motivo de aparición. No existe contrato ni compromiso; no afirmar que sea un espíritu de agua. Lily no ha ido todavía al río. Uriel y Gaia presencian el descubrimiento; Gaia pidió a Ifyum silencio. La escena es un desarrollo original de esta campaña, no una afirmación sobre el canon de la obra. Ifyum y Lily siguen en los jardines de la residencia. Los demás estados permanecen como en el turno 29.
