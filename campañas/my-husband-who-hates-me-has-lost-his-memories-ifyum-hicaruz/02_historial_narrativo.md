@@ -2606,3 +2606,44 @@ Le dio un beso y lo condujo hacia la terraza.
 **Lily:** —Ven, mi celoso y maravilloso esposo. Vamos a almorzar.
 
 Continuidad: Ifyum responde con fingida rivalidad a Céfiro y experimenta con Gaia para acelerar crecimiento vegetal real. Éxito localizado en parterre con semillas y brotes preexistentes; margaritas, violetas y flores amarillas vivas, enraizadas, sin ilusión ni creación de vida de la nada. Consumo de energía y recursos del suelo no cuantificado; capacidad de otras especies, escala, rendimiento agrícola y efectos duraderos pendientes de investigación. Gaia contribuye mediante su vínculo y poder sobre tierra; aplicación nueva original de campaña, no poder canónico confirmado. Céfiro dispersa aroma con brisa; Lily aprecia gesto y sugiere investigar utilidad en invernaderos. Ambos se dirigen a terraza para almorzar. Canon contrastado mediante extracto del capítulo 30 (https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-30), que menciona espíritus en tierra, rocas, árboles y flores; no verifica que un espíritu mineral acelere crecimiento vegetal.
+
+HISTORIAL NARRATIVO — Turno archivado 35
+Capítulo: Los frutos del progreso. Fecha interna: mediodía y primera tarde del día 15 tras cierre de fisura. Ubicación: terraza e invernaderos de residencia Hicaruz.
+
+**Ifyum:** —Había olvidado los invernaderos. ¿Cómo van?
+
+Lily dejó la copa sobre la mesa de la terraza.
+
+**Lily:** —Bastante mejor de lo que recuerdas. Helena terminó el primero hace varias semanas. Ya hemos recogido algunas verduras y el segundo está en construcción. Pensaba enseñártelos cuando tuvieras un momento libre.
+
+Después del almuerzo, ambos se dirigieron a los terrenos próximos a los talleres. Allí encontraron una estructura de madera reforzada, cubierta por paneles de vidrio transparente. En su interior crecían hileras de plantas protegidas del viento.
+
+Helena Braun salió a recibirlos.
+
+**Helena:** —Excelencias, el primer invernadero funciona. Hemos instalado ventanas superiores que pueden abrirse para regular la temperatura, y Viktor y Elias nos ayudaron a conectar el sistema de riego al depósito de agua.
+
+Ifyum recorrió los pasillos y examinó los cultivos. Había lechugas, rábanos, espinacas y hierbas aromáticas. Algunas hileras ya habían sido cosechadas y sembradas nuevamente.
+
+**Ifyum:** —Excelente. ¿Habéis conseguido hacerlo funcionar sin depender de los espíritus?
+
+**Helena:** —Completamente. Los jardineros se encargan del riego y la ventilación. Todavía estamos estudiando cómo conservar mejor el calor durante las noches frías.
+
+Lily señaló el terreno contiguo, donde los trabajadores instalaban los paneles del segundo invernadero.
+
+**Lily:** —El primero nos permitirá abastecer parte de nuestra cocina. Cuando el segundo esté funcionando, podremos aumentar la producción. Todavía no hemos comenzado a vender las cosechas.
+
+**Ifyum:** —Esta mañana descubrimos algo que podría interesarte, Helena. Hemos conseguido acelerar el crecimiento de unas flores mediante poder espiritual.
+
+La investigadora observó a ambos con renovada curiosidad.
+
+**Helena:** —Entonces podríamos comparar dos grupos de plantas de la misma especie: uno cultivado normalmente y otro asistido por vuestro poder. Así sabríamos si también mejora la producción de alimentos o si únicamente acelera su desarrollo.
+
+Lily contempló las hileras de verduras y sonrió.
+
+**Lily:** —Imagina poder ayudar a las familias que perdieron sus cosechas sin tener que comprar todos los alimentos fuera del ducado.
+
+Céfiro se deslizó entre las hojas, provocando una ligera brisa.
+
+**Lily:** —Y parece que también tenemos un nuevo ayudante para la ventilación.
+
+Continuidad: Ifyum pregunta por invernaderos. Desde inspección del turno 19 transcurrieron 3+4 semanas y 15 días (9 semanas y 1 día). Avance autónomo original de campaña: primer invernadero terminado hace varias semanas, operativo sin espíritus, madera reforzada y vidrio, ventilación manual superior, riego conectado a depósito con asistencia de Viktor y Elias, lechugas, rábanos, espinacas y aromáticas, primeras cosechas y resiembras para consumo doméstico; segundo en instalación de paneles. Conservación nocturna de calor en estudio, ventas no iniciadas, áreas, rendimientos y gastos no cuantificados. Helena conoce descubrimiento de aceleración floral, no identidad de Gaia ni métodos secretos por esta conversación. Propone comparar cultivo ordinario y asistido; experimento aún no iniciado ni autorizado expresamente. Lily sugiere ayuda alimentaria futura, no compromiso nuevo. Céfiro presente. Referencia técnica externa consultada: https://extension.colostate.edu/resource/growing-vegetables-in-a-hobby-greenhouse/ y https://www.rhs.org.uk/vegetables/growing-in-greenhouse ; los avances descritos son originales de campaña, no canon.
