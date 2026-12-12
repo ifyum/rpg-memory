@@ -2442,3 +2442,40 @@ Lily volvió a cerrar los ojos. Esta vez sonreía.
 La pequeña presencia se posó sobre su hombro. Todavía no existía un contrato entre ambos, pero, por primera vez en su vida, Lily había conseguido comunicarse conscientemente con un espíritu por sus propios medios.
 
 Continuidad: Ifyum invita a Lily a explorar su propia compatibilidad espiritual, sin imponer la afinidad acuática que él había sugerido como posibilidad. Lily demuestra sensibilidad espiritual y comunicación no verbal con una pequeña presencia luminosa verdosa que apareció entre las ramas de un árbol del jardín, cerca de la piscina. La presencia expresa que le gusta el jardín y siente curiosidad por Lily; se posa en su hombro. No se conoce su nombre, naturaleza, elemento, capacidades ni motivo de aparición. No existe contrato ni compromiso; no afirmar que sea un espíritu de agua. Lily no ha ido todavía al río. Uriel y Gaia presencian el descubrimiento; Gaia pidió a Ifyum silencio. La escena es un desarrollo original de esta campaña, no una afirmación sobre el canon de la obra. Ifyum y Lily siguen en los jardines de la residencia. Los demás estados permanecen como en el turno 29.
+
+HISTORIAL NARRATIVO — Turno archivado 31
+Capítulo: Una presencia en el jardín. Fecha interna: misma tarde, catorce días después del cierre de la fisura. Ubicación: jardines de la residencia Hicaruz.
+
+**Ifyum:** —¿Y no vais a hacer el contrato? Uriel, ¿cómo se hace normalmente? Porque lo de Gaia… no creo que sea así en realidad, ¿o sí?
+
+Uriel sonrió al escuchar la pregunta.
+
+**Uriel:** —El contrato con Gaia fue válido, pero no todos los espíritus aceptan establecer un vínculo con tanta facilidad. Primero debe existir compatibilidad entre el humano y el espíritu. Después, ambos deben estar dispuestos a aceptar el vínculo.
+
+Señaló la pequeña esfera verdosa sobre el hombro de Lily.
+
+**Uriel:** —Algunos espíritus necesitan tiempo para confiar en su futuro contratante. Otros incluso le someten a pruebas. No hay una ceremonia única que pueda garantizar el contrato.
+
+**Gaia:** —En nuestro caso, yo decidí aceptarte. Lily tendrá que descubrir qué desea este pequeño espíritu.
+
+Lily acercó la mano a su hombro y la esfera descendió hasta su palma.
+
+**Lily:** —¿Te gustaría establecer un contrato conmigo?
+
+La luz palpitó suavemente. Lily cerró los ojos para comprender su respuesta.
+
+**Lily:** —Dice que todavía quiere conocerme mejor. Pero también quiere que vuelva mañana.
+
+Sonrió y acarició con un dedo aquella diminuta presencia.
+
+**Lily:** —Entonces mañana volveremos a conversar. No tienes que aceptar nada que no desees.
+
+Uriel asintió.
+
+**Uriel:** —Es un buen comienzo. Que haya acudido voluntariamente a ella y quiera volver a verla ya es una señal favorable.
+
+Lily levantó la mirada hacia su esposo, visiblemente ilusionada.
+
+**Lily:** —¡Tengo una cita con un espíritu, querido!
+
+Continuidad: Ifyum pregunta cómo se establece normalmente un contrato y compara con Gaia. Uriel explica compatibilidad, consentimiento y posibilidad de persuasión prolongada o pruebas; no se establece una ceremonia universal. Gaia confirma que aceptó voluntariamente a Ifyum, sin reconstruir detalles no recuperados del contrato original. Lily propone contrato al pequeño espíritu por iniciativa propia; este desea conocerla mejor y verla mañana. Lily acepta, sin contrato todavía, sin identificación elemental o nombre. Canon contrastado con extractos de traducción secundaria de capítulo 47/47.2: https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-47 y https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-76 . La conversación y la presencia son originales de campaña. No revelar acontecimientos futuros.
