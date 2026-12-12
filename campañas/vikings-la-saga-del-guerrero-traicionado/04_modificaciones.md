@@ -1,0 +1,9 @@
+﻿Vikings — La saga del guerrero traicionado
+Turno 1. No existen modificaciones autorizadas al prompt original.
+Normativa complementaria vigente: REGLAS UNIVERSALES PARA PROMPTS DE ROL Y NOVELAS INTERACTIVAS; REGLAS OBLIGATORIAS PARA LA CREACIÓN DE PROMPTS DE ROL Y NOVELAS INTERACTIVAS; IDENTIFICACIÓN Y AISLAMIENTO DE CAMPAÑAS; PROTOCOLO DE CONSERVACIÓN DEL PROMPT MAESTRO ORIGINAL. Las correcciones futuras se registrarán con fecha, turno, regla original, nueva instrucción y alcance.
+
+
+11/12/2026 | Turno 4 | Reglas 7, 17, 19, 29, 31, 52 y 55, y ficha inicial: corrección expresa del jugador. Astrid es la esposa legítima de Rubén, no simplemente su pareja. El matrimonio precede a la transmigración y no ha sido disuelto formalmente. Aplicar costumbres de honor y obligaciones matrimoniales nórdicas coherentes con el canon, con cautela sobre fuentes legales tardías; mantener voluntad y personalidad de los personajes. Alcance: antecedentes matrimoniales, relaciones, patrimonio y consecuencias familiares de esta campaña. Prompt maestro original permanece inalterado.
+
+
+11/12/2026 | Turno 11 | Regla 17 y ficha inicial: Astrid tiene 20 años (elección dentro del intervalo 19–20 autorizado por el jugador); sustituye la edad original de 29. Diferencia generacional y percepción de fuerza forman parte del conflicto inicial. Antecedentes matrimoniales se entenderán de forma coherente con su edad adulta, sin establecer fecha de boda anterior a la mayoría de edad. Haraldson: 48 años como estimación narrativa, no fecha canónica exacta; guion piloto lo describe de finales de cuarentena. Rubén permanece de 36 años y Remal de 32. Prompt maestro original intacto.
