@@ -2526,3 +2526,34 @@ Lily se acercó a Ifyum y lo abrazó.
 Céfiro revoloteó alrededor de ambos, agitando suavemente los cabellos de Lily.
 
 Continuidad: Ifyum felicita a Lily y decide dejar que acuda sola a su segunda cita espiritual, sin Uriel ni Gaia. Al día siguiente Lily establece voluntariamente un contrato con el pequeño espíritu verdoso, de viento, al que llama Céfiro con su aceptación. Primera manifestación controlada: corriente suave capaz de mover cortinas y una hoja seca, control aún incipiente. Uriel confirma autenticidad; no se cuantifica potencia, rango ni categoría. Ifyum revisa informes durante la mañana sin nuevos resultados cuantificados. Céfiro, su nombre, personalidad y contrato en esta cronología son originales de la campaña. Se contrastó la existencia de elementales semejantes al viento y contratos mediante los extractos de capítulos 47 y 47.2 en https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-47 y https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-76 ; no se afirma identidad con el espíritu canónico. No revelar acontecimientos futuros.
+
+HISTORIAL NARRATIVO — Turno archivado 33
+Capítulo: Una presencia en el jardín. Fecha interna: mediodía del día 15 tras cierre de fisura. Ubicación: despacho de la residencia Hicaruz.
+
+Ifyum arqueó una ceja y adoptó una expresión de exagerada indignación.
+
+**Ifyum:** —Ah, me alegra saber que eso es lo único que has elegido por ti misma. Supongo que estar conmigo no cuenta, porque tampoco pudiste elegirlo…
+
+Lily lo miró durante un instante, sorprendida. Al advertir aquella sonrisa que su esposo intentaba disimular, entrecerró los ojos.
+
+**Lily:** —¡Oh! ¿Ahora estás celoso de Céfiro?
+
+**Ifyum:** —Naturalmente. Acaba de llegar y ya ocupa un lugar privilegiado en tu corazón. Qué ingrata es la vida de un esposo.
+
+Lily soltó una carcajada y le rodeó el cuello con los brazos.
+
+**Lily:** —Es verdad que no elegí casarme contigo. Nuestras familias decidieron eso por nosotros.
+
+Se acercó un poco más, mirándolo directamente a los ojos.
+
+**Lily:** —Pero sí elegí quedarme contigo. Elegí fundar nuestra propia familia y convertirme en Lily Hicaruz. Y nadie me obliga a venir a tu despacho para abrazarte y besarte.
+
+Le dio un beso en los labios y, al separarse, recuperó su expresión traviesa.
+
+**Lily:** —Aunque, si vas a competir con Céfiro por mi atención, tendrás que esforzarte un poco más.
+
+Una ráfaga juguetona le revolvió el cabello a Ifyum. Lily se llevó una mano a la boca para contener la risa.
+
+**Lily:** —¡Céfiro! No provoques a mi esposo. Todavía necesitamos que nos invite a almorzar.
+
+Continuidad: Ifyum bromea con falsa indignación sobre la elección de Céfiro y el matrimonio concertado. Lily reconoce que no eligió el matrimonio original, pero afirma haber elegido permanecer con él y fundar casa Hicaruz, de acuerdo con acontecimientos previos. Beso voluntario y humor recíproco. Céfiro provoca una ráfaga juguetona sin daño. Lily propone implícitamente almorzar juntos; aún no han salido del despacho. Sin cambios patrimoniales ni de capacidades cuantificadas. Matrimonio concertado original corroborado por sinopsis oficial https://www.tappytoon.com/en/book/my-husband-who-hates-me-has-lost-his-memories ; diálogo, contrato y casa Hicaruz son continuidad original de campaña.
