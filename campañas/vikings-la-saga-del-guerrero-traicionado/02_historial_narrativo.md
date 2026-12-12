@@ -1383,3 +1383,38 @@ Afuera se escucharon los últimos balidos del ganado antes de que el poblado que
 
 
 **Astrid:** —Podríamos visitarlos mañana, después de entrenar. Mi padre seguramente querrá beber contigo. Aunque, conociéndolo, primero nos dará un discurso interminable sobre el honor de la familia.
+
+
+Turno 21 — Capítulo II
+
+Rubén dejó la copa sobre la mesa.
+
+**Rubén:** —No voy a divorciarme de ti... Pero quiero acostarme con mi mujer y me lo has negado últimamente.
+
+Astrid se quedó mirándolo. Después apartó la jarra y se sentó a su lado.
+
+**Astrid:** —Lo sé. Y tampoco quiero que sigamos viviendo como dos desconocidos bajo el mismo techo.
+
+La joven contempló el fuego durante unos instantes.
+
+**Astrid:** —He tomado decisiones de las que ahora tengo que hacerme cargo. No puedo cambiar lo que hice, pero sí puedo decidir qué quiero hacer a partir de ahora.
+
+Se volvió hacia él y le tomó la mano.
+
+**Astrid:** —Quiero seguir siendo tu esposa, Ifyum. Y sí, todavía me atraes. No creas que he olvidado todos los buenos momentos que tuvimos antes de tu lesión.
+
+Astrid se acercó por iniciativa propia y lo besó.
+
+**Astrid:** —Esta noche quiero estar contigo. Y cuando los dioses nos concedan un hijo, espero que tenga mi carácter y no tu lengua.
+
+La noche quedó reservada a la intimidad del matrimonio.
+
+### A la mañana siguiente
+
+Astrid se levantó temprano y preparó el desayuno. Después sacó su espada y su escudo, visiblemente animada ante la perspectiva de volver a entrenar.
+
+**Astrid:** —Vamos, esposo. Quiero comprobar cuánto has recuperado realmente.
+
+Mientras tanto, en Kattegat, Ragnar seguía reuniendo posibles compañeros para su viaje. Einar había conseguido el respaldo de Leif y otros dos guerreros, pero Hakon había decidido abandonar el grupo.
+
+En la granja familiar, Freydis recibió la visita de Ragnhild, la madre de Astrid, que traía una invitación para que el matrimonio comiera aquella tarde con ella y Sten.
