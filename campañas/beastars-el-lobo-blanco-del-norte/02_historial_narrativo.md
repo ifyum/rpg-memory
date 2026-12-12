@@ -3397,3 +3397,67 @@ Poco después llegó otro mensaje, esta vez de su padre.
 
 
 En el auditorio, entretanto, Louis y Sanu seguían revisando la programación del festival. La próxima semana comenzarían los preparativos más exigentes. Louis tenía sus propias aspiraciones y no estaba dispuesto a permitir que nadie le arrebatara el liderazgo del club sin demostrar primero que lo merecía.
+
+Turno 37 | Capítulo III | Día 24, 17:05 – Día 25, 12:40 | Habitación 704 y comedor de Cherryton
+
+Ifyum abrió la conversación con su padre.
+
+**Ifyum (mensaje):** —Los estudios siguen igual de bien. Pero tengo novia. Es una loba gris.
+
+El mensaje quedó marcado como leído. Durante unos segundos no hubo respuesta. Después, el teléfono comenzó a sonar.
+
+**Manuel:** —¿Una loba gris? ¿Desde cuándo?
+
+**Ifyum:** —Desde esta mañana.
+
+**Manuel:** —Vaya. Eso sí que es una novedad.
+
+Al fondo se escuchó la voz de María Angélica.
+
+**María Angélica:** —¿Qué novedad?
+
+**Manuel:** —Nuestro hijo tiene novia.
+
+La madre se acercó al teléfono.
+
+**María Angélica:** —¡Ifyum! ¿Cómo se llama?
+
+**Ifyum:** —Juno. Está en el club de teatro conmigo.
+
+**María Angélica:** —Con razón te interesaba tanto el teatro.
+
+**Ifyum:** —Entré al club antes de conocerla, mamá.
+
+Manuel dejó escapar una risa.
+
+**Manuel:** —Bien, hijo. Me alegra que estés haciendo tu vida allí. Si los estudios siguen bien, no tengo nada que objetar. Ya tendremos ocasión de conocerla.
+
+Su madre manifestó el deseo de verla cuando volvieran a visitarlo, pero no insistió en organizar nada todavía. Tras despedirse, Ifyum respondió también a Juno y continuó descansando.
+
+### Lunes en Cherryton
+
+La mañana transcurrió entre clases. Ifyum entregó sus ejercicios avanzados a Kanda, quien comprobó los resultados sin encontrar errores.
+
+Al llegar el almuerzo, Juno apareció en el comedor acompañada por dos estudiantes de primer año. Se despidió de ellas y fue directamente hacia la mesa de Ifyum.
+
+**Juno:** —¡Buenos días, novio!
+
+Ren, que estaba sentado frente al lobo blanco, dejó lentamente sus cubiertos sobre la bandeja.
+
+**Ren:** —¿Novio?
+
+**Ifyum:** —Ren, ella es Juno.
+
+**Juno:** —Encantada. ¿Eres uno de sus compañeros de habitación?
+
+**Ren:** —Sí. Aunque evidentemente me he perdido un capítulo entero de su vida.
+
+Einar soltó una risa. Juno se sentó junto a Ifyum y les contó cómo se habían conocido. No tardó en conversar también con los dos compañeros, sin abandonar su entusiasmo por el festival.
+
+Al terminar de comer, mostró a Ifyum un mensaje del club de teatro.
+
+**Juno:** —Louis quiere reunirse conmigo después de los ensayos para revisar mi coreografía. Pienso aprovechar la oportunidad. No quiero limitarme a bailar detrás de los protagonistas.
+
+Sus ojos brillaron con determinación.
+
+**Juno:** —Voy a conseguir un lugar en el centro del escenario.
