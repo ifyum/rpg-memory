@@ -1,0 +1,40 @@
+# Índice de campañas
+
+Repositorio de memoria narrativa: `ifyum/rpg-memory`.
+
+Esta carpeta contiene una carpeta independiente por campaña. No mezclar personajes, acontecimientos, reglas ni continuidades entre ellas.
+
+## Campañas con cuatro documentos migrados
+
+Estas campañas tenían en Google Drive los cuatro documentos del protocolo y se copiaron íntegramente:
+
+| Campaña | Archivos |
+|---|---|
+| BEASTARS — El lobo blanco del norte | `01_prompt_original.md`, `02_historial_narrativo.md`, `03_estado_continuidad.md`, `04_modificaciones.md` |
+| My Husband Who Hates Me Has Lost His Memories — Ifyum Hicaruz | Los cuatro documentos del protocolo |
+| Vikings — La saga del guerrero traicionado | Los cuatro documentos del protocolo |
+| Avatar — El prodigio de las llamas azules | Los cuatro documentos del protocolo |
+
+## Campañas migradas desde un único documento de continuidad
+
+En Drive solo se encontró un documento por campaña. Se conserva como `00_documento_origen.md`, sin inventar ni reconstruir archivos que no estaban disponibles:
+
+- Classroom of the Elite — Ifyum, el estratega de la élite
+- The Remarried Empress — El Archimago sin Corona
+- Mushoku Tensei — Ifyum Hicaruz — El Archimago Sangre de Dragón
+- Got a Gallery in the Wild — Rubén Barrera (Ifyum)
+- Rent-a-Girlfriend — Una relación desigual
+
+## Integridad de la migración
+
+- Total: 9 campañas.
+- Documentos migrados: 21.
+- Los 21 textos se compararon con sus fuentes de Google Drive y coincidieron exactamente.
+- No se modificaron ni eliminaron los documentos originales de Google Drive.
+- Los documentos de origen de las cinco campañas de la segunda sección no se presentan como prompts maestros ni historiales íntegros cuando el propio documento no los contiene.
+
+## Próximos pasos
+
+1. Incorporar los documentos normativos del proyecto en `normativa/`.
+2. Actualizar las instrucciones generales de Roles para utilizar este repositorio.
+3. Probar lectura, escritura y recuperación desde una campaña antes de declarar operativo el protocolo.
