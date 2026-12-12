@@ -2479,3 +2479,50 @@ Lily levantó la mirada hacia su esposo, visiblemente ilusionada.
 **Lily:** —¡Tengo una cita con un espíritu, querido!
 
 Continuidad: Ifyum pregunta cómo se establece normalmente un contrato y compara con Gaia. Uriel explica compatibilidad, consentimiento y posibilidad de persuasión prolongada o pruebas; no se establece una ceremonia universal. Gaia confirma que aceptó voluntariamente a Ifyum, sin reconstruir detalles no recuperados del contrato original. Lily propone contrato al pequeño espíritu por iniciativa propia; este desea conocerla mejor y verla mañana. Lily acepta, sin contrato todavía, sin identificación elemental o nombre. Canon contrastado con extractos de traducción secundaria de capítulo 47/47.2: https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-47 y https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-76 . La conversación y la presencia son originales de campaña. No revelar acontecimientos futuros.
+
+HISTORIAL NARRATIVO — Turno archivado 32
+Capítulo: Una presencia en el jardín. Fecha interna: tarde del día 14 tras cierre de fisura y mañana del día 15. Ubicación: jardín y despacho de la residencia Hicaruz.
+
+**Ifyum:** —Te felicito, querida. Me da curiosidad saber qué clase de espíritu es. Mañana vendrás sola, porque, al final, eso es algo entre tú y él.
+
+Lily miró la pequeña luz que descansaba en su palma y después a su esposo.
+
+**Lily:** —¿Ni siquiera enviarás a Uriel a vigilarme?
+
+**Ifyum:** —No. Confío en ti.
+
+Ella le dio un beso en la mejilla antes de despedirse de la diminuta presencia, que volvió a perderse entre las ramas.
+
+### Al día siguiente — Residencia Hicaruz
+
+Después de desayunar juntos, Lily se dirigió al jardín sin Ifyum ni sus espíritus. Él aprovechó la mañana para revisar los informes de sus investigadores y de la nueva administración.
+
+Cerca del mediodía, la puerta de su despacho se abrió. Lily entró con el cabello ligeramente desordenado y una sonrisa que apenas podía contener.
+
+**Lily:** —¡Lo conseguí!
+
+Una corriente de aire recorrió la habitación. Los extremos de las cortinas se levantaron y una pequeña esfera verdosa apareció junto a su rostro.
+
+**Lily:** —Es un espíritu del viento. Le gusta recorrer los jardines y sentir cómo cambian las estaciones. Estuvimos conversando durante toda la mañana y finalmente aceptó establecer un contrato conmigo.
+
+Ifyum dejó los documentos sobre la mesa.
+
+**Ifyum:** —¿Así que al final no era de agua?
+
+**Lily:** —No. Y he decidido llamarlo Céfiro. Le ha gustado el nombre.
+
+Extendió la mano y una suave corriente de aire hizo girar una hoja seca sobre su palma. Lily rio al verla caer cuando perdió la concentración.
+
+**Lily:** —Todavía tengo muchísimo que aprender.
+
+Uriel observó la pequeña presencia con aprobación.
+
+**Uriel:** —El vínculo es auténtico. Ahora podrá aprender a utilizar el poder espiritual junto a su compañero. Su capacidad se desarrollará con la práctica y la relación que construyan.
+
+Lily se acercó a Ifyum y lo abrazó.
+
+**Lily:** —Gracias por animarme a buscarlo. Pero, sobre todo, gracias por dejarme hacerlo sola. Esta vez he elegido algo para mí misma.
+
+Céfiro revoloteó alrededor de ambos, agitando suavemente los cabellos de Lily.
+
+Continuidad: Ifyum felicita a Lily y decide dejar que acuda sola a su segunda cita espiritual, sin Uriel ni Gaia. Al día siguiente Lily establece voluntariamente un contrato con el pequeño espíritu verdoso, de viento, al que llama Céfiro con su aceptación. Primera manifestación controlada: corriente suave capaz de mover cortinas y una hoja seca, control aún incipiente. Uriel confirma autenticidad; no se cuantifica potencia, rango ni categoría. Ifyum revisa informes durante la mañana sin nuevos resultados cuantificados. Céfiro, su nombre, personalidad y contrato en esta cronología son originales de la campaña. Se contrastó la existencia de elementales semejantes al viento y contratos mediante los extractos de capítulos 47 y 47.2 en https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-47 y https://wuxia.click/chapter/my-husband-hates-me-but-he-lost-his-memories-76 ; no se afirma identidad con el espíritu canónico. No revelar acontecimientos futuros.
