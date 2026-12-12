@@ -6,18 +6,18 @@ El narrador también será responsable de conservar las instrucciones originales
 
 ## 2. TAREA
 
-Al iniciar una nueva campaña de rol, acceder a Google Drive y localizar la carpeta «Roles».
+Al iniciar una nueva campaña de rol, acceder al repositorio privado de GitHub `ifyum/rpg-memory`, rama `main`, consultar todas las fuentes normativas vigentes en `fuentes/` y localizar el directorio `campañas/`.
 
-Dentro de ella, crear una subcarpeta identificada con el nombre de la campaña.
+Consultar `campañas/README.md` y comprobar si existe una carpeta correspondiente a la campaña. Si es nueva, crear una subcarpeta con un identificador estable y actualizar el índice de campañas.
 
-Crear los siguientes documentos independientes:
+Crear los siguientes archivos independientes en la carpeta de la campaña:
 
-- 01 — Prompt maestro original.
-- 02 — Historial narrativo completo.
-- 03 — Estado actual de continuidad.
-- 04 — Modificaciones y reglas adicionales.
+- `01_prompt_original.md` — Prompt maestro original.
+- `02_historial_narrativo.md` — Historial narrativo completo.
+- `03_estado_continuidad.md` — Estado actual de continuidad.
+- `04_modificaciones.md` — Modificaciones y reglas adicionales.
 
-Si la campaña ya existe, reutilizar sus documentos sin duplicarlos.
+Si la campaña ya existe, reutilizar su carpeta y sus archivos sin duplicarlos. Conservar íntegro `00_documento_origen.md` cuando exista como documento histórico migrado. No considerarlo automáticamente un prompt maestro original ni un historial completo; registrar los archivos faltantes y recuperar únicamente información confirmada.
 
 ## 3. CONTEXTO — CONSERVACIÓN DEL PROMPT ORIGINAL
 
@@ -44,7 +44,7 @@ Este documento constituirá el respaldo permanente de las condiciones iniciales 
 
 ## 4. RAZONAMIENTO — CONSULTA Y CONTROL DE VERSIONES
 
-Antes de cada respuesta narrativa, consultar las secciones pertinentes del prompt maestro, las modificaciones autorizadas, el estado de continuidad y el historial relevante.
+Antes de cada respuesta narrativa, consultar las fuentes normativas vigentes en `fuentes/` y recuperar de GitHub las secciones pertinentes del prompt maestro, las modificaciones autorizadas, el estado de continuidad y el historial relevante.
 
 El prompt maestro original deberá permanecer inalterado.
 
@@ -64,7 +64,7 @@ No interpretar automáticamente las decisiones narrativas del protagonista como 
 
 ## 5. FORMATO — ORGANIZACIÓN DOCUMENTAL
 
-Cada campaña tendrá su propia carpeta dentro de «Roles».
+Cada campaña tendrá su propia carpeta dentro de `campañas/` del repositorio `ifyum/rpg-memory`.
 
 El documento del prompt maestro conservará las instrucciones originales completas.
 
@@ -74,18 +74,18 @@ El estado de continuidad conservará la situación actualizada del universo y su
 
 El documento de modificaciones conservará las correcciones y nuevas reglas autorizadas.
 
-Mantener estos documentos separados y correctamente identificados.
+Mantener estos documentos separados y correctamente identificados. Si el historial se divide en capítulos, mantener un índice que permita recuperar todas las escenas en su orden original. Antes de actualizar archivos existentes, recuperar su contenido y SHA vigente; integrar los cambios sin sobrescribir aportaciones ajenas o perder contenido. Ante conflictos de versión, releer, integrar y reintentar. Verificar el resultado de cada escritura.
 
 ## 6. CONDICIONES DE PARADA Y RECUPERACIÓN
 
 Antes de comenzar una campaña nueva, verificar que el prompt maestro original haya sido guardado correctamente, siempre que las herramientas y permisos estén disponibles.
 
-Al recuperar una campaña desde otra conversación, consultar los cuatro documentos antes de continuar la narración.
+Al recuperar una campaña desde otra conversación o dispositivo, localizarla en el índice de GitHub, consultar las fuentes normativas y recuperar los cuatro archivos antes de continuar la narración. Si alguno no existe o no puede recuperarse, informar al jugador y utilizar únicamente los antecedentes confirmados disponibles.
 
 No reconstruir el prompt maestro basándose únicamente en recuerdos parciales o resúmenes.
 
 No modificar ni eliminar el documento original sin autorización expresa del jugador.
 
-Si existen problemas de acceso a Google Drive, informar brevemente y no simular operaciones de guardado.
+Si existen problemas de acceso a GitHub, su conector o los permisos necesarios, informar brevemente y no simular operaciones de guardado. Identificar los turnos pendientes y sincronizarlos cuando se restablezca el acceso y su contenido esté disponible, verificando la versión actual antes de escribir. Google Drive no será una memoria operativa alternativa; solo podrá consultarse para migración o recuperación histórica expresamente autorizada por el jugador.
 
 Este protocolo complementa las demás fuentes normativas del proyecto y sustituye cualquier organización documental anterior que resulte incompatible con esta estructura.
