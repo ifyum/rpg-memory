@@ -2557,3 +2557,52 @@ Una ráfaga juguetona le revolvió el cabello a Ifyum. Lily se llevó una mano a
 **Lily:** —¡Céfiro! No provoques a mi esposo. Todavía necesitamos que nos invite a almorzar.
 
 Continuidad: Ifyum bromea con falsa indignación sobre la elección de Céfiro y el matrimonio concertado. Lily reconoce que no eligió el matrimonio original, pero afirma haber elegido permanecer con él y fundar casa Hicaruz, de acuerdo con acontecimientos previos. Beso voluntario y humor recíproco. Céfiro provoca una ráfaga juguetona sin daño. Lily propone implícitamente almorzar juntos; aún no han salido del despacho. Sin cambios patrimoniales ni de capacidades cuantificadas. Matrimonio concertado original corroborado por sinopsis oficial https://www.tappytoon.com/en/book/my-husband-who-hates-me-has-lost-his-memories ; diálogo, contrato y casa Hicaruz son continuidad original de campaña.
+
+HISTORIAL NARRATIVO — Turno archivado 34
+Capítulo: Una presencia en el jardín. Fecha interna: mediodía del día 15 tras cierre de fisura. Ubicación: jardín y terraza de la residencia Hicaruz.
+
+**Ifyum:** —¿Qué? ¿Tengo que competir con él? Ya verás…
+
+Con una expresión de fingido fastidio, Ifyum se levantó y salió hacia el jardín. Lily lo siguió, intrigada, mientras Céfiro revoloteaba a su alrededor.
+
+Al llegar a uno de los parterres, Ifyum extendió la mano sobre la tierra. Esta vez no quería producir diamantes ni figuras de cristal. Quería crear algo vivo.
+
+**Ifyum (mentalmente):** —Gaia, probemos algo diferente. Quiero que estas flores crezcan y florezcan de verdad.
+
+**Gaia (mentalmente):** —Puedo ayudarte con la tierra y alimentar sus raíces con mi energía. Pero una planta viva es distinta de un cristal. Veamos qué conseguimos juntos.
+
+Ifyum se concentró en las semillas y los pequeños brotes que ya descansaban bajo la superficie. La energía espiritual recorrió el parterre. Primero aparecieron pequeños tallos verdes; después, las hojas se desplegaron y los capullos comenzaron a abrirse.
+
+En pocos minutos, aquel rincón del jardín se cubrió de margaritas blancas, violetas y pequeñas flores amarillas. No eran ilusiones ni minerales esculpidos: tenían raíces, pétalos delicados y un aroma fresco.
+
+Lily se quedó inmóvil, contemplando el espectáculo.
+
+**Lily:** —¿Todo esto porque te dije que debías esforzarte un poco más?
+
+Ifyum cruzó los brazos y miró a Céfiro con aire triunfal.
+
+**Ifyum:** —A ver cómo superas eso.
+
+El pequeño espíritu revoloteó sobre las flores y levantó una brisa que llevó su perfume hasta Lily.
+
+Ella soltó una carcajada.
+
+**Lily:** —¡Pero si ahora está ayudándote!
+
+Se arrodilló junto al parterre y rozó uno de los pétalos.
+
+**Lily:** —Son preciosas, querido.
+
+Gaia examinó las plantas a través de su vínculo con Ifyum. El crecimiento había consumido energía espiritual y recursos del suelo, pero las flores seguían vivas después de que él interrumpiera el flujo de poder.
+
+**Gaia (mentalmente):** —Interesante. Hemos acelerado su crecimiento. No sabemos todavía si podremos hacer lo mismo con cualquier planta, pero estas podrán seguir viviendo de forma natural.
+
+Lily se levantó y tomó a su esposo del brazo.
+
+**Lily:** —Por cierto, si puedes hacer florecer un jardín de esta manera, imagina lo que podríamos descubrir para nuestros invernaderos. Aunque hoy prefiero disfrutar de las flores que mi esposo ha hecho crecer para mí.
+
+Le dio un beso y lo condujo hacia la terraza.
+
+**Lily:** —Ven, mi celoso y maravilloso esposo. Vamos a almorzar.
+
+Continuidad: Ifyum responde con fingida rivalidad a Céfiro y experimenta con Gaia para acelerar crecimiento vegetal real. Éxito localizado en parterre con semillas y brotes preexistentes; margaritas, violetas y flores amarillas vivas, enraizadas, sin ilusión ni creación de vida de la nada. Consumo de energía y recursos del suelo no cuantificado; capacidad de otras especies, escala, rendimiento agrícola y efectos duraderos pendientes de investigación. Gaia contribuye mediante su vínculo y poder sobre tierra; aplicación nueva original de campaña, no poder canónico confirmado. Céfiro dispersa aroma con brisa; Lily aprecia gesto y sugiere investigar utilidad en invernaderos. Ambos se dirigen a terraza para almorzar. Canon contrastado mediante extracto del capítulo 30 (https://readnovel.eu/chapter/my-husband-hates-me-but-he-lost-his-memories-mtl-30), que menciona espíritus en tierra, rocas, árboles y flores; no verifica que un espíritu mineral acelere crecimiento vegetal.
