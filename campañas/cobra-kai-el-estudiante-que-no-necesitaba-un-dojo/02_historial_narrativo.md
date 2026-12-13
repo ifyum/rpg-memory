@@ -1,0 +1,195 @@
+# Historial narrativo íntegro
+
+## Turno 1
+
+# COBRA KAI — El estudiante que no necesitaba un dojo
+
+**Ifyum Hicaruz:** 16 años, chileno, 1,80 m. Complexión atlética y musculosa, cabello negro largo y ojos marrones. Hijo de Manuel y María Angélica Hicaruz, empresarios acomodados. Reside en una mansión de Encino, con gimnasio privado. Estudiante de West Valley High School, intelectualmente excepcional y con años de experiencia competitiva en boxeo y taekwondo. Soltero y sin dojo.
+
+# Capítulo I — El estudiante nuevo
+
+*Principios de noviembre de 2017, 7:00 a. m. — Encino, California. Primera temporada, entre los episodios 4 y 5.*
+
+La luz de la mañana atravesaba los ventanales de la habitación. Desde el segundo piso de la mansión, Ifyum podía ver la piscina, el jardín y las colinas que se extendían más allá de las propiedades vecinas.
+
+Todavía quedaban algunas cajas de la mudanza. Su computador ya estaba instalado, las consolas conectadas y el gimnasio de la planta baja había sido una de las primeras habitaciones que había dejado completamente operativas.
+
+El teléfono vibró sobre la mesa de noche.
+
+**María Angélica (mensaje):** —El desayuno está listo. No quiero que llegues tarde el primer día.
+
+Ifyum se incorporó, apartándose el cabello de la cara.
+
+**Ifyum (mensaje):** —Ya voy. No creo que puedan expulsarme antes de conocerme.
+
+**María Angélica (mensaje):** —Contigo nunca se sabe.
+
+Media hora después, bajó vestido con pantalones oscuros, zapatillas blancas y una camiseta sencilla. Su padre revisaba unos documentos junto a una taza de café, mientras su madre terminaba de servir el desayuno.
+
+**Manuel:** —¿Dormiste bien?
+
+**Ifyum:** —Bastante. Aunque habría preferido levantarme dos horas más tarde.
+
+**Manuel:** —Eso puedes hacerlo el sábado. Hoy tienes que conocer tu nueva escuela.
+
+Ifyum se sentó frente a un plato de huevos, tostadas y fruta.
+
+**María Angélica:** —Hablé con la orientadora. Han revisado tus antecedentes académicos, pero quieren comprobar qué asignaturas avanzadas pueden ofrecerte.
+
+**Ifyum:** —Mientras no me hagan repetir contenidos que ya conozco, no tengo problema.
+
+**Manuel:** —También hemos hablado con un entrenador de aquí. Puede venir a evaluar las instalaciones del gimnasio esta semana. No tienes por qué abandonar tu preparación deportiva por habernos mudado.
+
+**Ifyum:** —Bien. Prefiero seguir practicando lo que ya conozco.
+
+Su madre dejó el vaso de jugo junto a su plato.
+
+**María Angélica:** —Y espero que hagas amigos. No quiero que pases todos los días encerrado entre el gimnasio y el computador.
+
+**Ifyum:** —Depende de los amigos que encuentre.
+
+**María Angélica:** —Procura darles una oportunidad antes de decidir que son aburridos.
+
+Manuel sonrió por encima de su café. Después consultó su reloj.
+
+**Manuel:** —Tengo una reunión con unos socios en Sherman Oaks. Tu madre te llevará a la escuela. Si cambias tus planes por la tarde, avísanos.
+
+**Ifyum:** —De acuerdo.
+
+La conversación derivó hacia los negocios familiares. Manuel estaba supervisando la apertura de una oficina estadounidense dedicada a inversiones inmobiliarias y logística comercial, mientras María Angélica trabajaba en los acuerdos con proveedores y la administración de la nueva sede. Ninguno de los dos tendría demasiado tiempo libre durante aquellas primeras semanas.
+
+---
+
+*8:05 a. m. — West Valley High School.*
+
+El Mercedes negro se detuvo frente a la entrada. Grupos de adolescentes cruzaban el estacionamiento, algunos con vasos de café, otros pendientes de sus teléfonos.
+
+**María Angélica:** —Te recogeré a las tres y cuarto. Escríbeme si necesitas algo.
+
+**Ifyum:** —Sí, mamá.
+
+**María Angélica:** —Y diviértete un poco.
+
+**Ifyum:** —Eso no suele estar incluido en el programa académico.
+
+Ella soltó una risa antes de despedirse.
+
+Ifyum atravesó la entrada con la mochila sobre un hombro. Su altura, su cabello largo y su complexión llamaron la atención de algunos estudiantes, pero la mayoría estaba demasiado ocupada conversando o buscando sus aulas.
+
+En administración lo recibió la señora Elena Mitchell, una orientadora de unos cuarenta años, que le entregó su horario y un plano del edificio.
+
+**Elena Mitchell:** —Tus expedientes son excelentes. De momento te hemos asignado matemáticas avanzadas. Si el nivel resulta insuficiente, hablaremos con el departamento.
+
+**Ifyum:** —Perfecto. ¿Y los clubes de tecnología?
+
+**Elena Mitchell:** —Hay un grupo de robótica que se reúne los miércoles. El profesor Brooks es quien lo organiza. Puedes conocerlo sin inscribirte todavía.
+
+Después de agradecerle la información, Ifyum se dirigió a su primera clase.
+
+El profesor de matemáticas, el señor Brooks, estaba escribiendo un problema en la pizarra cuando lo vio entrar.
+
+**Profesor Brooks:** —Tenemos un estudiante nuevo. ¿Hicaruz?
+
+**Ifyum:** —Sí, profesor. Ifyum Hicaruz.
+
+**Profesor Brooks:** —Bienvenido. Hay un asiento libre en la tercera fila.
+
+Durante los primeros veinte minutos, Ifyum escuchó la explicación con atención decreciente. Cuando el profesor repartió una actividad diagnóstica, tardó apenas unos minutos en completarla.
+
+Brooks recogió su hoja y la examinó.
+
+**Profesor Brooks:** —¿Terminaste?
+
+**Ifyum:** —Sí.
+
+El hombre repasó las respuestas, deteniéndose en una solución que no seguía el procedimiento de su explicación.
+
+**Profesor Brooks:** —Interesante. ¿Dónde aprendiste a resolverlo de esa manera?
+
+**Ifyum:** —En realidad, solo simplifiqué el problema antes de empezar.
+
+El profesor volvió a mirar el papel.
+
+**Profesor Brooks:** —Bien. Quiero hablar contigo al terminar la clase.
+
+A su izquierda, un muchacho delgado de cabello oscuro observó la hoja con una expresión entre fascinada y ofendida.
+
+**Demetri:** —Genial. Acaba de llegar alguien que va a arruinar la curva de calificaciones.
+
+**Ifyum:** —No sabía que tenía tanta responsabilidad en mi primer día.
+
+**Demetri:** —Demetri. Y sí, aquí esas cosas son importantes.
+
+El muchacho señaló discretamente el reloj.
+
+**Demetri:** —Si Brooks te ofrece su club de robótica, no aceptes sin preguntar cuánto trabajo tendrás que hacer. El año pasado casi no dormimos antes de la exhibición.
+
+**Ifyum:** —¿Al menos funcionaba el robot?
+
+**Demetri:** —Funcionaba. Hasta que dejó de funcionar. Técnicamente, ambas afirmaciones son correctas.
+
+Ifyum sonrió.
+
+Al acabar la clase, Brooks le propuso realizar una evaluación adicional durante la semana para determinar si debía cambiarlo de grupo. No tenía intención de alterar su horario basándose únicamente en una hoja, aunque resultaba evidente que su interés había aumentado.
+
+---
+
+*12:15 p. m. — Cafetería.*
+
+Después de otras dos clases y de aprender a orientarse por los pasillos, Ifyum encontró a Demetri haciendo fila para almorzar.
+
+**Demetri:** —¡Hicaruz! Por aquí. Si te sientas en la mesa equivocada, podrías provocar una crisis diplomática.
+
+**Ifyum:** —¿Tienen fronteras internacionales en la cafetería?
+
+**Demetri:** —Peor. Adolescentes.
+
+Demetri lo condujo hasta una mesa donde estaban otros dos estudiantes. Uno tenía cabello castaño claro y una cicatriz visible sobre el labio superior; el otro, de cabello negro rizado, llevaba una sudadera azul.
+
+**Demetri:** —Este es Ifyum. Llegó hoy y aparentemente las matemáticas son su pasatiempo. Ellos son Eli y Miguel.
+
+**Miguel:** —Hola. ¿De dónde vienes?
+
+**Ifyum:** —De Chile. Mi familia se mudó por trabajo.
+
+**Eli:** —¿Hace mucho?
+
+**Ifyum:** —Unas semanas. Todavía estamos terminando de instalarnos.
+
+Miguel le hizo sitio en la mesa. Pronto descubrieron que compartían algunos gustos por los videojuegos, aunque Demetri insistía en que las discusiones sobre consolas eran una pérdida de tiempo si existía la posibilidad de jugar en un buen computador.
+
+En otra parte de la cafetería se escuchó una carcajada especialmente ruidosa. Eli bajó la mirada. Miguel interrumpió lo que estaba diciendo durante un instante.
+
+Ifyum siguió la dirección de sus ojos y vio a un grupo de estudiantes que ocupaba varias sillas alrededor de otra mesa. No conocía sus nombres.
+
+**Ifyum:** —¿Qué ocurre?
+
+**Demetri:** —Nada que quieras añadir a tu lista de problemas el primer día.
+
+**Miguel:** —Ese de allí es Kyler. Digamos que no nos llevamos muy bien.
+
+Miguel lo dijo con una seguridad que contrastaba con el gesto incómodo de Eli.
+
+Antes de que pudieran continuar, el teléfono de Miguel vibró. Leyó el mensaje y lo guardó con una sonrisa discreta.
+
+**Demetri:** —¿Otra vez tu entrenamiento de karate?
+
+**Miguel:** —Sí. Tengo que ir después de clase.
+
+**Eli:** —¿Vas a seguir yendo todos los días?
+
+**Miguel:** —Por supuesto.
+
+Demetri se volvió hacia Ifyum.
+
+**Demetri:** —Nuestro amigo está convencido de que el karate va a solucionar todos sus problemas sociales.
+
+**Miguel:** —No he dicho eso.
+
+**Demetri:** —Lo dices con otras palabras.
+
+Miguel ignoró el comentario y miró al recién llegado con curiosidad.
+
+**Miguel:** —¿Tú practicas algún deporte, Ifyum? Por tu aspecto, supongo que debes pasar bastante tiempo en el gimnasio.
+
+Por primera vez desde que había entrado en West Valley, alguien le preguntaba directamente por sus actividades deportivas. Ninguno de los tres tenía la menor idea de quién acababa de sentarse a su mesa.
