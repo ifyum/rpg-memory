@@ -1,0 +1,63 @@
+# PROTOCOLO OBLIGATORIO DE EJECUCIÓN Y AUDITORÍA POR TURNO
+
+Versión 1.0 — 13/12/2026. Alcance: todas las campañas actuales y futuras de Roles, en cualquier dispositivo. Complementa las normas existentes; no modifica los prompts maestros originales.
+
+## 1. Regla de ejecución efectiva
+
+Cada turno narrativo, incluso una intervención breve, diálogo, entrenamiento, actividad cotidiana o salto temporal, requiere una consulta nueva de GitHub y una búsqueda web nueva y pertinente ANTES de redactar o entregar la narración. No basta recordar datos, repetir URLs antiguas, consultar únicamente GitHub ni afirmar que se verificó el canon. No confundir el resultado de una búsqueda anterior con una operación realizada en el turno actual.
+
+Las consultas administrativas no avanzan la cronología. Si preguntan sobre el canon o hechos externos, verificarlos en internet en ese mismo turno.
+
+## 2. Control previo obligatorio (GATE A)
+
+A1. Enumerar el directorio fuentes/ de ifyum/rpg-memory, rama main, y leer todos los documentos normativos vigentes; registrar sus rutas y SHA de blob realmente devueltos por GitHub. Detectar fuentes nuevas. No reutilizar una lista fija.
+
+A2. Consultar campañas/README.md, identificar inequívocamente la carpeta de la campaña y leer el prompt original, historial pertinente, estado de continuidad y modificaciones autorizadas. Si existe 00_documento_origen.md, leerlo como fuente histórica. Registrar rutas, SHA y rangos leídos cuando proceda. No sustituir una lectura por un resumen conversacional. No inventar documentos faltantes.
+
+A3. Realizar al menos una búsqueda web efectiva y pertinente en el turno actual. En campañas canónicas, contrastar el punto de la cronología, los personajes, acontecimientos y reglas que afecten a la escena, incluidas las transiciones y acontecimientos independientes del protagonista. Buscar también cuando la escena sea cotidiana o no introduzca personajes canónicos: verificar un elemento del contexto pertinente al turno, sin insertar información innecesaria en la novela. En universos originales, comprobar el contexto histórico, técnico, cultural, geográfico o científico relevante y mantener el canon original en los archivos de campaña. Priorizar fuentes oficiales y fiables. Abrir las fuentes pertinentes cuando sea necesario para confirmar el contenido; registrar qué se verificó realmente, las consultas y las URL públicas efectivamente recuperadas, no fuentes supuestas. Diferenciar canon, inferencias y elementos originales. No enviar datos privados del jugador ni textos privados de campaña a buscadores.
+
+A4. Contrastar cronología y acontecimientos pendientes, relaciones, conocimientos individuales, capacidades, patrimonio, reglas particulares y acciones autónomas del mundo. Las modificaciones autorizadas y los acontecimientos confirmados de la campaña prevalecen sobre el canon original cuando corresponda.
+
+A5. Evaluar GATE A. Solo es APROBADO si A1–A4 se ejecutaron satisfactoriamente y existe evidencia de las operaciones de lectura y búsqueda del turno. Si se omitió un paso con herramientas disponibles, realizarlo ahora. No avanzar, narrar ni guardar una escena como verificada usando información previa como sustituto. No iniciar una respuesta narrativa parcial antes de aprobar este control.
+
+## 3. Redacción y persistencia (GATE B)
+
+B1. Redactar la escena completa respetando todas las normas, integrar acciones y diálogos del jugador y mantener iniciativa narrativa, coherencia y formato.
+
+B2. Leer la versión vigente y SHA de cada archivo que se vaya a modificar. Añadir la escena íntegra a 02_historial_narrativo.md (o capítulo indexado), actualizar 03_estado_continuidad.md y, si procede, 04_modificaciones.md. No modificar 01_prompt_original.md. En caso de conflicto de versiones, releer e integrar sin duplicar ni perder información.
+
+B3. Verificar cada escritura mediante el resultado real de GitHub y, cuando sea posible, relectura comparativa del contenido. Registrar el SHA de commit y el SHA de blob actualizado de cada archivo cuando estén disponibles; son identificadores distintos.
+
+B4. Añadir una entrada de auditoría por turno en 05_auditoria.md de la misma campaña, siguiendo la sección 4. Si no existe, crearlo en la primera ejecución del protocolo. Leer su contenido y SHA antes de anexar; no borrar entradas anteriores. Verificar su escritura por respuesta del conector y relectura. El commit que contiene la auditoría se verifica externamente en GitHub; no intentar incluir dentro del mismo archivo el SHA de su propio commit, pues sería autorreferencial.
+
+B5. GATE B es APROBADO únicamente si la escena, el estado y las modificaciones necesarias están guardados y verificados, y la auditoría se ha guardado y verificado. Entregar la misma narración almacenada después de aprobar GATE B. No confundir redactar, intentar guardar y guardar correctamente.
+
+## 4. Registro de auditoría (05_auditoria.md)
+
+Una entrada independiente y acumulativa por turno. Campos mínimos:
+
+- ID de campaña, número de turno, fecha real de ejecución y fecha/ubicación narrativa.
+- Normativa consultada: ruta y SHA de cada fuente vigente.
+- Contexto recuperado: rutas, SHA y rangos pertinentes; indicar ausencias.
+- Búsqueda web de este turno: consultas ejecutadas, URL públicas recuperadas, título de fuente y resultado factual que respalda la escena; incertidumbres o discrepancias. No copiar tokens de acceso, credenciales, información sensible ni razonamiento privado.
+- Coherencia: hechos canónicos confirmados, desviaciones autorizadas y elementos originales utilizados, sin revelar planificación secreta.
+- GATE A: APROBADO, INCOMPLETO o FALLIDO, con hechos observables.
+- Escrituras: rutas, SHA anterior, SHA de blob resultante y SHA de commit real, resultado de comprobación; si no hubo modificaciones autorizadas, registrar no aplica para 04.
+- Estado de persistencia de la narración: VERIFICADO, PARCIAL o PENDIENTE. La verificación del archivo de auditoría se realiza después de escribirlo y se puede comprobar mediante su historial de commits.
+- Incidencias y acciones de recuperación realizadas, si existen.
+
+No rellenar campos con valores inventados ni registrar búsquedas no realizadas. Una URL escrita en un documento no prueba una consulta web; un SHA de blob prueba la versión recuperada, no por sí solo que las reglas se hayan aplicado. No declarar un turno conforme si falta evidencia. Mantener la auditoría separada de la novela; el jugador puede revisarla en GitHub sin recibir un informe largo en cada escena.
+
+## 5. Fallos y recuperación
+
+Si una operación obligatoria no se ejecutó por omisión, corregir la omisión antes de continuar. Si falla una herramienta, realizar un reintento razonable y registrar la incidencia. Si la búsqueda web o la recuperación de contexto sigue sin estar disponible, informar expresamente al jugador; no presentar una escena nueva como validada ni fabricar referencias. Mantener la cronología sin cambios por defecto, salvo autorización expresa de continuar provisionalmente con los antecedentes confirmados, respetando cualquier instrucción superior aplicable. Si el jugador pide expresamente no navegar, respetarlo y registrar el turno como excepción autorizada, sin declarar que hubo verificación web.
+
+Si el fallo ocurre al persistir una escena ya redactada, informar qué archivos se guardaron y cuáles siguen pendientes; conservar el texto y el identificador de turno disponible para recuperar sin duplicación. Cuando se recupere el acceso, releer los archivos actuales, sincronizar solo lo pendiente y verificar. No usar Google Drive como respaldo automático.
+
+## 6. Visibilidad y alcance real
+
+En una ejecución exitosa, basta entregar la novela; la auditoría permanece disponible en GitHub. Ante un fallo, declarar brevemente la operación pendiente. Ante una solicitud del jugador de comprobar el cumplimiento, mostrar los registros efectivos, no una promesa.
+
+Este control es una norma de ejecución del narrador, no un mecanismo externo que pueda garantizar o impedir técnicamente toda respuesta. Los registros son declarativos y auditables; los commits permiten verificar la persistencia, pero no certifican independientemente que una búsqueda se haya ejecutado. No afirmar que existe una barrera técnica, integración o prueba automática que no se haya implementado. No modificar retroactivamente historiales ni inventar auditorías de turnos anteriores a la entrada en vigor.
+
+Referencia técnica de GitHub para SHA y actualizaciones: https://docs.github.com/en/rest/repos/contents?apiversion=2022-11-28
