@@ -3826,3 +3826,45 @@ Juno, que había terminado su práctica, lo esperaba cerca de los bastidores.
 Mientras tanto, Einar acompañó a su madre y a Astrid hasta el transporte de regreso. No quiso presionar a su hermana para que volviera a encontrarse con Ifyum.
 
 La tarde de teatro concluyó a las seis. El reparto de la escena breve quedó establecido y los preparativos continuaron según el programa.
+
+Turno 46 | Capítulo III | Día 27, 18:00 – Día 30, 10:00 | Auditorio, residencia y entrada de Cherryton
+
+**Ifyum:** —Un papel menor. Louis aún teme que yo le quite el puesto si me da el principal.
+
+Se encogió de hombros y le ofreció el brazo a Juno.
+
+**Ifyum:** —En fin, ¿nos vamos, amor?
+
+**Juno:** —¡Vamos! Aunque, si quieres quitarle el protagonismo a Louis, tendrás que conseguir que el público te recuerde incluso con un papel pequeño.
+
+La loba se aferró a su brazo.
+
+**Juno:** —Yo pienso hacer exactamente eso con mi baile.
+
+Salieron del auditorio entre bromas y cenaron juntos. Juno le recordó su cita del sábado y ambos acordaron encontrarse a las diez en la entrada de la academia.
+
+Aquella noche, cuando Ifyum regresó a la habitación, Einar estaba sentado en su cama.
+
+**Einar:** —Oye, Ifyum. Lo de esta tarde… tenías razón. Mi hermana no estaba preparada. No debí insistir.
+
+**Ifyum:** —No tienes que disculparte conmigo.
+
+**Einar:** —De todas formas, no volveré a organizar algo así. Por ahora necesita estar tranquila en casa.
+
+Einar había hablado con su madre y ambos habían decidido dejar que Astrid se recuperara sin nuevas visitas que pudieran alterarla.
+
+### Sábado
+
+Durante el jueves y el viernes continuaron los ensayos. Ifyum perfeccionó la interpretación del guardián, mientras Juno trabajaba en su coreografía. Louis mantuvo su exigencia con todo el reparto y no modificó los papeles asignados.
+
+El sábado, a las diez de la mañana, Juno llegó a la entrada de Cherryton con un vestido azul claro y un pequeño bolso. Había dedicado más tiempo del habitual a arreglarse el pelaje.
+
+Al ver a Ifyum, levantó la mano y se acercó sonriente.
+
+**Juno:** —¡Buenos días, amor! Hoy no quiero hablar de Louis, del teatro ni de quién será el próximo Beastar.
+
+Lo tomó de la mano.
+
+**Juno:** —Hoy quiero disfrutar de mi primera cita contigo.
+
+El autobús que comunicaba la academia con la ciudad acababa de llegar a la parada.
