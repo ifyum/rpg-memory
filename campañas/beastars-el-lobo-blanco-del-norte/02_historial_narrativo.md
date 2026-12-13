@@ -3652,6 +3652,7 @@ Einar levantó la cabeza.
 
 Habían pasado varios días desde que Astrid había expresado ese deseo. Esta vez, era ella quien había decidido cuándo volver a acercarse a la academia.
 
+[VERSIÓN SUSTITUIDA — NO VIGENTE; consultar rectificación al final]
 Turno 43 | Capítulo III | Día 25, 19:30 – Día 27, 16:10 | Residencia y entrada de Cherryton
 
 **Ifyum:** —Sí…
@@ -3703,3 +3704,57 @@ Su expresión se suavizó.
 No parecía dispuesta a convertir aquel primer encuentro en una conversación sobre su desaparición. Señaló una cafetería próxima a la academia.
 
 **Astrid:** —¿Les parece si vamos a tomar algo? Invito yo.
+
+Turno 43 — Rectificación autorizada | Capítulo III | Día 25, 19:30 – Día 27, 16:20 | Residencia y entrada de Cherryton
+
+Esta versión sustituye narrativamente al turno 43 anterior, que se conserva como registro histórico no vigente.
+
+**Ifyum:** —Sí…
+
+Einar tomó su teléfono para avisar a su hermana. Ifyum, sin embargo, no deseaba aquel encuentro. Conocía demasiado bien el Territorio Blanco y el predominio de los lobos árticos entre sus organizaciones criminales. Si Astrid había sido secuestrada en aquella región, era muy probable que su aspecto le recordara a sus captores.
+
+### Miércoles
+
+El martes transcurrió entre clases y los preparativos del Festival del Meteorito. Juno continuó trabajando en su coreografía.
+
+El miércoles, Astrid acudió a su revisión médica acompañada por su madre. Después se acercaron a Cherryton para visitar a Einar.
+
+A las 16:10, Ifyum y Ren acompañaron a su compañero hasta la entrada. Astrid, con su chaqueta verde y el pelaje gris claro, abrazó a su hermano. Parecía cansada, aunque se alegraba de verlo.
+
+**Einar:** —Mira, él es Ifyum, el compañero del que te hablé.
+
+Astrid levantó la cabeza.
+
+La sonrisa desapareció de su rostro. Sus orejas se aplastaron contra el cráneo y retrocedió involuntariamente. La corpulencia, el pelaje blanco y los rasgos árticos del desconocido le resultaron demasiado familiares.
+
+**Einar:** —¿Astrid?
+
+Ella intentó responder, pero apenas consiguió pronunciar unas palabras.
+
+**Astrid:** —Einar… no puedo.
+
+Su madre se acercó inmediatamente y la sostuvo del brazo.
+
+**Madre de Einar:** —Está bien, cariño. Nos vamos cuando quieras.
+
+Ifyum no intentó acercarse ni extenderle la mano. Se hizo a un lado.
+
+**Ifyum:** —No hace falta que nos presentemos. Nos veremos luego, Einar.
+
+Astrid evitó mirarlo. Su respiración seguía siendo agitada incluso cuando Ifyum comenzó a alejarse.
+
+Einar quiso disculparse, pero su hermana lo sujetó de la manga.
+
+**Astrid:** —Sé que no es él. Sé que no me ha hecho nada… pero se parece demasiado a los que me llevaron.
+
+Einar dejó de intentar explicarle quién era su compañero. Por primera vez comprendió la diferencia entre querer conocer a alguien y estar realmente preparada para hacerlo.
+
+Ren permaneció junto a ellos mientras Ifyum regresaba hacia el auditorio. No habría ningún almuerzo conjunto ni una nueva invitación inmediata. Astrid necesitaba tiempo, atención médica y la tranquilidad de su familia.
+
+A las 16:20, Ifyum llegó al club de teatro. Juno estaba discutiendo con Bill sobre el espacio que necesitaba para su coreografía.
+
+**Juno:** —¡Ifyum! Ven, necesito que veas esto. Bill dice que queremos ocupar demasiado escenario.
+
+**Bill:** —¡Porque todavía tenemos que colocar los decorados!
+
+La discusión continuó en cuanto el lobo blanco entró. Los preparativos del festival no se habían detenido.
