@@ -411,3 +411,101 @@ El teléfono de Ifyum vibró nuevamente.
 **Moon (Instagram):** —¡Hola, chico nuevo! Yas y yo vamos a salir a tomar algo después de clase. ¿Te gustaría venir? Podemos enseñarte un poco del Valle.
 
 La invitación no incluía todavía un lugar concreto. Ifyum tenía unos minutos antes de que llegara su madre.
+
+## Turno 5
+
+*3:07 p. m. — West Valley High School.*
+
+Ifyum abrió la conversación con su madre.
+
+**Ifyum (mensaje):** —Mamá, no vengas. Saldré con gente de la escuela. Déjame hacer amigos.
+
+Después respondió a Moon.
+
+**Ifyum (Instagram):** —Sí, me gustaría.
+
+La respuesta de Moon llegó casi inmediatamente.
+
+**Moon:** —¡Genial! Estamos en el estacionamiento. Hay una cafetería cerca, podemos ir caminando.
+
+Su madre tardó un poco más.
+
+**María Angélica (mensaje):** —¿Tan pronto quieres deshacerte de mí? 😂 Me alegra que hayas conocido gente. Dime dónde estarán y avísame cuando quieras volver. A las siete cenamos en casa.
+
+**Ifyum (mensaje):** —De acuerdo. Te envío la ubicación cuando lleguemos.
+
+María Angélica canceló el desplazamiento a la escuela y aprovechó para regresar a su oficina. Por su parte, Ifyum se acercó a las chicas, que lo esperaban junto al automóvil de Moon.
+
+**Yasmine:** —Así que aceptaste. Moon estaba convencida de que dirías que sí.
+
+**Ifyum:** —Tengo que empezar a conocer California en algún momento.
+
+**Moon:** —Entonces hoy empieza tu visita guiada.
+
+**Yasmine:** —Es una cafetería, Moon. No el Gran Cañón.
+
+Los tres se pusieron en marcha.
+
+---
+
+*3:25 p. m. — Cafetería del Valle de San Fernando.*
+
+El establecimiento tenía mesas junto a los ventanales, música suave y una carta de batidos, cafés y postres. Ifyum envió la ubicación a su madre antes de guardar el teléfono.
+
+Moon pidió un batido de fresa; Yasmine, un café helado. Ifyum eligió un batido de chocolate. Una vez instalados, Moon apoyó los brazos sobre la mesa.
+
+**Moon:** —¿Qué es lo que más extrañas de Chile?
+
+**Ifyum:** —A mis amigos. Y algunas comidas. Por suerte, aquí también tengo internet.
+
+**Yasmine:** —¿Eres de esos chicos que se pasan todo el fin de semana jugando videojuegos?
+
+**Ifyum:** —Depende. También entreno, salgo y hago otras cosas.
+
+**Moon:** —¿Qué entrenas?
+
+**Ifyum:** —Boxeo y taekwondo, principalmente.
+
+Yasmine lo miró de arriba abajo, esta vez con curiosidad.
+
+**Yasmine:** —Eso explica bastante.
+
+**Moon:** —¿Has participado en competiciones?
+
+**Ifyum:** —Sí, desde hace años.
+
+La conversación fue derivando hacia las diferencias entre sus escuelas y los lugares que solían frecuentar. Moon hablaba con facilidad, mientras Yasmine hacía preguntas más concretas sobre su nueva vida en California.
+
+En un momento, el teléfono de Moon se iluminó sobre la mesa. Yasmine alcanzó a ver el nombre de quien le escribía.
+
+**Yasmine:** —¿Sam otra vez?
+
+Moon leyó el mensaje y dejó el teléfono boca abajo.
+
+**Moon:** —Sí. Quiere saber si podemos reunirnos.
+
+**Yasmine:** —Ahora estamos ocupadas.
+
+Por un instante, Moon pareció incómoda. No respondió al mensaje de inmediato, pero tampoco discutió con su amiga.
+
+**Ifyum:** —¿Otra amiga de ustedes?
+
+**Moon:** —Samantha. La conocemos desde hace tiempo.
+
+**Yasmine:** —Últimamente hay demasiado drama con ella. No vale la pena hablar de eso ahora.
+
+Moon tomó un sorbo de su batido y cambió de tema.
+
+**Moon:** —Oye, Ifyum, ¿tienes piscina en tu casa?
+
+**Yasmine:** —Vive en Encino y tiene un Mustang. No me sorprendería.
+
+Moon sonrió, mirando al recién llegado.
+
+**Moon:** —Podríamos organizar algo el fin de semana. Aunque tampoco conocemos a tus padres todavía.
+
+Yasmine dejó su vaso sobre la mesa.
+
+**Yasmine:** —¿Qué sueles hacer los sábados, Hicaruz? ¿Tienes planes o podemos secuestrarte unas horas?
+
+El tono era claramente bromista. La tarde apenas comenzaba, y las dos parecían interesadas en seguir conociéndolo.
