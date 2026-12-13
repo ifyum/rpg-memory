@@ -3651,3 +3651,55 @@ Einar levantó la cabeza.
 **Einar:** —Mi hermana vendrá el miércoles. Tiene una cita médica en la ciudad y aprovechará para visitarme. Me ha pedido que te avise: si estás disponible, le gustaría conocerte.
 
 Habían pasado varios días desde que Astrid había expresado ese deseo. Esta vez, era ella quien había decidido cuándo volver a acercarse a la academia.
+
+Turno 43 | Capítulo III | Día 25, 19:30 – Día 27, 16:10 | Residencia y entrada de Cherryton
+
+**Ifyum:** —Sí…
+
+Einar sonrió y tomó su teléfono para avisarle a Astrid.
+
+Ifyum, sin embargo, no estaba particularmente entusiasmado con el encuentro. Conocía demasiado bien el norte y sabía cuánta influencia tenían los lobos árticos en aquella región. Si la hermana de Einar había caído en manos de criminales vinculados al Territorio Blanco, sospechaba que podían haber sido lobos blancos como él.
+
+Era una sospecha, no una certeza. Aun así, preferiría evitar convertirse en un recordatorio desagradable de lo que ella había vivido.
+
+**Einar:** —Gracias. Le hará ilusión conocerte.
+
+**Ifyum:** —Espero que esté mejor.
+
+**Einar:** —Mucho mejor que hace una semana.
+
+### Miércoles
+
+El martes transcurrió entre clases y preparativos del festival. Juno almorzó con Ifyum y dedicó buena parte de la tarde a practicar su coreografía. Legoshi, entretanto, siguió ocupado con el equipo técnico y sus propios asuntos.
+
+El miércoles, después de las clases, Einar recibió un mensaje de su hermana. Ifyum y Ren lo acompañaron hasta la entrada de la academia.
+
+Astrid esperaba junto a la verja. Era una loba de pelaje gris claro, vestida con una chaqueta verde. Al reconocer a su hermano, sonrió y lo abrazó.
+
+**Astrid:** —¡Einar! ¿Estás comiendo bien?
+
+**Einar:** —¿En serio? Soy yo quien debería preguntarte eso.
+
+**Astrid:** —Y yo sigo siendo tu hermana mayor.
+
+Ren la saludó con familiaridad. Después, Einar hizo las presentaciones.
+
+**Einar:** —Él es Ifyum Hicaruz, mi otro compañero de habitación.
+
+Astrid alzó la mirada hacia el lobo blanco. Durante un instante lo observó en silencio. Ifyum no podía saber qué estaba pensando.
+
+**Astrid:** —Así que tú eres el famoso lobo del norte.
+
+**Ifyum:** —Supongo.
+
+Ella le tendió la mano.
+
+**Astrid:** —Mi hermano me contó que preferiste no venir al almuerzo porque te preocupaba cómo pudiera reaccionar al verte. Te agradezco la consideración, pero quería conocerte personalmente.
+
+Su expresión se suavizó.
+
+**Astrid:** —Además, creo que Einar te debe parte de la tranquilidad que tuvo aquellos días. Gracias por intentar animarlo.
+
+No parecía dispuesta a convertir aquel primer encuentro en una conversación sobre su desaparición. Señaló una cafetería próxima a la academia.
+
+**Astrid:** —¿Les parece si vamos a tomar algo? Invito yo.
