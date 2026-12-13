@@ -935,3 +935,63 @@ Moon soltó una carcajada, aunque después miró a Ifyum con curiosidad.
 **Moon:** —Entonces, ¿lo de que te gustamos las dos iba en serio?
 
 Yasmine tomó uno de los vasos. Esta vez no contestó por él.
+
+## Turno 12
+
+*5:50 p. m. — Terraza superior de la mansión Hicaruz.*
+
+**Ifyum:** —Claro. ¿Quieres besarme tú ahora? Vamos, estamos en el siglo XXI. El poliamor está de moda.
+
+Moon se echó a reír y Yasmine casi se atragantó con la limonada.
+
+**Yasmine:** —¡Dios mío! ¿De dónde sacaste a este chico, Moon?
+
+**Moon:** —Técnicamente, yo lo encontré primero.
+
+**Yasmine:** —Y yo lo besé primero.
+
+Moon dejó su vaso sobre la mesa y miró a su amiga.
+
+**Moon:** —¿Te molestaría si lo beso?
+
+Yasmine observó a Ifyum durante unos segundos.
+
+**Yasmine:** —Adelante. Todavía no somos novios.
+
+Moon se acercó a Ifyum, sonriendo.
+
+**Moon:** —Pero no porque esté de moda, ¿eh?
+
+Le dio un beso breve en los labios. Al separarse, volvió a reírse, un poco sonrojada.
+
+**Yasmine:** —Increíble. Le estamos dando demasiada confianza.
+
+**Ifyum:** —No pienso quejarme.
+
+Las tres limonadas quedaron olvidadas sobre la mesa mientras Moon se sentaba junto a ellos.
+
+**Moon:** —No me parece mal que salgamos los tres y veamos qué sucede. Me gusta estar con ustedes.
+
+**Yasmine:** —Podemos probar. Pero no quiero enterarme por Instagram de que estás haciendo exactamente lo mismo con otras cinco chicas.
+
+**Moon:** —Y si algo nos molesta, lo hablamos.
+
+Yasmine extendió la mano hacia Moon para chocar los cinco.
+
+**Yasmine:** —Trato hecho entre nosotras.
+
+Desde el jardín, una de las invitadas gritó sus nombres. Las dos se levantaron y Moon tomó a Ifyum de la mano para regresar a la fiesta.
+
+**Moon:** —Vamos. Quiero bailar con ustedes.
+
+Durante el resto de la tarde, los tres permanecieron juntos buena parte del tiempo. Yasmine buscó la compañía de Ifyum por iniciativa propia y Moon hizo lo mismo. La propuesta había dejado de ser únicamente una broma: ambas estaban dispuestas a explorar la posibilidad de salir con él, aunque todavía no habían establecido un noviazgo formal.
+
+*8:20 p. m.*
+
+Cuando comenzaron a marcharse los últimos invitados, Yasmine se acercó a despedirse de Ifyum con un beso. Moon lo abrazó y también le dio un beso breve.
+
+**Yasmine:** —El lunes te esperamos en nuestra mesa.
+
+**Moon:** —Y mañana hacemos algo juntos. Podemos organizarlo por mensajes.
+
+La fiesta había terminado, pero la relación entre los tres acababa de tomar una dirección distinta.
