@@ -7,3 +7,6 @@ Normativa complementaria vigente: REGLAS UNIVERSALES PARA PROMPTS DE ROL Y NOVEL
 
 
 11/12/2026 | Turno 11 | Regla 17 y ficha inicial: Astrid tiene 20 años (elección dentro del intervalo 19–20 autorizado por el jugador); sustituye la edad original de 29. Diferencia generacional y percepción de fuerza forman parte del conflicto inicial. Antecedentes matrimoniales se entenderán de forma coherente con su edad adulta, sin establecer fecha de boda anterior a la mayoría de edad. Haraldson: 48 años como estimación narrativa, no fecha canónica exacta; guion piloto lo describe de finales de cuarentena. Rubén permanece de 36 años y Remal de 32. Prompt maestro original intacto.
+
+
+13/12/2026 | Después del turno 24 | Corrección expresa del jugador, cronología canónica: Ragnar debe intentar convencer a Haraldson de navegar al oeste antes de emprender la expedición. Representar su propuesta en la asamblea y el rechazo del jarl, incluida la conversación privada posterior, conforme a S1E1 (Rites of Passage), antes de la partida no autorizada. Los preparativos del barco pueden coexistir con estos acontecimientos. No avanzar la cronología por esta consulta. Fuente: https://www.history.com/shows/vikings/season-1/episode-1 y https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e01&tv-show=vikings .
