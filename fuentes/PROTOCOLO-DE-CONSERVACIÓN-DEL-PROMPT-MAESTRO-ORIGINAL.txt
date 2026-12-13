@@ -89,3 +89,7 @@ No modificar ni eliminar el documento original sin autorización expresa del jug
 Si existen problemas de acceso a GitHub, su conector o los permisos necesarios, informar brevemente y no simular operaciones de guardado. Identificar los turnos pendientes y sincronizarlos cuando se restablezca el acceso y su contenido esté disponible, verificando la versión actual antes de escribir. Google Drive no será una memoria operativa alternativa; solo podrá consultarse para migración o recuperación histórica expresamente autorizada por el jugador.
 
 Este protocolo complementa las demás fuentes normativas del proyecto y sustituye cualquier organización documental anterior que resulte incompatible con esta estructura.
+
+## 7. CONTROL DE EJECUCIÓN Y AUDITORÍA
+
+Aplicar PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt en cada turno, además de la conservación del prompt original. Incorporar 05_auditoria.md a la estructura de cada campaña al primer turno posterior a la entrada en vigor. Este archivo conserva evidencia de las consultas de GitHub, búsqueda web del turno, versiones SHA, escrituras y verificaciones, sin modificar retrospectivamente el prompt ni los historiales. Aplicar los controles GATE A y GATE B y las condiciones de parada y recuperación del nuevo protocolo.
