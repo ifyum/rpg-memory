@@ -105,3 +105,69 @@ Pero Ifyum no había solicitado la presencia de un representante de sus empresas
 **Tanya:** —En ese caso, excelencia, me gustaría conocer la naturaleza de su propuesta.
 
 La coronel aguardó atentamente, sin sospechar todavía que la conversación estaba a punto de abandonar por completo el terreno profesional.
+
+## Turno 002
+
+*7 de noviembre de 1932, 16:10. Salón privado del palacio Hicaruz.*
+
+Ifyum dejó su taza sobre la mesa y decidió abandonar los rodeos.
+
+**Ifyum:** —Coronel, lo que deseo proponerle es un matrimonio. Conmigo, concretamente.
+
+Tanya parpadeó. Durante unos instantes permaneció completamente inmóvil.
+
+**Tanya:** —¿Un matrimonio, excelencia?
+
+**Ifyum:** —Así es. Si usted decide casarse conmigo y posteriormente queda embarazada de mí, podríamos conseguir su jubilación anticipada del ejército.
+
+La mano de Tanya se detuvo antes de alcanzar la taza.
+
+*¿Embarazada? ¿Yo?*
+
+Había dedicado años a buscar una salida del servicio activo. Había estudiado reglamentos, acumulado méritos y procurado hacerse indispensable en labores administrativas. Pero jamás había contemplado seriamente aquella posibilidad.
+
+En su existencia anterior había sido un hombre adulto. Aunque llevaba dieciocho años viviendo en aquel cuerpo, imaginarse como esposa de otro hombre y madre de sus hijos era algo completamente distinto de aceptar su apariencia física.
+
+**Tanya:** —Perdone mi sorpresa. ¿Considera que su familia podría conseguir una autorización de retiro incluso bajo las actuales disposiciones de guerra?
+
+**Ifyum:** —Mi padre posee una enorme influencia dentro del Imperio. Por no decir que es prácticamente la mano derecha del emperador.
+
+Tanya conocía la reputación de Manuel Hicaruz. La afirmación no le pareció una simple fanfarronada aristocrática.
+
+**Ifyum:** —Y sucede que está especialmente interesado en que tenga hijos. Como podrá comprender, ya tengo treinta y seis años. Lleva mucho tiempo esperando un nieto, y la continuidad de nuestra familia es una de sus mayores prioridades.
+
+**Tanya:** —Entiendo. La cuestión sucesoria.
+
+**Ifyum:** —Precisamente. Y usted es una mujer de grandes capacidades y logros extraordinarios. La considero perfectamente adecuada para mí. Además, es hermosa.
+
+Las cejas de Tanya se elevaron apenas. El último comentario la había desarmado de una manera que los anteriores no habían conseguido.
+
+*¿Hermosa? Por todos los demonios. En mi vida anterior habría sido yo quien evaluara una propuesta semejante desde el otro lado de la mesa.*
+
+Se aclaró la garganta y recuperó su compostura profesional.
+
+**Tanya:** —Le agradezco el cumplido, excelencia. Debo admitir que esta reunión está resultando considerablemente distinta de lo que esperaba.
+
+Guardó silencio unos segundos. La posibilidad de abandonar el ejército era demasiado valiosa para descartarla por simple incomodidad. Una posición dentro de una casa con semejantes recursos significaría seguridad material, acceso a educación y oportunidades profesionales que difícilmente encontraría en otra parte.
+
+Por otro lado, un embarazo no era un trámite administrativo. Y el matrimonio tampoco.
+
+**Tanya:** —Desde un punto de vista estrictamente racional, comprendo perfectamente sus motivos. Su familia necesita asegurar la sucesión y usted busca una esposa a la que considere intelectualmente competente. Yo, por mi parte, podría beneficiarme de una posición mucho más estable.
+
+Tomó un sorbo de té.
+
+**Tanya:** —Sin embargo, necesitaría distinguir entre una posibilidad y una garantía. Si quedara embarazada, ¿obtendría una baja temporal o un retiro definitivo? No quisiera descubrir, después del nacimiento de un hijo, que el Estado Mayor pretende enviarme nuevamente al frente.
+
+Su tono no era hostil. De hecho, había adquirido la precisión de alguien que empezaba a examinar una oferta contractual extraordinariamente atractiva.
+
+*Una residencia confortable, patrimonio suficiente para varias generaciones y ninguna obligación de volar sobre un campo de batalla. Si el precio no incluyera convertirme en la esposa de un hombre, probablemente ya habría solicitado los documentos.*
+
+Tanya miró directamente a Ifyum.
+
+**Tanya:** —También quisiera saber qué clase de esposa espera usted. ¿Una mujer dedicada exclusivamente a la vida familiar y a proporcionar herederos, o alguien que pueda ejercer responsabilidades dentro de sus empresas y administrar parte del patrimonio?
+
+La coronel entrelazó las manos sobre su regazo.
+
+**Tanya:** —Y una última cuestión, excelencia. ¿El retiro estaría condicionado necesariamente a que yo tuviera un hijo? ¿O su familia podría tramitarlo desde el compromiso o el matrimonio?
+
+No había rechazado la propuesta. Tampoco la había aceptado. Por primera vez en años, Tanya tenía delante una alternativa civil que merecía ser examinada con absoluta seriedad.
