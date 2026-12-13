@@ -891,3 +891,47 @@ Yasmine se quedó junto a Ifyum, con una sonrisa menos burlona que de costumbre.
 **Moon:** —Sí. Aunque me gusta pasar tiempo contigo, no quiero que eso se convierta en una competencia entre nosotras.
 
 No parecían enfadadas. La fiesta continuaba abajo y, por primera vez, las dos habían hablado abiertamente sobre el interés de Ifyum, sin dar por hecho que una de ellas debía convertirse en su pareja.
+
+## Turno 11
+
+*5:45 p. m. — Terraza superior de la mansión Hicaruz.*
+
+Moon bajó momentáneamente a la piscina cuando una de sus amigas la llamó. Yasmine se levantó del sofá para dejar su teléfono sobre una mesa.
+
+Ifyum se acercó a ella.
+
+**Ifyum:** —Yasmine, vamos. Sabes que esto es lo que debe pasar.
+
+**Yasmine:** —¿Ah, sí? Qué seguro estás.
+
+Ifyum la tomó suavemente por la cintura. Yasmine retrocedió hasta quedar junto a la pared, sin apartarse de él, y sonrió al darse cuenta de sus intenciones.
+
+**Yasmine:** —Bueno, Hicaruz. Deja de hablar.
+
+Ella se acercó por voluntad propia y ambos se besaron. Cuando se separaron, Yasmine seguía sonriendo.
+
+**Yasmine:** —Mucho mejor que tus bromas del lunes.
+
+**Ifyum:** —Sabía que terminaríamos así.
+
+**Yasmine:** —No te acostumbres a tener siempre la razón.
+
+Se rio y le dio otro beso breve antes de regresar hacia la barandilla.
+
+Unos minutos después, Moon volvió con tres vasos de limonada. Encontró a Yasmine junto a Ifyum y reparó en la expresión de su amiga.
+
+**Moon:** —¿Qué me he perdido?
+
+**Yasmine:** —Nos hemos besado.
+
+Moon miró a ambos con sorpresa.
+
+**Moon:** —¡Me ausento cinco minutos!
+
+**Yasmine:** —No es como si hubiéramos anunciado una boda.
+
+Moon soltó una carcajada, aunque después miró a Ifyum con curiosidad.
+
+**Moon:** —Entonces, ¿lo de que te gustamos las dos iba en serio?
+
+Yasmine tomó uno de los vasos. Esta vez no contestó por él.
