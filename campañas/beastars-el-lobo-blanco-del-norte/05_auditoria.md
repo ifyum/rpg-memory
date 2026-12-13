@@ -318,3 +318,36 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior faa7e81ad2c550e8c8df133ac842408e690e551e; blob f2daca0e1811bea49c60840d0f2c36029b11c337; commit c692ff00a3daa2c6f764d034df2baaf4fbcfc618; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
+
+## Turno 46 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 27, 18:00 a día 30, 10:00.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (50–52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 7676b18a62c93b19834e802e06b13f5fc5a78634 (44–45)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — f2daca0e1811bea49c60840d0f2c36029b11c337 (43 rectificado–45)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 0fefd84f3982af739ea0df11e694a80a8c835d0d
+No existe 00_documento_origen.md.
+
+Búsqueda web ejecutada: Beastars Juno Louis rivalry meteor festival drama club chapter 31 32 manga.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: Louis exige disciplina, Juno reúne atención del club y rivaliza con él por Beastar.
+- https://specterscans.me/series/beastars/chapters/031 — BEASTARS Chapter 31: resumen confirma desafío de Juno a Louis por Beastar.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): preparativos y acercamientos románticos del arco.
+Resultados de búsqueda efectivamente recuperados en este turno; fuentes secundarias. No se deduce que Louis tema perder el puesto como hecho. Noviazgo redirigido por modificación 32, pieza y cita originales.
+
+GATE A: búsqueda nueva y recuperación de archivos antes de redactar. Documentos normativos recuperados completos por conector, extractos visibles y SHA contrastados con versiones anteriores. Se conserva rectificación 43 y autonomía de Astrid; salto al sábado por cita previamente acordada.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 7676b18a62c93b19834e802e06b13f5fc5a78634; blob 8ae8f20f6fe8b907e8bd67d6debe57e4718aa8cf; commit a3a9c363ad93edae1329349981c09926df5b845a; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f2daca0e1811bea49c60840d0f2c36029b11c337; blob 993224f6368723219d19f48541b2b062beeb1e6d; commit f03f3bda5ac1b2a890c75424b4dbb5e2fec3cf6d; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
