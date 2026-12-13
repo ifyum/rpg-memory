@@ -273,3 +273,71 @@ Dejó la taza sobre la mesa.
 La idea de convertirse en esposa de otro hombre todavía le resultaba extraña. Sin embargo, no confundía aquella incomodidad con la valoración económica y política del compromiso que acababa de aceptar.
 
 **Tanya:** —Supongo que el siguiente paso será informar a sus padres. Aunque debo advertirle que necesitaré formación sobre las responsabilidades de una gran duquesa.
+
+## Turno 005
+
+*7 de noviembre de 1932, 16:40. Palacio Hicaruz.*
+
+**Ifyum:** —Sí, puede encargarse mi familia de su formación. Hablaré con mis padres para organizar una cena en la que discutiremos nuestro compromiso. Y descuide: solicitaré inmediatamente que la trasladen a Berun.
+
+Tanya inclinó la cabeza, satisfecha.
+
+**Tanya:** —Le agradezco su diligencia. Procuraré dejar mis responsabilidades actuales en orden.
+
+**Ifyum:** —Nos veremos cuando le confirme la fecha de la cena.
+
+**Tanya:** —Hasta entonces, excelencia.
+
+Ambos se levantaron. Tanya se despidió con una reverencia formal y Konrad la acompañó hasta el automóvil militar.
+
+Durante el regreso a la capital, la coronel contempló las calles a través de la ventanilla.
+
+*Prometida de un gran duque. Si alguien me hubiera dicho hace diez años que esta sería mi salida del ejército, lo habría considerado un completo idiota.*
+
+La situación continuaba resultándole extraña, pero había conseguido algo que sus condecoraciones jamás le habían proporcionado: un aliado poderoso con un interés personal en apartarla del frente.
+
+Mientras tanto, Ifyum pidió a Konrad que estableciera comunicación telefónica con su madre. La encontró en la residencia familiar de Berun.
+
+**María Angélica:** —¡Hijo! Por fin llamas. ¿Has decidido cuándo vendrás a cenar?
+
+**Ifyum:** —Precisamente quería hablarte de una cena. He encontrado una mujer con la que he acordado comprometerme.
+
+Al otro extremo de la línea hubo un silencio extraordinariamente breve.
+
+**María Angélica:** —¿Comprometerte? ¡Manuel! Ven un momento, tienes que escuchar esto.
+
+Ifyum oyó la voz de su padre a cierta distancia y, poco después, el sonido del teléfono al cambiar de manos.
+
+**Manuel:** —¿Quién es la afortunada?
+
+**Ifyum:** —La coronel Tanya von Degurechaff.
+
+**Manuel:** —¿La oficial condecorada? Interesante elección. ¿Ha aceptado?
+
+**Ifyum:** —Sí. Le he ofrecido un traslado administrativo a Berun y, llegado el momento, ayuda para conseguir su retiro definitivo del ejército. Quiero que hablemos de ello durante la cena.
+
+Su padre soltó una breve carcajada.
+
+**Manuel:** —Con razón necesitabas hablar conmigo. Bien, solicitaré hoy mismo que se revise su destino. No veo inconveniente en aprovechar su experiencia en alguna dependencia de la capital.
+
+María Angélica recuperó el teléfono.
+
+**María Angélica:** —Mañana a las siete y media, en nuestra residencia de Berun. Aplazaré mi viaje. No pienso marcharme sin conocer a mi futura nuera.
+
+La conversación terminó con la promesa de una cena estrictamente familiar y sin invitados de la corte.
+
+Aquella tarde, Manuel hizo llegar al Estado Mayor una solicitud de reasignación para la coronel. No pidió todavía su retiro: se trataba de destinarla a funciones administrativas acordes con su rango y experiencia.
+
+Poco antes de las seis, Konrad entregó a Ifyum la confirmación de que la petición había sido recibida y sería examinada con carácter prioritario.
+
+**Konrad:** —Excelencia, he comunicado también a la coronel la invitación para mañana. Ha confirmado su asistencia.
+
+En su despacho militar, Tanya guardó la invitación junto a sus documentos oficiales. Por primera vez, su anhelado traslado a la retaguardia parecía estar avanzando sin que tuviera que presentar personalmente otra solicitud.
+
+*Ahora veremos si la influencia de la Casa Hicaruz es tan efectiva como asegura su futuro titular matrimonial.*
+
+Corrigió mentalmente la expresión.
+
+*Mi futuro esposo. Tendré que acostumbrarme a llamarlo así.*
+
+Regresó a sus informes con una discreta sonrisa de satisfacción.
