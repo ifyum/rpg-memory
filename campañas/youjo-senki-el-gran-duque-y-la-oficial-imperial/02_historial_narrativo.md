@@ -262,14 +262,14 @@ Se produjo un breve silencio.
 
 **Tanya:** —Muy bien, excelencia. No voy a solicitarle que comprometa políticamente a su padre antes de que exista un acuerdo entre nosotros.
 
-Dejó la taza sobre la mesa y respiró hondo.
+Dejó la taza sobre la mesa.
 
-**Tanya:** —Estoy dispuesta a aceptar un compromiso matrimonial, siempre que el traslado administrativo se tramite desde el compromiso y que podamos conocernos antes de celebrar la boda. Entiendo que la descendencia es importante para usted, y no descarto formar una familia, pero prefiero que esas decisiones se tomen de común acuerdo.
+**Tanya:** —Acepto su propuesta de compromiso matrimonial. Considero que el acuerdo beneficia a ambas partes. Su familia obtiene una futura gran duquesa y la posibilidad de asegurar su descendencia. Yo obtengo una alternativa al servicio militar y una posición económica privilegiada.
 
-Le resultó extraño escuchar aquellas palabras pronunciadas por su propia voz. No sentía enamoramiento. Lo que experimentaba era una mezcla de expectación, desconcierto y un alivio que todavía se resistía a considerar definitivo.
+*No necesito estar enamorada para reconocer las ventajas de un acuerdo. Lo que necesito es que sus términos se cumplan.*
 
-**Tanya:** —Si esas condiciones le parecen razonables, aceptaré conocer a sus padres en calidad de prometida. Podremos hablar entonces de mi situación militar y de las formalidades de la familia.
+**Tanya:** —Confío en que tramitará mi traslado administrativo a Berun, tal como ha mencionado. En cuanto a la boda, quedo a disposición de su familia para discutir las formalidades y establecer una fecha.
 
-Se permitió una sonrisa ligeramente irónica.
+La idea de convertirse en esposa de otro hombre todavía le resultaba extraña. Sin embargo, no confundía aquella incomodidad con la valoración económica y política del compromiso que acababa de aceptar.
 
-**Tanya:** —Aunque debo advertirle que jamás he recibido formación para ser gran duquesa. Tendrá usted que concederme cierto margen de aprendizaje.
+**Tanya:** —Supongo que el siguiente paso será informar a sus padres. Aunque debo advertirle que necesitaré formación sobre las responsabilidades de una gran duquesa.
