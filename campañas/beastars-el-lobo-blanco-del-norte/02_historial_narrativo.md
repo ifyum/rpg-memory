@@ -3868,3 +3868,41 @@ Lo tomó de la mano.
 **Juno:** —Hoy quiero disfrutar de mi primera cita contigo.
 
 El autobús que comunicaba la academia con la ciudad acababa de llegar a la parada.
+
+Turno 47 | Capítulo IV | Día 30, 10:00–13:00 | Primera cita en la ciudad
+
+Ifyum recordó el consejo que Juno le había dado acerca de su papel. Tenía pensada una manera de conseguir que el público recordara al guardián, pero aquel sábado no dedicaría más tiempo al teatro.
+
+**Ifyum:** —De acuerdo, amor. Hoy solamente me interesa estar contigo.
+
+Se inclinó hacia ella y le dio un beso en los labios. Juno correspondió al beso y, al separarse, sonrió con las orejas ligeramente inclinadas.
+
+**Juno:** —¡Así sí me gusta empezar una cita!
+
+Subieron al autobús y ocuparon dos asientos juntos. Juno se acomodó junto a la ventanilla, sin soltar su mano.
+
+En la ciudad visitaron varias tiendas. En una de ellas, Juno se probó un sombrero de verano y se miró en el espejo.
+
+**Juno:** —¿Qué tal me queda?
+
+**Ifyum:** —Estás hermosa.
+
+**Juno:** —¡Por fin! Ya hemos superado el «no estás nada mal».
+
+La loba se rio al recordar el día en que se conocieron. Compró el sombrero con su propio dinero y continuaron el paseo.
+
+Al mediodía eligieron un restaurante climatizado. Juno se había acordado de lo mucho que le molestaba el calor a su novio.
+
+**Juno:** —¿Ves? Encontré un lugar donde no vas a derretirte.
+
+**Ifyum:** —Excelente elección.
+
+Mientras esperaban el almuerzo, Juno le enseñó las fotografías que habían tomado durante la mañana. Le gustó especialmente una en la que ambos aparecían juntos frente a un escaparate.
+
+**Juno:** —Me gustaría tener muchas fotos así contigo.
+
+Después de comer, la loba consultó un cartel de actividades de la zona.
+
+**Juno:** —¡Mira! Hay un acuario cerca. Nunca he ido a ese. Podemos pasar la tarde allí, si te apetece.
+
+Guardó el teléfono y volvió a tomar su mano.
