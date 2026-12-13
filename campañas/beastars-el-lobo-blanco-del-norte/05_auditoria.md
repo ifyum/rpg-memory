@@ -413,3 +413,35 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 64659227d14e8bbe4f9cda187ebb369ae3790369; blob 1c49024477247c30a0b51ee27fad7a520d055d7e; commit 8ded5abafa9ef3363f278c2b44ab160a8b8849df; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 49 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 30, 16:40–18:15, ciudad y Cherryton.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (13–16 y 52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — e01c9ed4ba80e1c436a69cf49269634873b1fd14 (47–48)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 1c49024477247c30a0b51ee27fad7a520d055d7e (46–48 y acción futura)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 32de485e08f08e133ac8b7b4914a7ec81b6690ed
+No existe 00_documento_origen.md.
+
+Búsquedas web efectivamente ejecutadas:
+- Beastars howling prohibited wolves showing fangs law Juno manga. Episode 08, https://beastars.fandom.com/wiki/Episode_08 : Juno habla de evitar mostrar colmillos y evitar conflictos. Beastars — Series guide, https://www.anim-world.com/en/series/beastars : resumen menciona restricciones de mostrar colmillos en público en Cherryton. Juno, https://beastars.fandom.com/es/wiki/Juno : identidad y aspiraciones. 
+- Beastars manga wolves howling forbidden howling law Legoshi howls. Chapter 153 (Beastars), https://beastars.fandom.com/wiki/Chapter_153_%28Beastars%29 : Legoshi aúlla ante Jack en un contexto posterior; no acredita prohibición legal general de aullar. VIZ, Abandon All Your Animal Assumptions!, https://www.viz.com/blog/posts/abandon-all-your-animal-assumptions : confirma represión de impulsos como rasgo de Legoshi y diferencias de carácter entre actores. Se usan resultados visibles, no lectura directa del manga ni se adelanta el capítulo 153 al personaje. Costumbre local establecida por el jugador, no canon general.
+
+GATE A: consultas nuevas y búsquedas realizadas antes de redactar. Se recuperaron archivos completos y se visualizaron extractos; SHA cotejados. Noviazgo según modificación 32. Cierre de cita y convocatoria de ensayo originales. No se confunde costumbre local con ley universal ni se ejecuta acción futura del turno 47.
+
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior e01c9ed4ba80e1c436a69cf49269634873b1fd14; blob 6d358ccda4d4eb39dc70ac485325c7a00095493d; commit e3c0ec34ad100cc9adcd7c23f2dcb8aafdf369e1; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 1c49024477247c30a0b51ee27fad7a520d055d7e; blob 6bf5f089038b9b009ce641af2f5fac28cbf1117c; commit e151bb0afecb0bed443e6c727b7a970d6c17ab7d; relectura VERIFICADA.
+- 01 y 04 sin cambios; no modificación de reglas.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
