@@ -1508,3 +1508,46 @@ El viejo agricultor bebió un trago de cerveza y añadió:
 **Sten:** —También he oído que Einar está reuniendo otra vez a tus hombres, Ifyum. ¿Volverás a navegar esta primavera?
 
 Astrid miró a su marido. Sabía que los planes de Ragnar no eran todavía un asunto del que conviniera hablar delante de cualquiera.
+
+
+Turno 24 — Capítulo II
+
+**Rubén:** —Claro, voy a ir. De hecho, ya me han preguntado si quiero liderar un grupo.
+
+Sten dejó su copa sobre la mesa y sonrió satisfecho.
+
+**Sten:** —Entonces parece que tus compañeros tienen más memoria que otros. Sabía que acabarían buscándote cuando te recuperaras.
+
+Astrid reconoció la indirecta de su padre, pero prefirió concentrarse en la comida.
+
+**Ragnhild:** —¿Y tú, hija? ¿También vas a navegar?
+
+**Astrid:** —Esta vez me quedaré. Ifyum y yo hemos empezado a entrenar de nuevo. Alguien tiene que ocuparse de nuestras tierras mientras él esté fuera.
+
+**Sten:** —Una decisión sensata. Si necesitáis ayuda con la siembra, avisadme.
+
+El resto del almuerzo transcurrió sin más reproches. Sten contó algunas anécdotas de sus antiguas expediciones y Ragnhild insistió en que se llevaran un queso para Sigrid.
+
+### Kattegat — Dos días después
+
+Durante los siguientes dos días, Rubén y Astrid continuaron entrenando por las mañanas. Sigrid y Freydis se ocuparon de organizar las labores de la granja, mientras Aldric y Oswin comenzaron a preparar la parcela para la siembra.
+
+En la tarde del sexto día, Einar apareció en la propiedad acompañado de Bethany.
+
+**Einar:** —Ya he hablado con los nuestros. Leif, Arne y Ketil quieren volver a navegar contigo. Bethany también está interesada. Hakon, en cambio, se ha marchado con otro grupo.
+
+**Bethany:** —Y tenemos noticias de Ragnar. Dice que Floki está terminando el barco y quiere que vayas a verlo mañana.
+
+Einar se sentó sobre un tronco cercano.
+
+**Einar:** —Hay otro asunto. Haraldson está preguntando por los hombres que todavía no se han incorporado a sus expediciones. Sus hombres han venido a verme esta mañana.
+
+Astrid, que había estado guardando el equipo de entrenamiento, se acercó al escuchar aquello.
+
+**Astrid:** —¿Sospecha de Ragnar?
+
+**Einar:** —No sé cuánto sabe. Pero cada vez está más interesado en conocer las intenciones de quienes no quieren regresar al este.
+
+Bethany miró a Rubén con una sonrisa.
+
+**Bethany:** —Bueno, Ifyum. Mañana por fin veremos si ese barco merece todas las historias que cuenta Ragnar.
