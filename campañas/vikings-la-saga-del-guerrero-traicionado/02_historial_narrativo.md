@@ -1461,3 +1461,50 @@ Sten se puso en pie y estrechó el antebrazo de su yerno.
 Miró a su hija y después a Rubén.
 
 **Sten:** —Decidme una cosa. ¿Seguís juntos porque ambos queréis conservar vuestro matrimonio?
+
+
+Turno 23 — Capítulo II
+
+Rubén volvió la mirada hacia Astrid, pero no respondió. Después de todo, no había sido él quien había pretendido abandonar el matrimonio para marcharse con otra persona.
+
+Astrid comprendió el significado de aquel silencio.
+
+**Astrid:** —Sí, padre. Quiero seguir casada con él.
+
+Sten cruzó los brazos.
+
+**Sten:** —Eso no era lo que decías hace unas semanas.
+
+**Astrid:** —He cambiado de opinión.
+
+**Sten:** —Eso ya lo veo. Lo que no entiendo es por qué permitiste que las cosas llegaran tan lejos.
+
+Astrid sostuvo la mirada de su padre.
+
+**Astrid:** —Creí que Ifyum no volvería a ser el guerrero que conocí. Me equivoqué.
+
+**Ragnhild:** —Y mientras él se recuperaba, tú ya habías elegido a otro. No pretendas que eso fue una decisión sin consecuencias.
+
+La joven apretó los labios, incómoda. Sin embargo, no buscó que Rubén interviniera en su defensa.
+
+**Astrid:** —Sé lo que hice, madre. Ahora quiero reconstruir nuestra casa. Hemos comprado tierras y ganado, y pensamos tener hijos.
+
+Sten miró a su yerno. Recordaba bien la gravedad de su lesión y, por lo que podía apreciar, apenas quedaban señales de aquella convalecencia.
+
+**Sten:** —Me alegra que hayas recuperado la salud, muchacho. Y agradezco que los asuntos entre nuestras familias no hayan terminado en una separación.
+
+Ragnhild abrió la puerta de la vivienda.
+
+**Ragnhild:** —Bien. Ya hemos hablado bastante de desgracias. Entrad antes de que se enfríe la comida.
+
+Durante el almuerzo, servido con pescado, pan y queso, la conversación se desplazó hacia la nueva propiedad de Rubén. Sten se mostró particularmente interesado cuando Astrid le explicó que las tierras eran contiguas a las de Sigrid.
+
+**Sten:** —Tengo una yunta de bueyes que no utilizaremos durante toda la primavera. Podríais disponer de ella unos días cuando terminemos nuestra siembra.
+
+**Astrid:** —Eso nos vendría muy bien.
+
+El viejo agricultor bebió un trago de cerveza y añadió:
+
+**Sten:** —También he oído que Einar está reuniendo otra vez a tus hombres, Ifyum. ¿Volverás a navegar esta primavera?
+
+Astrid miró a su marido. Sabía que los planes de Ragnar no eran todavía un asunto del que conviniera hablar delante de cualquiera.
