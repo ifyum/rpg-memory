@@ -647,3 +647,153 @@ Moon se despidió con un abrazo amistoso. Yasmine, antes de marcharse, le mostr�
 **Moon:** —¡Sí! Enséñanos.
 
 Las dos se quedaron a su lado, esperando que sacara el teléfono.
+
+## Turno 8
+
+*4:40 p. m. — Exterior de la cafetería.*
+
+Ifyum sacó el teléfono y abrió su galería.
+
+**Ifyum:** —Sí, tengo fotos. No muchas, pero sirven.
+
+Se colocó entre las dos para que pudieran ver la pantalla. La primera imagen mostraba la parte trasera de la casa desde la planta alta: una terraza amplia con barandales de vidrio, desde donde se veía el jardín, la piscina y una zona de descanso más abajo.
+
+La mansión era grande incluso para los estándares acomodados del Valle. Tenía un estilo moderno con toques cálidos: fachada clara, ventanales amplios, balcones en el segundo piso y un patio trasero lo bastante extenso como para que una reunión no pareciera apretada. La piscina ocupaba el centro del jardín, rectangular y elegante, con un extremo poco profundo ideal para quedarse conversando dentro del agua. A un lado había tumbonas, sombrillas, una zona de parrilla y una terraza cubierta con sofás de exterior. Más allá, el terreno se abría hacia una vista elevada del barrio y de las colinas.
+
+Ifyum deslizó a la siguiente foto. Esta estaba tomada desde abajo, mostrando la piscina completa, las escaleras exteriores que subían al piso superior y parte de la terraza alta desde la que solía verse todo el patio.
+
+**Moon:** —¡Guau! Eso no es una casa. Eso es literalmente una fiesta esperando ocurrir.
+
+**Yasmine:** —Déjame ver otra vez la primera.
+
+Ifyum retrocedió la foto. Yasmine observó con mucha más atención la terraza superior y el espacio junto a la piscina.
+
+**Yasmine:** —Bien. Sí. Esto sirve.
+
+**Moon:** —“Sirve”, dice. Si yo tuviera una casa así, se lo diría a todo el mundo.
+
+**Yasmine:** —Precisamente por eso tú no organizas la lista de invitados.
+
+Ifyum siguió pasando imágenes: una sala de entretenimiento con televisor grande y consolas, una cocina amplia con isla central, y otra del patio tomada al atardecer, con la superficie del agua reflejando la luz naranja.
+
+Moon sonrió de inmediato.
+
+**Moon:** —Esta es mi favorita. La del atardecer. Se vería preciosa con luces.
+
+**Yasmine:** —Y da una imagen bastante clara. La gente va a querer quedarse en la zona de la piscina y la terraza. Perfecto.
+
+Le devolvió el teléfono, aunque todavía miraba la pantalla como si estuviera organizando la fiesta en su cabeza.
+
+**Yasmine:** —Vale. Cambo de planes. No será una reunión cualquiera. Si vamos a hacer esto, lo hacemos bien.
+
+**Moon:** —Eso significa que ya está emocionada.
+
+**Yasmine:** —Significa que no voy a desaprovechar una mansión en Encino por culpa de gente aburrida.
+
+Abrió el grupo otra vez y empezó a escribir varios mensajes.
+
+**Yasmine:** —Nada de más de quince o dieciséis personas por ahora. Si alguien pregunta demasiado, no entra. Y no quiero idiotas tirándose a la piscina con zapatos.
+
+**Moon:** —Eso suena sospechosamente específico.
+
+**Yasmine:** —Porque ya lo he visto pasar.
+
+Ifyum guardó el teléfono en el bolsillo mientras las dos seguían comentando detalles. Por primera vez desde que había llegado al Valle, ya no parecía simplemente el estudiante nuevo: ahora era el dueño de la casa donde todos querían estar el sábado.
+
+El teléfono de Yasmine no dejaba de vibrar. Miró la pantalla, satisfecha.
+
+**Yasmine:** —Bien. Ya tengo varias respuestas. Kyler irá, Brucks también, y dos amigas mías quieren venir. Mañana te presento a más gente.
+
+**Moon:** —Y yo voy a ayudarte con la música, porque si la dejas a cargo de Yasmine, todo será demasiado intenso.
+
+**Yasmine:** —Mi música es mejor que la tuya.
+
+**Moon:** —Tu música intenta intimidar a la gente.
+
+Las dos empezaron a discutir en tono ligero, y Ifyum pudo notar algo simple pero útil: con Moon todo fluía con facilidad; con Yasmine, en cambio, cada frase parecía una pequeña prueba que él había ido superando una tras otra.
+
+Un coche se detuvo junto a la acera para recoger a Yasmine. Ella miró a Moon, luego a Ifyum.
+
+**Yasmine:** —Te escribiré esta noche. Quiero cerrar la lista antes de que se corra demasiado la voz.
+
+Entonces lo miró con una media sonrisa que ya no tenía nada de fría.
+
+**Yasmine:** —Y sí, la casa está a la altura.
+
+Moon soltó una pequeña risa.
+
+**Moon:** —Eso, viniendo de ella, casi cuenta como un gran elogio.
+
+Yasmine subió al coche, no sin antes dedicarle una última mirada a Ifyum a través de la ventanilla. Moon se quedó a su lado en la acera.
+
+**Moon:** —Le caíste bien. Aunque nunca lo diría tan fácil.
+
+La tarde seguía tibia, y el grupo recién creado para la fiesta comenzó a llenarse de notificaciones. El sábado ya había empezado a existir mucho antes de llegar.
+
+En la pantalla del teléfono apareció un nuevo mensaje del grupo:
+
+**Yasmine:** —Necesito una foto mejor de la entrada de la casa. Quiero que la gente entienda que esto no es una fiesta cualquiera.
+
+Moon se inclinó apenas hacia Ifyum, sonriendo.
+
+**Moon:** —Creo que acabas de convertirte oficialmente en el chico interesante del instituto.
+
+## Turno 9
+
+*4:50 p. m. — Exterior de la cafetería.*
+
+**Ifyum:** —Bueno, nos vemos. Tengo que resolver lo de mi licencia de conducir. De poco me sirve tener un Mustang si no puedo utilizarlo aquí.
+
+**Moon:** —Cuando puedas conducirlo, quiero dar una vuelta.
+
+**Ifyum:** —Lo tendré en cuenta. Nos vemos mañana.
+
+Moon se despidió agitando la mano. Ifyum avisó a su madre de que regresaría por su cuenta y solicitó un automóvil de alquiler con conductor mediante el servicio de transporte que utilizaba su familia.
+
+Durante el trayecto pensó en la fiesta del sábado. Las dos chicas le parecían atractivas y tenía intención de coquetear con ambas. No había decidido iniciar una relación exclusiva con ninguna; quería descubrir hasta dónde llegaba el interés mutuo.
+
+---
+
+*5:25 p. m. — Residencia Hicaruz, Encino.*
+
+Al entrar en el garaje, Ifyum contempló el Mustang amarillo. Resultaba bastante frustrante tenerlo allí sin poder circular legalmente.
+
+Subió a su habitación, encendió el computador y consultó los requisitos del DMV de California. Su edad le permitía iniciar el procedimiento, pero no obtener inmediatamente una licencia: necesitaba completar la formación correspondiente, conseguir un permiso de aprendizaje y mantenerlo durante al menos seis meses, además de acreditar las horas de práctica supervisada y superar los exámenes.
+
+La parte teórica no le preocupaba. El plazo administrativo, en cambio, era inevitable.
+
+Localizó una escuela de conducción y envió una solicitud de información sobre el curso y las primeras clases disponibles.
+
+---
+
+*7:00 p. m. — Comedor de la mansión.*
+
+**Manuel:** —¿Qué tal tu primer día?
+
+**Ifyum:** —Bien. Ya tengo amigos y estoy organizando una fiesta para el sábado. También quiero empezar a sacar la licencia.
+
+**Manuel:** —Estupendo. Pásame los documentos que haya que firmar y contratamos las clases necesarias.
+
+**Ifyum:** —Lo malo es que parece que tendré que esperar seis meses con el permiso.
+
+**Manuel:** —Entonces cuanto antes empieces, mejor. Mientras tanto, puedes utilizar el transporte familiar.
+
+**María Angélica:** —¿Y esos amigos nuevos?
+
+**Ifyum:** —Conocí a varios compañeros. Dos chicas me invitaron a salir esta tarde y me están ayudando a organizar la fiesta.
+
+Su madre sonrió.
+
+**María Angélica:** —Veo que no perdiste el tiempo.
+
+**Manuel:** —El sábado tendremos la comida con los socios. Tendrás la casa disponible. Si necesitas comida para tus invitados, encárgala con antelación.
+
+Después de cenar, Ifyum volvió a su habitación. Allí encontró varios mensajes en el grupo de la fiesta y uno privado de Yasmine.
+
+**Yasmine (Instagram):** —Mañana almuerzas con nosotras. Te presentaré a Kyler y a los demás. No quiero que el sábado parezca que estás en una fiesta de desconocidos.
+
+Casi al mismo tiempo, Moon le escribió por separado.
+
+**Moon (Instagram):** —Me divertí mucho hoy. Espero que mañana podamos volver a hablar 😊
+
+La primera jornada en California había terminado bastante mejor de lo que Ifyum habría esperado.
