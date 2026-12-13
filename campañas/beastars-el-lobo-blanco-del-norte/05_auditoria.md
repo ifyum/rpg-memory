@@ -34,3 +34,40 @@ GATE A: INCOMPLETO en la entrega inicial, pues se emitió un fragmento narrativo
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior c9aa44b9a7e040a998c26c54fc25728953aab9e7; blob b304db5761de41cb937889e350d3114cf613b90f; commit 76515b6142153ea9a5597344b40463a99f9a1ea1; relectura VERIFICADA.
 - 01 y 04 sin cambios; no hubo modificación autorizada nueva.
 Estado de persistencia narrativa: VERIFICADO. Auditoría creada en este turno, comprobación externa mediante relectura y commit. Incidencia de orden registrada arriba.
+
+
+## Turno 39 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 25, 17:50–18:35, jardines de Cherryton.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (apartados 50–52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 6f0e58bfb7f35f57c90e1984f18a63d32106b040 (turnos 37–38)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — b304db5761de41cb937889e350d3114cf613b90f (actualizaciones recientes)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a (modificación 32)
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — ed26ce380b294ecb2263b5224ed2f0f5978bf800
+- No existe 00_documento_origen.md en la carpeta. Imagen del jugador visible en el turno, utilizada como referencia de postura y vestuario, no como fuente canónica.
+
+### Búsqueda web efectiva
+Consulta ejecutada: Beastars manga chapter 31 Juno Louis Meteor Festival dance chapter 32 Legoshi Haru.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: resultados confirman rivalidad de Juno con Louis por título Beastar, carisma y participación en preparativos.
+- https://beastars.fandom.com/wiki/Chapter_032_%28Beastars%29 — Chapter 032 (Beastars): resultados sitúan continuación de preparativos y conflictos independientes de Legoshi y Haru; no se adelantan en esta escena.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): resultado confirma arco y contexto romántico de Juno en canon, modificado por intervención autorizada de Ifyum.
+Fuentes secundarias consultadas mediante resultados de búsqueda; no lectura directa del manga.
+
+### Coherencia y controles
+Se mantiene noviazgo, rivalidad de Juno y aspiraciones propias. Paseo, fotografía ficticia y conversaciones originales; no se revela pasado sin decisión del jugador. GATE A: APROBADO; lecturas y búsqueda realizadas antes de redactar narración. No se emitió narración parcial.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 6f0e58bfb7f35f57c90e1984f18a63d32106b040; blob b243223ce719482890c142bb7b17c16144b9d1dc; commit c72c7d45b0b9ef20e961514678f38dcf47cf0573; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior b304db5761de41cb937889e350d3114cf613b90f; blob 39b8aa6769f5949741b47dae77bfe7355f0e422b; commit 62aaab9e74cecb7ca952403bb4cddf7d07bbd334; relectura VERIFICADA.
+- 01 y 04 sin cambios; no hay modificación de reglas.
+Estado de persistencia narrativa: VERIFICADO. Auditoría anexada y su verificación se realiza mediante relectura posterior.
