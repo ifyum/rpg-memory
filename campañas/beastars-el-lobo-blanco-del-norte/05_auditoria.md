@@ -445,3 +445,33 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 1c49024477247c30a0b51ee27fad7a520d055d7e; blob 6bf5f089038b9b009ce641af2f5fac28cbf1117c; commit e151bb0afecb0bed443e6c727b7a970d6c17ab7d; relectura VERIFICADA.
 - 01 y 04 sin cambios; no modificación de reglas.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 50 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 30, 18:15, entrada de Cherryton.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 6d358ccda4d4eb39dc70ac485325c7a00095493d (47–49)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 6bf5f089038b9b009ce641af2f5fac28cbf1117c (48–49 y acción futura)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 7e60b9972fa100a40e10ae5c6c5cc9a2da7f131d
+No existe 00_documento_origen.md.
+
+Búsqueda web del turno: Beastars Cherryton Academy dormitory students Juno female wolf drama club. Juno — https://beastars.fandom.com/wiki/Juno : alumna de primer año y miembro del club de teatro; Cherryton Academy — https://beastars.fandom.com/wiki/Cherryton_Academy : academia con residencias estudiantiles segregadas por sexo y grupos de especies. Resultados secundarios de búsqueda. Los acontecimientos románticos se verifican en el historial privado, no en fuentes de canon.
+
+GATE A: recuperación nueva de GitHub y búsqueda web antes de redactar; documentos íntegros recuperados, extractos visibles y SHA cotejados. Se conserva cronología de besos y se amplía despedida del turno 49 sin duplicar trayecto ni aviso de Sanu.
+
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 6d358ccda4d4eb39dc70ac485325c7a00095493d; blob 0145c4b035d772a57686c0952b0f3355be350387; commit cda002934efbc94fb57e2eb1d8c0226576a63b81; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 6bf5f089038b9b009ce641af2f5fac28cbf1117c; blob df43093ed2210793458745acb64d43633a67a51c; commit 6eec1cc152ed06f19953ac8acb4055e588be6282; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
