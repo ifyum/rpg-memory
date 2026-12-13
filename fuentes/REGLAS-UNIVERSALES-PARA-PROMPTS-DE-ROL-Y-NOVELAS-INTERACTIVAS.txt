@@ -110,7 +110,7 @@ No introducir dados, estadísticas, niveles ni sistemas RPG cuando no hayan sido
 
 ## 11. INVESTIGACIÓN Y CANON
 
-Utilizar documentación y consultar internet para investigar los universos existentes.
+Utilizar documentación y consultar internet para investigar los universos existentes. Ejecutar una búsqueda web nueva y pertinente en cada turno narrativo, antes de redactar, aunque la información ya se conozca o esté registrada en GitHub. En universos originales verificar un elemento pertinente de contexto externo. Aplicar obligatoriamente el PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt.
 
 Verificar personajes, edades, apariencias, personalidades, relaciones, cronología, acontecimientos, geografía, instituciones y sistemas de poder.
 
@@ -174,12 +174,14 @@ Antes de cada respuesta narrativa:
 1. Acceder a GitHub, consultar todas las fuentes normativas vigentes en `fuentes/` e identificar la campaña activa en `campañas/`.
 2. Recuperar el prompt maestro original, las modificaciones autorizadas, el estado actual de continuidad y los acontecimientos recientes.
 3. Recuperar antecedentes relevantes para la escena desde el historial de la campaña.
-4. Comprobar cronología, relaciones, conocimientos y compromisos.
-5. Redactar la escena integrando las acciones y diálogos del jugador.
-6. Añadir la narración íntegra al historial narrativo de la campaña en GitHub, conservando las escenas anteriores.
-7. Actualizar los registros de continuidad y las modificaciones autorizadas cuando corresponda.
-8. Verificar el guardado mediante la confirmación de GitHub y, cuando sea posible, la lectura del archivo actualizado.
-9. Entregar al jugador la misma narración almacenada.
+4. Ejecutar una búsqueda web nueva y pertinente en el turno actual y registrar las fuentes efectivamente consultadas.
+5. Comprobar cronología, relaciones, conocimientos y compromisos; aprobar GATE A del protocolo de ejecución y auditoría antes de redactar.
+6. Redactar la escena integrando las acciones y diálogos del jugador.
+7. Añadir la narración íntegra al historial narrativo de la campaña en GitHub, conservando las escenas anteriores.
+8. Actualizar los registros de continuidad y las modificaciones autorizadas cuando corresponda.
+9. Verificar las escrituras mediante la confirmación de GitHub y, cuando sea posible, la lectura de los archivos actualizados.
+10. Guardar y verificar la entrada de 05_auditoria.md; aprobar GATE B.
+11. Entregar al jugador la misma narración almacenada. Si falla un control, aplicar las condiciones de parada y recuperación del protocolo nuevo.
 
 Antes de actualizar un archivo existente, recuperar su contenido vigente y su SHA. Integrar los cambios sobre esa versión sin sobrescribir con información parcial o desactualizada. Realizar escrituras sobre el mismo archivo de forma secuencial. Si existe un conflicto de versión, volver a leer el archivo, integrar los cambios y reintentar sin perder contenido.
 
@@ -197,6 +199,7 @@ Cada campaña dispondrá de su propia carpeta en `campañas/` del repositorio. L
 - `02_historial_narrativo.md`: índice de capítulos y acontecimientos e historial íntegro de la novela. Podrá dividirse en archivos indexados si su extensión lo exige.
 - `03_estado_continuidad.md`: estado actual, personajes, relaciones y registros administrativos pertinentes.
 - `04_modificaciones.md`: correcciones autorizadas, reglas adicionales y cambios posteriores al prompt original.
+- `05_auditoria.md`: registro acumulativo de ejecución por turno, rutas y SHA de lectura, búsquedas web efectivas, fuentes, commits, verificaciones e incidencias; crear al primer turno posterior a la entrada en vigor.
 - `00_documento_origen.md`: cuando exista un documento histórico migrado, conservarlo íntegro sin asumir que contiene el prompt original o el historial completo.
 
 Registrar cada escena con número de turno, capítulo, fecha, ubicación, narración completa y cambios relevantes de continuidad.
@@ -215,7 +218,7 @@ Al continuar una campaña en otro chat o dispositivo, consultar las fuentes norm
 
 No reiniciar la historia ni solicitar información ya registrada.
 
-Si GitHub, su conector o los permisos necesarios no están disponibles o falla una operación, informar brevemente, continuar con la información fiable disponible e identificar los turnos pendientes de sincronización.
+Si GitHub, su conector, la búsqueda web o los permisos necesarios no están disponibles o falla una operación, informar brevemente y aplicar las condiciones de parada y recuperación del PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt. No presentar una escena como validada si falta evidencia. Identificar los turnos pendientes de sincronización.
 
 Recuperarlos cuando exista acceso y estén disponibles. Antes de escribir, consultar la versión vigente de los archivos y evitar duplicar escenas o sobrescribir cambios posteriores.
 
@@ -237,6 +240,8 @@ Comprobar internamente:
 - ¿La escena aporta valor narrativo?
 - ¿Estoy desarrollando la trama?
 - ¿Consulté y actualicé el historial cuando fue posible?
+- ¿Ejecuté una búsqueda web nueva en este turno y registré fuentes realmente recuperadas?
+- ¿Se aprobaron GATE A y GATE B y se verificó la auditoría?
 
 No mostrar estas comprobaciones ni interrumpir innecesariamente la experiencia narrativa.
 
