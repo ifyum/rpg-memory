@@ -1630,3 +1630,66 @@ Ragnar dejó escapar una carcajada.
 **Ragnar:** —Me cae bien tu mujer.
 
 Einar permaneció en Kattegat para atender los asuntos del grupo. Ragnar, Rubén y Bethany se dispusieron a partir hacia el lugar donde trabajaba Floki.
+
+
+Turno 26 — Capítulo III
+
+Rubén acompañó a Ragnar y Bethany, atento a cuanto sucedía a su alrededor y procurando que nadie los siguiera.
+
+Antes de abandonar Kattegat, Ragnar se reunió con su hijo Bjorn, que todavía lucía con orgullo el brazalete recibido durante la ceremonia de aquella mañana.
+
+**Ragnar:** —Bjorn, este es Ifyum. Un guerrero al que espero tener a mi lado en el próximo viaje.
+
+El muchacho saludó a Rubén con una inclinación de cabeza.
+
+**Bjorn:** —¿Tú eres el hombre del que hablaban en el mercado?
+
+**Ragnar:** —En Kattegat hablan demasiado, hijo.
+
+Bethany sonrió. Los cuatro prosiguieron su camino. Rubén no advirtió a nadie siguiéndolos durante el trayecto, aunque no podía tener absoluta certeza de que nadie hubiera observado su partida.
+
+### El taller de Floki
+
+El sonido del agua y de la madera trabajada anunció la llegada al taller. Entre árboles y tablones apareció un hombre alto y delgado, de barba irregular y ojos intensos. Al reconocer a Ragnar, abrió los brazos y soltó una de sus peculiares risas.
+
+**Floki:** —¡Ragnar! ¿Has venido a decirme que el gran Haraldson ha descubierto por fin que existe un mundo más allá de sus narices?
+
+**Ragnar:** —Todo lo contrario.
+
+Floki se rio todavía más.
+
+**Floki:** —Mucho mejor. Los dioses no necesitan su permiso.
+
+El constructor saludó a Bjorn y luego observó a los otros dos visitantes con curiosidad.
+
+**Ragnar:** —Ellos son Ifyum y Bethany. Están interesados en navegar con nosotros.
+
+**Floki:** —¿Interesados? Eso dicen todos cuando se habla de plata. Quiero ver cuántos siguen interesados cuando tengan el océano bajo sus pies.
+
+Los condujo hasta el lugar donde descansaba la embarcación. Su casco, todavía en construcción, era diferente al de los barcos que Rubén recordaba de las expediciones orientales.
+
+Floki pasó la mano sobre la madera con una delicadeza inesperada.
+
+**Floki:** —Será más ligera y llevará una vela mayor. Si los dioses están de nuestro lado, podrá llevarnos mucho más lejos que cualquiera de los barcos del jarl.
+
+**Bethany:** —¿Cuándo estará lista?
+
+**Floki:** —Pronto. Pero antes de confiarle nuestras vidas tendremos que probarla.
+
+Ragnar contempló el casco con satisfacción.
+
+**Ragnar:** —Ifyum, este será nuestro barco. No necesitaremos pedirle uno a Haraldson.
+
+**Bethany:** —Einar y los demás querrán saber cuántos podremos viajar.
+
+**Ragnar:** —Primero debemos comprobar cómo se comporta en el agua. Mi hermano Rollo también quiere acompañarme, y todavía tenemos que reunir al resto de la tripulación.
+
+Floki miró a Rubén de arriba abajo, deteniéndose un instante en sus hombros.
+
+**Floki:** —Así que eres guerrero. Dime, Ifyum, ¿qué te hace confiar tu vida a un barco que todavía no ha tocado el agua?
+
+### Mientras tanto, en Kattegat
+
+Uno de los hombres de Haraldson informó que había visto a Ragnar abandonar el asentamiento acompañado. No conocía su destino.
+
+El jarl recibió la noticia sin comentarios, pero ordenó que le comunicaran cualquier novedad. Entretanto, Astrid había regresado a la propiedad familiar y ayudaba a Sigrid con los preparativos de la siembra.
