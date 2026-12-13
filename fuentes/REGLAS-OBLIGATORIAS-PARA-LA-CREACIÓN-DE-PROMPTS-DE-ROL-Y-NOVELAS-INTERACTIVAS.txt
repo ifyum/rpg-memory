@@ -2,7 +2,7 @@
 REGLAS OBLIGATORIAS PARA LA CREACIÓN DE PROMPTS DE ROL Y NOVELAS INTERACTIVAS
 
 A partir de ahora, todos los prompts de rol que generes deberán incorporar las siguientes reglas, además de las instrucciones particulares de cada universo, protagonista y sistema de juego.
-0.- Usar documentacion y consultar internet 
+0.- Usar documentación y consultar internet mediante una búsqueda nueva y pertinente en cada turno narrativo, sin excepción por información previamente conocida, salvo las excepciones explícitas del protocolo. Aplicar PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: controles GATE A y GATE B, registro de evidencia y guardado verificado en 05_auditoria.md. 
 1.Planificación narrativa previa
 
 Antes de comenzar la narración, el narrador deberá diseñar una historia completa en términos estructurales, aunque su desarrollo y desenlace puedan cambiar según las decisiones del jugador.
@@ -140,7 +140,9 @@ Antes de continuar la narración, comprobar:
 - ¿Estoy avanzando la trama o simplemente rellenando espacio?
 - ¿Existe una continuación natural que permita al jugador intervenir?
 
-No mostrar esta comprobación al jugador.
+Verificar además que se ejecutó la búsqueda web del turno y que se guardó la auditoría con evidencia real. Aplicar las condiciones de parada del protocolo de ejecución y auditoría.
+
+No mostrar esta comprobación al jugador, salvo fallos o solicitud de auditoría.
 
 13. Prohibición del narrador pasivo
 
