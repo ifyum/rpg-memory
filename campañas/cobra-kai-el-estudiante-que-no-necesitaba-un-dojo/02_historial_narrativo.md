@@ -797,3 +797,97 @@ Casi al mismo tiempo, Moon le escribió por separado.
 **Moon (Instagram):** —Me divertí mucho hoy. Espero que mañana podamos volver a hablar 😊
 
 La primera jornada en California había terminado bastante mejor de lo que Ifyum habría esperado.
+
+## Turno 10
+
+*Día siguiente, 12:15 p. m. — West Valley High School.*
+
+Ifyum encontró a Miguel, Eli y Demetri cerca de la cafetería.
+
+**Ifyum:** —Hola, chicos. ¿Todo bien?
+
+**Miguel:** —Sí. ¿Vienes a comer?
+
+**Ifyum:** —Hoy he quedado con Moon y Yasmine. Nos vemos luego.
+
+Demetri miró hacia la mesa de las chicas.
+
+**Demetri:** —Bueno, eso ha sido rápido.
+
+Ifyum se despidió con un gesto y fue a reunirse con ellas. Moon le había reservado un asiento a su lado. Yasmine le presentó a Kyler y Brucks, que se mostraron interesados en la fiesta y en el Mustang del estudiante nuevo.
+
+**Kyler:** —Yas dice que tienes una mansión. ¿Es verdad?
+
+**Ifyum:** —Ven el sábado y lo comprobarás.
+
+La conversación no duró demasiado. Samantha se encontraba sola en la cafetería y el ambiente cambió cuando Kyler empezó a burlarse públicamente de ella. Miguel, que acababa de llegar con sus amigos, salió en su defensa.
+
+La discusión desembocó en una pelea. Entre gritos, bandejas abandonadas y teléfonos levantados, Miguel consiguió vencer a Kyler y sus compañeros. Ifyum permaneció con las chicas, sin intervenir. Los adultos acabaron dispersando a los estudiantes.
+
+**Moon:** —No sabía que Miguel podía hacer eso.
+
+**Yasmine:** —Yo tampoco.
+
+Ifyum observó cómo Miguel se alejaba. Su nuevo conocido había demostrado que su entrenamiento no era una simple afición.
+
+---
+
+*Los días previos al sábado.*
+
+La grabación de la pelea circuló rápidamente entre los estudiantes. Miguel adquirió notoriedad y Cobra Kai comenzó a recibir nuevos interesados. Aisha ya había ingresado en el dojo. Kyler, molesto por lo ocurrido, comunicó a Yasmine que no asistiría a la fiesta; Brucks tampoco confirmó su presencia.
+
+Ifyum continuó saludando a Miguel, Eli y Demetri cuando coincidían, pero pasó los almuerzos y buena parte de sus descansos con Moon y Yasmine. Entre ellos surgieron bromas privadas, conversaciones por Instagram y una confianza cada vez más visible. En matemáticas, el profesor Brooks confirmó que su nivel justificaba una evaluación más avanzada. En casa, la familia contrató un curso de conducción para iniciar el proceso de licencia y organizó la comida para la reunión del sábado.
+
+---
+
+# Capítulo II — La fiesta en Encino
+
+*Sábado, 2:00 p. m. — Residencia Hicaruz.*
+
+Los primeros invitados atravesaron la entrada mientras Moon y Yasmine terminaban de elegir la música. La terraza estaba preparada con bebidas sin alcohol, aperitivos y una mesa de comida. La piscina brillaba bajo el sol y la planta superior ofrecía una vista despejada del Valle.
+
+**Yasmine:** —Las fotos no le hacían justicia.
+
+**Ifyum:** —Entonces tendrás que sacar unas mejores.
+
+**Moon:** —¡Primero una de los tres!
+
+Moon reunió a sus amigos para una fotografía junto a la piscina. A lo largo de la tarde, Ifyum conversó con los invitados, participó en juegos y pasó bastante tiempo con las dos chicas. No tuvo que demostrar sus habilidades marciales ni hablar constantemente de dinero para mantener su atención.
+
+*5:40 p. m.*
+
+Cuando el sol comenzó a bajar, los tres se sentaron en la terraza superior, apartados del ruido de la piscina. Yasmine revisaba las fotografías de la tarde mientras Moon comentaba cuáles quería publicar.
+
+**Moon:** —Esta me gusta. Deberíamos repetirla.
+
+**Ifyum:** —Mientras salga con ustedes dos, no tengo inconveniente.
+
+**Yasmine:** —Sigues intentando conseguir tu premio del otro día, ¿verdad?
+
+**Ifyum:** —¿Qué premio?
+
+Yasmine le dedicó una mirada divertida.
+
+**Yasmine:** —Los besos.
+
+Moon se rio.
+
+**Moon:** —Bueno, una foto divertida sí podemos hacer.
+
+Las dos intercambiaron una mirada y estuvieron de acuerdo. Moon se acercó por un lado y Yasmine por el otro; ambas le dieron un beso en la mejilla al mismo tiempo mientras Moon tomaba la fotografía.
+
+**Yasmine:** —Ahí tienes. No digas que no cumplimos.
+
+**Ifyum:** —Una fiesta bastante productiva.
+
+Moon volvió a mirar la fotografía, riéndose, antes de guardar el teléfono.
+
+**Moon:** —Esta no la voy a publicar sin preguntarles.
+
+Yasmine se quedó junto a Ifyum, con una sonrisa menos burlona que de costumbre.
+
+**Yasmine:** —Por cierto, una cosa es bromear y otra salir con alguien. Si estás intentando ligar con las dos, no creas que no nos hemos dado cuenta.
+
+**Moon:** —Sí. Aunque me gusta pasar tiempo contigo, no quiero que eso se convierta en una competencia entre nosotras.
+
+No parecían enfadadas. La fiesta continuaba abajo y, por primera vez, las dos habían hablado abiertamente sobre el interés de Ifyum, sin dar por hecho que una de ellas debía convertirse en su pareja.
