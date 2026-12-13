@@ -509,3 +509,69 @@ Yasmine dejó su vaso sobre la mesa.
 **Yasmine:** —¿Qué sueles hacer los sábados, Hicaruz? ¿Tienes planes o podemos secuestrarte unas horas?
 
 El tono era claramente bromista. La tarde apenas comenzaba, y las dos parecían interesadas en seguir conociéndolo.
+
+## Turno 6
+
+*3:40 p. m. — Cafetería del Valle de San Fernando.*
+
+**Ifyum:** —Sí, puedo organizar una fiesta en la piscina, si eso es lo que preguntan. También pueden besarme las dos, si quieren.
+
+Moon abrió los ojos, sorprendida, y terminó riéndose. Yasmine levantó una ceja.
+
+**Yasmine:** —¿Siempre eres tan directo?
+
+**Ifyum:** —Me ahorro bastante tiempo.
+
+**Moon:** —¡Pero si nos conocimos esta mañana!
+
+**Yasmine:** —Y ya quiere que lo besemos las dos. Al menos tiene confianza.
+
+**Ifyum:** —Solo era una sugerencia.
+
+**Yasmine:** —Primero veamos qué tal es esa fiesta. No te emociones demasiado.
+
+Moon todavía sonreía cuando recuperó su teléfono.
+
+**Moon:** —¿En serio podemos ir el sábado? ¿Tus padres no tienen problema con que invites gente?
+
+**Ifyum:** —No. Confían en mí. Desde hace tiempo puedo salir con mis amigos e invitarlos a casa.
+
+**Yasmine:** —Bien, porque no pienso pasar una fiesta escuchando a unos padres decirnos qué hacer.
+
+**Moon:** —Podríamos llevar música y algo para comer. ¿A cuánta gente quieres invitar?
+
+Yasmine intervino antes de que Ifyum contestara.
+
+**Yasmine:** —No publiquemos nada todavía. Si todo el instituto se entera, aparecerán personas que nadie invitó.
+
+Ifyum abrió su conversación familiar y dejó un mensaje informativo.
+
+**Ifyum (mensaje):** —Mamá, estoy pensando en hacer una fiesta en la piscina el sábado con algunos compañeros.
+
+Unos minutos después recibió una respuesta.
+
+**María Angélica (mensaje):** —Perfecto, hijo. Tu padre y yo tenemos una comida de negocios ese día. Pueden disfrutar de la casa. Después me dices si necesitas que compremos algo.
+
+Ifyum dejó el teléfono sobre la mesa.
+
+**Ifyum:** —Ya está. El sábado podemos hacerlo.
+
+**Moon:** —¡Me encanta!
+
+Yasmine abrió el calendario de su teléfono y sonrió.
+
+**Yasmine:** —Entonces tenemos anfitrión. Ahora falta decidir quién merece una invitación.
+
+**Moon:** —¿Y Sam?
+
+La sonrisa de Yasmine se desvaneció ligeramente.
+
+**Yasmine:** —Moon, no empieces.
+
+**Moon:** —Solo preguntaba.
+
+Yasmine miró a Ifyum.
+
+**Yasmine:** —Es tu casa. Tú decides a quién invitas. Pero si quieres, podemos presentarte a más gente de la escuela antes del sábado.
+
+Moon asintió, aunque volvió a mirar el mensaje pendiente de Samantha. La fiesta empezaba a tomar forma, pero las dos amigas no parecían compartir exactamente la misma idea de quién debía asistir.
