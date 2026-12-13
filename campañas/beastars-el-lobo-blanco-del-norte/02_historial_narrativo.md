@@ -3577,3 +3577,37 @@ Se sentaron juntos. Mientras abría su bebida, la loba recordó algo.
 **Juno:** —Por cierto, todavía no sé cómo se llama tu ciudad. Si algún día conozco a tus padres, me gustaría saber de dónde vienen.
 
 Juno formuló la pregunta con una sonrisa, sin sospechar que el nombre de aquella ciudad pudiera cambiar considerablemente su impresión del norte.
+
+Turno 41 | Capítulo III | Día 25, 18:50 | Comedor de Cherryton
+
+**Ifyum:** —Ammm…
+
+El lobo blanco se inclinó ligeramente hacia Juno y pronunció el nombre de su ciudad en voz baja.
+
+**Ifyum:** —Vinterhaven.
+
+Juno dejó de mover la pajilla de su bebida. Sus orejas se orientaron hacia él y su expresión cambió.
+
+**Juno:** —¿Vinterhaven? ¿La ciudad del Territorio Blanco?
+
+Ifyum asintió.
+
+La loba miró discretamente las mesas cercanas antes de bajar también la voz.
+
+**Juno:** —He oído hablar de ese lugar. En las noticias, sobre todo. Dicen que hay muchas desapariciones y que las autoridades apenas tienen control sobre lo que sucede allí.
+
+Volvió a observarlo. La noticia le resultaba desconcertante, aunque no apartó su mano de la de Ifyum.
+
+**Juno:** —Ahora entiendo por qué me lo has dicho tan bajito.
+
+Permaneció pensativa unos segundos.
+
+**Juno:** —No voy a juzgarte solamente por el lugar donde naciste. Sería bastante hipócrita de mi parte, teniendo en cuenta cómo nos juzgan aquí por ser lobos.
+
+Le acarició suavemente el dorso de la mano con el pulgar.
+
+**Juno:** —Pero cuando dijiste que allí casi no había herbívoros, pensé que era por el clima o porque preferían vivir en otras ciudades.
+
+Su curiosidad adquirió un matiz más serio.
+
+**Juno:** —Dime, Ifyum… ¿Vinterhaven es realmente tan peligroso como dicen las noticias?
