@@ -3505,3 +3505,41 @@ Se rio, orgullosa de sí misma.
 La loba se puso a su lado y entrelazó sus dedos con los de él.
 
 **Juno:** —Por cierto, ahora que he terminado mis asuntos con ese ciervo, me apetece dar un paseo con mi novio antes de cenar.
+
+Turno 39 | Capítulo III | Día 25, 17:50–18:35 | Paseo por Cherryton
+
+Ifyum aceptó acompañarla. Salieron del auditorio y tomaron el sendero que atravesaba los jardines de la academia.
+
+Juno se sujetó de su brazo. La luz de la tarde se filtraba entre las copas de los árboles e iluminaba el pelaje blanco de Ifyum, que caminaba erguido, con las manos en los bolsillos y la corbata ligeramente aflojada.
+
+**Juno:** —¿Te has dado cuenta de que nos están mirando?
+
+**Ifyum:** —Es comprensible.
+
+**Juno:** —¡Qué modesto!
+
+La loba rio. Le agradaba caminar junto a él sin tener que disimular que eran pareja. Cuando pasaron junto a unas compañeras de primer año, las saludó con entusiasmo y continuó su camino.
+
+**Juno:** —Por cierto, estuve pensando en el sábado. Podemos ir a la ciudad, comer algo y visitar algunas tiendas. Quiero elegir algo bonito para nuestra primera cita.
+
+**Ifyum:** —Mientras no tenga que pasarme toda la tarde mirando ropa.
+
+**Juno:** —No prometo nada.
+
+Al llegar a los jardines, se detuvieron junto a un banco. Juno sacó su teléfono y propuso hacerse una fotografía juntos. Ifyum aceptó y ella guardó la imagen con una sonrisa satisfecha.
+
+Permanecieron allí unos minutos, conversando sobre el festival. Juno le explicó que quería preparar una actuación que hiciera imposible ignorar el talento de los carnívoros. No pensaba limitarse a seguir las instrucciones de Louis.
+
+**Juno:** —Tú tienes una presencia increíble cuando actúas. ¿De verdad no te interesa convertirte en Beastar?
+
+**Ifyum:** —Tener talento para algo no significa que quiera dedicarle toda mi vida.
+
+**Juno:** —Entonces tendré que conseguirlo yo.
+
+Lo dijo con absoluta convicción.
+
+Mientras regresaban hacia el comedor, Juno volvió a aferrarse a su brazo. La conversación pasó de sus ambiciones a cuestiones más personales.
+
+**Juno:** —Me contaste que vienes del norte, pero todavía no sé mucho de ti. ¿Cómo era vivir allí? ¿Era muy diferente de Cherryton?
+
+La pregunta surgió con naturalidad. Juno conocía al lobo seguro de sí mismo que la había defendido, pero todavía ignoraba casi todo sobre su infancia y el lugar donde había crecido.
