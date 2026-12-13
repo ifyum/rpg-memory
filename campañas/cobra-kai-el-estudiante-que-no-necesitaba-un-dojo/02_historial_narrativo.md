@@ -193,3 +193,81 @@ Miguel ignoró el comentario y miró al recién llegado con curiosidad.
 **Miguel:** —¿Tú practicas algún deporte, Ifyum? Por tu aspecto, supongo que debes pasar bastante tiempo en el gimnasio.
 
 Por primera vez desde que había entrado en West Valley, alguien le preguntaba directamente por sus actividades deportivas. Ninguno de los tres tenía la menor idea de quién acababa de sentarse a su mesa.
+
+## Turno 2
+
+*12:18 p. m. — Cafetería de West Valley High School.*
+
+**Ifyum:** —Boxeo, taekwondo y fútbol. No el americano, el de verdad.
+
+Miguel levantó las cejas.
+
+**Miguel:** —¿Practicas los dos primeros desde hace mucho?
+
+**Ifyum:** —Desde pequeño. El fútbol lo practico más por diversión.
+
+**Demetri:** —Excelente. Por fin alguien en esta mesa que practica deportes voluntariamente y no porque tenga un enemigo personal.
+
+**Miguel:** —¿Puedes dejar de hablar de eso?
+
+**Demetri:** —Probablemente no.
+
+Mientras los dos discutían, Ifyum recorrió la cafetería con la mirada, buscando chicas que le parecieran lindas. No tardó en distinguir a dos que conversaban junto a los ventanales: una rubia de cabello largo y aspecto cuidado, y otra de cabello castaño ondulado, con una expresión más relajada.
+
+Eli reparó en la dirección de su mirada.
+
+**Eli:** —Son Yasmine y Moon.
+
+**Ifyum:** —¿Las conocen?
+
+Demetri dejó su tenedor sobre la bandeja.
+
+**Demetri:** —Todo el mundo conoce a Yasmine. Que ella sepa quiénes somos nosotros es otra cuestión.
+
+**Eli:** —Moon es un poco más agradable.
+
+**Demetri:** —Eso no es precisamente una competición difícil.
+
+En la otra mesa, Yasmine estaba enseñándole algo en su teléfono a Moon cuando esta levantó la vista.
+
+**Moon:** —¿Ese chico es nuevo?
+
+**Yasmine:** —Supongo. No recuerdo haberlo visto antes.
+
+**Moon:** —Tiene el cabello bonito.
+
+Yasmine le dedicó una mirada breve antes de volver al teléfono.
+
+**Yasmine:** —Está sentado con Demetri y sus amigos.
+
+**Moon:** —¿Y?
+
+**Yasmine:** —Nada. Solo digo.
+
+La conversación entre ambas volvió a un asunto relacionado con sus amigas. Mientras tanto, Miguel seguía interesado en lo que Ifyum acababa de contarles.
+
+**Miguel:** —Mi sensei era campeón de karate. Estoy entrenando en su dojo, Cobra Kai. La verdad es que me está gustando bastante.
+
+**Ifyum:** —¿Cuánto tiempo llevas practicando?
+
+**Miguel:** —Unos meses, aproximadamente. Todavía tengo mucho que aprender, pero he mejorado.
+
+**Demetri:** —Y ahora tenemos que escuchar hablar de su sensei hasta cuando almorzamos.
+
+Miguel sonrió, negando con la cabeza.
+
+**Miguel:** —Oye, no todos tienen que disfrutar de las mismas cosas.
+
+Sonó el aviso que anunciaba el final del almuerzo. Los cuatro recogieron sus bandejas y se dirigieron hacia la salida.
+
+En el pasillo, Moon se separó momentáneamente de Yasmine para sacar un cuaderno de su casillero. Al ver pasar al grupo, miró a Ifyum y le dedicó una sonrisa amistosa.
+
+**Moon:** —Hola. Tú eres el chico nuevo, ¿verdad? Soy Moon.
+
+Yasmine, que ya había avanzado varios pasos, se detuvo al darse cuenta de que su amiga no la seguía.
+
+**Yasmine:** —Moon, vamos a llegar tarde.
+
+**Moon:** —¡Un segundo!
+
+La muchacha volvió a mirar a Ifyum, esperando su presentación.
