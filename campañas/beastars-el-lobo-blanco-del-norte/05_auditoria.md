@@ -71,3 +71,39 @@ Se mantiene noviazgo, rivalidad de Juno y aspiraciones propias. Paseo, fotograf�
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior b304db5761de41cb937889e350d3114cf613b90f; blob 39b8aa6769f5949741b47dae77bfe7355f0e422b; commit 62aaab9e74cecb7ca952403bb4cddf7d07bbd334; relectura VERIFICADA.
 - 01 y 04 sin cambios; no hay modificación de reglas.
 Estado de persistencia narrativa: VERIFICADO. Auditoría anexada y su verificación se realiza mediante relectura posterior.
+
+## Turno 40 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 25, 18:35–18:50, jardines y comedor.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (apartados 13–20)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — b243223ce719482890c142bb7b17c16144b9d1dc (turnos 38–39)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 39b8aa6769f5949741b47dae77bfe7355f0e422b (actualizaciones recientes)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a (modificaciones 4 y 32)
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — bd842c803e0c97ecc3a4e40d927ebe3a565a8ab4
+- No se encontró 00_documento_origen.md.
+
+### Búsqueda web efectiva
+Consulta: Beastars Juno Cherryton carnivore pride meteor festival manga Juno Louis chapter 31.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): resultado sitúa el arco al inicio del verano y los preparativos de Cherryton.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: resultado confirma carisma de Juno y aspiración a superar a Louis.
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: resultado indica que el discurso de Juno en el festival influye en la percepción de los lobos por los herbívoros; no se adelanta dicho acontecimiento.
+Fuentes secundarias, consultadas mediante resultados de búsqueda. No se afirma lectura directa del manga.
+
+### Coherencia
+Se mantiene noviazgo y conocimiento limitado de Juno. Territorio Blanco, Vinterhaven, paseo y diálogo son originales. No se revela el pasado. GATE A: APROBADO, consultas y búsqueda antes de redactar.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior b243223ce719482890c142bb7b17c16144b9d1dc; blob 43016bf13286a66d9a79eedc6eae45d49f0ae98f; commit 39a5c2632bbdb506087663ef8508ff1fad7c122c; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 39b8aa6769f5949741b47dae77bfe7355f0e422b; blob 838f03d50541fa8c2e9c9801c6c8bb03d1e5eaa1; commit 93392efbaa7c07955c1df66ed8b51822d9af5ed9; relectura VERIFICADA.
+- 01 y 04 sin cambios; no aplica modificación autorizada.
+Estado de persistencia: VERIFICADO. Auditoría anexada; verificación por relectura posterior.
