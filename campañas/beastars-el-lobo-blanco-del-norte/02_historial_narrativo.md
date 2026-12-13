@@ -3788,3 +3788,41 @@ Bill se encogió de hombros.
 Juno sonrió satisfecha y regresó con las bailarinas. No era necesario modificar las medidas ni rehacer la coreografía.
 
 Poco después, Louis reunió a los actores para continuar con el ensayo. Juno ocupó su posición y el equipo técnico retomó su trabajo.
+
+Turno 45 | Capítulo III | Día 27, 16:35–18:00 | Auditorio de Cherryton
+
+Ifyum dejó a Juno con las bailarinas y se incorporó al grupo de actores. Hasta entonces había participado en ejercicios y ensayos, pero todavía no tenía un personaje asignado para una representación pública.
+
+Louis le entregó un libreto.
+
+**Louis:** —Sanu y yo hemos decidido que participarás en la breve representación que precede al número de baile del festival. Interpretarás al guardián de la montaña.
+
+Ifyum examinó la portada. La pieza, titulada El paso de la montaña, era una pequeña obra preparada por el club para el festival. Su personaje era un guardián que debía decidir si permitía a un grupo de viajeros atravesar sus dominios. No era el protagonista de toda la presentación, pero sí la figura central de aquella escena.
+
+**Ifyum:** —Bien. ¿Ensayamos?
+
+**Louis:** —Bill hará de viajero. Quiero que trabajes la transición entre la autoridad del guardián y su decisión de dejarlos pasar. No necesitas exagerar tu presencia física. Ya la tienes.
+
+Ifyum leyó el libreto completo y lo dejó a un lado. Cuando empezó el ensayo, su voz y su expresión cambiaron. El lobo blanco que normalmente parecía aburrido de casi todo se convirtió en un personaje solemne, cuya autoridad no necesitaba gritos.
+
+**Bill, como viajero:** —No venimos a disputarte estas tierras. Solo queremos llegar al otro lado.
+
+**Ifyum, como guardián:** —Todos llegan diciendo que no desean nada. Después descubren cuánto están dispuestos a exigir.
+
+Bill respondió con la réplica correspondiente. Ifyum mantuvo el ritmo del diálogo y dejó espacio para que su compañero desarrollara su interpretación. En el momento final, abandonó gradualmente la hostilidad del personaje sin perder su dignidad.
+
+Louis esperó a que terminaran.
+
+**Louis:** —Bien. Conservaremos esa interpretación. Bill, en la segunda parte necesito que sostengas mejor la mirada. No estás suplicando; estás negociando.
+
+**Bill:** —Entendido.
+
+Repitieron la escena dos veces, ajustando posiciones y entradas. Al concluir, Louis confirmó el papel de Ifyum para la presentación, sujeto a los ensayos del club.
+
+Juno, que había terminado su práctica, lo esperaba cerca de los bastidores.
+
+**Juno:** —¡Por fin tienes un papel! Ahora tus padres tendrán algo que ver cuando vengan a una función.
+
+Mientras tanto, Einar acompañó a su madre y a Astrid hasta el transporte de regreso. No quiso presionar a su hermana para que volviera a encontrarse con Ifyum.
+
+La tarde de teatro concluyó a las seis. El reparto de la escena breve quedó establecido y los preparativos continuaron según el programa.
