@@ -180,3 +180,39 @@ Se respeta la negativa a hablar de Vinterhaven y no se revela el pasado. Se mant
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior a647e58e71b0d606a226f7b1bae5571ed080ea52; blob 27792e4aac5b1834a7d1fab3231f7141ed7bd488; commit 387d6712e81305deb0e74cf67b44e039e7d40322; relectura VERIFICADA.
 - 01 y 04 sin cambios; no aplica modificación autorizada.
 Estado de persistencia: VERIFICADO. Auditoría anexada, comprobación por relectura posterior.
+
+## Turno 43 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Días 25–27, residencia y entrada de Cherryton.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (13–16)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 68a44901c84dfe6edb3df06dbb2536949da2ab2e (turnos 41–42)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 27792e4aac5b1834a7d1fab3231f7141ed7bd488 (antecedentes de Einar y Astrid, turnos 15, 24, 25, 28, 42)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — cb0b66d344cb1fcf27c78040363858ada2a7dbcb
+- No existe 00_documento_origen.md.
+
+### Búsqueda web del turno
+Consulta efectivamente ejecutada: Beastars manga meteor festival arc chapter 32 33 Legoshi Haru Cherryton preparations Juno.
+- https://beastars.fandom.com/wiki/Chapter_032_%28Beastars%29 — Chapter 032 (Beastars): resultado menciona preparativos del festival y los asuntos románticos independientes de Legoshi y Haru.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): segundo arco del manga, preparativos y acercamientos de personajes.
+- https://en.wikipedia.org/wiki/List_of_Beastars_chapters — List of Beastars chapters: sitúa festival en capítulos 18–49.
+Se consultaron resultados de búsqueda, no páginas del manga. No se introducen acontecimientos canónicos nuevos específicos. Astrid y su visita son originales.
+
+### Coherencia
+Se integra pensamiento privado sin convertirlo en hecho ni transmitirlo a otros personajes. Se avanza al miércoles por aceptación del encuentro; Astrid conserva iniciativa. GATE A: consulta de las cinco fuentes vigentes y archivos de campaña, nueva búsqueda web y contraste de continuidad realizados antes de redactar. El conector recuperó documentos completos y se visualizaron extractos pertinentes; versiones normativas coinciden con las disponibles en el contexto.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 68a44901c84dfe6edb3df06dbb2536949da2ab2e; blob d7236d89c227c6aff372686e0372d67b7d678e85; commit d16d6ae95322345ad0c65a617f09b0401f0d656f; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 27792e4aac5b1834a7d1fab3231f7141ed7bd488; blob 222d0918e72b58a353d4d0522a5ef92417925017; commit 3e379ea0d229e2331abba74e43cf5f1129c68bdc; relectura VERIFICADA.
+- 01 y 04 sin cambios; no aplica modificación de reglas.
+Persistencia de la narración: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
