@@ -575,3 +575,75 @@ Yasmine miró a Ifyum.
 **Yasmine:** —Es tu casa. Tú decides a quién invitas. Pero si quieres, podemos presentarte a más gente de la escuela antes del sábado.
 
 Moon asintió, aunque volvió a mirar el mensaje pendiente de Samantha. La fiesta empezaba a tomar forma, pero las dos amigas no parecían compartir exactamente la misma idea de quién debía asistir.
+
+## Turno 7
+
+*3:47 p. m. — Cafetería del Valle de San Fernando.*
+
+**Ifyum:** —No soy idiota. Tú pareces ser la más popular de aquí. Elige tú a los invitados.
+
+Yasmine se quedó mirándolo durante un segundo. El cumplido había conseguido arrancarle una sonrisa mucho más evidente que las anteriores.
+
+**Yasmine:** —Al fin alguien que entiende cómo funcionan las cosas.
+
+**Moon:** —Oh, no. Acabas de darle demasiado poder.
+
+**Ifyum:** —Me resulta más cómodo. No conozco a casi nadie.
+
+Yasmine abrió las notas de su teléfono y comenzó a escribir nombres.
+
+**Yasmine:** —Bien. Nosotros tres, algunas chicas de mi grupo, Kyler, Brucks y un par de chicos más. Empecemos con unas quince personas. Nada de anunciarlo públicamente.
+
+**Moon:** —¿Y los chicos con los que almorzaste hoy?
+
+Yasmine levantó la mirada.
+
+**Yasmine:** —¿Demetri y sus amigos? No creo que sea su tipo de fiesta.
+
+**Moon:** —Tampoco lo sabemos. Nunca los invitamos.
+
+**Yasmine:** —Ifyum me ha pedido que elija a los invitados, ¿recuerdas?
+
+Moon suspiró y volvió a su batido. Yasmine, satisfecha con la responsabilidad que acababa de recibir, comenzó a preparar un grupo privado para organizar la reunión.
+
+**Yasmine:** —Tú encárgate de la piscina, la comida y el lugar. Moon y yo nos ocupamos de la música y la gente. El sábado a las dos, ¿te parece?
+
+**Ifyum:** —Suena bien.
+
+Durante la siguiente media hora hablaron de música, películas y lugares de California. Yasmine le enseñó algunas fotografías de fiestas anteriores, mientras Moon le recomendaba varios restaurantes.
+
+Cuando salieron de la cafetería, Yasmine ya había enviado las primeras invitaciones.
+
+**Yasmine:** —Mañana te presentaré a algunos de mis amigos. No puedes ser el anfitrión de una fiesta sin conocer a tus propios invitados.
+
+**Ifyum:** —Eso tiene cierto sentido.
+
+**Moon:** —Y yo intentaré que no convierta tu casa en una discoteca.
+
+---
+
+*4:30 p. m. — En otro lugar del Valle.*
+
+Kyler recibió un mensaje de Yasmine sobre la fiesta.
+
+**Brucks:** —¿Quién es Hicaruz?
+
+**Kyler:** —El nuevo, supongo. Yas dice que tiene una casa enorme.
+
+**Brucks:** —¿Vamos?
+
+**Kyler:** —Sí, claro.
+
+Mientras tanto, Samantha seguía esperando una respuesta de Moon. Esta finalmente le escribió que había estado ocupada y que hablarían otro día. No le mencionó la fiesta.
+
+---
+
+*4:40 p. m. — Exterior de la cafetería.*
+
+Moon se despidió con un abrazo amistoso. Yasmine, antes de marcharse, le mostró a Ifyum la pantalla de su teléfono.
+
+**Yasmine:** —Te he agregado al grupo. Por cierto, todavía no sé cómo es tu casa. ¿Tienes alguna foto de la piscina? Quiero ver cuánto espacio tenemos.
+
+**Moon:** —¡Sí! Enséñanos.
+
+Las dos se quedaron a su lado, esperando que sacara el teléfono.
