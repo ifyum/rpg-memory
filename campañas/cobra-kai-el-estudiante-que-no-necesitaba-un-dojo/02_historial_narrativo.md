@@ -271,3 +271,71 @@ Yasmine, que ya había avanzado varios pasos, se detuvo al darse cuenta de que s
 **Moon:** —¡Un segundo!
 
 La muchacha volvió a mirar a Ifyum, esperando su presentación.
+
+## Turno 3
+
+*12:30 p. m. — Pasillo de West Valley High School.*
+
+**Ifyum:** —Sí, soy nuevo.
+
+Ifyum se apartó del grupo de Miguel y se acercó a Moon con una sonrisa tranquila.
+
+**Ifyum:** —Ifyum Hicaruz. Encantado.
+
+**Moon:** —¿Ifyum? Es un nombre interesante. ¿De dónde eres?
+
+**Ifyum:** —De Chile. Llegué hace unas semanas.
+
+Yasmine permanecía unos pasos más adelante, con el teléfono en la mano. Ifyum aprovechó para acercarse también a ella, lo suficiente para que ambas pudieran percibir su perfume, Erba Gold de Xerjoff, una fragancia de notas cítricas, frutales y cálidas.
+
+**Ifyum:** —Y tú debes ser Yasmine, ¿verdad?
+
+La rubia apartó la vista de la pantalla.
+
+**Yasmine:** —Vaya, ¿ya sabes mi nombre?
+
+**Ifyum:** —Me han hablado de ustedes. Aunque prefiero conocerlas personalmente.
+
+Moon sonrió al percibir la fragancia.
+
+**Moon:** —Por cierto, hueles muy bien.
+
+**Ifyum:** —Gracias. Es un perfume italiano.
+
+Yasmine guardó el teléfono en el bolsillo y lo observó con algo más de atención.
+
+**Yasmine:** —Es bastante diferente a lo que suelen usar los chicos de aquí.
+
+**Moon:** —Mucho mejor que el desodorante que se ponen después de educación física.
+
+Ifyum soltó una pequeña carcajada.
+
+**Ifyum:** —Me alegra no pertenecer a esa categoría.
+
+A unos metros, Demetri observaba la conversación con incredulidad.
+
+**Demetri:** —Lleva medio día aquí. Medio día.
+
+**Eli:** —Al menos Moon parece simpática con él.
+
+**Miguel:** —Vamos, tenemos clase.
+
+Los tres se alejaron mientras Yasmine consultaba el reloj. Aunque tenía curiosidad por el recién llegado, no había olvidado que debía entregar un trabajo durante la siguiente clase.
+
+**Yasmine:** —Tenemos que irnos, Moon. Por cierto, ¿en qué parte del Valle vives, Ifyum?
+
+**Ifyum:** —En Encino.
+
+**Moon:** —¡Ah! No estamos tan lejos. Podríamos enseñarte algunos sitios algún día.
+
+Yasmine miró a su amiga de reojo.
+
+**Yasmine:** —Primero averigüemos si es divertido.
+
+**Ifyum:** —Una evaluación bastante exigente para ser mi primer día.
+
+**Yasmine:** —Acostúmbrate.
+
+Lo dijo con una pequeña sonrisa, antes de que Moon sacara su teléfono.
+
+**Moon:** —¿Tienes Instagram? Así podemos hablar después de clase.
