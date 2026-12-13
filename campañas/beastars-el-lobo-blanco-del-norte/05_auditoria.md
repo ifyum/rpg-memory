@@ -351,3 +351,35 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f2daca0e1811bea49c60840d0f2c36029b11c337; blob 993224f6368723219d19f48541b2b062beeb1e6d; commit f03f3bda5ac1b2a890c75424b4dbb5e2fec3cf6d; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 47 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 30, 10:00–13:00, primera cita en la ciudad.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (11 y 52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 8ae8f20f6fe8b907e8bd67d6debe57e4718aa8cf (45–46)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 993224f6368723219d19f48541b2b062beeb1e6d (44–46)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — bf385cf6192b7f497e962232903d24a1d42aafb6
+No se encontró 00_documento_origen.md.
+
+Búsquedas web ejecutadas en este turno:
+- Beastars Juno Meteor Festival arc dance Cherryton manga Juno: https://beastars.fandom.com/es/wiki/Juno (Juno: actriz de primer año, candidata a Beastar), https://beastars.fandom.com/es/wiki/Arco_del_Festival_del_Meteorito (Arco del Festival del Meteorito: preparativos y relaciones independientes de Legoshi y Haru), https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 (Meteor Festival (Arc): tradición romántica de vela en festival). Fuentes secundarias, resultados de búsqueda, no lectura directa de manga.
+- theatre acting direct address audience fourth wall performance: https://www.cambridge.org/core/elements/theatricality-playtexts-and-society/B33AD15BA7D105486151616CC8BF49FD (Theatricality, Playtexts and Society: dirigirse directamente al público reconoce su presencia y puede invitarlo a juzgar la acción). Se utiliza solo como contexto de la futura decisión interpretativa, no garantiza impacto.
+
+GATE A: lecturas nuevas y búsqueda efectiva antes de redactar. Documentos completos recuperados por conector, extractos visualizados y versiones cotejadas. Cita y personaje guardián originales; relación con Juno según modificación autorizada. La indicación de actuación es una acción futura explícita, no una modificación de reglas: registrada como pendiente en estado, no ejecutada ni revelada a otros personajes. No se modifica 04.
+
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 8ae8f20f6fe8b907e8bd67d6debe57e4718aa8cf; blob db91a8b56c2f9ac4bc236fcae39929e722408b52; commit 528ab113be3abff1d7e862263101c5a5b6178129; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 993224f6368723219d19f48541b2b062beeb1e6d; blob 64659227d14e8bbe4f9cda187ebb369ae3790369; commit 460f8887263fe8a2804cba3487fc2c9827f9fc02; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
