@@ -42,3 +42,4 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 ## Campañas nuevas posteriores a la migración
 
 - [Cobra Kai — El estudiante que no necesitaba un dojo](cobra-kai-el-estudiante-que-no-necesitaba-un-dojo/): prompt original, historial, continuidad, modificaciones y auditoría por turno.
+- [Youjo Senki — El gran duque y la oficial imperial](youjo-senki-el-gran-duque-y-la-oficial-imperial/): continuación alternativa de la novela ligera, 1932; campaña narrativa.
