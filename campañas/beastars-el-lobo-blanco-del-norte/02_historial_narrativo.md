@@ -3543,3 +3543,37 @@ Mientras regresaban hacia el comedor, Juno volvió a aferrarse a su brazo. La co
 **Juno:** —Me contaste que vienes del norte, pero todavía no sé mucho de ti. ¿Cómo era vivir allí? ¿Era muy diferente de Cherryton?
 
 La pregunta surgió con naturalidad. Juno conocía al lobo seguro de sí mismo que la había defendido, pero todavía ignoraba casi todo sobre su infancia y el lugar donde había crecido.
+
+Turno 40 | Capítulo III | Día 25, 18:35–18:50 | Jardines de Cherryton
+
+**Ifyum:** —Sí. Allá hace mucho frío, por lo que este lugar me parece un horno. Y casi no hay herbívoros.
+
+Juno miró su abundante pelaje blanco y después la corbata que llevaba aflojada.
+
+**Juno:** —¡Con razón! Y eso que todavía no hemos llegado a los días más calurosos del verano.
+
+**Ifyum:** —Una noticia maravillosa.
+
+La loba soltó una carcajada.
+
+**Juno:** —Tendré que buscar lugares con aire acondicionado para nuestra cita del sábado.
+
+Continuaron caminando. Juno observó a un grupo de estudiantes de distintas especies que conversaban cerca de la entrada del comedor.
+
+**Juno:** —Debe de ser extraño pasar de vivir rodeado de carnívoros a estudiar aquí. ¿También eran casi todos lobos en tu antigua escuela?
+
+**Ifyum:** —Había muchos lobos. No era como Cherryton.
+
+**Juno:** —Me habría gustado conocer un lugar así. Aquí, a veces, parece que tenemos que demostrar constantemente que somos buenos animales antes de que alguien nos dé una oportunidad.
+
+No obstante, su ambición de convertirse en Beastar estaba precisamente vinculada a cambiar aquella percepción en una sociedad donde convivían especies diferentes.
+
+Al llegar al comedor, Juno compró dos bebidas frías y le ofreció una a Ifyum.
+
+**Juno:** —Para que mi novio no se derrita.
+
+Se sentaron juntos. Mientras abría su bebida, la loba recordó algo.
+
+**Juno:** —Por cierto, todavía no sé cómo se llama tu ciudad. Si algún día conozco a tus padres, me gustaría saber de dónde vienen.
+
+Juno formuló la pregunta con una sonrisa, sin sospechar que el nombre de aquella ciudad pudiera cambiar considerablemente su impresión del norte.
