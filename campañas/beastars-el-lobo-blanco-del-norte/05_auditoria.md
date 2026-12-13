@@ -107,3 +107,39 @@ Se mantiene noviazgo y conocimiento limitado de Juno. Territorio Blanco, Vinterh
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 39b8aa6769f5949741b47dae77bfe7355f0e422b; blob 838f03d50541fa8c2e9c9801c6c8bb03d1e5eaa1; commit 93392efbaa7c07955c1df66ed8b51822d9af5ed9; relectura VERIFICADA.
 - 01 y 04 sin cambios; no aplica modificación autorizada.
 Estado de persistencia: VERIFICADO. Auditoría anexada; verificación por relectura posterior.
+
+## Turno 41 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 25, 18:50, comedor de Cherryton.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (apartados 13–16)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 43016bf13286a66d9a79eedc6eae45d49f0ae98f (turnos 39–40)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 838f03d50541fa8c2e9c9801c6c8bb03d1e5eaa1 (actualización 40)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a (modificaciones 4 y 32)
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 50ab8c3ee0fb273b58f127557aa9112868ecaed7
+- No existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+Consulta: Beastars Juno personality carnivore pride Cherryton Meteor Festival Louis chapter 31.
+- https://beastars.fandom.com/wiki/Juno — Juno: descripción como loba sociable, aspirante a Beastar y rival de Louis.
+- https://beastars.fandom.com/wiki/Juno/History — Juno/History: antecedentes de acoso por ser carnívora sugeridos en la obra.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: carisma y rivalidad de Juno.
+Resultados web recuperados en este turno; fuentes secundarias, no lectura directa del manga. La reacción a Vinterhaven es original, basada en la reputación pública registrada en modificación 4.
+
+### Coherencia y controles
+Juno aprende únicamente nombre de ciudad, reconoce rumores y no conoce el pasado del protagonista. No se decide por el jugador una revelación adicional. GATE A: consultas de GitHub y búsqueda real realizadas antes de redactar; contexto contrastado. Los documentos normativos se recuperaron completos por el conector, mostrando extractos pertinentes en la respuesta de herramienta.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 43016bf13286a66d9a79eedc6eae45d49f0ae98f; blob f6622b1d5670e961051de05bb026ac3a91112c79; commit 0004a65f73972d41a8ec2b83d4d08b278595dfeb; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 838f03d50541fa8c2e9c9801c6c8bb03d1e5eaa1; blob a647e58e71b0d606a226f7b1bae5571ed080ea52; commit 7902ec41afd3c3979a3b476d2b14fff12e74bc03; relectura VERIFICADA.
+- 01 y 04 sin cambios; no aplica modificación autorizada.
+Estado de persistencia: VERIFICADO. Auditoría anexada; comprobación por relectura posterior.
