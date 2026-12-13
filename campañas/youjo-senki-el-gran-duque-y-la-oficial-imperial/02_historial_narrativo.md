@@ -171,3 +171,55 @@ La coronel entrelazó las manos sobre su regazo.
 **Tanya:** —Y una última cuestión, excelencia. ¿El retiro estaría condicionado necesariamente a que yo tuviera un hijo? ¿O su familia podría tramitarlo desde el compromiso o el matrimonio?
 
 No había rechazado la propuesta. Tampoco la había aceptado. Por primera vez en años, Tanya tenía delante una alternativa civil que merecía ser examinada con absoluta seriedad.
+
+## Turno 003
+
+*7 de noviembre de 1932, 16:20. Palacio Hicaruz.*
+
+Ifyum se acomodó en el sillón antes de responder.
+
+**Ifyum:** —Si usted acepta casarse conmigo, para empezar conseguiremos que le concedan un permiso. Durante ese tiempo intentaríamos tener un hijo. Una vez que quede embarazada, mi padre puede conseguir que se autorice su jubilación anticipada. Eso se lo garantizo.
+
+Tanya escuchó atentamente. Una jubilación definitiva era precisamente lo que llevaba años intentando conseguir.
+
+**Ifyum:** —De hecho, con solo establecer el compromiso podríamos conseguir que la transfirieran a un puesto administrativo en la ciudad. O incluso que la enviaran más cerca del frente. Así de grande es la influencia de mi familia.
+
+La coronel dejó de mover la cucharilla. Su expresión permaneció cortés, pero aquellas últimas palabras modificaron sustancialmente su valoración de la entrevista.
+
+**Tanya:** —Comprendo el alcance de su influencia, excelencia.
+
+*La capacidad de resolver un problema y la capacidad de provocarlo pertenecen aquí a la misma persona. Conviene aclarar esa distinción.*
+
+Ifyum continuó con la explicación.
+
+**Ifyum:** —En cuanto a lo que espero de una esposa, usted conoce las responsabilidades habituales de una mujer en esa posición. Pero si quisiera dedicarse simplemente a una vida de lujo y descanso, podría hacerlo perfectamente. Eso lo decide usted.
+
+Aquella libertad profesional le interesaba. Tanya jamás había disfrutado de una posición en la que pudiera decidir cómo emplear su tiempo sin tener que justificarlo ante un superior.
+
+**Ifyum:** —A mí me importa que me sea fiel y, naturalmente, que tengamos intimidad de vez en cuando. Con una esposa tan hermosa, comprenderá que también desee compartir esa parte del matrimonio.
+
+Tanya miró su taza durante unos segundos.
+
+*Por supuesto. No está contratando a una directora ejecutiva. Está buscando una esposa.*
+
+La perspectiva de administrar una fortuna le resultaba mucho más fácil de asimilar que la de compartir su vida matrimonial con otro hombre. Conservaba recuerdos perfectamente claros de su anterior existencia en Japón. Dieciocho años de reencarnación no habían borrado aquella experiencia.
+
+Sin embargo, tampoco podía ignorar las ventajas de la propuesta. La seguridad económica y la posibilidad de dejar de depender de las órdenes del Estado Mayor eran extraordinarias.
+
+**Tanya:** —Aprecio que haya expuesto sus expectativas con franqueza. No considero irrazonable que un aristócrata desee descendencia o fidelidad matrimonial. Y disponer de libertad para trabajar o descansar sería, desde luego, una condición muy atractiva.
+
+Alzó la mirada.
+
+**Tanya:** —Pero quisiera aclarar algo antes de seguir negociando. Cuando mencionó la posibilidad de enviarme más cerca del frente, ¿estaba ilustrando el poder de su familia o insinuando lo que podría suceder si rechazara su propuesta?
+
+No había indignación en su voz. Había cautela. Tanya conocía demasiado bien las relaciones de poder como para pasar por alto aquella ambigüedad.
+
+**Tanya:** —Si puedo declinar libremente, estoy dispuesta a estudiar un matrimonio de conveniencia. Incluso podría considerar la posibilidad de tener descendencia, aunque necesitaría tiempo para acostumbrarme a esa perspectiva. Pero no asumiría una obligación íntima bajo amenaza de una orden militar.
+
+Volvió a tomar la taza.
+
+**Tanya:** —Un traslado administrativo durante el compromiso me parece una alternativa sensata. Nos permitiría conocernos antes de formalizar el matrimonio. Y agradecería que su padre confirmara personalmente que mi retiro definitivo es viable.
+
+Se permitió una pequeña sonrisa profesional.
+
+**Tanya:** —Debo reconocer, excelencia, que es la oferta de jubilación más insólita que he recibido en toda mi carrera.
