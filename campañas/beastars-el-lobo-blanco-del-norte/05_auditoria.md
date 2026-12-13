@@ -479,3 +479,33 @@ Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura p
 ## Comprobación de recuperación de turnos 49–50 — 2026-12-13
 
 La solicitud actual (costumbres de aullido y colmillos del norte; comentario sobre primer beso al regresar a Cherryton) ya consta íntegramente en los turnos 49 y 50 recuperados en esta ejecución. No se duplican escenas ni se avanza la cronología. Historial recuperado SHA 0145c4b035d772a57686c0952b0f3355be350387; continuidad SHA df43093ed2210793458745acb64d43633a67a51c; modificaciones SHA 0290fefc986008e2893382361d4729a3d9e2a55b; prompt SHA dc7692943e037d3bc874a29a874d174aca360900. Índice y cinco fuentes enumerados y recuperados; SHA sin cambios respecto de entradas anteriores. Se ejecutó búsqueda web nueva «Beastars manga wolves howling forbidden showing fangs Legoshi Juno howling». Resultados recuperados: https://beastars.fandom.com/wiki/Chapter_153_%28Beastars%29 (Legoshi aúlla, no prueba prohibición legal general); https://beastars.fandom.com/wiki/Chapter_011_%28Beastars%29 (Legoshi oculta sus colmillos); https://beastars.fandom.com/wiki/Episode_08 (Juno evita mostrar colmillos en contexto de conflicto). Las costumbres del Territorio Blanco son originales. No se modifica el relato ya almacenado. La acción escénica pendiente del turno 47 sigue vigente. Esta comprobación no certifica retrospectivamente operaciones de otras ejecuciones.
+
+## Turno 51 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 30–36, víspera del festival.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío, no normativo).
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (50–52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 0145c4b035d772a57686c0952b0f3355be350387 (49–50)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — df43093ed2210793458745acb64d43633a67a51c (46–50 y acción pendiente 47)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — fce5b287544bd4d43b89568326b3839780e04a19
+No existe 00_documento_origen.md.
+
+Búsqueda web realizada: «Beastars manga meteor festival arc chapter 31 32 33 34 35 Juno Louis Haru Legoshi preparations festival». Resultados visibles: https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031, tensión Louis/Legoshi y carisma de Juno; https://beastars.fandom.com/wiki/Chapter_032_%28Beastars%29 — Chapter 032, preparativos y relación Haru/Legoshi; https://beastars.fandom.com/es/wiki/Arco_del_Festival_del_Meteorito — Arco del Festival del Meteorito, consultado también mediante búsqueda interna «secuestro»; https://beastars.fandom.com/wiki/Meteor_Festival_(Arc) — Meteor Festival (Arc), búsqueda interna «kidnapped», líneas 306–331: conflicto Haru/Legoshi/Louis, desaparición antes del festival. Fuentes secundarias, no lectura directa del manga. Se adaptan las circunstancias visibles, no se revelan al protagonista hechos privados. Calendario relativo, visita familiar y diálogos originales.
+
+GATE A: consultas de GitHub y web realizadas antes de redactar, archivos completos recuperados y extractos pertinentes visualizados. Se aplica noviazgo de Juno e Ifyum y acción futura 47 sin ejecutarla. No se duplica primera cita. 
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 0145c4b035d772a57686c0952b0f3355be350387; blob d18efe197c5ea06d457af73c94261f1f63c45265; commit 9c91f5697f2a65d9638748d1449927334f70d85c; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior df43093ed2210793458745acb64d43633a67a51c; blob f9da883d8da9e12d796d6cf20b731b08b9ec0017; commit f6bc810e01d5318379902a4a71727c9ba4090c37; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
