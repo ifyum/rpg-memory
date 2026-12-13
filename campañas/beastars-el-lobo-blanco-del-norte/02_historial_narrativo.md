@@ -3980,3 +3980,31 @@ Antes de despedirse para regresar a su residencia, lo abrazó y le dio otro beso
 Mientras tanto, los integrantes del club de teatro habían recibido el programa provisional de actividades del festival. Sanu había convocado un ensayo general para la semana siguiente, en el que actores, bailarines y técnicos trabajarían juntos por primera vez con toda la escenografía.
 
 El aviso llegó al teléfono de Ifyum cuando Juno se alejaba hacia su residencia.
+
+Turno 50 | Capítulo IV | Día 30, 18:15 | Entrada de Cherryton
+
+**Ifyum:** —Bueno, ya estamos de regreso.
+
+Miró a Juno y se encogió ligeramente de hombros.
+
+**Ifyum:** —Hoy fue nuestro primer beso, ¿no?
+
+La loba sonrió.
+
+**Juno:** —El primero en los labios, sí. El lunes te besé en la mejilla, ¿recuerdas?
+
+Se acercó a él con una expresión juguetona.
+
+**Juno:** —Y esta mañana fuiste tú quien me besó antes de subir al autobús. Me gustó mucho que tomaras la iniciativa.
+
+Juno lo abrazó una vez más.
+
+**Juno:** —Lástima que tengamos que dormir en residencias diferentes. Me habría gustado pasar un rato más contigo.
+
+Algunas de sus compañeras regresaban también de la ciudad. Una de ellas saludó a Juno desde el sendero. La loba correspondió al saludo y, antes de reunirse con ellas, le dio un último beso a Ifyum.
+
+**Juno:** —Hasta mañana, amor.
+
+Al separarse, Ifyum recibió una notificación del club de teatro: Sanu había enviado el programa provisional y anunciado el ensayo general de la semana siguiente.
+
+La primera cita había terminado.
