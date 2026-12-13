@@ -3758,3 +3758,33 @@ A las 16:20, Ifyum llegó al club de teatro. Juno estaba discutiendo con Bill so
 **Bill:** —¡Porque todavía tenemos que colocar los decorados!
 
 La discusión continuó en cuanto el lobo blanco entró. Los preparativos del festival no se habían detenido.
+
+Turno 44 | Capítulo III | Día 27, 16:20–16:35 | Auditorio de Cherryton
+
+**Ifyum:** —No entiendo. ¿No se midió el espacio que ocupa la coreografía considerando el que ocuparía la escenografía? ¿O con decorados te refieres a colgar algo?
+
+Bill señaló dos paneles móviles apoyados contra la pared.
+
+**Bill:** —No, me refiero a esos. Las medidas están tomadas. El problema es que, según el plan original, hay que retirar los paneles antes del baile. Yo propuse dejarlos a los lados para no tener que moverlos dos veces.
+
+**Juno:** —¡Y entonces invadirían el espacio que necesitamos para bailar!
+
+Ifyum observó las marcas de cinta que delimitaban el escenario de ensayo.
+
+**Ifyum:** —Entonces el problema no es la coreografía. Quieres cambiar la distribución que ya habían acordado.
+
+**Bill:** —Bueno, sí. Pensé que ahorraríamos trabajo.
+
+Sanu, que revisaba la programación con el equipo técnico, escuchó la conversación y se acercó con la hoja de montaje.
+
+**Sanu:** —Mantendremos la distribución original. El tiempo previsto entre las actuaciones permite retirar los paneles. Dom, asegúrate de que el equipo técnico tenga anotado el cambio de escena.
+
+**Dom:** —De acuerdo.
+
+Bill se encogió de hombros.
+
+**Bill:** —Bien, problema resuelto.
+
+Juno sonrió satisfecha y regresó con las bailarinas. No era necesario modificar las medidas ni rehacer la coreografía.
+
+Poco después, Louis reunió a los actores para continuar con el ensayo. Juno ocupó su posición y el equipo técnico retomó su trabajo.
