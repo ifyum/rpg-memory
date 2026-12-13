@@ -3461,3 +3461,47 @@ Al terminar de comer, mostró a Ifyum un mensaje del club de teatro.
 Sus ojos brillaron con determinación.
 
 **Juno:** —Voy a conseguir un lugar en el centro del escenario.
+
+Turno 38 | Capítulo III | Día 25, 12:40–17:50 | Comedor y club de teatro
+
+**Ifyum:** —¿A solas? ¿Debería ponerme celoso?
+
+Juno parpadeó, sorprendida, antes de esbozar una sonrisa juguetona. Sus orejas se alzaron con evidente satisfacción.
+
+**Juno:** —¿Ya estás celoso? ¡Pero si apenas llevamos un día siendo novios!
+
+La loba soltó una risita y tomó su mano sobre la mesa.
+
+**Juno:** —Sí, estaremos solos un rato. Pero Louis es mi rival, no el lobo que me gusta.
+
+**Ifyum:** —Eso suena mejor.
+
+**Juno:** —Además, cuando sea Beastar, quiero que mi novio esté en primera fila.
+
+Ren miró a Einar.
+
+**Ren:** —Creo que nosotros sobramos aquí.
+
+**Einar:** —Termina de comer.
+
+### Dos aspirantes
+
+A las cinco de la tarde, los ensayos concluyeron. Ifyum se encontraba guardando los materiales cuando Juno se despidió de él para reunirse con Louis.
+
+La conversación entre ambos comenzó con observaciones sobre la coreografía, pero pronto dejó de ser una simple revisión artística. Juno aprovechó la ocasión para manifestar sus aspiraciones y desafiar abiertamente el liderazgo del ciervo. Louis no tomó su declaración como una broma.
+
+A las 17:50, Juno salió del auditorio y encontró a Ifyum en el corredor.
+
+**Juno:** —¡Ya está! Le he dicho a Louis que voy a competir con él por el título de Beastar.
+
+**Ifyum:** —¿Y cómo se lo ha tomado?
+
+**Juno:** —No le ha hecho ninguna gracia.
+
+Se rio, orgullosa de sí misma.
+
+**Juno:** —Pero no pienso echarme atrás. Quiero que este festival sea el comienzo de algo grande.
+
+La loba se puso a su lado y entrelazó sus dedos con los de él.
+
+**Juno:** —Por cierto, ahora que he terminado mis asuntos con ese ciervo, me apetece dar un paseo con mi novio antes de cenar.
