@@ -143,3 +143,40 @@ Juno aprende únicamente nombre de ciudad, reconoce rumores y no conoce el pasad
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 838f03d50541fa8c2e9c9801c6c8bb03d1e5eaa1; blob a647e58e71b0d606a226f7b1bae5571ed080ea52; commit 7902ec41afd3c3979a3b476d2b14fff12e74bc03; relectura VERIFICADA.
 - 01 y 04 sin cambios; no aplica modificación autorizada.
 Estado de persistencia: VERIFICADO. Auditoría anexada; comprobación por relectura posterior.
+
+## Turno 42 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 25, 18:50–19:30, comedor y residencia.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (apartado 52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — f6622b1d5670e961051de05bb026ac3a91112c79 (turnos 39–41)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — a647e58e71b0d606a226f7b1bae5571ed080ea52 (actualizaciones 39–41)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a (modificaciones 4 y 32)
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 0722c020b0ed84007434a2ef577f21e67d702f7a
+- No existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+Consulta: Beastars Juno personality meteor festival Louis dance club chapter 31 32.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: resultado describe carisma social de Juno, rivalidad con Louis y preparativos del festival.
+- https://beastars.fandom.com/es/wiki/Juno — Juno: resultado confirma estudiante de primer año, actriz y candidata a Beastar.
+- https://beastars.fandom.com/wiki/Chapter_032_%28Beastars%29 — Chapter 032: resultado sitúa a Juno reflexionando sobre su interés romántico en los preparativos.
+- https://beastars.fandom.com/wiki/Episode_08 — Episode 08: resultado menciona el mito del meteorito en diálogo de Juno. La formulación del diálogo de la escena es original; el detalle de la vela se utiliza como tradición romántica del universo, no como cita literal.
+Fuentes secundarias, resultados efectivamente recuperados; sin lectura directa del manga.
+
+### Coherencia
+Se respeta la negativa a hablar de Vinterhaven y no se revela el pasado. Se mantiene relación autorizada con Juno y se retoma el hilo original de Astrid. GATE A: consultas nuevas realizadas antes de redactar. El conector recuperó los documentos completos; la visualización de la respuesta normativa conjunta se truncó, pero las versiones coinciden con las normas ya visibles en el contexto y el protocolo de auditoría se recuperó íntegro.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior f6622b1d5670e961051de05bb026ac3a91112c79; blob 68a44901c84dfe6edb3df06dbb2536949da2ab2e; commit e88d4b7fd2436b10af82152d0de9724685f4f768; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior a647e58e71b0d606a226f7b1bae5571ed080ea52; blob 27792e4aac5b1834a7d1fab3231f7141ed7bd488; commit 387d6712e81305deb0e74cf67b44e039e7d40322; relectura VERIFICADA.
+- 01 y 04 sin cambios; no aplica modificación autorizada.
+Estado de persistencia: VERIFICADO. Auditoría anexada, comprobación por relectura posterior.
