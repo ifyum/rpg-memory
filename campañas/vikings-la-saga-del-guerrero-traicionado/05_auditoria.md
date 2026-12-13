@@ -41,3 +41,42 @@ APROBADO. Se mantiene la secuencia pública y privada de S1E1 antes de la expedi
 
 ### Incidencias
 La primera enumeración conjunta devolvió un contenido que no pudo interpretarse como JSON. Se repitió la consulta individualmente y se recuperaron ambos directorios correctamente. No se avanzó la narración antes de completar las consultas.
+
+
+## Turno 26 — 13/12/2026
+
+- Campaña: vikings-la-saga-del-guerrero-traicionado. Capítulo III, séptimo día, mediodía y tarde, trayecto y taller de Floki.
+
+### Normativa recuperada en main
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Se recuperaron los documentos completos mediante el conector; se revisaron los fragmentos pertinentes y las versiones coinciden con las normas previamente consultadas.
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- 01_prompt_original.md — 1a42d286c0998cde584630e1a60ea03bea8e2abc (secciones 34–38)
+- 02_historial_narrativo.md — 99a45a8adc5dc5f26eef2e3653d14e9d8a047b6c (turno 25)
+- 03_estado_continuidad.md — f042d5600eecbd10401cadf5039d93e3546c55a0 (turnos 24–25)
+- 04_modificaciones.md — d5e1e6b0d9655255ff62169a2777be7cf97c6acb
+- 05_auditoria.md — 432aee387fd283b0dc8531e19bd242a8818b4dfc
+- No existe 00_documento_origen.md.
+
+### Búsqueda web nueva
+- Vikings season 1 episode 1 Rites of Passage Ragnar Rollo Floki boat visit recap
+- site:history.com shows vikings Floki boat Ragnar Rites of Passage
+- HISTORY, Rites of Passage: https://www.history.com/shows/vikings/season-1/episode-1 (resultado de búsqueda, proyecto secreto).
+- Forever Dreaming, 01x01 Rites of Passage: https://transcripts.foreverdreaming.org/viewtopic.php?t=11741 (página consultada mediante búsqueda de «We have someone special to visit»; líneas 418–475 y 519–527: visita de Ragnar y Bjorn, casco ligero, vela mayor, prueba aún pendiente y participación de Rollo).
+- HISTORY, Floki Played by Gustaf Skarsgård: https://www.history.com/shows/vikings/cast/floki (página abierta, líneas 10–13: constructor naval y devoción religiosa).
+
+### Coherencia
+GATE A: APROBADO. Se respeta visita con Bjorn, barco aún en construcción y rechazo anterior de Haraldson. Se integran acción del jugador y presencia original de Bethany. No se atribuye al protagonista conocimiento de vigilancia no descubierto. Reporte parcial de salida y diálogos originales. Sin cambios patrimoniales ni compromisos definitivos.
+
+### Escrituras
+- 02_historial_narrativo.md: SHA previo 99a45a8adc5dc5f26eef2e3653d14e9d8a047b6c; SHA nuevo 42f5aebadf713aff433a07e3020abcc828308d39; commit c6c97c63d8789135dd5c0db2c7f4303c4ddabf14; comparación exacta correcta.
+- 03_estado_continuidad.md: SHA previo f042d5600eecbd10401cadf5039d93e3546c55a0; SHA nuevo e82a87396a6c78bd42248d4daf6ca2bc22570da7; commit 46c611a446d7933b04f3ae4d43bec6160a2e9b2e; comparación exacta correcta.
+- 01 y 04 sin modificación.
+- Persistencia: VERIFICADA. La relectura de la auditoría completa la comprobación de persistencia.
+- Incidencias de ejecución: ninguna en este turno.
