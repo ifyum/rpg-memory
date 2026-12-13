@@ -339,3 +339,75 @@ Yasmine miró a su amiga de reojo.
 Lo dijo con una pequeña sonrisa, antes de que Moon sacara su teléfono.
 
 **Moon:** —¿Tienes Instagram? Así podemos hablar después de clase.
+
+## Turno 4
+
+*12:32 p. m. — Pasillo de West Valley High School.*
+
+**Ifyum:** —Sí, tengo. Búscame por Hicaruz.
+
+Moon escribió el nombre en Instagram. En cuanto encontró el perfil, abrió la primera fotografía: un Ford Mustang GT descapotable de color amarillo dorado, con el techo recogido.
+
+**Moon:** —¡Qué bonito! ¿Es tuyo?
+
+**Ifyum:** —Sí.
+
+Yasmine, que hasta entonces parecía más preocupada por llegar a clase, se inclinó para mirar la pantalla.
+
+**Yasmine:** —Espera. ¿Tienes un Mustang?
+
+**Ifyum:** —Eso parece.
+
+**Yasmine:** —¿Y por qué no viniste en él?
+
+**Ifyum:** —Mi madre me trajo. Todavía estoy resolviendo lo de conducir aquí.
+
+Moon amplió la fotografía para apreciar el automóvil.
+
+**Moon:** —Me encanta el color. La mayoría habría elegido negro.
+
+**Ifyum:** —Precisamente por eso elegí otro.
+
+Yasmine sacó su propio teléfono y buscó el perfil.
+
+**Yasmine:** —Bueno, Hicaruz. Supongo que eres un poco más interesante de lo que pensaba.
+
+**Moon:** —¡Yas!
+
+**Ifyum:** —Vaya, he aprobado la primera evaluación.
+
+Yasmine soltó una risa breve y pulsó el botón de seguir. Moon hizo lo mismo.
+
+**Moon:** —Te escribiré después. Nos vemos.
+
+**Ifyum:** —Hasta luego, chicas.
+
+Las dos se alejaron hacia su aula.
+
+**Yasmine:** —¿Viste el coche?
+
+**Moon:** —Sí, estaba mirando la misma foto que tú.
+
+**Yasmine:** —No todos los chicos de nuestra edad tienen uno así.
+
+**Moon:** —También podrías preguntarle qué le gusta hacer.
+
+**Yasmine:** —Ya habrá tiempo.
+
+---
+
+*3:05 p. m. — Salida de West Valley High School.*
+
+Las últimas clases transcurrieron sin mayores incidentes. Ifyum recibió los primeros avisos de tareas, guardó sus cuadernos y comprobó el teléfono al salir.
+
+Tenía dos nuevos seguidores y un mensaje de su madre.
+
+**María Angélica (mensaje):** —Estoy saliendo de una reunión. Llegaré a las tres y cuarto, como acordamos.
+
+Cerca de la entrada, Miguel se despedía de Eli y Demetri antes de dirigirse a su entrenamiento. En otra parte del estacionamiento, Yasmine y Moon conversaban junto al coche de esta última.
+
+El teléfono de Ifyum vibró nuevamente.
+
+**Moon (Instagram):** —¡Hola, chico nuevo! Yas y yo vamos a salir a tomar algo después de clase. ¿Te gustaría venir? Podemos enseñarte un poco del Valle.
+
+La invitación no incluía todavía un lugar concreto. Ifyum tenía unos minutos antes de que llegara su madre.
