@@ -3906,3 +3906,43 @@ Después de comer, la loba consultó un cartel de actividades de la zona.
 **Juno:** —¡Mira! Hay un acuario cerca. Nunca he ido a ese. Podemos pasar la tarde allí, si te apetece.
 
 Guardó el teléfono y volvió a tomar su mano.
+
+Turno 48 | Capítulo IV | Día 30, 13:00–16:40 | Acuario de la ciudad
+
+Ifyum miró a Juno.
+
+**Ifyum:** —Claro, vamos.
+
+Antes de levantarse, sostuvo su mirada durante unos segundos.
+
+**Ifyum:** —Me gustas mucho.
+
+Tomó su mano. Juno, sorprendida por aquella declaración espontánea, sonrió y entrelazó sus dedos con los de él.
+
+**Juno:** —Tú también me gustas muchísimo. Aunque no pienso dejar que te acostumbres a ser el único que recibe cumplidos.
+
+Se acercó y le dio un beso.
+
+Poco después llegaron al acuario. Las salas estaban iluminadas por el resplandor azulado de los grandes depósitos de agua. Juno se detuvo frente a un banco de peces y observó cómo cambiaban de dirección casi simultáneamente.
+
+**Juno:** —¡Mira eso! Parecen estar bailando.
+
+**Ifyum:** —Y no tienen a nadie corrigiéndoles la coreografía.
+
+Juno soltó una carcajada.
+
+**Juno:** —¡Habíamos quedado en no hablar de teatro!
+
+Continuaron por las salas. En una exposición sobre la vida marina de las regiones polares, Juno se interesó por los paisajes helados y los animales que habitaban aquellas aguas. No volvió a preguntarle por Vinterhaven.
+
+Al salir, compraron dos helados y se sentaron en una plaza. Juno apoyó la cabeza en el hombro de Ifyum mientras revisaba las fotografías del día.
+
+**Juno:** —Cuando volvamos a salir, quiero que seas tú quien elija el lugar. Hoy prácticamente te he llevado de una tienda a otra.
+
+**Ifyum:** —No me estoy quejando.
+
+La loba sonrió. Después de un rato, le mostró una de las fotografías que se habían tomado en el acuario.
+
+**Juno:** —Esta es mi favorita. Quiero ponerla como fondo de pantalla.
+
+A las 16:40 comenzaron a caminar hacia la estación. Todavía tenían tiempo para disfrutar de la tarde antes de regresar a Cherryton.
