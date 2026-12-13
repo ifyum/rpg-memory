@@ -4008,3 +4008,75 @@ Algunas de sus compañeras regresaban también de la ciudad. Una de ellas salud�
 Al separarse, Ifyum recibió una notificación del club de teatro: Sanu había enviado el programa provisional y anunciado el ensayo general de la semana siguiente.
 
 La primera cita había terminado.
+
+Turno 51 | Capítulo V | Día 30, 18:15 – Día 36, 17:45 | Cherryton y recinto del Festival del Meteorito
+
+# CAPÍTULO V — La víspera del festival
+
+Día 32, lunes.
+
+La fotografía del acuario se convirtió en el fondo de pantalla del teléfono de Juno. La loba no tardó en enseñársela a sus amigas y, durante el almuerzo, volvió a sentarse junto a Ifyum.
+
+Los siguientes días transcurrieron entre clases y ensayos. Ifyum mantuvo sus excelentes calificaciones, aunque Kanda seguía teniendo dificultades para conseguir que permaneciera despierto durante las explicaciones.
+
+El lunes por la noche, Ifyum llamó a sus padres para contarles que finalmente tenía un papel en el festival.
+
+**María Angélica:** —¡Entonces tenemos que ir! Además, podremos conocer a Juno.
+
+**Manuel:** —Tu madre ya está buscando alojamiento. Llegaremos el sábado, si el viaje sale según lo previsto.
+
+**Ifyum:** —Sabéis que mi escena no dura toda la función, ¿verdad?
+
+**María Angélica:** —¿Y eso qué importa?
+
+Juno recibió la noticia con entusiasmo, aunque al día siguiente admitió que conocer a los padres de su novio le producía cierto nerviosismo.
+
+Día 34, miércoles, ensayo general.
+
+Los actores y el equipo técnico realizaron por primera vez la secuencia completa, incluyendo la retirada de los paneles y la entrada de las bailarinas. El cambio de escena funcionó conforme a lo previsto.
+
+Ifyum interpretó al guardián sin introducir todavía la variación que reservaba para el público.
+
+En cambio, las relaciones entre algunos integrantes del club no mejoraban. Louis se mostraba más irritable de lo habitual y Legoshi parecía distraído incluso durante las tareas más sencillas.
+
+**Louis:** —Legoshi, necesitamos comprobar la iluminación de la siguiente escena. ¿Estás escuchando?
+
+**Legoshi:** —Sí. Perdona.
+
+Bill observó al lobo gris alejarse.
+
+**Bill:** —Últimamente tiene la cabeza en otra parte.
+
+Ifyum no conocía el motivo. Mientras tanto, Juno dedicaba sus esfuerzos a perfeccionar su propia actuación y a mantener unido al grupo de bailarinas.
+
+Día 36, viernes, 17:45. Recinto del Festival del Meteorito.
+
+La víspera del festival, los puestos de comida, las estructuras decorativas y el escenario estaban prácticamente terminados. Los miembros de los distintos clubes de Cherryton se repartían las últimas tareas.
+
+Juno apareció junto a Ifyum con una botella de agua fría.
+
+**Juno:** —Mañana conoceré a tus padres. Espero no ponerme nerviosa justo antes de bailar.
+
+**Ifyum:** —No creo que tengas problemas para hablar con mi madre.
+
+**Juno:** —¡Eso espero! Tu padre me preocupa un poco más.
+
+No alcanzó a terminar la conversación. Legoshi cruzó el recinto apresuradamente, mirando a un lado y a otro. Se acercó a Dom y le preguntó si había visto a una alumna del club de jardinería.
+
+**Dom:** —¿La coneja que estaba encargada de las flores? No la he visto desde hace rato.
+
+Legoshi se marchó sin esperar más explicaciones. Bill, que acababa de regresar de llevar material, lo vio pasar.
+
+**Bill:** —¿Y ahora qué le ocurre?
+
+Poco después, el lobo gris se encontró con Louis. Ambos se apartaron del resto del grupo y comenzaron una conversación cuyo tono se volvió cada vez más tenso. Ifyum estaba demasiado lejos para distinguir lo que decían.
+
+Juno dejó de mirar el escenario.
+
+**Juno:** —Esos dos llevan días así. Como sigan discutiendo, mañana vamos a tener problemas.
+
+Louis regresó al área del club con expresión sombría. Legoshi, en cambio, se alejó del recinto sin despedirse.
+
+**Louis:** —Terminad los preparativos. Mañana debemos estar listos.
+
+Juno miró a Ifyum. La preocupación que empezaba a extenderse entre los estudiantes no tenía nada que ver con los nervios habituales de una función.
