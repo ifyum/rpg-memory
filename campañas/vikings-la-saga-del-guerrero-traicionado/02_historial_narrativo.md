@@ -1551,3 +1551,82 @@ Astrid, que había estado guardando el equipo de entrenamiento, se acercó al es
 Bethany miró a Rubén con una sonrisa.
 
 **Bethany:** —Bueno, Ifyum. Mañana por fin veremos si ese barco merece todas las historias que cuenta Ragnar.
+
+
+Turno 25 — Capítulo III
+
+### Capítulo III — Más allá del horizonte
+
+**Kattegat, séptimo día**
+
+A la mañana siguiente, antes de que Rubén y Bethany pudieran reunirse con Ragnar, llegó la noticia de que Haraldson había convocado a los guerreros del asentamiento. El jarl anunciaría los destinos de las expediciones del verano.
+
+Astrid acompañó a su marido hasta el poblado. Einar y Leif ya se encontraban entre los asistentes.
+
+**Einar:** —Veamos qué nuevas miserias nos reserva este año.
+
+La sala estaba llena. Después de las ceremonias y los juramentos de los jóvenes que alcanzaban la edad reconocida por la comunidad, Haraldson se dispuso a iniciar el banquete. Sin embargo, Ragnar tomó la palabra.
+
+**Ragnar:** —Antes de celebrar, mi jarl, muchos queremos saber hacia dónde navegaremos este verano.
+
+Haraldson lo observó con escaso entusiasmo.
+
+**Haraldson:** —Hacia el este. Como en años anteriores.
+
+Algunos guerreros asintieron. Otros comenzaron a murmurar.
+
+**Ragnar:** —Conocemos esas costas. Cada año encontramos menos riquezas. ¿Por qué no dedicar uno de nuestros barcos a descubrir qué hay al oeste?
+
+La propuesta despertó el interés de varios asistentes. Bethany miró a Rubén y Einar dejó su copa sobre la mesa.
+
+**Haraldson:** —¿Y qué garantías tienes de que allí encontraremos algo?
+
+**Ragnar:** —Ninguna que pueda ofreceros sin haber navegado hasta allí. Pero tampoco descubriremos nada si nunca lo intentamos.
+
+El jarl se incorporó lentamente.
+
+**Haraldson:** —No pondré en peligro mis barcos por las historias de algún viajero. Navegarán hacia donde yo disponga.
+
+Ragnar guardó silencio. Había obtenido una respuesta, aunque no la que deseaba.
+
+Durante el banquete, uno de los servidores del jarl se acercó a Ragnar y le comunicó que Haraldson deseaba hablar con él a solas.
+
+### En las dependencias del jarl
+
+Haraldson permanecía sentado cuando Ragnar entró.
+
+**Haraldson:** —Tienes una granja, una esposa y dos hijos. Has recibido más de lo que muchos hombres podrían esperar. ¿Por qué insistes en desafiarme delante de todos?
+
+**Ragnar:** —Porque creo que podemos regresar con más riqueza de la que hemos conseguido hasta ahora.
+
+**Haraldson:** —Tu granja también podría pertenecer a otro hombre. Recuerda eso la próxima vez que decidas cuestionar mi autoridad.
+
+Ragnar comprendió la amenaza. Se despidió con una inclinación de cabeza y abandonó la estancia.
+
+Haraldson esperó a que se cerrara la puerta antes de ordenar a uno de sus hombres que vigilara a Ragnar.
+
+### En el exterior
+
+Rubén conversaba con Einar cuando Ragnar volvió a aparecer. Su expresión era tranquila, aunque había desaparecido la sonrisa que solía acompañar sus palabras.
+
+**Einar:** —Supongo que no has conseguido convencerlo.
+
+**Ragnar:** —No. Parece que el oeste no existe hasta que Haraldson decida que existe.
+
+Astrid soltó una breve risa.
+
+**Astrid:** —Entonces tendréis que esperar mucho tiempo.
+
+Ragnar sonrió de nuevo. Se acercó a Rubén y bajó la voz.
+
+**Ragnar:** —Si todavía te interesa lo que hablamos, acompáñame. Quiero enseñarte por qué no necesito que el jarl me preste uno de sus barcos.
+
+Bethany se levantó, interesada. Astrid, por su parte, se despidió de Rubén y anunció que regresaría a la granja para ayudar a Sigrid.
+
+**Astrid:** —No tardes demasiado. Y procura no acabar otra vez delante de Haraldson por una estupidez.
+
+Ragnar dejó escapar una carcajada.
+
+**Ragnar:** —Me cae bien tu mujer.
+
+Einar permaneció en Kattegat para atender los asuntos del grupo. Ragnar, Rubén y Bethany se dispusieron a partir hacia el lugar donde trabajaba Floki.
