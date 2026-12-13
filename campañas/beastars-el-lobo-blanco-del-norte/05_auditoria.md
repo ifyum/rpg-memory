@@ -284,3 +284,37 @@ GATE A: lectura nueva de archivos y búsqueda web antes de redactar, contraste c
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior e0bc49eace23303f7205ec989134936b40bb8388; blob faa7e81ad2c550e8c8df133ac842408e690e551e; commit a00f9101dac12bbbfc6a278658978c75a949eed5; relectura VERIFICADA.
 - 01 y 04 sin cambios; no modificación autorizada.
 Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
+
+## Turno 45 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 27, 16:35–18:00, auditorio.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (talento interpretativo, apartados pertinentes sobre teatro)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — d5f9d9f92bb5f8187333e1e733c13320a1805717 (turno 44 y rectificación 43)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — faa7e81ad2c550e8c8df133ac842408e690e551e (16–21, 34, 43 rectificado, 44)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 71281fbcda73c1f0d6c8ff3c9be651299b814456
+No existe 00_documento_origen.md.
+
+Búsqueda web efectiva: Beastars manga Meteor Festival drama club Juno dance performance Louis actors chapter 31 32 festival.
+- https://beastars.fandom.com/wiki/Drama_club — Drama club: participación de todos los clubes en festival, incluido teatro; Louis oficial y Juno integrante.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: Louis dirige a los actores y exige disciplina en preparativos; Juno carismática y rival por título.
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: número de baile de Juno y sustitución de Louis en momento posterior; no se anticipa dicho suceso en la escena.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): arco de preparativos y relaciones.
+Resultados realmente recuperados de web; fuentes secundarias. «El paso de la montaña», personaje del guardián y escena previa son ampliación original para asignar a Ifyum un papel sin desplazar personajes canónicos.
+
+GATE A: nueva lectura y búsqueda antes de redactar, contraste del historial que confirma ausencia de papel asignado hasta hoy; archivos normativos recuperados íntegros, extractos visibles y SHA cotejados. Se mantiene rectificación 43. 
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior d5f9d9f92bb5f8187333e1e733c13320a1805717; blob 7676b18a62c93b19834e802e06b13f5fc5a78634; commit f67f21e376f02f9426d98cdd03e99445f2b56cdf; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior faa7e81ad2c550e8c8df133ac842408e690e551e; blob f2daca0e1811bea49c60840d0f2c36029b11c337; commit c692ff00a3daa2c6f764d034df2baaf4fbcfc618; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
