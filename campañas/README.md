@@ -38,3 +38,7 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 1. Incorporar los documentos normativos del proyecto en `normativa/`.
 2. Actualizar las instrucciones generales de Roles para utilizar este repositorio.
 3. Probar lectura, escritura y recuperación desde una campaña antes de declarar operativo el protocolo.
+
+## Campañas nuevas posteriores a la migración
+
+- [Cobra Kai — El estudiante que no necesitaba un dojo](cobra-kai-el-estudiante-que-no-necesitaba-un-dojo/): prompt original, historial, continuidad, modificaciones y auditoría por turno.
