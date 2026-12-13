@@ -216,3 +216,36 @@ Se integra pensamiento privado sin convertirlo en hecho ni transmitirlo a otros 
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 27792e4aac5b1834a7d1fab3231f7141ed7bd488; blob 222d0918e72b58a353d4d0522a5ef92417925017; commit 3e379ea0d229e2331abba74e43cf5f1129c68bdc; relectura VERIFICADA.
 - 01 y 04 sin cambios; no aplica modificación de reglas.
 Persistencia de la narración: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
+
+## Rectificación del turno 43 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Días 25–27, residencia y entrada de Cherryton; cierre auditorio 16:20.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (13–16)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — d7236d89c227c6aff372686e0372d67b7d678e85 (42–43)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 222d0918e72b58a353d4d0522a5ef92417925017 (Astrid, 43)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 596d7eb8aa75185c1658a2756d233553f8eea83a
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — bf2eb4e263d455214d69df7cbc189627915a071d
+No existe 00_documento_origen.md.
+
+Búsquedas web ejecutadas:
+- site:ptsd.va.gov trauma reminders people resemblance avoidance trauma reactions. National Center for PTSD, Anniversary Reactions and Other Recurring Trauma Reminders: https://www.ptsd.va.gov/professional/treat/essentials/anniversary_reactions.asp — incluso similitudes vagas con recordatorios traumáticos pueden producir angustia y respuestas de supervivencia. Common Reactions After Trauma: https://ptsd.va.gov/understand/isitptsd/common_reactions.asp — miedo y evitación pueden persistir tras el trauma. No se diagnostica a Astrid ni se presume reacción universal.
+- Beastars Meteor Festival arc Juno drama club preparations manga. Meteor Festival (Arc): https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — confirma preparativos y Juno integrante del club. Drama club: https://beastars.fandom.com/wiki/Drama_club — participación del club en festival. Resultados web, no lectura directa del manga.
+
+GATE A: recuperación nueva de archivos y búsqueda web antes de redactar rectificación. Se recuperaron los documentos íntegros, visualizando extractos y cotejando versiones normativas ya disponibles. La autorización expresa permite corregir turno 43 sin modificar hechos anteriores. Reacción y diálogo originales; se preserva versión anterior señalada como sustituida. No se inventa una nueva auditoría del turno original.
+
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior d7236d89c227c6aff372686e0372d67b7d678e85; blob 56a3902f06c81211ae7f9069756ad7d873da4150; commit 310c89351d5d173a69de7f07061ea29b4dc285a4; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 222d0918e72b58a353d4d0522a5ef92417925017; blob e0bc49eace23303f7205ec989134936b40bb8388; commit a60bed51f69625fc98f43d4ac0145cda69e1b54c; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md: SHA anterior 596d7eb8aa75185c1658a2756d233553f8eea83a; blob 0290fefc986008e2893382361d4729a3d9e2a55b; commit 49e81cb2c7af6c93614623b0dd8ad658ffff3bb2; relectura VERIFICADA.
+- 01 sin cambios.
+Persistencia: VERIFICADA. Auditoría de rectificación anexada y comprobada por relectura posterior.
