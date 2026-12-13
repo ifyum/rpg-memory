@@ -249,3 +249,38 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md: SHA anterior 596d7eb8aa75185c1658a2756d233553f8eea83a; blob 0290fefc986008e2893382361d4729a3d9e2a55b; commit 49e81cb2c7af6c93614623b0dd8ad658ffff3bb2; relectura VERIFICADA.
 - 01 sin cambios.
 Persistencia: VERIFICADA. Auditoría de rectificación anexada y comprobada por relectura posterior.
+
+## Turno 44 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 27, 16:20–16:35, auditorio.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (50–52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 56a3902f06c81211ae7f9069756ad7d873da4150 (rectificación 43)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — e0bc49eace23303f7205ec989134936b40bb8388
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 329b4a14be14071c3af5f4000ee0b6d58e347133
+No existe 00_documento_origen.md. La rectificación vigente del turno 43 se recuperó en historial y modificaciones.
+
+### Búsqueda web efectiva
+Consulta ejecutada: Beastars manga meteor festival drama club Juno dance stage preparations chapter 31 32.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): resultado confirma que Sanu anuncia la participación del club y que el equipo técnico asume trabajo de preparación.
+- https://beastars.fandom.com/es/wiki/Cap%C3%ADtulo_031 — Capítulo 031: resultado confirma preparativos y dinámica del club.
+- https://beastars.fandom.com/wiki/Drama_club — Drama club: resultado confirma participación en festival.
+Fuentes secundarias, resultados de búsqueda. Paneles, distribución y discusión son originales; no se afirma que existan en manga.
+
+GATE A: lectura nueva de archivos y búsqueda web antes de redactar, contraste con rectificación 43. Se recuperaron fuentes completas, mostrando extractos pertinentes y cotejando SHA con versiones anteriores. El desacuerdo se concreta como propuesta de cambio de Bill respecto de un plan ya medido, no falta de planificación institucional.
+
+### Escrituras
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 56a3902f06c81211ae7f9069756ad7d873da4150; blob d5f9d9f92bb5f8187333e1e733c13320a1805717; commit fdd8498b4899336d422c201861b757eb5586344a; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior e0bc49eace23303f7205ec989134936b40bb8388; blob faa7e81ad2c550e8c8df133ac842408e690e551e; commit a00f9101dac12bbbfc6a278658978c75a949eed5; relectura VERIFICADA.
+- 01 y 04 sin cambios; no modificación autorizada.
+Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
