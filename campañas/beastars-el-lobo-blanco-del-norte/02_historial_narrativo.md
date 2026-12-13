@@ -3946,3 +3946,37 @@ La loba sonrió. Después de un rato, le mostró una de las fotografías que se 
 **Juno:** —Esta es mi favorita. Quiero ponerla como fondo de pantalla.
 
 A las 16:40 comenzaron a caminar hacia la estación. Todavía tenían tiempo para disfrutar de la tarde antes de regresar a Cherryton.
+
+Turno 49 | Capítulo IV | Día 30, 16:40–18:15 | Ciudad y regreso a Cherryton
+
+Mientras caminaban hacia la estación, Ifyum retomó la conversación sobre las diferencias entre sus lugares de origen.
+
+**Ifyum:** —¿Sabes? Donde vivo no está prohibido aullar. Y tampoco tenemos que ocultar los dientes ni esas cosas. Como sabes, no hay muchos herbívoros.
+
+**Juno:** —¿En serio? Aquí hasta tienes que cuidar cómo abres la boca cuando discutes con alguien.
+
+La loba se llevó un dedo al hocico, pensativa.
+
+**Juno:** —Aunque no me gustaría que alguien me enseñara los colmillos para amenazarme, por muy lobo que fuera.
+
+**Ifyum:** —Una cosa es amenazar y otra muy distinta tener colmillos.
+
+**Juno:** —En eso estamos de acuerdo. ¡No pienso pasarme la vida sonriendo con la boca cerrada!
+
+Juno le dedicó una sonrisa amplia, dejando entrever sus propios colmillos. Después se rio y volvió a sujetarse de su brazo.
+
+**Juno:** —Me gustaría escucharte aullar alguna vez. Pero no aquí, en mitad de la calle. ¡Nos mirarían todos!
+
+El autobús llegó poco después. Durante el regreso, Juno se quedó dormida unos minutos con la cabeza apoyada en el hombro de Ifyum.
+
+Al llegar a Cherryton, la loba se desperezó y comprobó la hora.
+
+**Juno:** —Se me ha pasado el día volando.
+
+Antes de despedirse para regresar a su residencia, lo abrazó y le dio otro beso.
+
+**Juno:** —Gracias por hoy, amor.
+
+Mientras tanto, los integrantes del club de teatro habían recibido el programa provisional de actividades del festival. Sanu había convocado un ensayo general para la semana siguiente, en el que actores, bailarines y técnicos trabajarían juntos por primera vez con toda la escenografía.
+
+El aviso llegó al teléfono de Ifyum cuando Juno se alejaba hacia su residencia.
