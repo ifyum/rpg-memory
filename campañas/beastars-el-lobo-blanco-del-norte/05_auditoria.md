@@ -383,3 +383,33 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 993224f6368723219d19f48541b2b062beeb1e6d; blob 64659227d14e8bbe4f9cda187ebb369ae3790369; commit 460f8887263fe8a2804cba3487fc2c9827f9fc02; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 48 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 30, 13:00–16:40, ciudad.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 703db9f5fe6989f683e792cd36d7e99d44d6c8b4
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — db91a8b56c2f9ac4bc236fcae39929e722408b52 (46–47)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 64659227d14e8bbe4f9cda187ebb369ae3790369 (45–47 y acción futura)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — c92c78ef201223fc6452dadb39d1c31655f82f5e
+No existe 00_documento_origen.md.
+
+Búsqueda web ejecutada: Beastars Juno personality sociable ambitious wolf drama club manga. Resultados: https://beastars.fandom.com/wiki/Juno — Juno, estudiante de primer año del club de teatro, personalidad sociable y aspiraciones de Beastar; https://beastars.fandom.com/es/wiki/Juno — Juno, carácter y relaciones. Resultados secundarios, sin lectura directa del manga. El acuario y la cita son originales; no se afirma existencia de un acuario canónico ni se introducen reglas sobre especies marinas.
+
+GATE A: consultas nuevas de GitHub y búsqueda web antes de redactar. Archivos completos recuperados por conector, extractos visualizados y SHA contrastados. Se integra diálogo y acción del jugador. Noviazgo según modificación 32; se conserva instrucción escénica pendiente del turno 47.
+
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior db91a8b56c2f9ac4bc236fcae39929e722408b52; blob e01c9ed4ba80e1c436a69cf49269634873b1fd14; commit a8a8dd210c7eeb3d5076a921a5ae524ebde189f0; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 64659227d14e8bbe4f9cda187ebb369ae3790369; blob 1c49024477247c30a0b51ee27fad7a520d055d7e; commit 8ded5abafa9ef3363f278c2b44ab160a8b8849df; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
