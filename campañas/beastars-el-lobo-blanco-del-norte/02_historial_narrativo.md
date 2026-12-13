@@ -3611,3 +3611,43 @@ Le acarició suavemente el dorso de la mano con el pulgar.
 Su curiosidad adquirió un matiz más serio.
 
 **Juno:** —Dime, Ifyum… ¿Vinterhaven es realmente tan peligroso como dicen las noticias?
+
+Turno 42 | Capítulo III | Día 25, 18:50–19:30 | Comedor de Cherryton
+
+**Ifyum:** —Por favor, Juno…
+
+No añadió nada más. Su tono bastó para que la loba comprendiera que no deseaba continuar aquella conversación.
+
+**Juno:** —Está bien. Perdona, me dejé llevar por la curiosidad.
+
+Juno volvió a acercar su silla a la de él.
+
+**Juno:** —No quiero que nuestra primera semana juntos parezca un interrogatorio.
+
+Le sonrió y cambió de tema.
+
+**Juno:** —Por cierto, ¿sabías que durante el Festival del Meteorito hay parejas que encienden una vela juntas? Dicen que así permanecerán unidas.
+
+**Ifyum:** —¿Y tú crees en esas cosas?
+
+**Juno:** —¡No hace falta creer para que sea bonito!
+
+La conversación recuperó su ligereza. Juno le mostró algunas fotografías de los vestidos que había visto el domingo con sus amigas. Después cenaron juntos y, al salir del comedor, ella le dio un beso breve en la mejilla antes de despedirse.
+
+**Juno:** —Buenas noches, Ifyum. Nos vemos mañana.
+
+La loba regresó a su residencia. Todavía tenía curiosidad por Vinterhaven, pero no insistió.
+
+Al llegar a la habitación 704, Ifyum encontró a Ren jugando con su teléfono y a Einar sentado frente al escritorio.
+
+**Ren:** —¡Ha regresado el enamorado!
+
+**Ifyum:** —¿No tienes nada mejor que hacer?
+
+**Ren:** —Por ahora, no.
+
+Einar levantó la cabeza.
+
+**Einar:** —Mi hermana vendrá el miércoles. Tiene una cita médica en la ciudad y aprovechará para visitarme. Me ha pedido que te avise: si estás disponible, le gustaría conocerte.
+
+Habían pasado varios días desde que Astrid había expresado ese deseo. Esta vez, era ella quien había decidido cuándo volver a acercarse a la academia.
