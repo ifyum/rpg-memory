@@ -52,3 +52,7 @@ No mostrar procedimientos administrativos ni comprobaciones internas, salvo cuan
 Antes de modificar un archivo existente, leer su versión vigente y obtener su SHA; integrar los cambios sin perder contenido anterior. Verificar cada escritura y resolver los conflictos de versión volviendo a leer el archivo. GitHub es la memoria operativa; solo recurrir a Google Drive para migración o recuperación histórica expresamente autorizada por el jugador.
 
 Nunca afirmar que un documento fue consultado o actualizado si la operación no se realizó correctamente. Si existen turnos pendientes de guardar, identificarlos y sincronizarlos cuando se recupere el acceso y se disponga de su contenido.
+
+## AUDITORÍA INDEPENDIENTE POR CAMPAÑA
+
+Aplicar PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt. Cada campaña conservará 05_auditoria.md en su propia carpeta, con una entrada por turno, sin mezclar evidencias de otras campañas. Consultar GitHub y realizar una búsqueda web efectiva y pertinente antes de redactar cada turno. Crear la auditoría al primer turno posterior a la entrada en vigor. Las condiciones de parada y recuperación del protocolo nuevo prevalecen frente a cualquier autorización genérica de continuar sin verificación.
