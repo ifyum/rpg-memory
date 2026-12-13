@@ -223,3 +223,53 @@ Volvió a tomar la taza.
 Se permitió una pequeña sonrisa profesional.
 
 **Tanya:** —Debo reconocer, excelencia, que es la oferta de jubilación más insólita que he recibido en toda mi carrera.
+
+## Turno 004
+
+*7 de noviembre de 1932, 16:30. Palacio Hicaruz.*
+
+**Ifyum:** —Comprenderá que no puedo pedirle a mi padre que le garantice personalmente su retiro en este momento. Sería comprometerlo en un asunto que todavía no es oficial. Si usted decidiera aceptar ahora mismo, la situación sería diferente.
+
+Tanya asintió despacio. Desde una perspectiva política, la explicación tenía sentido.
+
+Ifyum se levantó, se acercó a su escritorio y extrajo dos cartas de un cajón.
+
+**Ifyum:** —Sin embargo, puedo mostrarle algo. Esta es correspondencia de mi madre. Y esta otra pertenece a mi padre. Léala antes de que la queme.
+
+La primera carta contenía unas líneas afectuosas de María Angélica sobre el futuro familiar. La segunda, escrita con una caligrafía firme y adornada con el sello de la Casa Hicaruz, era considerablemente más directa.
+
+Tanya leyó el fragmento que Ifyum le señalaba.
+
+«Hijo, considero que ha llegado el momento de que encuentres una esposa. Puedes disponer de cualquier recurso de nuestra familia para conseguirlo. Deseo ver asegurada la continuidad de nuestra casa».
+
+La coronel volvió a leer la última parte.
+
+*¿Cualquier recurso? Este hombre tiene detrás una dinastía industrial, una fortuna considerable y acceso directo a la máxima autoridad del Imperio. Esto no se parece a una oferta improvisada.*
+
+**Tanya:** —Su padre parece bastante decidido a convertirse en abuelo.
+
+**Ifyum:** —Como puede comprobar, no exageraba.
+
+Tanya devolvió la carta. Ifyum la depositó en la chimenea, donde el papel comenzó a consumirse.
+
+La coronel siguió las llamas con la mirada. Aquella correspondencia no constituía una autorización oficial de retiro, pero sí demostraba que el interés de la familia por la sucesión no era una invención de su anfitrión.
+
+Durante unos instantes hizo mentalmente balance de sus circunstancias. Llevaba casi una década intentando conseguir una vida estable. Ahora tenía la oportunidad de ingresar en una familia cuyos recursos superaban todo lo que habría podido acumular mediante su salario militar.
+
+*Si en mi anterior vida me hubieran ofrecido semejante patrimonio a cambio de casarme con una mujer, habría considerado seriamente la propuesta. Qué ironía que ahora me corresponda ocupar la otra posición.*
+
+Se produjo un breve silencio.
+
+**Tanya:** —Muy bien, excelencia. No voy a solicitarle que comprometa políticamente a su padre antes de que exista un acuerdo entre nosotros.
+
+Dejó la taza sobre la mesa y respiró hondo.
+
+**Tanya:** —Estoy dispuesta a aceptar un compromiso matrimonial, siempre que el traslado administrativo se tramite desde el compromiso y que podamos conocernos antes de celebrar la boda. Entiendo que la descendencia es importante para usted, y no descarto formar una familia, pero prefiero que esas decisiones se tomen de común acuerdo.
+
+Le resultó extraño escuchar aquellas palabras pronunciadas por su propia voz. No sentía enamoramiento. Lo que experimentaba era una mezcla de expectación, desconcierto y un alivio que todavía se resistía a considerar definitivo.
+
+**Tanya:** —Si esas condiciones le parecen razonables, aceptaré conocer a sus padres en calidad de prometida. Podremos hablar entonces de mi situación militar y de las formalidades de la familia.
+
+Se permitió una sonrisa ligeramente irónica.
+
+**Tanya:** —Aunque debo advertirle que jamás he recibido formación para ser gran duquesa. Tendrá usted que concederme cierto margen de aprendizaje.
