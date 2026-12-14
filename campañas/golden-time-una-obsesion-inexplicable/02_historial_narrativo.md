@@ -327,3 +327,73 @@ La mañana laboral transcurrió entre una reunión con Morita y la revisión de 
 **Kōko (mensaje):** —Ya tengo un descanso. ¿Cómo va tu trabajo? Por cierto, puedo esperar hasta después de las siete si tienes que terminar algo. No quiero que tengas problemas por mi culpa.
 
 La muchacha todavía esperaba la confirmación de la cena.
+
+**Ifyum (mensaje):** —Descuida. Trabajo en remoto y gestiono mi tiempo yo mismo. Mi horario es de nueve a seis. Las reuniones siempre son dentro de ese horario, salvo que haya alguna emergencia. 🤷‍♂️
+
+Kōko leyó el mensaje durante el almuerzo.
+
+**Kōko (mensaje):** —¡Entonces a las siete está perfecto! Qué cómodo debe ser trabajar desde casa. Yo todavía estoy intentando acostumbrarme a los horarios de la universidad.
+
+Unos segundos después añadió:
+
+**Kōko (mensaje):** —Prometo no distraerte más hasta las seis. ¡Nos vemos esta tarde! ♡
+
+Cumplir aquella promesa le resultó considerablemente más difícil de lo que había imaginado.
+
+---
+
+*16:20. Universidad.*
+
+Mitsuo y Banri se disponían a informarse sobre el club de cine cuando se cruzaron con Kōko.
+
+**Mitsuo:** —¿Ya te vas?
+
+**Kōko:** —Sí. Tengo una cena importante.
+
+**Mitsuo:** —¿Con quién?
+
+La joven sonrió con una satisfacción casi teatral.
+
+**Kōko:** —¡Qué curioso! Ayer no querías saber nada de mis planes y hoy eres tú quien pregunta.
+
+**Mitsuo:** —Olvídalo. Era simple curiosidad.
+
+**Kōko:** —Pues con un hombre que me gusta.
+
+Mitsuo tardó unos segundos en reaccionar.
+
+**Mitsuo:** —¿Un hombre? ¿Desde cuándo?
+
+**Kōko:** —Desde ayer.
+
+Kōko se despidió de ambos y salió del recinto universitario. Mitsuo permaneció en silencio hasta que Banri le dio un ligero toque en el hombro.
+
+**Banri:** —Supongo que ahora podrás ir a las reuniones de los clubes sin preocuparte tanto.
+
+**Mitsuo:** —Sí... Aunque después de tantos años, me cuesta creerlo.
+
+---
+
+*18:55. Shinjuku.*
+
+Ifyum terminó su jornada a las seis, se cambió de ropa y tomó el tren. Al llegar al punto de encuentro, encontró a Kōko esperando frente a Studio Alta.
+
+Había elegido el vestido azul oscuro, acompañado de una chaqueta clara y un pequeño bolso. Al reconocerlo entre la multitud, levantó la mano con entusiasmo.
+
+**Kōko:** —¡Ifyum! ¡Aquí!
+
+Se acercó sonriente. Llevaba allí desde hacía casi media hora.
+
+**Kōko:** —¡Has venido!
+
+**Ifyum:** —Bueno, todavía faltan cinco minutos.
+
+**Kōko:** —¡Ya lo sé! Es que tenía muchas ganas de verte.
+
+Se colocó a su lado y señaló una de las calles cercanas.
+
+**Kōko:** —He reservado una mesa para nosotros dos en un restaurante italiano. Y recuerda que hoy invito yo.
+
+Comenzó a caminar junto a él, mirándolo de reojo.
+
+**Kōko:** —Por cierto, ¿cuánto tiempo llevas viviendo en Japón? Ayer me quedé con tantas cosas que quería preguntarte...
