@@ -737,3 +737,56 @@ Elizabeth volvió a mirar a Ifyum, todavía cerca de él.
 Su sonrisa se tornó ligeramente traviesa.
 
 **Elizabeth:** —Aunque procuraré no hechizarlo durante el paseo. Ya tenemos suficientes rumores al respecto.
+
+## Turno 11 — Un paseo de incógnito
+
+**Ifyum:** —Bien, iré de incógnito o algo así. Pero cada vez me enamoras más.
+
+Elizabeth inclinó ligeramente la cabeza. A pesar de su habitual dominio de las expresiones, no consiguió ocultar una sonrisa.
+
+**Elizabeth:** —¿Incluso después de descubrir que su futura esposa pretende arruinar un reino?
+
+**Ifyum:** —Especialmente después de eso.
+
+Ella soltó una risa y acomodó el cuello de la camisa de Ifyum.
+
+**Elizabeth:** —Entonces procuraré no decepcionarlo, querido prometido.
+
+***
+
+*La mañana siguiente.*
+
+Ifyum prescindió de los bordados, las insignias y el sello visible de su familia. Vestía una camisa oscura, pantalones y un abrigo sencillo. Elizabeth había elegido ropa discreta y recogido su cabello plateado bajo un sombrero. Mireille los acompañó con una cesta y varios documentos.
+
+**Elizabeth:** —Mireille, a partir de ahora, cuando estemos fuera, llámame Ellie.
+
+**Mireille:** —Por supuesto, señorita Ellie.
+
+Al llegar al distrito comercial, los tres recorrieron las calles entre puestos de comida, talleres y tiendas. Elizabeth observaba con atención los precios, la calidad de las mercancías y la cantidad de clientes de cada establecimiento.
+
+En una tienda de artículos domésticos pidió examinar una pastilla de jabón. Tras olerla y comprobar su textura, se la mostró a Ifyum.
+
+**Elizabeth:** —Este será nuestro primer mercado. En Haldoria ya desarrollé productos de higiene y cosméticos de calidad superior. El jabón requiere una inversión inicial más pequeña y nos permitirá establecer una clientela antes de ofrecer productos más exclusivos.
+
+**Mireille:** —¿Empezaremos con los que usted elaboraba anteriormente?
+
+**Elizabeth:** —Exactamente. Y esta vez los beneficios pertenecerán a mi empresa, no a una corona que considera prescindibles mis esfuerzos.
+
+Continuaron el paseo hasta encontrar un inmueble desocupado, con una tienda en la planta baja, habitaciones superiores y un patio lo suficientemente amplio para instalar un pequeño taller.
+
+El propietario les permitió examinarlo. Elizabeth revisó la iluminación, el estado del pozo y la distribución interior, y solicitó por escrito las condiciones de arrendamiento. No cerró el acuerdo inmediatamente: quería comparar el precio con otros dos inmuebles y consultar los requisitos del gremio comercial.
+
+Al salir, Ifyum y Elizabeth se detuvieron frente a un puesto de dulces. Ella compró dos pequeños pasteles de miel y le ofreció uno.
+
+**Elizabeth:** —Debo confesar que esto resulta agradable. En Haldoria, hasta una salida por la ciudad terminaba convirtiéndose en una obligación de protocolo.
+
+Tomó un bocado y miró a Ifyum de reojo.
+
+**Elizabeth:** —Aunque no sé si debería presentarlo como mi socio comercial o como mi apuesto acompañante.
+
+Mireille fingió interesarse por los escaparates cercanos.
+
+**Elizabeth:** —Por cierto, querido, cuando Traitre esté establecida, me gustaría mostrarle los productos que desarrollé durante mis años en Haldoria. Tengo curiosidad por conocer la opinión de un archimago sobre mi trabajo.
+
+Por primera vez en mucho tiempo, Elizabeth podía dedicar una mañana entera a sus propios proyectos y disfrutar de la compañía de un hombre al que había elegido ella misma.
+
