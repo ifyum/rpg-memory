@@ -577,3 +577,73 @@ Sōun, ajeno a las miradas inquietas de Genma y Ranma, acercó nuevamente el tel
 **Sōun:** —¡Ifyum, ven! Será mejor que seas tú quien le comunique a Nodoka la feliz noticia.
 
 Genma palideció.
+
+### Una llamada incómoda
+
+Ifyum miró a Sōun y después a su padre, que seguía intentando apoderarse del teléfono.
+
+**Ifyum:** —¿Yo? ¿Por qué? ¿No quieres que te regañe por haberla dejado sola?
+
+Genma se llevó una mano al pecho, fingiendo indignación.
+
+**Genma:** —¡No la dejé sola! Estaba cumpliendo con mi deber de padre. La formación de tu hermano exigía un largo viaje.
+
+**Ranma:** —¡Diez años, viejo! ¡Y encima acabamos en Jusenkyo!
+
+Genma le tapó la boca apresuradamente.
+
+**Genma:** —¡No hace falta mencionar cada detalle del viaje!
+
+Nabiki entrecerró los ojos.
+
+**Nabiki:** —Qué curioso. Empiezo a pensar que al señor Saotome le preocupa algo más que una reprimenda matrimonial.
+
+**Sōun:** —Vamos, Genma. Tu esposa tiene derecho a conocer a su futura nuera. Si tanto te incomoda hablar con ella, lo haré yo.
+
+Genma abrió la boca, pero Sōun ya había levantado el auricular y marcado el número que su amigo, entre protestas, terminó por proporcionarle.
+
+Ranma se acercó a Ifyum.
+
+**Ranma:** —Hermano, ¿tú sabes por qué se pone así cada vez que mencionamos a mamá?
+
+Antes de que la conversación pudiera continuar, alguien respondió al otro extremo de la línea.
+
+**Sōun:** —¿Señora Saotome? ¡Soy Sōun Tendō! Disculpe que la llame un domingo. Tengo una noticia maravillosa.
+
+Genma se cubrió el rostro con ambas manos.
+
+**Sōun:** —¡Su hijo mayor ha regresado a Japón! Esta misma mañana hemos acordado su compromiso con mi hija Kasumi.
+
+Hubo un breve silencio.
+
+**Nodoka (por teléfono):** —¿Ifyum ha regresado? ¡Qué alegría! ¿Está ahí con usted?
+
+**Sōun:** —¡Por supuesto! También está Genma.
+
+El rostro de Genma perdió el poco color que conservaba.
+
+**Nodoka (por teléfono):** —¿Genma también? Entonces supongo que habrá regresado con Ranma. Hace mucho tiempo que deseo verlos.
+
+Ranma dejó de mirar a su hermano y se volvió hacia el teléfono. A pesar de su inquietud, la posibilidad de volver a ver a su madre despertó en él una curiosidad difícil de disimular.
+
+**Sōun:** —¡Precisamente! Estaremos encantados de recibirla.
+
+**Nodoka (por teléfono):** —Me gustaría ir esta tarde, si no les causa molestias. Y conocer a esa joven de la que me habla.
+
+Kasumi, sentada junto a sus hermanas, se enderezó discretamente.
+
+**Kasumi:** —Oh, tendremos que preparar algo para recibirla.
+
+Genma agarró a Ranma por los hombros.
+
+**Genma:** —Hijo, necesitamos hablar. Ahora.
+
+**Ranma:** —¡¿Y ahora qué hice?!
+
+Sōun, radiante, extendió el auricular hacia Ifyum.
+
+**Sōun:** —Tu madre quiere saludarte.
+
+Desde el teléfono llegó la voz familiar de Nodoka.
+
+**Nodoka (por teléfono):** —¿Ifyum? Hijo mío, ¿estás ahí?
