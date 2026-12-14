@@ -9,3 +9,6 @@ Turno 1 — Sin modificaciones posteriores al prompt original.
 
 ## Turno 3 — 14/12/2026
 - Ritmo y administración: el jugador pide desarrollar un programa típico de cinturones y cotizar materiales, pero resolver los trámites administrativos fuera de escena. Resumir avances imprescindibles y mantener registros; centrar la novela en personajes, acontecimientos y artes marciales. No autoriza gastos significativos sin consulta.
+
+## Turno 8 — 14/12/2026
+- Aclaración de antecedentes del protagonista (apartado 8): Genma dejó a Ifyum fuera de Japón durante su juventud para que aprendiera artes marciales. Se incorpora como circunstancia del inicio de su formación independiente, sin alterar sus posteriores estudios, carrera ni correspondencia familiar. Lugar, fecha y edad exactos no especificados.
