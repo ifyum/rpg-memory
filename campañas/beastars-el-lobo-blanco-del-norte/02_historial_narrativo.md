@@ -4142,3 +4142,73 @@ Desde el escenario llegó el anuncio de la siguiente representación. Los padres
 **Juno:** —Haz que te recuerden, amor.
 
 El personal técnico dio la señal de preparación.
+
+Turno 53 | Capítulo V | Día 37, 18:25–19:00 | Escenario del Festival del Meteorito
+
+### El paso de la montaña
+
+Las luces iluminaron los paneles que representaban un desfiladero. Bill y los otros viajeros entraron en escena, siguiendo el camino marcado entre las montañas.
+
+Ifyum apareció desde uno de los laterales. Vestía el manto oscuro del guardián, que contrastaba con su pelaje blanco. Su manera de caminar había cambiado: cada paso transmitía la seguridad de alguien que consideraba aquel territorio suyo.
+
+**Bill, como viajero:** —No venimos a disputarte estas tierras. Solo queremos llegar al otro lado.
+
+Ifyum sostuvo la mirada del tigre con una expresión intimidante y desconfiada. Entonces llegó la réplica que había preparado desde su primera cita con Juno.
+
+**Ifyum, como guardián:** —Todos…
+
+Al pronunciar aquella palabra, giró lentamente la cabeza hacia los espectadores. Su mirada recorrió las primeras filas, el centro y los extremos del público. No sonreía. Tampoco elevó la voz.
+
+**Ifyum, como guardián:** —…llegan diciendo que no desean nada.
+
+Por un instante, la desconfianza del personaje dejó de estar dirigida exclusivamente al viajero. Una gacela de las primeras filas se quedó inmóvil; un pequeño grupo de estudiantes carnívoros se inclinó hacia delante, atento. Otros espectadores permanecieron tranquilos, siguiendo el desarrollo de la obra.
+
+María Angélica reconoció la expresión de su hijo y miró de reojo a Manuel. Su padre no apartó los ojos del escenario.
+
+Ifyum volvió a mirar a Bill.
+
+**Ifyum, como guardián:** —Después descubren cuánto están dispuestos a exigir.
+
+El tigre percibió el cambio respecto de los ensayos, pero sostuvo su personaje y respondió sin perder el ritmo.
+
+**Bill, como viajero:** —Entonces juzga lo que hacemos, no lo que hicieron quienes llegaron antes.
+
+El diálogo continuó. Ifyum mantuvo la autoridad del guardián incluso cuando este terminó por concederles el paso. El contraste entre la desconfianza inicial y aquella concesión hizo que la resolución resultara convincente.
+
+Al terminar, los actores se inclinaron juntos. Los aplausos fueron cálidos; desde distintas filas se oyeron comentarios sobre el lobo blanco y el intercambio entre ambos personajes.
+
+En bastidores, Bill le dio una palmada amistosa en el hombro.
+
+**Bill:** —¡Eso de mirar al público no estaba en el ensayo! Por un momento pensé que ibas a cambiar también el diálogo.
+
+**Ifyum:** —El diálogo era el mismo.
+
+**Bill:** —Sí, y por eso pude seguirte. Ha quedado bien.
+
+Dom indicó que debían despejar el escenario. Los paneles fueron retirados conforme al plan establecido.
+
+### El baile de Juno
+
+Juno apareció bajo las luces con el resto de las bailarinas. Su actuación tenía una energía diferente a la severidad del guardián. La loba transmitía entusiasmo, elegancia y orgullo mediante cada movimiento. Los espectadores respondieron con aplausos durante el número.
+
+Al concluir, recibió una ovación destacada junto a sus compañeras. Había conseguido asumir la responsabilidad que dejó Louis sin renunciar a su propia forma de dirigir al grupo.
+
+Cuando regresó a bastidores, todavía recuperando el aliento, buscó a Ifyum entre los actores.
+
+**Juno:** —¡Lo vi desde un lateral! Cuando miraste a los espectadores, hasta Bill pareció sorprendido.
+
+Se acercó y lo abrazó, sonriente.
+
+**Juno:** —Te dije que podías hacer que recordaran tu personaje. Y espero que también recuerden mi baile.
+
+Sanu felicitó al conjunto y pidió a los participantes que se reunieran más tarde para organizar el cierre. Louis seguía ausente.
+
+A las siete, Ifyum recibió un mensaje de su madre.
+
+**María Angélica (mensaje):** —Estamos junto a la salida del escenario. Ven con Juno cuando terminéis. Tu padre quiere decirte algo sobre tu actuación.
+
+Juno leyó el mensaje cuando Ifyum le mostró la pantalla.
+
+**Juno:** —Vamos. Quiero saber qué les ha parecido.
+
+La función había terminado, pero el festival continuaba.
