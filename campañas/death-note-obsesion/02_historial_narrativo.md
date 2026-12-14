@@ -871,3 +871,57 @@ Hizo una pequeña mueca.
 **Misa:** —Es parte de mi trabajo, claro. Pero ahora que tengo novio me da curiosidad… ¿A ti te molestaría verme en una revista abrazada a otro hombre?
 
 Lo miró atentamente, esperando descubrir si aquella posibilidad despertaba en él algo parecido a los celos que ella sentía.
+
+*Sábado, 15 de mayo de 2004. 17:45.*
+
+**Ifyum:** —Eres mía, así que sí. Pero no intervendré en tu trabajo. Solo recuerda que eres mía.
+
+Misa lo miró fijamente. Había esperado que le respondiera que le daba igual, y descubrir que la idea de verla con otro hombre le incomodaba la dejó momentáneamente sin palabras.
+
+**Misa:** —¿Entonces sí te pondrías celoso?
+
+Una sonrisa de satisfacción apareció en su rostro.
+
+**Misa:** —¡Y yo que pensaba que nunca conseguiría que lo admitieras!
+
+Le rodeó el cuello con los brazos y lo besó.
+
+**Misa:** —No me interesa ese modelo. Ni siquiera sé quién será. Cuando termine de trabajar, quiero volver aquí contigo.
+
+*Pensamientos de Misa: «Esta mañana me puso un anillo. Ahora resulta que le molesta imaginarme con otro hombre. Quizá todavía no me ame, pero tampoco le soy indiferente. ¡Quisiera saber cuánto le importaría perderme!».*
+
+Durante el resto de la tarde, Misa permaneció especialmente cariñosa. Incluso cuando se levantó para preparar algo de beber, volvió al sofá y se acomodó nuevamente en su regazo.
+
+---
+
+*Lunes, 17 de mayo de 2004. 10:40. Estudio fotográfico.*
+
+El domingo había transcurrido sin grandes contratiempos. Al regresar al trabajo, Misa llevaba su anillo de plata.
+
+Su compañero de sesión, un joven modelo llamado Naoki, lo advirtió durante una pausa.
+
+**Naoki:** —¿Te has comprometido, Misa?
+
+**Misa:** —¡No! Es un anillo de novios. Mi novio es chileno y allí los llaman ilusiones.
+
+**Naoki:** —Vaya, no sabía que estabas saliendo con alguien.
+
+**Misa:** —Pues ahora ya lo sabes.
+
+Sonrió y volvió a su posición cuando el fotógrafo los llamó. Cumplió con las poses profesionales sin abandonar el buen humor que la caracterizaba.
+
+*Pensamientos de Misa: «Me pregunto si Ifyum verá estas fotografías cuando salgan. Tengo curiosidad por su reacción. Aunque tampoco quiero que se enfade conmigo por algo que no significa nada».*
+
+Al terminar la sesión, encontró a Sachiko esperándola con una revista doblada bajo el brazo.
+
+**Sachiko:** —Misa, quieren adelantar la publicación de tu entrevista. Parece que lo de tu novio ha despertado bastante interés.
+
+**Misa:** —¡Qué bien!
+
+**Sachiko:** —También preguntaron si aceptarías una entrevista con él. No les he dado ninguna respuesta.
+
+Misa sacó inmediatamente el teléfono.
+
+*«Amor, la revista quiere entrevistarme contigo. ¡Los dos juntos! ¿Te gustaría? Si no quieres, les diré que no. ♡»*
+
+Se quedó mirando el mensaje enviado. La posibilidad de aparecer públicamente junto a Ifyum le hacía mucha ilusión, pero también sabía que a él no le interesaba especialmente la fama.
