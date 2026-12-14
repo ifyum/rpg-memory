@@ -363,3 +363,97 @@ Una tenue sonrisa apareció en su rostro.
 **Elizabeth:** —Curiosamente, creo que dormiré mejor esta noche que en los últimos meses.
 
 En Haldoria, entretanto, el secretario preparaba el informe urgente para el rey Bulat y el duque Sieg Leiston. La Casa Hicaruz había anunciado la ruptura de sus propios vínculos con el reino; la posición oficial del Imperio de Yutear todavía correspondería determinarla al emperador.
+
+## Turno 6 — Una audiencia inesperada
+
+Ifyum observó a Elizabeth bajo la luz cálida de la galería.
+
+**Ifyum:** —Es usted muy hermosa. Ocúpense de instalarse y descansar. Yo voy a contarle a mi emperador lo que acabo de presenciar.
+
+Elizabeth parpadeó, sorprendida por la naturalidad del cumplido.
+
+**Elizabeth:** —Le agradezco sus palabras, Excelencia. ¿Tiene intención de informar a Su Majestad esta misma noche?
+
+**Ifyum:** —Por supuesto. A nuestro imperio no le interesa tratar con alguien así. Es evidente que esa muchacha que se hacía la inocente… ¿cómo se llamaba?
+
+**Elizabeth:** —Sylvia Lockit.
+
+**Ifyum:** —Eso. Lo manipuló. Un hombre que se deja manejar de esa manera no puede ser un gobernante competente. Aquí las cosas son diferentes. Mi emperador me respaldará, a diferencia de ese príncipe inepto que tienen allá.
+
+Elizabeth asintió con cierta amargura.
+
+**Elizabeth:** —Durante años intenté que Friede comprendiera la diferencia entre sus deseos personales y sus obligaciones. Supongo que ya no tendré que hacerlo.
+
+**Ifyum:** —Descanse, como ha dicho. Tengo que presentarle a mi padre, pero eso puede esperar hasta mañana. Personalmente, estoy muy contento con todo esto.
+
+La miró otra vez.
+
+**Ifyum:** —Es usted muy hermosa.
+
+Esta vez, Elizabeth sonrió y un leve rubor apareció en sus mejillas.
+
+**Elizabeth:** —Empiezo a sospechar que ese matrimonio no responde exclusivamente a razones políticas.
+
+Mireille bajó la mirada para ocultar una sonrisa.
+
+El mayordomo, Aldren, dispuso una suite de invitados para Elizabeth y una habitación comunicada para su doncella. También hizo preparar una cena ligera y un baño caliente.
+
+**Elizabeth:** —Mañana quisiera conocer la administración de sus dominios. He traído mis documentos y me gustaría ocuparme personalmente de los asuntos que dejé pendientes en Haldoria.
+
+**Mireille:** —Mañana, mi señora. Por una vez, permita que alguien más se encargue de todo esta noche.
+
+Elizabeth soltó una pequeña risa y aceptó acompañarla.
+
+Aldren, por su parte, envió aviso a los antiguos grandes duques del regreso inesperado de su hijo y de la llegada de dos invitadas. No conocía todavía los detalles del compromiso.
+
+***
+
+*Palacio imperial de Yutear. Más tarde, aquella misma noche.*
+
+La solicitud de audiencia privada de Ifyum llegó al emperador Godwin de Yutear cuando este se disponía a retirarse. Al reconocer el sello Hicaruz y la procedencia del gran duque, decidió recibirlo en su despacho.
+
+**Godwin:** —Ifyum, creía que estabas asistiendo a una celebración en Haldoria. Por tu expresión, deduzco que no fue particularmente agradable.
+
+Ifyum le relató la ruptura pública, las acusaciones de Sylvia, la ausencia de pruebas presentadas ante la corte y las órdenes contradictorias de Friede. También le explicó su intervención, el destierro de Elizabeth, su compromiso con ella y la decisión de romper los vínculos de su propia casa con Haldoria.
+
+El emperador dejó la taza que sostenía.
+
+**Godwin:** —¿Me estás diciendo que el príncipe ha expulsado a la hija de su primer ministro durante la ausencia de ambos, y que ahora está en tu residencia como futura esposa tuya?
+
+**Ifyum:** —Exactamente.
+
+Godwin se reclinó en su asiento y guardó silencio unos instantes.
+
+**Godwin:** —Conozco la reputación de lady Leiston. Haldoria no parece comprender lo que acaba de perder.
+
+Se acercó a su escritorio y llamó a su secretario.
+
+**Godwin:** —Que se solicite al vizconde Lucas Lebrick un informe de lo sucedido. Quiero conocer también la reacción de los demás representantes presentes.
+
+Volvió a mirar a Ifyum.
+
+**Godwin:** —Lady Leiston y su acompañante podrán permanecer en Yutear bajo mi protección. No permitiré que Haldoria exija su entrega basándose únicamente en esas acusaciones. En cuanto a tu decisión de interrumpir los negocios de tu casa con el reino, la respeto. Las relaciones oficiales del imperio las revisaré cuando disponga de los informes.
+
+Una expresión de curiosidad sustituyó finalmente a la preocupación del soberano.
+
+**Godwin:** —Aunque debo admitir que hay algo que me sorprende todavía más. Llevas años soltero y regresas de una recepción diplomática con una prometida. ¿Qué clase de matrimonio tienes pensado construir con lady Leiston?
+
+***
+
+En el palacio Hicaruz, María Angélica recibió el aviso del mayordomo mientras terminaba de revisar unas cuentas familiares.
+
+**María Angélica:** —¿Dos invitadas? ¿Y mi hijo ha regresado sin avisar?
+
+**Aldren:** —Así es, mi señora. Una de ellas es lady Elizabeth Leiston, hija del primer ministro de Haldoria.
+
+Manuel levantó la vista de su libro.
+
+**Manuel:** —¿La prometida del príncipe heredero?
+
+**Aldren:** —La misma, mi señor. El gran duque ha solicitado que descanse esta noche.
+
+María Angélica cerró lentamente su libro de cuentas.
+
+**María Angélica:** —Manuel, mañana desayunaremos con nuestro hijo.
+
+**Manuel:** —Me parece que ese desayuno será bastante interesante.
