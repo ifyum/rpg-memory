@@ -273,3 +273,57 @@ Antes de guardar el teléfono, escribió un último mensaje.
 **Kōko (mensaje):** —Estoy deseando verte otra vez. Buenas noches, Ifyum. ♡
 
 Dejó el teléfono sobre la almohada y volvió a examinar los vestidos. Todavía no habían acordado definitivamente la hora, pero ella ya estaba organizando la tarde siguiente alrededor de aquella cena.
+
+Rubén dejó el teléfono sobre la mesa de noche, apagó el ordenador y se acostó. No respondió a los últimos mensajes.
+
+En casa de los Kaga, la joven comprobó una vez más su teléfono antes de apagar la luz.
+
+**Kōko:** —Seguramente ya está durmiendo...
+
+Se acomodó bajo las mantas. Le costó conciliar el sueño.
+
+---
+
+*Martes, 6 de abril de 2010. 08:05.*
+
+El despertador de Rubén sonó a la hora habitual. Después de ducharse y preparar el desayuno, revisó el teléfono mientras se encendían sus monitores.
+
+**Kōko (mensaje, 07:14):** —¡Buenos días! Espero que hayas descansado bien. ¿Seguimos con el plan de esta noche? ♡
+
+---
+
+*09:00. Universidad.*
+
+Mitsuo conversaba con Banri cerca de la entrada cuando vio llegar a Kōko. Instintivamente, se preparó para una discusión.
+
+**Kōko:** —¡Buenos días, Mitsuo! ¡Buenos días, Tada!
+
+**Banri:** —Buenos días, Kaga.
+
+**Mitsuo:** —Escucha, hoy tengo cosas que hacer después de clases, así que...
+
+**Kōko:** —Perfecto. Yo también tengo planes.
+
+Pasó junto a ellos y se dirigió al edificio de Derecho.
+
+Mitsuo se quedó mirándola.
+
+**Mitsuo:** —Tada, ¿acaba de decirme que tiene otros planes?
+
+**Banri:** —Eso parece.
+
+**Mitsuo:** —¿Y no me ha preguntado adónde voy?
+
+Banri soltó una pequeña risa. Mitsuo, aunque desconcertado, no pensaba desaprovechar su recién adquirida tranquilidad. Aprovechó para hablarle de las actividades de bienvenida de los clubes universitarios.
+
+Kōko, entretanto, ocupó un asiento en el aula. Sacó sus apuntes y dejó el teléfono junto al estuche. Cada vez que vibraba, levantaba la mirada con una expectación que le estaba dificultando concentrarse.
+
+---
+
+*12:40. Apartamento de Ifyum.*
+
+La mañana laboral transcurrió entre una reunión con Morita y la revisión de un módulo de software. Al llegar la hora del almuerzo, Rubén encontró un nuevo mensaje.
+
+**Kōko (mensaje):** —Ya tengo un descanso. ¿Cómo va tu trabajo? Por cierto, puedo esperar hasta después de las siete si tienes que terminar algo. No quiero que tengas problemas por mi culpa.
+
+La muchacha todavía esperaba la confirmación de la cena.
