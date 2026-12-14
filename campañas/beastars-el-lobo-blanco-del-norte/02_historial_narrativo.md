@@ -4584,3 +4584,49 @@ Bill dejó de sonreír. Juno miró hacia el escenario vacío.
 **Juno:** —Entonces tendremos que seguir adelante sin él, por ahora.
 
 El festival había terminado. La ausencia del ciervo, en cambio, empezaba a cambiar la vida cotidiana del club.
+
+Turno 61 | Capítulo VI | Día 42, jueves, 16:35 | Auditorio de Cherryton
+
+Ifyum se encogió de hombros con aire despreocupado.
+
+**Ifyum:** —Qué mal. Ahora seré el único actor con talento.
+
+Bill giró la cabeza inmediatamente.
+
+**Bill:** —¡Oye! ¡Estoy aquí mismo!
+
+**Ifyum:** —Lo sé.
+
+Dom soltó una carcajada. Juno se cubrió el hocico con una mano, aunque no consiguió disimular su sonrisa.
+
+**Bill:** —¡Una sola actuación y ya te crees el dueño del escenario! ¿Quién crees que interpretó al viajero contigo?
+
+**Ifyum:** —Precisamente, Bill. Estuve allí.
+
+El tigre abrió la boca para replicar, pero Juno se adelantó.
+
+**Juno:** —Amor, si sigues provocándolo, va a pedir que os enfrentéis en todas las audiciones.
+
+**Bill:** —¡Pues no es mala idea!
+
+Sanu golpeó suavemente su carpeta contra una mesa para recuperar la atención del grupo.
+
+**Sanu:** —Ya que os sobran las ganas de competir, aprovechémoslas. Tenemos que preparar la próxima obra y todavía no hemos decidido el reparto.
+
+Miró primero a Bill y después a Ifyum.
+
+**Sanu:** —El lunes comenzaremos las pruebas para los papeles principales. Quiero ver cómo trabajáis con personajes distintos a los del festival. Y eso incluye a los demás actores.
+
+Bill se cruzó de brazos y sonrió desafiante.
+
+**Bill:** —Perfecto. Ya veremos quién es el único actor con talento.
+
+Juno se acercó a Ifyum y le rodeó el brazo con los suyos.
+
+**Juno:** —Me gustaría verte en un papel protagonista. Aunque te advierto que yo también pienso presentarme a las pruebas.
+
+La loba levantó el hocico con una sonrisa orgullosa.
+
+**Juno:** —Imagínate que conseguimos los dos mejores papeles.
+
+Sanu comenzó a repartir los textos preliminares. Por primera vez desde la desaparición de Louis, los actores tenían ante sí una oportunidad concreta de cambiar su posición dentro del club.
