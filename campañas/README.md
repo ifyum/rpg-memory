@@ -45,3 +45,4 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 - [Youjo Senki — El gran duque y la oficial imperial](youjo-senki-el-gran-duque-y-la-oficial-imperial/): continuación alternativa de la novela ligera, 1932; campaña narrativa.
 - [A Livid Lady's Guide to Getting Even — El gran duque que desafió a la corona](a-livid-ladys-guide-to-getting-even-el-gran-duque-que-desafio-a-la-corona/): novela narrativa sin dados, divergencia en ruptura pública de Elizabeth Leiston.
 - [Ranma ½ — El regreso del hermano mayor](ranma-el-regreso-del-hermano-mayor/): Ifyum Saotome; novela narrativa sin dados, divergencia temprana en Nerima.
+- [Death Note — Obsesión](death-note-obsesion/): Ifyum Hicaruz; novela psicológica narrativa sin dados, divergencia sentimental de Misa, mayo de 2004.
