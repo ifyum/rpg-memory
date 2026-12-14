@@ -1,3 +1,10 @@
 # Modificaciones autorizadas
 
 Turno 1: ninguna modificación posterior al prompt original. Aplicar divergencia inicial autorizada: obsesión romántica de Misa por Ifyum en vez de Light. Las decisiones de ambientación inicial constan en continuidad.
+
+## Turno 4 — 2026-12-14. Adenda permanente al prompt maestro
+Alcance: secciones I, V, VIII, IX (calidad, ritmo), X y evolución de la campaña.
+- La trama principal es la obsesión amorosa de Misa hacia Ifyum y su evolución psicológica; la investigación de Kira y vida profesional siguen autónomas como tramas secundarias, sin convertir trámites o reuniones en escenas largas. Resolver rutina administrativa mediante transiciones, salvo relevancia dramática real.
+- Incluir pensamientos privados de Misa en cada escena en que participe o mediante escenas propias cuando sea pertinente. Usar el formato «Pensamientos de Misa» y desarrollar alegría, deseo de cercanía, celos, ilusiones, miedo a perderlo, contradicciones e impacto emocional. Ifyum no conoce estos pensamientos automáticamente.
+- Misa recibe con entusiasmo el reconocimiento de su atractivo y la posibilidad de intimidad deseada por ella, conforme a su enamoramiento obsesivo. No imponer frialdad ni reprimendas repetitivas. Distinguir su alegría por sentirse deseada de la aceptación automática de presión sexual; mantener voluntad propia, consentimiento específico y elipsis de intimidad conforme al prompt original.
+- Preservar el prompt original como registro histórico; esta adenda se aplica permanentemente y complementa las instrucciones originales.
