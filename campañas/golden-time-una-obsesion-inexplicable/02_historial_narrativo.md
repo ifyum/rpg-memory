@@ -153,3 +153,37 @@ Sacó su teléfono y lo dejó sobre la mesa.
 La lluvia había comenzado a disminuir. En la pantalla de su teléfono seguía pendiente el mensaje de Mitsuo.
 
 Kōko ni siquiera volvió a mirarlo.
+
+Ifyum miró el teléfono que Kōko había dejado sobre la mesa. Después examinó discretamente los alrededores de la cafetería.
+
+**Ifyum:** —¿Es una broma para YouTube?
+
+La sonrisa de Kōko desapareció.
+
+**Kōko:** —¿Una broma? ¿Por qué?
+
+**Ifyum:** —Bueno, tienes diecinueve años, acabamos de conocernos y me estás pidiendo el número. Es un poco inesperado.
+
+Kōko abrió la boca, pero tardó unos segundos en responder. Había imaginado que él podría rechazarla, decirle que tenía esposa o incluso que estaba demasiado ocupado. No había considerado que pudiera poner en duda su sinceridad.
+
+**Kōko:** —¡Por supuesto que no estoy grabando nada! ¿Tengo aspecto de dedicarme a esas cosas?
+
+Miró alrededor, casi indignada, y luego volvió a sentarse correctamente. Se esforzó por recuperar la compostura.
+
+**Kōko:** —Además, ¿qué tendría de gracioso que quisiera conocerte?
+
+Bajó la mirada hacia su taza. Le molestaba que él interpretara su interés como algo tan improbable que necesitara una cámara oculta para explicarlo.
+
+**Kōko:** —No suelo pedirles el número a desconocidos. De hecho, hasta esta mañana tenía perfectamente organizado mi futuro sentimental.
+
+Se quedó callada. Pensar en Mitsuo en aquel momento le resultó extrañamente incómodo.
+
+**Kōko:** —Pero me gustas.
+
+Lo dijo con una franqueza que contrastaba con el rubor de sus mejillas.
+
+**Kōko:** —No sé explicarte por qué. ¡Ni siquiera sé qué haces los fines de semana o si tienes novia! Pero quiero saberlo.
+
+Su teléfono volvió a vibrar. Kōko lo silenció y miró directamente a Ifyum.
+
+**Kōko:** —Por cierto... ¿tienes novia?
