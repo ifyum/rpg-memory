@@ -10,3 +10,6 @@ Ifyum sospechó que la solicitud era una broma para YouTube y preguntó directam
 
 ## Turno 003 — 05/04/2010, 21:32
 Ifyum confirmó que no tiene novia, preguntó si Kōko lo había mirado bien y le dio su número. Intercambiaron números mediante llamada breve. Kōko guardó contacto con corazón, reafirmó interés y se alegró de su soltería. Se despidieron y volvieron a sus respectivas residencias. Madre de Kōko sabe que conoció a alguien ajeno a universidad, desconoce identidad y edad. Mitsuo recibió respuesta inusualmente conciliadora y desconoce motivo. Kōko envió dos mensajes a Ifyum a las 21:32; invitación a cenar mañana después de clases, ella invita, respuesta pendiente. No relación formal ni reciprocidad establecida.
+
+## Turno 004 — 05/04/2010, 21:36
+Ifyum respondió preguntando hora y lugar. Kōko propuso martes 6 de abril a las 19:00, frente a Studio Alta, salida este de estación Shinjuku; restaurante cercano no identificado, ella invita. Vestimenta informal aceptada. Hora y lugar pendientes de confirmación del jugador. Kōko se entusiasma y prepara ropa, madre recuerda clases. No pareja ni reciprocidad establecida.
