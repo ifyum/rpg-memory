@@ -925,3 +925,77 @@ La sonrisa de Genma se quedó congelada.
 Nabiki soltó una carcajada.
 
 **Nabiki:** —Papá, creo que el señor Saotome tiene un problema bastante más importante que perder a su compañero de juego.
+
+### Lo que no enseñan las artes marciales
+
+Ifyum se acarició la barba, pensativo.
+
+**Ifyum:** —Quizá podríamos comprar una casa cerca. Al menos papá cumplió su promesa. Lo que le falta a Ranma es saber tratar a las mujeres. Para eso le haces falta tú, mamá.
+
+Genma levantó la cabeza de inmediato.
+
+**Genma:** —¡Exactamente! ¡Escucha a tu hermano, Nodoka! ¡He cumplido mi promesa!
+
+**Ranma:** —¡Eh! ¿Por qué todos hablan de mí como si no estuviera aquí?
+
+**Akane:** —Porque tu hermano tiene razón.
+
+**Ranma:** —¡Tú no te metas, marimacho!
+
+Nodoka parpadeó. Akane apretó los puños, pero antes de que pudiera responder, su madre política en potencia intervino.
+
+**Nodoka:** —Ranma, no es apropiado dirigirse así a una señorita.
+
+**Ranma:** —Pero ella empezó…
+
+**Nodoka:** —Eso no justifica que la insultes, querido.
+
+Ranma bajó la mirada. Resultaba evidente que discutir con su madre era mucho más difícil que discutir con Genma.
+
+**Nabiki:** —Vaya. Esto sí que es interesante.
+
+**Genma:** —¡Un artista marcial debe concentrarse en su entrenamiento! ¡Esas delicadezas pueden esperar!
+
+Nodoka giró lentamente hacia su marido.
+
+**Nodoka:** —Genma, tú también podrías aprender algunas de esas delicadezas.
+
+**Genma:** —Sí, querida.
+
+Sōun se atragantó con el té. Ifyum apenas consiguió contener una sonrisa.
+
+Nodoka tomó las manos de Ranma.
+
+**Nodoka:** —Me alegra saber que tu hermano está orgulloso de ti. Pero ser un hombre admirable significa mucho más que ganar combates. Ahora que estamos juntos, tendremos tiempo para conocernos mejor.
+
+El muchacho asintió, algo avergonzado.
+
+**Ranma:** —Está bien, mamá.
+
+Genma aprovechó aquel momento para acercarse a Ifyum.
+
+**Genma:** —Hijo, respecto a esa casa que mencionaste… ¿has pensado en una que tenga un buen jardín?
+
+**Nabiki:** —Y una despensa grande, imagino.
+
+**Nodoka:** —No hace falta que Ifyum compre nada precipitadamente. Podemos mirar las casas del barrio con calma.
+
+La idea, sin embargo, parecía agradarle. Tener a sus hijos cerca después de tantos años era una perspectiva que no había contemplado hasta aquella mañana.
+
+***
+
+*15:30 de la tarde.*
+
+Nodoka anunció que regresaría a su casa antes de que anocheciera y que esperaba que Genma la acompañara. Después de varios intentos infructuosos de inventar obligaciones en el dojo, él terminó aceptando.
+
+Ranma permanecería en la residencia Tendō, donde ya estaba instalado y desde donde asistía a la escuela.
+
+Mientras Sōun lamentaba la pérdida temporal de su compañero de shōgi, Kasumi apareció con una cesta de compras.
+
+**Kasumi:** —Ifyum-san, debo salir a comprar algunas cosas para la cena. Si no está ocupado, ¿le gustaría acompañarme? Podría mostrarle los comercios del barrio.
+
+Nodoka observó a la joven con una sonrisa complacida.
+
+**Nodoka:** —Es una excelente idea. Yo aprovecharé para conversar un poco más con tu padre y tu hermano.
+
+Genma dejó de sonreír.
