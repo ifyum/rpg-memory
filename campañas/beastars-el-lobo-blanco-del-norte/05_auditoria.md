@@ -830,3 +830,23 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c325cf379c0f27fe5221997a4472aa61103f2a25; blob c1b9fdc4a9d6c2cbb8647e1a6f48a54e0892370a; commit 9381f7e154f7680203aa87c7c3eecaddd73f0c10; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 22794328f91649171c5385aca888c4f6a7e7f371; blob e748296b7503d5b351cfed80167c8a993bd64a0f; commit 72e31fa72fa4a6172193cbc3958ad2e440ae8901; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 65 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 16:45–21:00, Cherryton.
+Normativa enumerada y recuperada por conector en main, extractos visibles y SHA coincidentes con versiones anteriores:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (29,49,51,52,91,93); 02_historial_narrativo.md c1b9fdc4a9d6c2cbb8647e1a6f48a54e0892370a (turno 64 y búsqueda de Haru/Legoshi); 03_estado_continuidad.md e748296b7503d5b351cfed80167c8a993bd64a0f (turnos 10,23,27,51,55,60,64); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 3016ff6e0c55f7201af51a84cd2059a43ca17331. Recuperación por conector con extractos pertinentes.
+Búsqueda pública ejecutada: «Beastars Legoshi Haru rescue relationship episode 12 Legoshi feelings predatory instinct Haru».
+- https://beastars.fandom.com/wiki/Episode_12 — rescate no implica relación, discurso de Juno.
+- https://beastars.fandom.com/wiki/Episode_11 — conflicto de Legoshi con instintos y temor de Haru.
+- https://en.wikipedia.org/wiki/List_of_Beastars_episodes — decisión de fortalecerse para no sucumbir a instintos y conversación con Haru.
+- https://beastars.fandom.com/wiki/Jack/History — dudas de Legoshi sobre amor e instintos.
+Extractos de resultados consultados, no lectura íntegra de páginas. Escenas originales, no se atribuye a Ifyum conocimiento de identidad de rescatada ni detalles privados; se integra acción y diálogo. GATE A: contexto recuperado y contraste público realizado.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c1b9fdc4a9d6c2cbb8647e1a6f48a54e0892370a; blob b53d783c5af218f6aee5885cf3b393e9b77c3ff8; commit 59b2b1851d24f932c88699334c396ec61f10b6e5; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior e748296b7503d5b351cfed80167c8a993bd64a0f; blob 28776b5709557036a54b9f0f081b8dbd403d6382; commit 2c843203e73b8c881a9a77d4f8f1cd2b310052ef; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
