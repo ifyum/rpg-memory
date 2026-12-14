@@ -33,3 +33,29 @@ APROBADO: fuentes enumeradas y recuperadas, índice consultado, prompt guardado 
 - 02_historial_narrativo.md: nuevo; commit 52dfcff0f809d9bf5bb517f0653b66db3ba06000; blob 48f1a7e3960a6897fe78e9d404eb0b3cb3669d99; comparación íntegra verdadera.
 - 03_estado_continuidad.md: nuevo; commit dbd8c59ff185698443bd6ce555671afbc091dc74; blob 04c5386521c027d0475125403cb5d3119e2d7c40; comparación íntegra verdadera.
 Persistencia de la narración: VERIFICADO. Auditoría nueva; su propia escritura se verifica externamente.
+
+## Turno 2 — 14/12/2026
+Fecha narrativa: domingo 20/09/1987, 08:30–10:20, residencia y dojo Tendō.
+### Normativa enumerada y leída
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+### Contexto recuperado
+campañas/README.md 732d41e9bea80a20533df2ede3f22cad30b963b4; carpeta existente confirmada. 01_prompt_original.md 4d9480658acc93daeeeccdcd84f4801ab46b93a4 (recuperado íntegro, apartados pertinentes de compromiso y dojo revisados); 02_historial_narrativo.md 48f1a7e3960a6897fe78e9d404eb0b3cb3669d99 íntegro; 03_estado_continuidad.md 04c5386521c027d0475125403cb5d3119e2d7c40 íntegro; 04_modificaciones.md 0bade6d789869fbe48bfe9484ab53a8ccc90c8a2 íntegro; 05_auditoria.md 097e7af8ceca3f85f9644c7cfc1b6309146c5a5e. No 00.
+### Web efectiva
+Consultas: “Ranma 1/2 Tendo dojo no students Soun dojo Kasumi older men manga engagement”; “Ranma 1/2 official character Soun Tendo Kasumi Genma dojo ranma-pr”.
+- https://ranma-pr.com/character/ — perfiles oficiales de personajes.
+- https://www.furinkan.com/ranma/manga/01.html — resumen de volumen 1, nombre y escuela del dojo.
+- https://ranma.fandom.com/wiki/Soun_Tendo — Sōun dirige dojo; episodio del anime original con ausencia de estudiantes.
+- https://en.wikipedia.org/wiki/List_of_Ranma_%C2%BD_characters — manga no muestra explícitamente alumnos; Kasumi 19 y preferencia por hombres mayores.
+- https://about.netflix.com/en/news/brand-new-anime-series-ranma1-2-premieres-on-netflix-on-october-5-pt — compromiso concertado original Ranma–Akane.
+Cero alumnos activos se adopta como adaptación compatible, no hecho confirmado del manga; falta de programa, contabilidad y estado físico son detalles originales. Propuesta y administración autorizadas por el jugador. No fecha de boda ni cambio de propiedad.
+### GATE A
+APROBADO: consulta nueva y contexto recuperado; primer intento de enumerar carpeta falló por codificación de barra, segundo correcto.
+### Escrituras
+- 02_historial_narrativo.md: anterior 48f1a7e3960a6897fe78e9d404eb0b3cb3669d99; commit a8a2c65b040da870efb46e45ce6420fb56388959; blob 24a1dcc7175bc8ee1885fb75ae5ac5edeee787a4; relectura idéntica.
+- 03_estado_continuidad.md: anterior 04c5386521c027d0475125403cb5d3119e2d7c40; commit d45ad4d3bb1c412de1f52ae3d46f05d7c788f37c; blob ee7381f38658718bc7e285f6f2f77c8ad1c4871d; relectura idéntica.
+- 04_modificaciones.md: anterior 0bade6d789869fbe48bfe9484ab53a8ccc90c8a2; commit 66bc820772887411e3775e4b8a36fcc1eeb30575; blob 593db46fdaadd864f2dc155d52e9fe3283d3b24a; primera relectura devolvió versión anterior, segunda confirmó texto completo actualizado.
+Persistencia: VERIFICADO. Auditoría se verifica externamente tras su escritura.
