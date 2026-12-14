@@ -999,3 +999,95 @@ Nodoka observó a la joven con una sonrisa complacida.
 **Nodoka:** —Es una excelente idea. Yo aprovecharé para conversar un poco más con tu padre y tu hermano.
 
 Genma dejó de sonreír.
+
+### Dos semanas
+
+*Domingo, 20 de septiembre de 1987. 15:35. Nerima.*
+
+**Ifyum:** —De acuerdo.
+
+Kasumi tomó su cesta y ambos salieron de la residencia Tendō. La tarde era agradable y las calles del barrio estaban tranquilas. Después de caminar unos minutos, Ifyum retomó el asunto que sus padres habían estado discutiendo.
+
+**Ifyum:** —Kasumi, ¿qué piensas de que nos casemos dentro de dos semanas?
+
+La joven lo miró, algo sorprendida de que le preguntara directamente.
+
+**Kasumi:** —Es bastante pronto. Esta mañana ni siquiera sabía que iba a comprometerme.
+
+Sonrió con cierta timidez.
+
+**Kasumi:** —Mi padre lleva años esperando que nuestras familias se unan. Comprendo su entusiasmo, aunque creo que ya se está imaginando la ceremonia antes de que hayamos elegido nuestras prendas.
+
+**Ifyum:** —Mi padre seguramente está imaginando el banquete.
+
+Kasumi soltó una risita.
+
+**Kasumi:** —Eso explicaría muchas cosas.
+
+Continuaron caminando. Al llegar a una pequeña tienda de verduras, Kasumi se detuvo antes de entrar.
+
+**Kasumi:** —No tengo inconveniente en que sea el cuatro de octubre. Me gustaría aprovechar estas dos semanas para conocerlo mejor, naturalmente. Pero tampoco creo que sea necesario aplazar la boda durante meses.
+
+Acomodó la cesta sobre su brazo.
+
+**Kasumi:** —Su madre se ha ofrecido a ayudarme con los preparativos. Estoy segura de que podremos organizar una ceremonia bonita entre todos.
+
+Tras decirlo, pareció más tranquila. No había descubierto repentinamente sentimientos románticos por Ifyum, pero encontraba cierta seguridad en que su futuro marido hubiese decidido permanecer en la casa familiar.
+
+Dentro de la tienda, el comerciante saludó a Kasumi con la familiaridad de quien la veía prácticamente todos los días.
+
+**Comerciante:** —¡Buenas tardes, Kasumi-chan! ¿Y este caballero?
+
+**Kasumi:** —Es Ifyum Saotome, mi prometido.
+
+El hombre se quedó con una berenjena en la mano.
+
+**Comerciante:** —¿¡Tu prometido!? ¡Pero si ayer viniste sola!
+
+**Kasumi:** —Sí, ha sido una mañana bastante ajetreada.
+
+Ifyum hizo una breve inclinación.
+
+**Ifyum:** —Mucho gusto.
+
+**Comerciante:** —¡Felicidades! ¡El señor Tendō debe de estar encantado!
+
+**Kasumi:** —Oh, no se imagina cuánto.
+
+El comerciante añadió un par de mandarinas a la cesta como obsequio. Al salir, Kasumi parecía divertida.
+
+**Kasumi:** —Creo que mañana lo sabrá todo el barrio.
+
+***
+
+Mientras tanto, en la residencia Tendō, Nodoka ayudaba a Genma a recoger sus pertenencias.
+
+**Genma:** —Querida, quizá debería quedarme unos días más. Ifyum podría necesitar mi experiencia para reorganizar el dojo.
+
+**Nodoka:** —Entonces podrás venir a ayudarlo durante el día. No hay ninguna necesidad de que duermas aquí.
+
+Ranma, sentado en la galería, disfrutaba enormemente de la conversación.
+
+**Ranma:** —Sí, viejo. Seguro que mamá necesita tu experiencia para arreglar algunas cosas en casa.
+
+**Genma:** —¡Tú guarda silencio!
+
+Nodoka miró a su hijo menor.
+
+**Nodoka:** —Ranma, vendré a visitarte pronto. Y espero que también vengas a nuestra casa.
+
+**Ranma:** —Claro, mamá.
+
+Esta vez no hubo ninguna broma.
+
+***
+
+Al terminar las compras, Kasumi e Ifyum emprendieron el regreso. La noticia del compromiso ya había provocado felicitaciones en dos comercios más.
+
+**Kasumi:** —Por cierto, Ifyum-san, esta tarde he preparado su habitación. Si necesita algo que no encuentre en ella, dígamelo.
+
+Miró la cesta, considerablemente más llena que cuando habían salido.
+
+**Kasumi:** —Y creo que hoy tendremos suficiente comida incluso para su hermano.
+
+Desde la esquina de la calle ya podía verse el tejado del dojo Tendō.
