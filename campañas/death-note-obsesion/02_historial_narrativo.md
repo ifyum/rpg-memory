@@ -235,3 +235,81 @@ No sonaba como una exigencia, sino como el temor de alguien que acababa de conse
 Afuera, Sachiko esperaba dentro del automóvil, consultando impacientemente su reloj. En el ordenador de Ifyum acababa de entrar el correo de Kenji con el contrato revisado de Tōsei.
 
 Misa permaneció junto a la puerta, con el bolso al hombro y el llavero entre los dedos.
+
+*13 de mayo de 2004. 08:18.*
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —No creo. Por ahora no veo a nadie. Si no quieres que esté con otras mujeres, tendrás que complacerme en la cama.
+
+Misa abrió mucho los ojos. La respuesta, tan descarada como inesperada, le produjo un rubor que enseguida dio paso a una expresión incómoda.
+
+**Misa:** —¡Podrías decirlo de una manera un poquito más romántica!
+
+**Ifyum:** —Y sí, tengo un cuarto vacío. Podrías usarlo como vestidor, pero dormirás conmigo.
+
+La perspectiva de compartir su habitación le devolvió la sonrisa. Sin embargo, la condición anterior seguía inquietándola.
+
+**Misa:** —Quiero dormir contigo. Pero no quiero estar pensando todo el tiempo que vas a buscar a otra si algún día no tengo ganas.
+
+Ifyum prosiguió.
+
+**Ifyum:** —Y otra cosa: eres modelo. Si ocultas al público que estás conmigo, luego no te quejes si salgo con otra.
+
+**Misa:** —¡Yo no quiero ocultarte! Si por mí fuera, se lo contaría a todo el mundo. Sachiko seguramente tendrá algo que decir, pero hablaré con ella.
+
+El sonido de un claxon llegó desde la calle.
+
+**Ifyum:** —Ahora vete. Te esperan.
+
+**Misa:** —¡Está bien, está bien! ¡Nos vemos esta noche!
+
+La joven lo abrazó antes de salir. Bajó por el ascensor con una sonrisa difícil de disimular, aunque no había recibido la promesa de exclusividad que deseaba.
+
+En cuanto entró en el automóvil, Sachiko la recibió con una mirada severa.
+
+**Sachiko:** —Veinticinco minutos de retraso, Misa.
+
+**Misa:** —¡Tengo una noticia! ¡Voy a vivir con Ifyum!
+
+**Sachiko:** —¿El empresario del que llevas meses hablándome?
+
+**Misa:** —¡Ese mismo!
+
+**Sachiko:** —¿Desde cuándo sois pareja?
+
+**Misa:** —Bueno… Es complicado. Pero quiero que la gente sepa que estamos juntos.
+
+Sachiko cerró la carpeta que tenía sobre las rodillas.
+
+**Sachiko:** —Antes de anunciar nada, hablaremos de tus contratos y de lo que significa hacer pública tu vida privada. No en mitad de una entrevista, por favor.
+
+Misa giró la cabeza hacia la ventanilla. No pensaba renunciar a la convivencia por una discusión con su representante. Sin embargo, empezaba a comprender que aquella decisión tendría repercusiones más allá del apartamento de Ifyum.
+
+---
+
+*10:00. Oficinas de la empresa de Ifyum, Tokio.*
+
+Kenji Takamura había preparado los documentos de la reunión. Frente a él se encontraban dos ejecutivos de Tōsei, entre ellos su director comercial, Hiroshi Kanda.
+
+La propuesta consistía en distribuir el software de gestión empresarial desarrollado por la compañía de Ifyum. Tōsei disponía de una amplia cartera de clientes, pero la última versión del contrato introducía una exclusividad mucho más extensa que la discutida originalmente.
+
+**Ifyum:** —Habíamos hablado de un acuerdo de distribución. Este documento les concede exclusividad sobre productos que todavía ni siquiera hemos desarrollado.
+
+Kanda entrelazó los dedos.
+
+**Kanda:** —Nuestra intención es construir una alianza a largo plazo. Estamos dispuestos a invertir en ella.
+
+**Ifyum:** —Entonces hablemos de esa inversión. La exclusividad tiene un precio.
+
+El ejecutivo intercambió una mirada con su acompañante.
+
+**Kanda:** —De hecho, presidente Hicaruz, nuestra dirección estaría interesada en adquirir una participación del veinticinco por ciento de su compañía. Queremos conocer su valoración antes de presentar una oferta formal.
+
+Kenji levantó discretamente la mirada de sus documentos. Aquella posibilidad no había aparecido en ninguna de las conversaciones anteriores.
+
+Kanda deslizó una carpeta hacia Ifyum.
+
+**Kanda:** —Naturalmente, no esperamos que firme nada hoy. Pero nos gustaría saber si estaría dispuesto a considerar la entrada de un socio estratégico.
+
+Mientras tanto, en otro distrito de Tokio, Misa comenzaba su prueba de vestuario. Entre una fotografía y otra, ya estaba haciendo mentalmente una lista de las cosas que llevaría esa noche a su nueva residencia.
