@@ -4446,3 +4446,55 @@ Riz no pudo leer el mensaje, pero reconoció que la conversación estaba a punto
 El oso sostuvo la mirada del lobo blanco.
 
 **Riz:** —Porque una cosa es conseguir que los demás te acepten. Otra muy diferente es saber si seguirían haciéndolo después de conocerte de verdad.
+
+Turno 59 | Capítulo VI | Día 38, domingo, 10:46–10:55 | Academia Cherryton
+
+**Ifyum:** —No.
+
+La sonrisa del lobo desapareció. Guardó el teléfono y miró al oso con absoluta seriedad.
+
+**Ifyum:** —Deberías ir a vivir a Vinterhaven. Allí podrías vivir sin esos medicamentos y te mostraría la diferencia entre fingir y vivir como realmente eres.
+
+**Riz:** —¿Vinterhaven? ¿La ciudad del Territorio Blanco?
+
+El oso reconoció el nombre. Había oído hablar de la reputación de aquella región, pero hasta entonces no había relacionado esas historias con su compañero de club.
+
+Antes de que pudiera continuar, Ifyum le dio un empujón en el pecho. Riz salió despedido hacia atrás y, tras recorrer unos cinco metros, perdió el equilibrio y cayó sentado.
+
+Se quedó mirando al lobo, desconcertado. No había esperado semejante fuerza en alguien de su tamaño, y mucho menos que la empleara con tanta aparente facilidad.
+
+Ifyum estalló en una carcajada.
+
+**Ifyum:** —¡Ja, ja, ja! ¡Mira que este cree que su presa era su amigo!
+
+Riz se incorporó lentamente. La burla le había afectado mucho más que la caída.
+
+**Riz:** —Tú no sabes nada de Tem.
+
+Ifyum se alejó entre risas sarcásticas, sin responderle.
+
+El oso permaneció allí. Cerró los puños y observó cómo el lobo desaparecía de su vista.
+
+**Riz:** —No vuelvas a hablar de él de esa manera.
+
+Ifyum sacó el teléfono mientras regresaba al auditorio.
+
+**Ifyum (mensaje):** —Ya voy para allá, amor.
+
+### 10:55 — Auditorio
+
+Juno estaba guardando los últimos accesorios de su grupo cuando vio aparecer al lobo blanco. Se acercó a él y le tomó la mano.
+
+**Juno:** —¡Por fin! Pensé que te habías escapado para evitar recoger.
+
+Bill, que estaba cerca, levantó la cabeza.
+
+**Bill:** —Si hubiera querido escaparse, habría elegido un día en que no estuvieras tú.
+
+**Juno:** —¡Bill!
+
+El tigre soltó una carcajada y regresó a sus tareas. Juno volvió a mirar a su novio.
+
+**Juno:** —¿Tus padres se marchan esta tarde? Me gustaría despedirme de ellos antes de que regresen al norte.
+
+Mientras tanto, Riz todavía no había vuelto al auditorio. La conversación había terminado para Ifyum, pero no para el oso.
