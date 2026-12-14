@@ -47,3 +47,15 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 6c4bb8e8f6e1d52ecb827595dd186d4d740aa6cc; nuevo 767b20f5fe2ad0e859c3b657873feea41005083d; commit dedc14879dfebedee35b3905e01cdba7cccf0b24.
 - 04_modificaciones.md: no aplica, decisión narrativa no es modificación normativa.
 Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de la presente escritura.
+
+
+## Turno 3 — 2026-12-14
+Fecha narrativa: 13/05/2004, 08:18–10:00, residencia y oficina de Ifyum, Tokio.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md ae42950d73f6cd266f581bee97f8ff92740519ed; 03_estado_continuidad.md 767b20f5fe2ad0e859c3b657873feea41005083d; 04_modificaciones.md 97ab34e11ddbc3a3fb128c672900caa0ebecd694; 05_auditoria.md 36a12c0da4fab7918c6f9c11a6d2000a159f023b.
+Búsqueda web efectiva: Death Note Misa Amane model actress jealous relationship Light Rem volume 4 VIZ. Resultados: https://deathnote.fandom.com/wiki/Easy y https://daddyjim.com/death-note/manga-chapter/Chapter-31 (carrera de modelo y actriz, revistas y TV); https://en.wikipedia.org/wiki/Misa_Amane (relación unilateral, esperanza de reciprocidad); https://thenaturalaristocrat.com/2020/07/03/shannon-chan-kent-talks-voicing-death-note-misa-amane-english-dub-interview/amp/ (referencia complementaria a celos en anime). Fuentes secundarias. Se mantiene divergencia autorizada; conversaciones con Sachiko y propuesta empresarial originales.
+GATE A: APROBADO. Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior ae42950d73f6cd266f581bee97f8ff92740519ed; nuevo ed07c9729386fb217d1cb10a38caa8010eaa1e71; commit 18db6e0bd759ae9266a39e90c5645c826dfbe4cf.
+- 03_estado_continuidad.md: anterior 767b20f5fe2ad0e859c3b657873feea41005083d; nuevo 0a7b222b0d96d5b0f1e34b85055a64a97ff3e053; commit c3feeeecd081945238d4c2da14e5a69e4ee09493.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de esta escritura.
