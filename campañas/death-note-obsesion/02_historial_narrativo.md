@@ -1609,3 +1609,41 @@ Se acercó y le dio un beso en la mejilla.
 Permaneció unos instantes en silencio, contemplando su rostro.
 
 **Misa:** —¿Por qué querías saberlo? ¿Te cuesta tanto entender que alguien pueda enamorarse de ti?
+
+*Lunes, 31 de mayo de 2004. 20:10. Residencia de Ifyum.*
+
+**Ifyum:** —Escucha, Misa. Nunca voy a amarte, pero… ¿cómo decirlo? Eres como un sueño hecho realidad. Obediente, atenta, y parece que estás obsesionada conmigo. Eso me encanta, me vuelve loco. Pero no es amor.
+
+Misa lo escuchó sin interrumpirlo. Su sonrisa vaciló ligeramente.
+
+**Ifyum:** —Te deseo. Siento como si fueras de mi propiedad. Me encanta nuestra intimidad, tu cuerpo es una adicción. Soy capaz de casarme contigo si así lo deseas, pero no puedo prometerte amor real.
+
+Al escuchar la palabra «casarme», Misa se incorporó de golpe.
+
+**Misa:** —¿Casarte conmigo?
+
+Durante unos segundos pareció haber olvidado el resto de la conversación.
+
+**Misa:** —¿Estás hablando en serio? ¿Tú y yo… marido y mujer?
+
+Miró su anillo de plata. Hasta entonces había imaginado que necesitaría años para conseguir que Ifyum siquiera considerara aquella posibilidad.
+
+*Pensamientos de Misa: «¡Podría ser su esposa! Podríamos celebrar nuestros cumpleaños juntos, viajar, tener nuestra propia familia… Pero acaba de decirme que nunca me amará. ¿Cómo pueden hacerme tan feliz y dolerme tanto las palabras de una misma persona?».*
+
+**Misa:** —Claro que quiero casarme contigo. ¡Lo he imaginado muchísimas veces!
+
+Se rio nerviosamente, con los ojos humedecidos.
+
+**Misa:** —Pero quiero que tú también quieras hacerlo. No solamente porque yo te lo pida.
+
+Misa entrelazó sus dedos con los de Ifyum.
+
+**Misa:** —Me encanta gustarte tanto. Y me gusta cuidarte, consentirte y que me busques. Pero también quiero que disfrutes de estar conmigo cuando no estamos en el dormitorio. Que sigamos teniendo nuestros desayunos, nuestras citas y esas conversaciones en las que termino haciéndote reír.
+
+Se quedó mirando sus manos.
+
+*Pensamientos de Misa: «Una parte de mí quiere aceptar inmediatamente, antes de que cambie de opinión. Otra tiene miedo de que un anillo de matrimonio no sea suficiente para evitar que algún día se canse de mí. Quiero ser su esposa, no una mujer a la que pueda sustituir cuando deje de resultarle interesante».*
+
+**Misa:** —Si nos casáramos, ¿querrías que fuera tu única mujer?
+
+Alzó la mirada, expectante. La posibilidad del matrimonio acababa de despertar en ella una esperanza mucho más concreta que todas las fantasías que había tenido hasta entonces.
