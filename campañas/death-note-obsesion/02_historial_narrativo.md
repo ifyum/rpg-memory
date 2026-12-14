@@ -1179,3 +1179,47 @@ La entrevistadora rio y dirigió su atención a Ifyum.
 Misa giró la cabeza hacia él, expectante.
 
 *Pensamientos de Misa: «Seguramente dirá que le parecí bonita. No sería mentira. Pero tengo muchísima curiosidad por saber qué recuerda de aquel día. Yo recuerdo hasta la ropa que llevaba puesta».*
+
+*Sábado, 22 de mayo de 2004. 11:05. Estudio de la revista.*
+
+**Ifyum:** —Su estilo gótico. No es algo que vea habitualmente en Japón y eso me gustó. No intenta encajar en el estándar japonés.
+
+Misa dejó de juguetear con su anillo.
+
+**Ifyum:** —Y descubrir que además era modelo me sorprendió todavía más, precisamente por esa misma razón.
+
+**Entrevistadora:** —Es interesante. La moda gótica tiene sus propios seguidores aquí, pero no suele ser la imagen que buscan todas las agencias. ¿Sabías que era eso lo que le había llamado la atención, Misa?
+
+**Misa:** —¡No! Siempre pensé que simplemente le parecía bonita.
+
+Se volvió hacia Ifyum con una sonrisa.
+
+**Misa:** —¡Y me lo cuentas ahora, delante de una grabadora!
+
+La entrevistadora rio.
+
+*Pensamientos de Misa: «¡Le gusta mi estilo! No solamente mi cara o mi cuerpo. Y yo que había pensado tantas veces en cambiar mi manera de vestir para parecerle más atractiva…».*
+
+**Entrevistadora:** —¿Y qué te llamó la atención de él?
+
+**Misa:** —Que no parecía impresionado por mi trabajo. Cuando le dije que era modelo, siguió hablándome como si nada. Al principio me molestó un poquito.
+
+Misa hizo una pausa, divertida por el recuerdo.
+
+**Misa:** —Después quería volver a verlo. Y luego quería verlo todos los días. ¡Es terrible!
+
+Le apretó cariñosamente la mano.
+
+La entrevistadora reparó en los dos anillos de plata. Misa aprovechó para explicar su nombre en Chile y contó, entusiasmada, cómo los habían intercambiado durante su primera cita.
+
+**Entrevistadora:** —Se nota que para ti tienen mucho significado.
+
+**Misa:** —¡Muchísimo! Él se quita el suyo únicamente para dormir.
+
+El fotógrafo, que escuchaba desde el otro extremo del estudio, sonrió y preparó la cámara para otra serie de retratos.
+
+**Entrevistadora:** —Una última pregunta, Ifyum. Misa tiene muchos admiradores y, desde que se sepa quién eres, probablemente recibirás bastante atención. ¿Cómo llevas la idea de compartir tu vida con una mujer tan conocida?
+
+Misa permaneció a su lado, observándolo con atención.
+
+*Pensamientos de Misa: «Quiero que diga que está orgulloso de tenerme como novia. No necesito que finja estar enamorado delante de la cámara. Pero escuchar eso de él… sería maravilloso».*
