@@ -4354,3 +4354,47 @@ Su voz seguía siendo suave, aunque había desaparecido el tono despreocupado de
 Riz aguardó la respuesta. No sonreía ya, pero tampoco hizo ademán de marcharse ni de atacar al lobo.
 
 Por primera vez desde que habían empezado a hablar, el silencio entre los dos resultó incómodo.
+
+Turno 57 | Capítulo VI | Día 38, domingo, 10:42 | Academia Cherryton
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Creí que mi explicación era suficiente. ¿Te haces el tonto o lo eres?
+
+El oso frunció el ceño.
+
+**Ifyum:** —Porque te comiste a Tem. Dime, ¿qué se siente al comerse a un conocido?
+
+Al escuchar aquel nombre, Riz dejó de fingir que se trataba de una conversación cualquiera. Sus orejas se movieron ligeramente y sus ojos se clavaron en el rostro del lobo.
+
+Ifyum se acercó mucho a él, con una sonrisa inquietante.
+
+**Ifyum:** —A los que yo comía jamás los conocí. Solo eran presas.
+
+Riz permaneció inmóvil. Su expresión cambió de nuevo, esta vez ante la revelación sobre el pasado de Ifyum.
+
+**Riz:** —¿A los que tú comías...?
+
+Miró al lobo blanco con desconcierto. Había esperado una acusación, no encontrarse con alguien que hablara de su propia experiencia con semejante naturalidad.
+
+**Riz:** —Tem no era una presa.
+
+La respuesta surgió con una firmeza que contrastaba con su habitual voz amable.
+
+**Riz:** —Era mi amigo. Podía hablar con él de cosas que nunca había contado a nadie. No me miraba como si tuviera que disculparme por ser un oso.
+
+Riz apretó los labios. Durante unos instantes pareció buscar las palabras adecuadas.
+
+**Riz:** —Tú hablas de animales cuyos nombres ni siquiera conocías. No es lo mismo.
+
+La sonrisa habitual del oso no regresó. Había respondido sin negar directamente la acusación, pero tampoco había explicado lo sucedido aquella noche.
+
+**Riz:** —¿De verdad quieres entender lo que había entre Tem y yo? ¿O te estás divirtiendo a mi costa?
+
+Desde el auditorio llegaba, amortiguado por la distancia, el ruido de los materiales que los estudiantes seguían ordenando.
+
+Riz bajó la voz.
+
+**Riz:** —Y dime otra cosa, Hicaruz. ¿Cómo puede alguien acostumbrarse a vivir de esa manera y después venir a estudiar aquí, rodeado de herbívoros, como si nada?
+
+Esta vez, el oso parecía sinceramente interesado en escuchar la respuesta.
