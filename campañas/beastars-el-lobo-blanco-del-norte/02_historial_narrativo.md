@@ -4968,3 +4968,65 @@ Permaneció pensativo durante unos segundos.
 **Legoshi:** —Espera... ¿En el lugar donde creciste realmente cazan herbívoros? ¿Desde cachorros?
 
 La pregunta ya no tenía el mismo tono inocente de antes. Legoshi comenzaba a comprender que las palabras de Ifyum quizá no fueran simples provocaciones.
+
+Turno 70 | Capítulo VI | Día 46, lunes, 21:12–21:25 | Residencia masculina
+
+Ifyum abandonó su sonrisa burlona.
+
+**Ifyum:** —¿Me juras guardar el secreto?
+
+Legoshi se quedó mirándolo.
+
+**Legoshi:** —¿Es algo tan importante?
+
+El lobo gris comprobó que seguían solos. Después asintió.
+
+**Legoshi:** —De acuerdo. Te lo juro.
+
+**Ifyum:** —Bien. Soy de Vinterhaven, una ciudad del Territorio Blanco. Supongo que habrás oído hablar de ella.
+
+**Legoshi:** —He escuchado algunas historias... desapariciones y cosas así.
+
+**Ifyum:** —Pues no son solamente historias.
+
+Ifyum empezó a hablarle de su infancia, de una sociedad dominada por familias de lobos árticos y de unas costumbres muy diferentes de las que se enseñaban en Cherryton. Le explicó que en determinados sectores el consumo de carne de herbívoros era habitual y que él había participado en cacerías desde pequeño.
+
+Legoshi permaneció inmóvil.
+
+**Legoshi:** —Espera... ¿Tú también los comías?
+
+**Ifyum:** —Por supuesto. Crecí comiendo carne. Para mí era algo normal.
+
+El gris abrió la boca, pero no encontró palabras. Ifyum continuó, explicándole que muchos de los herbívoros presentes en aquella región habían llegado contra su voluntad y que las autoridades locales toleraban aquellas prácticas.
+
+**Ifyum:** —Nunca conocía a los que cazaba. Para mí eran presas. Allí crecí aprendiendo a convivir con mis instintos, no a fingir que no existían.
+
+**Legoshi:** —Entonces, cuando dijiste que cualquiera podía ser una presa...
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —No era una metáfora.
+
+El silencio se prolongó.
+
+Ifyum le contó también por qué sus padres lo habían enviado a Cherryton. Querían que aprovechara su inteligencia y tuviera oportunidades fuera de Vinterhaven. Antes del viaje había atravesado un periodo severo de aislamiento y abstinencia de carne, hasta adaptarse a las condiciones en las que vivía actualmente.
+
+**Ifyum:** —Una cosa era aprender a dominar mis instintos cuando era cachorro y otra acostumbrarme a vivir sin comer carne. Ahora puedo estar rodeado de herbívoros sin perder el control.
+
+Legoshi se apoyó contra la pared. Recordó la naturalidad con la que Ifyum había caminado cerca del mercado negro y el cambio de expresión que acababa de presenciar.
+
+**Legoshi:** —Así que era verdad...
+
+No parecía enfadado. Parecía profundamente impresionado, y también perturbado.
+
+**Legoshi:** —Yo crecí pensando que comerme a otro animal era lo peor que podía hacer. Tú creciste en un lugar donde los adultos te enseñaban que era normal.
+
+Se llevó una mano al rostro, intentando ordenar sus pensamientos.
+
+**Legoshi:** —Gracias por confiar en mí. No voy a ir contándoselo a los demás.
+
+Bajó la mano y miró directamente a Ifyum.
+
+**Legoshi:** —Pero necesito preguntarte algo importante. Desde que llegaste a Cherryton, ¿has vuelto a comer carne o has hecho daño a algún herbívoro por ese motivo?
+
+El gris aguardó su respuesta. Ya no estaba hablando con alguien que simplemente tenía una personalidad provocadora. Ahora conocía una parte de su historia que cambiaba el significado de muchas de sus conversaciones anteriores.
