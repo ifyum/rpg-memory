@@ -4946,3 +4946,25 @@ El gris se enderezó un poco más.
 **Legoshi:** —¿Siempre has tenido ese dominio sobre ti mismo o tuviste que aprenderlo cuando decidiste venir aquí?
 
 Esta vez no había vergüenza en su pregunta, sino una curiosidad cautelosa. Ifyum acababa de mostrarle una diferencia entre ambos que iba mucho más allá de la fuerza física.
+
+Turno 69 | Capítulo VI | Día 46, lunes, 21:10 | Residencia masculina
+
+**Ifyum:** —Claro que no. Aprendí cuando era cachorro. ¿Por qué preguntas tanto? ¿Quieres cazar conmigo?
+
+Legoshi abrió los ojos y negó rápidamente con la cabeza.
+
+**Legoshi:** —¡No! No me refería a eso.
+
+El lobo gris se llevó una mano a la nuca. Por un momento pareció arrepentirse de haber mostrado tanta curiosidad.
+
+**Legoshi:** —Es que nunca había conocido a otro lobo como tú. Desde pequeño he intentado que los demás no se sientan intimidados por mí. Tú, en cambio, ni siquiera pareces pensarlo.
+
+Miró nuevamente a Ifyum.
+
+**Legoshi:** —Me gustaría tener tu autocontrol, pero no necesariamente compartir tu manera de ver a los herbívoros.
+
+Permaneció pensativo durante unos segundos.
+
+**Legoshi:** —Espera... ¿En el lugar donde creciste realmente cazan herbívoros? ¿Desde cachorros?
+
+La pregunta ya no tenía el mismo tono inocente de antes. Legoshi comenzaba a comprender que las palabras de Ifyum quizá no fueran simples provocaciones.
