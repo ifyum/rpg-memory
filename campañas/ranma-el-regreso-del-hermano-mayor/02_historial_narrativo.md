@@ -1091,3 +1091,55 @@ Miró la cesta, considerablemente más llena que cuando habían salido.
 **Kasumi:** —Y creo que hoy tendremos suficiente comida incluso para su hermano.
 
 Desde la esquina de la calle ya podía verse el tejado del dojo Tendō.
+
+### Un pequeño gesto
+
+Ifyum miró a Kasumi mientras caminaban.
+
+**Ifyum:** —Kasumi, eres muy hermosa. Puedo llevar la cesta y podríamos ir del brazo.
+
+La joven abrió ligeramente los ojos. Sus mejillas adquirieron un discreto tono rosado.
+
+**Kasumi:** —Oh... Muchas gracias, Ifyum-san.
+
+Le entregó la cesta y, después de un breve instante de timidez, pasó su mano por el brazo que él le ofrecía.
+
+**Kasumi:** —Es muy amable de su parte. Normalmente hago las compras sola.
+
+**Ifyum:** —Bueno, ahora tienes compañía.
+
+Kasumi sonrió y acomodó su paso al de Ifyum. Al cruzarse con una vecina que conocía, la saludó con naturalidad, aunque la mujer se quedó observándolos con evidente curiosidad.
+
+**Kasumi:** —Me temo que ya no podremos mantener la boda en secreto.
+
+Al llegar a la residencia Tendō, Nabiki estaba junto a la entrada, leyendo una revista. Levantó la vista y se fijó inmediatamente en el brazo de su hermana.
+
+**Nabiki:** —Vaya, hermana. Hace unas horas teníamos un invitado y ahora regresas del brazo de tu prometido. Qué día tan productivo.
+
+**Kasumi:** —Ifyum-san se ha ofrecido a ayudarme con las compras.
+
+**Nabiki:** —Ya veo. Y supongo que sujetarte del brazo también facilita el transporte de las verduras.
+
+Kasumi soltó una pequeña risa y se separó de Ifyum para abrir la puerta.
+
+**Kasumi:** —Vamos, Nabiki. Ayúdame a preparar la cena.
+
+En el recibidor, Nodoka ya se disponía a marcharse. Genma sostenía su equipaje con la resignación de un hombre al que se le habían acabado las excusas.
+
+**Nodoka:** —¡Ah, ya han vuelto! Kasumi, querida, mañana te llamaré para hablar de los preparativos.
+
+**Kasumi:** —Muchas gracias, señora Saotome.
+
+Nodoka besó a sus hijos en la mejilla antes de salir. Ranma protestó por pura vergüenza, mientras Genma miraba con nostalgia hacia el tablero de shōgi.
+
+**Genma:** —Tendō, volveré mañana.
+
+**Sōun:** —¡Te esperaré, Saotome!
+
+Cuando se cerró la puerta, Ranma se acercó a su hermano.
+
+**Ranma:** —Oye, ¿has visto eso? ¡El viejo lleva diez minutos haciendo caso a alguien! ¡Es un nuevo récord!
+
+Desde la cocina, Kasumi llamó a Ifyum.
+
+**Kasumi:** —Ifyum-san, ¿podría dejar la cesta aquí, por favor? Y después le enseñaré su habitación.
