@@ -809,3 +809,65 @@ Se detuvo, abrió la caja y le ofreció el otro anillo.
 Había algo más que entusiasmo en su expresión. Para ella, aquel pequeño objeto representaba una relación que deseaba convertir en algo duradero, aunque todavía no supiera si Ifyum llegaría a corresponder sus sentimientos.
 
 *Pensamientos de Misa: «Quiero verlo con mi anillo. Quizá otras mujeres ni siquiera sepan qué significa, pero yo sí. Y él también».*
+
+*Sábado, 15 de mayo de 2004. 13:25. Ginza, Tokio.*
+
+**Ifyum:** —¿Quieres ponerme el anillo? ¿No debería ponerte yo el tuyo? Pero si eso te hace feliz, adelante, pónmelo.
+
+Misa miró su propia mano y soltó una carcajada.
+
+**Misa:** —¡Tienes razón! ¡Me adelanté!
+
+Tomó la mano derecha de Ifyum y deslizó cuidadosamente el anillo por su dedo anular. Después contempló el resultado con una sonrisa radiante.
+
+**Misa:** —¡Ahora sí! Te queda precioso.
+
+Se quitó su propio anillo y lo depositó en la palma de Ifyum.
+
+**Misa:** —Y ahora me toca a mí. Quiero que me lo pongas tú.
+
+Ifyum correspondió al gesto. Misa observó cómo el anillo volvía a ocupar su lugar y, en cuanto terminó, se puso de puntillas para besarlo.
+
+*Pensamientos de Misa: «Me lo ha puesto él. Sé que son solamente anillos de novios, pero… ¡qué ganas de enseñárselo a todo el mundo! Nunca imaginé que nuestra primera cita terminaría así».*
+
+La joven entrelazó sus dedos con los de Ifyum y tomó una fotografía de sus manos con el teléfono.
+
+**Misa:** —Esta también quiero guardarla. ¡Es nuestro primer recuerdo de hoy!
+
+Continuaron paseando, entraron en algunas tiendas y compartieron un postre antes de regresar a casa.
+
+---
+
+*17:40. Residencia de Ifyum.*
+
+Mientras guardaba sus compras, Misa se encontró con Rem en el vestidor.
+
+**Misa:** —¡Mira lo que tengo!
+
+Le enseñó el anillo.
+
+**Rem:** —¿Es importante para ti?
+
+**Misa:** —Muchísimo. Él lleva otro igual.
+
+Rem observó el pequeño objeto.
+
+**Rem:** —¿Y eso significa que ha cambiado lo que siente por ti?
+
+Misa bajó la mano lentamente.
+
+**Misa:** —No lo sé. Pero cada día descubro algo nuevo de él. Eso me gusta.
+
+Volvió a mirar el anillo. La pregunta de Rem había introducido una duda que Misa prefería no examinar demasiado.
+
+*Pensamientos de Misa: «Quizá para él sea solamente una joya. Para mí no lo es. Si algún día deja de llevarla, creo que me dolería muchísimo».*
+
+Guardó sus cosas y regresó a la sala. Se acomodó en el regazo de Ifyum, como él le había pedido la noche anterior, y levantó ambas manos para comparar los anillos una vez más.
+
+**Misa:** —Amor, el lunes tengo una sesión de fotografías con un modelo. Seguramente nos pidan posar como si fuéramos pareja.
+
+Hizo una pequeña mueca.
+
+**Misa:** —Es parte de mi trabajo, claro. Pero ahora que tengo novio me da curiosidad… ¿A ti te molestaría verme en una revista abrazada a otro hombre?
+
+Lo miró atentamente, esperando descubrir si aquella posibilidad despertaba en él algo parecido a los celos que ella sentía.
