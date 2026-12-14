@@ -925,3 +925,45 @@ Misa sacó inmediatamente el teléfono.
 *«Amor, la revista quiere entrevistarme contigo. ¡Los dos juntos! ¿Te gustaría? Si no quieres, les diré que no. ♡»*
 
 Se quedó mirando el mensaje enviado. La posibilidad de aparecer públicamente junto a Ifyum le hacía mucha ilusión, pero también sabía que a él no le interesaba especialmente la fama.
+
+*Lunes, 17 de mayo de 2004. 11:20. Tokio.*
+
+Ifyum respondió al mensaje de Misa.
+
+*«Sí, claro. No tengo problema».*
+
+Misa leyó la respuesta y levantó los brazos con entusiasmo.
+
+**Misa:** —¡Sachiko! ¡Ha dicho que sí!
+
+**Sachiko:** —Bien. Intentaré organizarlo para esta semana.
+
+Misa volvió a mirar el mensaje, sonriente.
+
+*Pensamientos de Misa: «No le importa que aparezcamos juntos en una revista. No quiere esconderme. ¡Quiero una fotografía de los dos en la portada!».*
+
+---
+
+*23:35. Residencia de Ifyum.*
+
+Desde que habían comenzado a convivir, la intimidad se había convertido en una parte frecuente de sus noches. Misa deseaba compartir esos momentos con él, aunque Ifyum tendía a dirigir los encuentros y prestaba poca atención a la satisfacción de ella.
+
+Aquella noche, después de un encuentro consentido, Ifyum se dispuso a dormir. Misa se acomodó junto a él, rodeándolo con los brazos. Él correspondió al abrazo.
+
+Para ella, aquel contraste resultaba desconcertante. Durante el día podía recibir un beso, sentarse en su regazo o acompañarlo a cualquier sitio. Sin embargo, después de la intimidad, Ifyum no solía dedicarle palabras cariñosas ni preguntarle cómo se sentía.
+
+*Pensamientos de Misa: «Me gusta estar cerca de él. Me hace feliz que me encuentre atractiva. Pero a veces quisiera que me preguntara qué quiero yo. No tendría que decirme que me ama… Solo quisiera saber si también piensa en mí».*
+
+Miró el anillo de plata que llevaba en la mano derecha. Recordó las advertencias de Ifyum aquella primera mañana. Nunca le había prometido una relación romántica convencional.
+
+*Pensamientos de Misa: «Cuando me dijo que solo sentía atracción por mí, pensé que sería suficiente. Y durante buena parte del día realmente lo es. Entonces, ¿por qué hay noches en que deseo algo más?».*
+
+Se quedó callada unos instantes. Después levantó la cabeza.
+
+**Misa:** —Amor… ¿todavía estás despierto?
+
+Se acercó un poco más.
+
+**Misa:** —No quiero que cambies lo que me dijiste al principio. Pero algún día me gustaría que me preguntaras qué cosas me gustan a mí también.
+
+No se apartó de él. Tampoco había dejado de sentirse feliz por estar allí. Sus sentimientos eran genuinos, incluso cuando sus expectativas comenzaban a superar aquello que Ifyum había estado dispuesto a ofrecerle.
