@@ -647,3 +647,107 @@ Sōun, radiante, extendió el auricular hacia Ifyum.
 Desde el teléfono llegó la voz familiar de Nodoka.
 
 **Nodoka (por teléfono):** —¿Ifyum? Hijo mío, ¿estás ahí?
+
+### El regreso de Nodoka
+
+Ifyum recibió el auricular de manos de Sōun.
+
+**Ifyum:** —Hola, mamá. Aquí estoy. Voy a casarme con la hija de Sōun para hacerme cargo del dojo.
+
+**Nodoka:** —¡Vaya noticia! Regresas de tus viajes y lo primero que haces es comprometerte. Me habría gustado verte antes, hijo. Te he extrañado mucho.
+
+**Ifyum:** —Yo también te extraño.
+
+Al otro extremo de la línea se escuchó una pequeña risa.
+
+**Nodoka:** —Entonces no voy a perder más tiempo. Llevaré algo para el almuerzo. Espero que tu hermano conserve el apetito que tenía de pequeño.
+
+Ranma, que escuchaba junto a Ifyum, sonrió involuntariamente.
+
+**Ifyum:** —De eso puedes estar segura.
+
+**Nodoka:** —Hasta dentro de un rato, cariño.
+
+Una vez terminada la llamada, Genma se llevó a Ranma al dojo. El muchacho protestó durante todo el camino.
+
+**Ranma:** —¡¿Qué demonios te pasa?! ¡Es mamá!
+
+**Genma:** —Precisamente por eso.
+
+Por primera vez aquella mañana, Genma abandonó sus excusas habituales y le explicó la promesa que había hecho a Nodoka antes de emprender sus viajes. Ranma lo escuchó con creciente incredulidad.
+
+**Ranma:** —¡¿Hiciste semejante promesa en mi nombre cuando apenas sabía hablar?!
+
+**Genma:** —¡Era necesario para convencer a tu madre!
+
+**Ranma:** —¡Pues el que tiene que darle explicaciones eres tú!
+
+***
+
+*14:15. Residencia Tendō.*
+
+El timbre anunció la llegada de Nodoka Saotome. Vestía un elegante kimono de tonos azulados, con el cabello castaño recogido cuidadosamente. Traía un paquete de dulces para la familia.
+
+Kasumi abrió la puerta y la recibió con una reverencia.
+
+**Kasumi:** —Bienvenida, señora Saotome. Soy Kasumi Tendō.
+
+**Nodoka:** —Así que tú eres Kasumi. Qué joven tan encantadora. Muchas gracias por recibirnos.
+
+Al ver a Ifyum en el pasillo, Nodoka dejó el paquete en manos de Kasumi y se acercó a su hijo mayor. Lo abrazó con afecto, sin importarle demasiado que aquel hombre musculoso tuviera ya treinta y seis años.
+
+**Nodoka:** —¡Cuánto tiempo! Las cartas no sustituyen a tenerte delante.
+
+**Ifyum:** —Me alegra verte, mamá.
+
+Nodoka se apartó un poco para observarlo.
+
+**Nodoka:** —Y esa barba... Cuando te marchaste eras mucho más joven. Ahora tendré que acostumbrarme a verte convertido en un señor casado.
+
+Sōun apareció para saludarla y condujo a todos al salón, donde Kasumi había preparado té.
+
+Ranma estaba de pie cerca de la entrada del jardín. Genma, a su lado, vigilaba nerviosamente la tetera.
+
+**Nodoka:** —¿Ranma?
+
+El muchacho se quedó quieto. Había imaginado aquel encuentro durante años, pero ahora no encontraba una sola palabra apropiada.
+
+**Ranma:** —Eh... hola, mamá.
+
+Nodoka se acercó lentamente y le tomó las manos.
+
+**Nodoka:** —Has crecido tanto...
+
+Ranma desvió la mirada, ruborizado.
+
+**Ranma:** —Bueno, ya han pasado muchos años.
+
+Nodoka lo abrazó también. Genma se permitió respirar al comprobar que, por el momento, todo transcurría sin incidentes.
+
+**Nodoka:** —Genma, querido.
+
+**Genma:** —¡Nodoka! ¡Qué alegría verte!
+
+**Nodoka:** —Espero que después puedas explicarme por qué dejaste de escribirme.
+
+Genma se atragantó con su propia saliva.
+
+Nabiki contempló la escena con una sonrisa satisfecha.
+
+**Nabiki:** —Parece que hoy todos los Saotome tienen asuntos pendientes.
+
+Kasumi distribuyó los dulces entre los presentes. Cuando se acercó a Genma para servirle té, este apartó su taza con tanta brusquedad que Sōun lo miró extrañado.
+
+**Genma:** —¡No tengo sed!
+
+Nodoka observó a su marido durante un instante, pero decidió ocuparse primero de la noticia que la había traído hasta allí.
+
+**Nodoka:** —Sōun-san, me ha dicho que ya están pensando en la boda. ¿Han decidido cuándo será?
+
+**Sōun:** —¡El cuatro de octubre sería una fecha magnífica!
+
+**Nodoka:** —¿Dentro de dos semanas? Vaya, sí que tienen prisa.
+
+Miró a Ifyum y luego a Kasumi, con una sonrisa cálida.
+
+**Nodoka:** —Me gustaría ayudar con los preparativos. Después de tantos años sin tener a mis hijos en casa, preparar una boda familiar es una alegría que no esperaba.
