@@ -1777,3 +1777,29 @@ Lo dijo en español, con un marcado acento japonés, y enseguida sonrió.
 **Misa:** —¿Lo he dicho bien?
 
 *Pensamientos de Misa: «Quiero que algún día pueda escucharme hablar con sus padres sin tener que traducir. Y quiero aprender a decirle todas las cosas bonitas que se me ocurran en su propio idioma».*
+
+*Martes, 1 de junio de 2004. 19:17. Residencia de Ifyum.*
+
+Ifyum tomó la correa de la caja, la colocó en el collar de Misa sin preguntarle y tiró de ella para acercarla. La besó brevemente.
+
+**Ifyum:** —La correa es para la habitación, tontita.
+
+Misa abrió los ojos, sorprendida por el gesto. Se apartó y se quitó la correa.
+
+**Misa:** —¡Tonto tú! Me has asustado.
+
+Miró el accesorio que tenía entre las manos.
+
+**Misa:** —Ahora entiendo para qué lo compraste. Pero no tires de mí así de repente, amor.
+
+*Pensamientos de Misa: «Me gusta que quiera experimentar cosas conmigo y me encanta sentirme deseada. Pero no esperaba que hiciera eso sin avisarme. ¿Pensará que no quiero estar con él si le digo que algo me incomoda? Espero que no. Ayer me dijo que no iba a cambiarme por otra».*
+
+Dejó la correa sobre la mesa y conservó el collar puesto.
+
+**Misa:** —Si quieres probar algo nuevo conmigo, podemos hablarlo. No tienes por qué sorprenderme de esa manera.
+
+Recogió su libro de español, todavía abierto por las primeras páginas.
+
+**Misa:** —Y todavía no me has dicho si pronuncié bien «te amo».
+
+Volvió a sonreír, aunque seguía pendiente de cómo reaccionaría Ifyum a lo que acababa de decirle.
