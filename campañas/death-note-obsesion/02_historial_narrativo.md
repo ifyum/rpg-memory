@@ -1515,3 +1515,57 @@ Se acercó un poco más a Ifyum, claramente ilusionada.
 **María Angélica:** —Precisamente quería hablarte de eso, hijo. Tu padre y yo seguimos pensando en hacer el viaje este año. Tenemos que ponernos de acuerdo contigo antes de comprar los pasajes.
 
 *Pensamientos de Misa: «Si vienen, quiero aprender suficiente español para poder hablar con ellos sin que Ifyum tenga que traducir cada palabra. ¡Voy a empezar mañana mismo!».*
+
+*Lunes, 31 de mayo de 2004. 19:55. Residencia de Ifyum.*
+
+Ifyum recordó un detalle y se volvió hacia Misa.
+
+**Ifyum:** —Ah, cierto. Mi padre también cumple años el veinticinco de diciembre.
+
+**Misa:** —¿¡El mismo día que yo!?
+
+Se acercó a la cámara y señaló a Manuel con una sonrisa, mientras Ifyum traducía su reacción.
+
+**Manuel:** —¿También nació en Navidad? Vaya coincidencia.
+
+**Misa:** —¡Dile que tendremos que celebrar nuestros cumpleaños juntos alguna vez!
+
+María Angélica sonrió al escuchar la traducción.
+
+**María Angélica:** —Mira, Manuel, ya tienes con quién compartir la torta.
+
+Ifyum volvió al asunto del viaje. Conociendo las dificultades de sus padres con la tecnología, no consideraba conveniente que tuvieran que organizar solos un desplazamiento tan largo.
+
+**Ifyum:** —Voy a tener que enviar a alguien de mi empresa a buscarlos. Será mejor que tengan a alguien que los acompañe desde Chile y los ayude durante el viaje.
+
+**María Angélica:** —Eso nos dejaría mucho más tranquilos. Tu padre y yo no conocemos los aeropuertos de allá.
+
+**Manuel:** —Mientras podamos ir sin causar demasiadas molestias…
+
+Quedaron en coordinar las fechas antes de comprar los pasajes.
+
+Misa se despidió de ambos agitando la mano frente a la cámara.
+
+**Misa:** —¡Adiós!
+
+Pronunció la palabra en español con un fuerte acento japonés. María Angélica le devolvió el saludo antes de finalizar la conexión.
+
+---
+
+Cuando quedaron solos, Misa se acomodó junto a Ifyum.
+
+**Misa:** —Tu mamá me pareció muy simpática. ¡Y no puedo creer que tu papá y yo cumplamos años el mismo día!
+
+Apoyó la cabeza en su hombro.
+
+**Misa:** —Si vienen en diciembre, podríamos celebrar juntos. Aunque también me gustaría conocerlos antes.
+
+*Pensamientos de Misa: «Hace años que no tengo una familia con la que celebrar mi cumpleaños. Sé que Ifyum no siente por sus padres lo mismo que yo sentía por los míos. No quiero obligarlo a nada, pero me hace mucha ilusión imaginar una Navidad con él y su familia».*
+
+Se quedó pensando durante unos segundos y luego volvió a mirarlo.
+
+**Misa:** —Amor, mañana quiero comprar un libro para aprender español. No quiero necesitar un intérprete cada vez que hable con tus padres.
+
+Sonrió con picardía.
+
+**Misa:** —Además, cuando aprenda, podrás escucharme decirte que te amo en tu propio idioma.
