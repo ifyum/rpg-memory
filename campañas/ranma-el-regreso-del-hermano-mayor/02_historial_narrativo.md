@@ -193,3 +193,215 @@ Kasumi terminó de servir el té y se sentó junto a sus hermanas.
 Sōun: —¿Se trata de nuestra promesa familiar, Ifyum?
 
 Por primera vez aquella mañana, Genma parecía genuinamente interesado en escuchar lo que su hijo mayor tenía que decir.
+
+### La promesa de los primogénitos
+
+*Domingo, 20 de septiembre de 1987. 8:30 de la mañana.*
+
+Ifyum asintió.
+
+**Ifyum:** —Así es. Ranma me ha contado bastante acerca del compromiso. Considerando que soy el hijo mayor de la familia Saotome, estoy dispuesto a asumir esa responsabilidad.
+
+Genma dejó los palillos sobre la mesa. Ranma volvió lentamente la cabeza hacia su hermano.
+
+**Ifyum:** —Estoy dispuesto a casarme con su hija mayor, Kasumi, y cumplir así la promesa entre nuestras familias.
+
+La taza de Sōun quedó suspendida a medio camino de sus labios.
+
+**Sōun:** —¿Con… Kasumi?
+
+**Ifyum:** —Exactamente.
+
+Sōun miró a su amigo. Genma lo miró a él. Durante unos segundos ninguno pronunció palabra.
+
+Entonces ambos se estrecharon las manos con una emoción desproporcionada.
+
+**Sōun:** —¡Saotome! ¡Nuestra promesa finalmente podrá cumplirse!
+
+**Genma:** —¡Siempre supe que podía confiar en mi primogénito!
+
+Las lágrimas comenzaron a correr por las mejillas de Sōun.
+
+**Sōun:** —¡Kasumi! ¡Vas a casarte!
+
+Kasumi parpadeó. Había estado recogiendo los platos y conservaba uno entre las manos.
+
+**Kasumi:** —¿Yo, padre?
+
+**Sōun:** —¡Así es! Ifyum será tu prometido. ¡Y nuestras familias quedarán unidas!
+
+Nabiki observó a su hermana mayor, después a Ifyum y finalmente a los dos hombres que celebraban.
+
+**Nabiki:** —Vaya. Eso sí que no estaba previsto para esta mañana.
+
+Ranma se puso de pie de un salto.
+
+**Ranma:** —¡Espera! Entonces, ¿qué pasa con mi compromiso?
+
+**Genma:** —Queda anulado, naturalmente. Tu hermano se ocupará de cumplir nuestra promesa.
+
+**Ranma:** —¡Hermano, eres el mejor!
+
+Akane se volvió hacia él con el ceño fruncido.
+
+**Akane:** —¡Tampoco hace falta que te alegres tanto!
+
+**Ranma:** —¿Pero no eras tú la que no quería casarse conmigo?
+
+**Akane:** —¡Claro que no quería!
+
+**Ranma:** —¡Pues entonces!
+
+**Nabiki:** —Cinco segundos de soltería y ya están discutiendo otra vez. Impresionante.
+
+Kasumi depositó el plato sobre la mesa. Observó a Ifyum durante un instante antes de dirigirse a su padre.
+
+**Kasumi:** —Es una noticia bastante inesperada.
+
+**Sōun:** —¡Lo sé, hija mía! Tu madre habría estado tan contenta de ver este día…
+
+Kasumi sonrió con delicadeza al escuchar la mención de su madre.
+
+**Kasumi:** —Comprendo lo importante que es para ti esa promesa, padre. Procuraré cumplir con mi responsabilidad.
+
+Volvió la mirada hacia Ifyum e inclinó ligeramente la cabeza.
+
+**Kasumi:** —Espero que podamos llevarnos bien, Ifyum-san.
+
+Su voz era amable y serena, aunque sus manos permanecieron entrelazadas sobre el delantal. Apenas conocía al hombre que acababa de convertirse en su prometido.
+
+**Ifyum:** —Igualmente, Kasumi.
+
+Genma se secó una lágrima inexistente.
+
+**Genma:** —¡Qué escena tan conmovedora! Tendō, deberíamos celebrar la boda cuanto antes.
+
+**Sōun:** —¡Podríamos consultar el calendario esta misma tarde!
+
+**Kasumi:** —Padre, quizá sería conveniente que primero pudiera conocer un poco mejor al señor Ifyum.
+
+**Nabiki:** —Una idea revolucionaria, hermana.
+
+Sōun tosió, intentando recuperar la compostura.
+
+**Sōun:** —Bueno, naturalmente. Hay ciertos preparativos que debemos realizar.
+
+Ifyum volvió a tomar su taza.
+
+**Ifyum:** —También hay otro asunto. A partir de ahora me encargaré de administrar el dojo.
+
+Sōun se quedó mirándolo.
+
+**Ifyum:** —Antes de decidir cómo organizarlo, necesito saber cómo funciona actualmente. ¿Cuántos alumnos tienen inscritos?
+
+El silencio que siguió resultó considerablemente menos festivo.
+
+**Sōun:** —Bueno… actualmente…
+
+**Nabiki:** —Ninguno.
+
+Ifyum levantó una ceja.
+
+**Ifyum:** —¿Ninguno?
+
+**Nabiki:** —Exactamente. Cero alumnos que paguen una mensualidad.
+
+Genma se interesó repentinamente por el contenido de su cuenco.
+
+**Sōun:** —¡La escuela Tendō posee una larga y honorable tradición!
+
+**Ifyum:** —No lo dudo. ¿Y cuál es el programa de entrenamiento? ¿Tienen horarios, niveles de formación o un sistema de inscripción?
+
+**Sōun:** —Tradicionalmente hemos adaptado la enseñanza a las necesidades de cada discípulo.
+
+**Nabiki:** —Traducción: tampoco hay un programa de clases.
+
+Akane cruzó los brazos.
+
+**Akane:** —¡Yo entreno todos los días!
+
+**Ifyum:** —Eso está bien, Akane. Pero entrenar a los miembros de la familia no es lo mismo que administrar una escuela abierta al público.
+
+Sōun bajó la mirada hacia su té.
+
+**Ifyum:** —En ese caso, habrá que empezar prácticamente desde cero. Revisaré las instalaciones, organizaré un programa de formación y comenzaré una campaña para captar alumnos.
+
+**Genma:** —¡Excelente! Con mi experiencia como gran maestro, seguramente podremos atraer a numerosos discípulos.
+
+**Ranma:** —¿Vas a trabajar de verdad, viejo?
+
+**Genma:** —¡Por supuesto! Supervisaré las actividades.
+
+**Nabiki:** —Desde el tablero de shōgi, supongo.
+
+***
+
+### Una escuela sin estudiantes
+
+*10:00 de la mañana. Dojo Tendō.*
+
+Después del desayuno, Sōun condujo a Ifyum hasta el edificio de entrenamiento. El suelo de madera estaba limpio y el espacio era amplio, aunque algunos paneles necesitaban reparación. En un rincón descansaban materiales de práctica y un armario con útiles antiguos.
+
+Ifyum recorrió el lugar mientras hacía preguntas. Sōun confirmó que no había horarios públicos vigentes ni una matrícula activa. Kasumi llevaba las cuentas domésticas, pero no existía una contabilidad separada para el dojo.
+
+**Ifyum:** —El espacio es aprovechable. Lo primero será separar las cuentas de la escuela de las de la casa, establecer horarios y preparar clases para principiantes y practicantes avanzados.
+
+**Sōun:** —¡Puedes encargarte de la administración desde hoy! Por supuesto, seguiré aquí para ayudarte con la tradición de nuestra escuela.
+
+**Ifyum:** —Perfecto. Necesitaré conocer los gastos habituales y revisar cualquier registro antiguo de alumnos.
+
+Nabiki, que había seguido al grupo, sonrió.
+
+**Nabiki:** —Puedo conseguir información sobre los otros dojos del barrio. Sus precios, sus horarios y cuánta gente suele asistir.
+
+**Ifyum:** —Eso sería útil.
+
+**Nabiki:** —Naturalmente, mis servicios tienen un precio.
+
+**Akane:** —¡Nabiki! ¡Es nuestro propio dojo!
+
+**Nabiki:** —Precisamente. Si vamos a convertirlo en un negocio, alguien debe empezar a pensar como empresaria.
+
+Ifyum pidió ver los libros antes de aprobar cualquier gasto. También anotó ideas para anunciar la reapertura mediante carteles, folletos en comercios locales y una jornada de demostraciones. Las tarifas y fechas quedarían pendientes hasta terminar la revisión.
+
+Mientras tanto, Ranma llevaba un rato esperando cerca de la entrada.
+
+**Ranma:** —Oye, hermano. Ya que vas a enseñar aquí, podrías entrenar conmigo. Quiero enseñarte cuánto he mejorado.
+
+**Akane:** —¡Yo también quiero participar!
+
+**Ranma:** —¿Tú? Si todavía eres una principiante.
+
+**Akane:** —¡¿Qué has dicho?!
+
+Sōun contempló a sus hijos y futuros familiares discutiendo en el dojo. Por primera vez en mucho tiempo, tenía motivos para imaginarlo lleno de estudiantes.
+
+***
+
+En la cocina, Kasumi sacó una libreta de cuentas de un cajón. Antes de regresar, Akane se acercó a ella.
+
+**Akane:** —Hermana… ¿de verdad estás de acuerdo con todo esto?
+
+Kasumi cerró la libreta con cuidado.
+
+**Kasumi:** —Me ha tomado por sorpresa, Akane. No esperaba comprometerme esta mañana.
+
+**Akane:** —¡Papá ni siquiera te dio tiempo para pensarlo!
+
+**Kasumi:** —Lo sé. Hablaré con Ifyum-san. Hay cosas que debemos conversar antes de casarnos.
+
+Akane permaneció a su lado unos segundos más.
+
+**Akane:** —Si necesitas algo, puedes contar conmigo.
+
+Kasumi le sonrió y le acarició el cabello.
+
+**Kasumi:** —Gracias.
+
+Al regresar al dojo, entregó a Ifyum la libreta de gastos.
+
+**Kasumi:** —Aquí están las cuentas de los últimos meses. Espero que le sirvan.
+
+Luego miró discretamente hacia Sōun y Genma, que ya discutían sobre quién debía telefonear a Nodoka.
+
+**Kasumi:** —Ifyum-san, cuando termine de revisar el dojo, ¿podríamos conversar un momento en privado? Quisiera conocer sus planes para después de la boda.
