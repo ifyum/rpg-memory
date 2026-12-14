@@ -173,3 +173,67 @@ Su expresión recuperó la serenidad habitual.
 **Elizabeth:** —Si su intención es seria, estoy dispuesta a negociar una alianza entre nuestras casas. Me gustaría conocer qué espera de mí como gran duquesa de Hicaruz.
 
 Friede apretó los dientes. Aquella celebración, que había organizado para humillar a su antigua prometida, acababa de convertirse en una negociación matrimonial ante la misma audiencia que había reunido para condenarla.
+
+## Turno 3 — Una acusación sin pruebas
+
+Ifyum respondió sin vacilar.
+
+**Ifyum:** —Mi propuesta es seria. Además, ¿cuál es exactamente el delito?
+
+Se volvió hacia Friede e imitó con exagerada aflicción el tono de sus acusaciones.
+
+**Ifyum:** —¡Ay, maltrató a mi niña! ¡Ay, maltrató a esta persona! ¡Qué mala es! Francamente, no he oído nada que demuestre la existencia de un crimen real.
+
+Un joven noble disimuló una carcajada con una tos. El conde Varell prefirió contemplar el suelo.
+
+**Friede:** —¡Intentó matar a Sylvia empujándola por las escaleras! ¿Le parece poca cosa?
+
+**Elizabeth:** —Esa es una acusación considerablemente más grave que la que formuló hace unos instantes, Alteza. Y sigue siendo falsa.
+
+Friede señaló a Sylvia.
+
+**Friede:** —¡Ella misma me lo contó! ¿Qué otra prueba necesito?
+
+Elizabeth miró al secretario real.
+
+**Elizabeth:** —¿Existe una denuncia escrita? ¿Una declaración de algún testigo presencial? ¿Un informe del médico que atendió a la señorita Lockit?
+
+El funcionario se removió incómodo.
+
+**Secretario real:** —No se me ha presentado ninguno de esos documentos, lady Elizabeth.
+
+**Sylvia:** —¡Pero yo se lo conté a Friede! ¿Por qué tendría que demostrar algo tan horrible?
+
+**Elizabeth:** —Porque está acusándome de intentar quitarle la vida. No estamos discutiendo una descortesía durante la merienda.
+
+Uno de los jóvenes que acompañaban al príncipe avanzó entre los invitados. Era Robert Ati, hijo del comandante de la orden de caballeros.
+
+**Robert:** —¡Su Alteza no tiene por qué tolerar este interrogatorio! La palabra del príncipe debería ser suficiente.
+
+**Elizabeth:** —Robert, ¿presenciaste personalmente lo que asegura la señorita Lockit?
+
+El joven vaciló.
+
+**Robert:** —No. Pero confío en ella.
+
+**Elizabeth:** —Entonces tampoco eres testigo de los hechos.
+
+Algunos invitados comenzaron a murmurar entre sí. Los funcionarios extranjeros prestaban especial atención: una acusación de tentativa de homicidio contra la hija del primer ministro, formulada sin que se hubiera presentado prueba alguna, ya no podía disimularse como una simple disputa sentimental.
+
+Elizabeth volvió hacia Ifyum.
+
+**Elizabeth:** —Agradezco que haya confirmado la seriedad de su propuesta, Excelencia. Estoy dispuesta a discutir sus términos. En cuanto a esta acusación, no tengo inconveniente en someterme a una investigación formal.
+
+Friede dio un paso hacia ella.
+
+**Friede:** —¡No tienes derecho a negociar tu matrimonio como si nada hubiera sucedido! ¡Permanecerás bajo custodia hasta que yo decida qué hacer contigo!
+
+**Elizabeth:** —Entonces deje constancia de su orden y de sus motivos. Y envíe una copia a Su Majestad y a mi padre.
+
+El secretario tomó una hoja de papel. Los guardias aguardaron instrucciones, incómodos ante la perspectiva de obedecer al regente en presencia del gran duque.
+
+Friede miró directamente a Ifyum.
+
+**Friede:** —Excelencia, este es un asunto interno de Haldoria. ¿Pretende intervenir también en las decisiones de nuestra justicia?
+
+Elizabeth permaneció junto a ellos, sin retirar su disposición a negociar el matrimonio.
