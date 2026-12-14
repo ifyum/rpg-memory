@@ -111,3 +111,16 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior b9e44f5c2c19e88269ea2b0158304f76c881066a; nuevo 5eb926bfe8112c59b63166770ba227f763130ea6; commit 52c8450cd1d503357d90223bb54b073a3728ffbc.
 - 04_modificaciones.md: sin cambios.
 Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Turno 8 — 2026-12-14
+Fecha narrativa: 14/05/2004, 11:45–noche, Tokio.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md 98064d386345190a3694a2ff31f772e1a38a48f2; 03_estado_continuidad.md 5eb926bfe8112c59b63166770ba227f763130ea6; 04_modificaciones.md 6eebffad166cc0c210a0073d91caacc25926c908; 05_auditoria.md 6a90f485376eb9ad4a6c58363b5bafbbd2ee76ed.
+Búsqueda web nueva: "Death Note Misa Amane manga May 2004 model personality second Kira volume 4 VIZ". Resultados: https://deathnote.fandom.com/wiki/Misa_Amane (modelo y carácter espontáneo); https://daddyjim.com/death-note/character/Misa-Amane (gratitud y obsesión); https://ifann.net/wiki/character/misa-amane (identidad de segundo Kira previa al encuentro con Light). Fuentes secundarias consultadas mediante resultados, no lectura íntegra del manga. Conversaciones, cena y pensamientos originales. Se mantiene divergencia autorizada.
+GATE A: aprobado. Se integra llegada a las 18:00 y preferencia afectiva expresada por jugador sin atribuir declaración de amor.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 98064d386345190a3694a2ff31f772e1a38a48f2; nuevo 6bea148d8d2ae969758c4b62b0cd80b2bc25e13e; commit 043c28e02ef0ddf899c4e1b358ecc455a279fbab.
+- 03_estado_continuidad.md: anterior 5eb926bfe8112c59b63166770ba227f763130ea6; nuevo 852d9a3526f0bcba3d53e15ab47af6a63343affc; commit d27319e9489a4f8dce9b9c30622d9f4c9ef51b50.
+- 04_modificaciones.md: sin cambios.
+Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
