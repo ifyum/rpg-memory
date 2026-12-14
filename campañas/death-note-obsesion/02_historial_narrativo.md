@@ -1907,3 +1907,78 @@ Rem permaneció junto a ella, observándola. La conversación del día anterior 
 ## Corrección de continuidad — turnos 35 y 36
 
 Corrección expresa del jugador: Rem no estaba presente durante los acontecimientos de la sala ni del vestidor de los turnos 35 y 36, el 1 de junio de 2004 por la tarde. Quedan anuladas sus apariciones, observaciones y conversaciones atribuidas en esos dos turnos. Misa estuvo sola al retirarse al vestidor. No atribuir a Rem conocimiento de esos acontecimientos. No se modifica su presencia en escenas anteriores ni se establece su ubicación actual.
+
+
+## Versión corregida del turno 36, entregada tras la rectificación
+
+*Martes, 1 de junio de 2004. 19:23. Residencia de Ifyum.*
+
+Ifyum le explicó que quería comprobar hasta dónde llegaba su disposición a obedecerlo.
+
+Misa contempló el collar y la correa durante unos segundos. Finalmente, accedió a la prueba.
+
+Cuando terminó el paseo por la casa, Misa dejó los accesorios sobre la mesa. Tenía las mejillas sonrojadas y evitó momentáneamente la mirada de su novio.
+
+***Pensamientos de Misa:*** *«Nunca imaginé que terminaría haciendo algo así por un hombre. Me da muchísima vergüenza, pero quería saber si conseguiría impresionarlo. ¿Estará satisfecho conmigo ahora?».*
+
+**Misa:** —¿Era eso lo que querías comprobar?
+
+Intentó sonreír y soltó una pequeña risa nerviosa.
+
+**Misa:** —Eres bastante extraño, ¿sabes?
+
+Recogió su libro de español y se dirigió al vestidor para cambiarse de ropa.
+
+Una vez sola, se sentó frente al espejo y contempló su reflejo. Levantó la mano derecha, observando el anillo que compartía con Ifyum.
+
+***Pensamientos de Misa:*** *«Ayer estábamos hablando de casarnos. Hoy estoy aquí, preguntándome qué pensará de mí después de lo que acabo de hacer. ¿Por qué me importa tanto su aprobación? Incluso cuando me avergüenza, sigo deseando que esté contento conmigo. Quiero ser especial para él. Quiero que nunca encuentre a otra mujer que ocupe mi lugar».*
+
+Misa suspiró, se cambió de ropa y regresó a la sala para reunirse con Ifyum.
+
+**Misa:** —Amor… ¿qué quieres cenar hoy?
+
+*Martes, 1 de junio de 2004. 19:35. Residencia de Ifyum.*
+
+Ifyum la miró con evidente satisfacción y se sentó en el sofá.
+
+**Ifyum:** —Eso me gusta de ti, que obedeces sea lo que sea que te pida. Creo que sí te amo. Ven, vamos a cenar fuera. Yo invito.
+
+Misa se quedó inmóvil.
+
+**Misa:** —Espera… ¿qué acabas de decir?
+
+Por un momento olvidó por completo la invitación a cenar. Se acercó al sofá y se sentó junto a él.
+
+**Misa:** —¿Que crees que me amas?
+
+Sus ojos comenzaron a humedecerse. Había escuchado tantas veces de sus labios que nunca llegaría a amarla que aquella posibilidad la tomó desprevenida.
+
+Lo abrazó espontáneamente.
+
+**Misa:** —¡Te amo, Ifyum! ¡No sabes cuánto!
+
+***Pensamientos de Misa:*** *«¿De verdad está empezando a enamorarse de mí? Ayer me dijo que nunca lo haría. He esperado tanto escuchar esas palabras… Aunque me inquieta que me las haya dicho precisamente después de lo ocurrido. Quiero creer que también siente algo por mí cuando simplemente estamos juntos».*
+
+Misa se secó los ojos y soltó una pequeña carcajada.
+
+**Misa:** —¡Mira cómo me has puesto! Ahora tendré que retocarme el maquillaje.
+
+Se levantó para buscar su bolso, mucho más animada que unos minutos antes.
+
+---
+
+*20:20. Restaurante en Tokio.*
+
+Sentada frente a Ifyum, Misa apenas prestaba atención a la carta. De vez en cuando levantaba la mirada y sonreía. La conversación de aquella tarde seguía ocupando sus pensamientos.
+
+**Misa:** —¿Sabes? Esta mañana pensaba comprar mi libro de español y enseñarte lo que aprendiera. No imaginaba que terminaríamos celebrando algo así.
+
+Le mostró su mano derecha, donde llevaba el anillo de plata.
+
+**Misa:** —Ahora tengo todavía más ganas de que conozcamos Chile juntos algún día.
+
+***Pensamientos de Misa:*** *«Dijo que cree que me ama. No que esté seguro. Pero es la primera vez que admite esa posibilidad. Quiero que esta noche sea bonita. No quiero pasarla pensando en qué debo hacer para que vuelva a decírmelo».*
+
+Dejó la carta sobre la mesa y le tomó la mano.
+
+**Misa:** —Amor, ¿cuándo empezaste a sentir que quizá podías enamorarte de mí?
