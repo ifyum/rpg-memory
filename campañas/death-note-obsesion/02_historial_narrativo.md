@@ -529,3 +529,71 @@ Luego se quedó contemplando sus dedos entrelazados con los de él.
 Se levantó para recogerlo. Antes de regresar, comprobó su aspecto en el espejo y se arregló rápidamente el cabello.
 
 **Misa:** —Será nuestra primera fotografía como novios. Quiero guardarla en mi teléfono.
+
+*13 de mayo de 2004. 21:10. Residencia de Ifyum.*
+
+**Ifyum:** —No tengo problemas con las fotos ni con esas cosas. Si quieres abrazarme o algo así, no te contengas.
+
+Misa bajó el teléfono y lo miró con sorpresa.
+
+**Ifyum:** —La verdad es que soy más meloso de lo que parezco. Solo que no me gusta decirlo, así que tranquila.
+
+Una sonrisa enorme apareció en el rostro de la joven.
+
+**Misa:** —¡¿En serio?! ¡Con esa cara tan seria que pones siempre!
+
+Se acomodó inmediatamente junto a él, rodeándolo con un brazo. Levantó el teléfono y tomó una fotografía de ambos. Al comprobar el resultado, soltó una carcajada.
+
+**Misa:** —¡Pareces un empresario al que están fotografiando para el periódico! Ven, otra.
+
+Esta vez, Misa apoyó la cabeza contra su hombro. Después de tomar varias fotografías, escogió su favorita como fondo de pantalla.
+
+*Pensamientos de Misa: «¡Todo este tiempo creyendo que le molestaban mis abrazos! Resulta que también le gusta que sea cariñosa. Qué hombre tan complicado… ¿Por qué no me lo dijo antes?»*
+
+**Misa:** —Entonces, cuando llegues del trabajo, ¿puedo recibirte con un abrazo y un beso?
+
+**Ifyum:** —Claro.
+
+Misa lo abrazó de nuevo, esta vez sin apresurarse a separarse.
+
+**Misa:** —¡Me encanta vivir contigo!
+
+La noche transcurrió entre conversaciones, fotografías y pequeñas bromas. Cuando llegó la hora de dormir, Misa se acomodó junto a él y le deseó buenas noches con un beso.
+
+Durante un rato permaneció despierta, contemplando la luz tenue que entraba por la ventana.
+
+*Pensamientos de Misa: «Hace unas horas tenía miedo de que me dijera que no podía quedarme. Ahora estoy aquí. Sé que todavía no me ama, pero me gusta descubrir estas pequeñas cosas de él. Quiero conocer todas las que aún no me ha contado».*
+
+---
+
+*Viernes, 14 de mayo de 2004. 07:30.*
+
+Misa despertó de buen humor. Antes de salir a trabajar, completó su inscripción como residente en la recepción del edificio. Volvió al apartamento para recoger el bolso y despedirse de Ifyum.
+
+**Misa:** —Hoy tengo la entrevista. ¡Deséame suerte!
+
+Le dio un beso y salió, llevando consigo su nueva llave.
+
+Horas después, en el estudio de una revista de moda, la entrevistadora le preguntó si tenía tiempo para el amor entre tantos compromisos profesionales.
+
+**Misa:** —¡Por supuesto! De hecho, tengo novio.
+
+La entrevistadora levantó las cejas. Sachiko, que presenciaba la conversación desde un extremo del estudio, dejó de revisar sus papeles.
+
+**Entrevistadora:** —¿Es alguien del mundo del espectáculo?
+
+**Misa:** —No. Es empresario. Y es increíblemente inteligente.
+
+*Pensamientos de Misa: «¡Por fin puedo decirlo en voz alta! Quiero que sepa que estoy orgullosa de estar con él».*
+
+**Entrevistadora:** —¿Y podemos saber quién es el afortunado?
+
+Misa sonrió.
+
+**Misa:** —Eso me lo voy a guardar por ahora. ¡Pero no porque quiera esconderlo!
+
+La entrevistadora anotó la respuesta. La revista todavía tardaría en publicarse, pero la noticia ya había despertado la curiosidad del equipo.
+
+Al terminar, Misa sacó su teléfono y envió un mensaje a Ifyum.
+
+*«¡Ya les conté que tengo novio! ♡ ¿A qué hora vuelves hoy? Tengo ganas de preparar la cena contigo».*
