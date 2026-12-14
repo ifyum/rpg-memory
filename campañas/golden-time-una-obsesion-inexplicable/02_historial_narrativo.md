@@ -767,3 +767,63 @@ Entró en el salón y dejó sus cosas junto al sofá.
 Se sentó junto a Rubén.
 
 **Kōko:** —Les dije que regresaría antes de las diez. Pero me gustaría que vinieras a cenar con nosotros el viernes. ¿Qué te parece?
+
+**Ifyum:** —Claro. Pero antes de ir a tu casa, ¿quieres pasar a repetir lo de anoche? Te extrañé.
+
+Kōko lo miró con los ojos muy abiertos. De todas las cosas que esperaba escuchar, aquella última frase fue la que más le gustó.
+
+**Kōko:** —¿Me extrañaste? ¡Y yo pensando que era la única que había pasado el día mirando el reloj!
+
+Se acercó y lo besó.
+
+**Kōko:** —Sí, quiero. Aunque esta noche tendré que regresar a casa. Si llego tarde, mis padres serán capaces de venir personalmente a buscarme.
+
+Dejó el teléfono sobre la mesa y tomó a Rubén de la mano. Ambos decidieron disfrutar de aquel tiempo juntos en privado.
+
+---
+
+*21:35. Apartamento de Ifyum.*
+
+Kōko terminó de arreglarse frente al espejo y recogió su bolso. Miró su nueva llave con una sonrisa.
+
+**Kōko:** —Mañana podré entrar sin llamar al timbre. ¡Qué maravilla!
+
+Antes de salir, lo abrazó y le dio un beso de despedida.
+
+**Kōko:** —Gracias por aceptar la cena del viernes. Papá es cirujano cardíaco y mamá neurocirujana. Están acostumbrados a hacer preguntas difíciles, así que te advierto que no será una conversación precisamente superficial.
+
+---
+
+*21:58. Residencia de la familia Kaga.*
+
+Su padre levantó la vista al escuchar la puerta. Todavía llevaba la camisa que había usado en el trabajo.
+
+**Kōko:** —¡He vuelto! Rubén ha aceptado venir el viernes.
+
+**Padre de Kōko:** —Bien. Al menos podremos hablar con él.
+
+**Madre de Kōko:** —Kōko, ven un momento. Quiero preguntarte algo. ¿Estás tomando precauciones?
+
+La joven se sonrojó.
+
+**Kōko:** —¡Mamá!
+
+**Madre de Kōko:** —Soy médica, Kōko. No hay necesidad de que te avergüences conmigo. Pero tampoco quiero que actúes sin pensar en las consecuencias.
+
+**Kōko:** —Sí, me estoy cuidando. Esta mañana incluso fui a una clínica.
+
+Su padre se llevó una mano a la frente.
+
+**Padre de Kōko:** —Tres días. ¡En tres días has conseguido que tengamos más cosas de las que hablar que en los últimos tres meses!
+
+Kōko hizo un mohín.
+
+**Kōko:** —Pues acostúmbrate, papá. Es mi novio y no pienso esconderlo.
+
+Su padre suspiró. La conocía demasiado bien como para creer que una simple prohibición resolvería el problema.
+
+**Padre de Kōko:** —El viernes, a las siete y media. Díselo.
+
+Kōko subió a su habitación y envió el mensaje antes de cambiarse.
+
+**Kōko (mensaje):** —¡Ya estoy en casa! Viernes a las 19:30. Y mañana quiero volver a verte. Te quiero. ♡
