@@ -341,3 +341,89 @@ Corrigió mentalmente la expresión.
 *Mi futuro esposo. Tendré que acostumbrarme a llamarlo así.*
 
 Regresó a sus informes con una discreta sonrisa de satisfacción.
+
+## Turno 006
+
+### Capítulo II — Los intereses de una familia
+
+*8 de noviembre de 1932, 10:15. Berun.*
+
+La primera noticia llegó antes del almuerzo.
+
+El Estado Mayor había aprobado la reasignación de la coronel von Degurechaff a la Dirección de Administración y Servicios del Ejército, en la capital imperial. Conservaría su rango, sueldo y antigüedad. Su incorporación sería efectiva el 11 de noviembre, una vez entregadas sus responsabilidades anteriores.
+
+Manuel había conseguido que el destino se encontrara en el distrito ministerial, a escasa distancia de la residencia urbana de los Hicaruz. Era un puesto de supervisión administrativa, no un destino provisional sujeto a una nueva campaña en el frente.
+
+Tanya leyó la orden dos veces. Después comprobó las firmas y la fecha de entrada en vigor.
+
+*Once de noviembre. Un despacho en Berun. Horario regular. Y he conservado el sueldo de coronel.*
+
+Por primera vez, una solicitud de traslado no había terminado convirtiéndose en una nueva oportunidad para demostrar su valor en combate.
+
+**Tanya:** —Extraordinario. Verdaderamente extraordinario.
+
+Guardó el documento en su cartera. Aquella noche tendría la oportunidad de agradecer personalmente a los responsables.
+
+---
+
+*19:30. Residencia urbana de la Casa Hicaruz.*
+
+María Angélica había preparado una cena para cuatro personas. Había ordenado utilizar el comedor privado en lugar del gran salón de recepciones: no deseaba que aquella primera reunión familiar pareciera una audiencia diplomática.
+
+Ifyum llegó antes que su prometida. Encontró a su madre revisando la disposición de la mesa y a Manuel junto a una ventana, leyendo el periódico de la tarde.
+
+**Manuel:** —Ya está hecho, hijo. La coronel permanecerá en Berun. Su nuevo despacho queda a unos minutos en automóvil de esta casa.
+
+**Ifyum:** —Excelente, padre. Es exactamente lo que le prometí.
+
+**María Angélica:** —Y ahora espero que me permitas ocuparme de los asuntos de la boda. Después de tantos años, no pienso conformarme con una ceremonia improvisada.
+
+Cuando anunciaron a Tanya, los tres salieron a recibirla. La oficial había escogido un uniforme de gala, con sus condecoraciones y el cabello cuidadosamente recogido.
+
+**Ifyum:** —Bienvenida. Permítame presentarle a mis padres, Manuel y María Angélica Hicaruz.
+
+**Tanya:** —Es un honor conocerlos. Les agradezco su invitación.
+
+**Manuel:** —El honor es nuestro, coronel. Su trayectoria precede a su nombre.
+
+**María Angélica:** —Bienvenida a nuestra casa, Tanya. Mi hijo me ha comunicado que han acordado comprometerse. Estoy encantada.
+
+La madre del gran duque le ofreció el brazo y la condujo al comedor. Tanya aceptó el gesto con una cortesía impecable.
+
+Durante los primeros minutos conversaron sobre la capital, las condiciones de vida de los oficiales y la duración de la guerra. Cuando sirvieron el plato principal, Manuel abordó el asunto que los había reunido.
+
+**Manuel:** —Imagino que ya habrá recibido su nueva orden de destino.
+
+**Tanya:** —Esta mañana, excelencia. Debo agradecerle personalmente su intervención. El resultado ha superado mis expectativas.
+
+**Manuel:** —Mi hijo me explicó lo acordado. No tendría sentido que la futura gran duquesa permaneciera lejos de la capital mientras organizamos el matrimonio.
+
+Tanya dejó los cubiertos sobre el plato.
+
+**Tanya:** —En efecto. También me ha hablado de la posibilidad de solicitar mi retiro definitivo llegado el momento.
+
+**Manuel:** —Es viable. Con sus años de servicio y su historial, existen argumentos suficientes para tramitar una jubilación extraordinaria. Me ocuparé personalmente de negociar la autorización correspondiente. Naturalmente, habrá que formalizarla por los conductos imperiales.
+
+*Así que no se trata de una promesa vacía. El traslado ya está firmado y su padre acaba de confirmar que se ocupará del retiro.*
+
+María Angélica intervino antes de que la conversación se transformara por completo en una reunión ministerial.
+
+**María Angélica:** —En cuanto a su formación, querida, tendrá profesores particulares de protocolo, legislación nobiliaria y administración patrimonial. Aunque, por lo que he oído de usted, sospecho que algunas de esas materias le resultarán bastante sencillas.
+
+**Tanya:** —Tengo cierta experiencia administrativa. Me interesaría especialmente estudiar la estructura empresarial y financiera de la familia.
+
+Manuel sonrió.
+
+**Manuel:** —Eso me agrada. No abundan las personas que desean leer balances durante una cena.
+
+**Ifyum:** —Creo que se entenderán bastante bien en ese aspecto.
+
+María Angélica miró alternativamente a su hijo y a Tanya.
+
+**María Angélica:** —Bien. Hay un asunto que debemos resolver antes de comenzar a preparar el anuncio oficial. ¿Cuándo desean celebrar la boda? Podemos organizarla en diciembre si prefieren no esperar hasta la primavera.
+
+Tanya dirigió la mirada hacia Ifyum.
+
+**Tanya:** —Por mi parte, diciembre sería perfectamente viable. Mi nuevo destino facilita considerablemente las formalidades.
+
+Manuel dejó su copa sobre la mesa, satisfecho. Después de tantos años insistiendo en la sucesión familiar, finalmente tenía ante sí una conversación sobre la fecha del matrimonio de su hijo.
