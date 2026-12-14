@@ -1277,3 +1277,45 @@ Se quedó contemplándolo unos instantes.
 **Misa:** —Aunque creo que tendré que acostumbrarme a que otras chicas también sepan quién eres.
 
 La sonrisa de Misa seguía allí, pero el último comentario había sido bastante menos juguetón que los anteriores.
+
+*Jueves, 27 de mayo de 2004. 19:17. Residencia de Ifyum.*
+
+**Ifyum:** —Espero entonces que les dejes claro que estoy contigo.
+
+Misa levantó la cabeza y sonrió.
+
+**Misa:** —¡Por supuesto! Si supieras la cantidad de veces que he hablado de ti hoy…
+
+Le mostró nuevamente la fotografía de la revista.
+
+**Misa:** —Hasta mis compañeras se saben tu nombre. Y cuando alguna me dice que eres atractivo, le recuerdo que tienes novia.
+
+Se inclinó para besarlo y volvió a acomodarse en su regazo.
+
+*Pensamientos de Misa: «Me pide que deje claro que estamos juntos. ¡Es precisamente lo que llevo deseando desde que lo conocí! Aunque espero que él también se lo diga a las mujeres que se interesen por él. No me gustaría enterarme de que alguna cree tener una oportunidad».*
+
+**Misa:** —Aunque, si alguna mujer intenta conquistarte, espero que también le enseñes nuestro anillo.
+
+Lo dijo con una sonrisa, pero no estaba bromeando del todo.
+
+---
+
+*Viernes, 28 de mayo de 2004. 16:30. Agencia de talentos.*
+
+La noticia había comenzado a circular entre los admiradores de Misa. Algunos habían dejado mensajes de felicitación en su página de admiradores; otros expresaban su decepción al descubrir que tenía pareja.
+
+Sachiko le mostró una selección de los comentarios impresos.
+
+**Sachiko:** —Hay opiniones de todo tipo. No te tomes demasiado a pecho las negativas.
+
+**Misa:** —No voy a fingir que estoy soltera solamente porque a algunos no les guste mi novio.
+
+Entre los mensajes encontró uno que decía que ambos formaban una bonita pareja. Lo leyó dos veces, satisfecha. Sin embargo, otro comentario se preguntaba qué podía tener en común una modelo de diecinueve años con un empresario de treinta y seis.
+
+Misa dejó la hoja sobre el escritorio.
+
+*Pensamientos de Misa: «No saben nada de nosotros. No saben cuánto tiempo esperé para estar con él. Aunque… si alguien me preguntara por qué está conmigo, ¿podría responder con algo más que porque le resulto atractiva? No quiero que todo el mundo conozca esa parte de nuestra relación».*
+
+Guardó el comentario favorable en su bolso y dejó los demás sobre la mesa.
+
+Aquella tarde decidió que, por mucho que disfrutara haciendo público su noviazgo, había cosas que deseaba conservar únicamente entre ella e Ifyum.
