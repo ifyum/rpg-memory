@@ -427,3 +427,81 @@ Tanya dirigió la mirada hacia Ifyum.
 **Tanya:** —Por mi parte, diciembre sería perfectamente viable. Mi nuevo destino facilita considerablemente las formalidades.
 
 Manuel dejó su copa sobre la mesa, satisfecho. Después de tantos años insistiendo en la sucesión familiar, finalmente tenía ante sí una conversación sobre la fecha del matrimonio de su hijo.
+
+## Turno 007
+
+*8 de noviembre de 1932, 20:15. Residencia urbana de los Hicaruz.*
+
+Ifyum se encogió de hombros y continuó cenando.
+
+**Ifyum:** —Por mí no hay problema. Si quieren una gran boda, adelante. Solo les pido que no me hagan participar en la organización. Haré lo que me digan; preparen todo como gusten. No sé si mi prometida tendrá algo que decir, pero al menos yo no tengo objeciones.
+
+María Angélica dejó escapar una risa.
+
+**María Angélica:** —Treinta y seis años esperando este momento y, cuando finalmente llega, me entregas toda la organización. Magnífico.
+
+**Manuel:** —No te quejes, querida. Es exactamente lo que querías.
+
+Tanya consideró brevemente la cuestión.
+
+**Tanya:** —Tampoco tengo preferencias particulares respecto a la ceremonia. Si me permiten revisar el calendario para que no interfiera con mi incorporación al nuevo destino, estaré satisfecha.
+
+**María Angélica:** —Entonces propongo el diez de diciembre. Tenemos poco más de un mes, pero contamos con personal suficiente. Será una ceremonia digna de nuestra casa.
+
+**Tanya:** —Perfectamente razonable.
+
+*Una fecha concreta, responsabilidades delegadas y ninguna reunión innecesaria. Excelente.*
+
+**Manuel:** —Informaré personalmente a Su Majestad del compromiso. No sería apropiado que se enterara por los periódicos.
+
+**Ifyum:** —De acuerdo. Avísenme cuando necesiten que me pruebe el traje o firme algún documento.
+
+**María Angélica:** —Y procura no desaparecer el día de la boda.
+
+**Ifyum:** —Eso sí puedo prometértelo.
+
+Tanya disimuló una sonrisa detrás de su copa. Aquella familia discutía la organización de un matrimonio con una naturalidad sorprendentemente parecida a la de un consejo de administración.
+
+---
+
+*11 de noviembre de 1932. Berun.*
+
+Tanya se incorporó a su nuevo destino. Su despacho disponía de calefacción, teléfono, una secretaria y una ventana desde la que se divisaban los tejados del distrito ministerial. La mayor parte de sus responsabilidades consistía en revisar expedientes presupuestarios y supervisar procedimientos administrativos.
+
+Al terminar su primera jornada, descubrió que podía abandonar el edificio sin que nadie le comunicara una nueva emergencia.
+
+*Esto es lo que debió ocurrir hace años.*
+
+Esa misma semana, tras una audiencia privada de Manuel con el emperador, la Casa Hicaruz anunció oficialmente el compromiso. La noticia se extendió por los círculos aristocráticos y las oficinas militares. Algunos nobles lamentaron haber perdido la oportunidad de vincular sus familias a los Hicaruz. Otros consideraron que la reputación militar de Tanya constituía un activo político notable en tiempos de guerra.
+
+En el ejército, la noticia produjo una sorpresa considerable. La coronel que llevaba años acumulando ascensos y condecoraciones iba a convertirse en gran duquesa.
+
+Mientras Ifyum continuaba atendiendo sus empresas, María Angélica se hizo cargo de los preparativos. La lista de invitados, los músicos, los sastres y la recepción quedaron bajo su dirección. Tanya recibió copias del calendario y empezó sus lecciones de protocolo después de la jornada laboral.
+
+---
+
+*18 de noviembre de 1932. Palacio Hicaruz.*
+
+Aquella tarde, María Angélica y Tanya visitaron la residencia de Ifyum. Konrad las recibió en la biblioteca, donde el gran duque trabajaba.
+
+**María Angélica:** —Hijo, la fecha está confirmada. El diez de diciembre. La Casa Imperial ha comunicado que enviará representación oficial.
+
+**Ifyum:** —Excelente. Veo que todo marcha bien.
+
+**María Angélica:** —Así es. Tu prometida ha resultado bastante útil. Encontró varios gastos duplicados en los presupuestos de la recepción.
+
+**Tanya:** —El proveedor había incluido el alquiler del mobiliario dos veces. Me pareció innecesario pagar por el mismo servicio.
+
+**María Angélica:** —Y yo que pensaba enseñarle a administrar una casa.
+
+Tanya colocó una carpeta sobre el escritorio de Ifyum.
+
+**Tanya:** —A propósito, excelencia, su madre me ha facilitado una introducción al patrimonio familiar. Hay algo que ha llamado mi atención: poseen participaciones en distintas compañías que mantienen entre sí contratos de suministro. Me gustaría estudiar sus balances cuando disponga de tiempo.
+
+No había buscado aquella oportunidad por obligación matrimonial. Después de tantos años dedicados al ejército, la perspectiva de volver a ocuparse de empresas, presupuestos y decisiones económicas despertaba un interés genuino en ella.
+
+**María Angélica:** —En cuanto a la boda, no tienes que preocuparte por nada más, hijo. Te avisaremos cuando sea necesario.
+
+Tanya miró la carpeta y después al gran duque.
+
+**Tanya:** —Si no tiene inconveniente, me gustaría empezar por el banco de la familia. Hace tiempo que deseo trabajar con algo que no lleve un sello del Ministerio de Guerra.
