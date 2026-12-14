@@ -709,3 +709,23 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 34087f20b6a3cfde0672dad9537651bee430d216; blob 50ecd73c4715cef74ea10d34711dbc3893b2ec12; commit 37f786cb65f4f98bc16ebae45a46d3565098c94d; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior dc91db0d13f66dac995d43d8dda7fe2ba01ae702; blob 0ed12050d88665582f61b7b14412c55084ee72b2; commit d285301de26f6c4d34f35d10e6716d310ffc3c69; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
+
+## Turno 59 — 2026-12-14
+Campaña: BEASTARS — El lobo blanco del norte. Día 38, domingo, 10:46–10:55, Cherryton.
+Normativa enumerada y recuperada por conector de fuentes/ main; versiones coincidentes con las previamente consultadas:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (apartados 28, 55, 89); 02_historial_narrativo.md 50ecd73c4715cef74ea10d34711dbc3893b2ec12 (turno 58); 03_estado_continuidad.md 0ed12050d88665582f61b7b14412c55084ee72b2 (turnos 57–58); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b (Vinterhaven); 05_auditoria.md 530910efb4d98ec9b75d3fe1b508e6bc926dfabb. Recuperados archivos y extractos pertinentes.
+Búsqueda web efectiva: «Beastars Riz personality strength bear suppressants Tem friendship anime season 2».
+- https://beastars.fandom.com/wiki/Riz — supresores ficticios y racionalización de amistad con Tem.
+- https://beastars.fandom.com/es/wiki/Riz — fachada amable y fuerza contenida.
+- https://beastars.fandom.com/wiki/Riz/Relationships — amistad previa con Tem.
+- https://beastars.fandom.com/wiki/Episode_19 — contexto de medicación y perspectiva de Riz.
+Consultados resultados, no páginas completas. Vinterhaven es original; empujón ficticio solicitado y reacción original. No se valida afirmación del protagonista sobre leyes locales como canon. GATE A: APROBADO.
+Escrituras:
+- 02_historial_narrativo.md: SHA anterior 50ecd73c4715cef74ea10d34711dbc3893b2ec12; blob a4f2e82a391acf2c88d1a0ebe4d33de5675c5b62; commit f297e7a67b151caad6a1c1d76c6e49264221e202; primera comprobación no coincidió, relectura posterior confirmó SHA y escena completa.
+- 03_estado_continuidad.md: SHA anterior 0ed12050d88665582f61b7b14412c55084ee72b2; blob d323d45effe5cb114a857cd6bb829c00ce99273d; commit 11545b48c259bdbebc3526553543cd428d658b8d; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
