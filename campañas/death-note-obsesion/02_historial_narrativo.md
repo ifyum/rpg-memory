@@ -1,0 +1,181 @@
+# DEATH NOTE — OBSESIÓN
+
+## Capítulo I — Una devoción peligrosa
+
+*Tokio, Japón. Jueves, 13 de mayo de 2004. 07:42.*
+
+El primer sonido de aquella mañana no fue el despertador, sino el timbre de la entrada.
+
+Ifyum Hicaruz acababa de terminar su entrenamiento. Con el cabello negro recogido, una camiseta gris y una taza de café recién servido, revisaba en el ordenador de su despacho las cifras del último trimestre de su empresa.
+
+El timbre volvió a sonar.
+
+Ifyum: —Más vale que sea importante.
+
+La pantalla del videoportero mostró una figura familiar. Una joven rubia, con dos coletas altas, una chaqueta negra y una bolsa de papel entre los brazos, agitaba la mano frente a la cámara.
+
+Misa Amane.
+
+Misa: —¡Buenos días! ¡Misa ha venido a verte!
+
+Ifyum pulsó el botón de apertura.
+
+Ifyum: —Son las siete de la mañana.
+
+Misa: —¡Casi las ocho!
+
+Ifyum: —Eso no mejora tu argumento.
+
+Cuando abrió la puerta, ella se adelantó para abrazarlo. La bolsa quedó momentáneamente atrapada entre ambos.
+
+Misa: —¡Te extrañé muchísimo!
+
+Ifyum: —Nos vimos el lunes.
+
+Misa: —¡Exactamente! ¡Han pasado tres días!
+
+Se separó con una sonrisa, levantó la bolsa y anunció que había comprado el desayuno. Llevaba un vestido oscuro, botas y una gargantilla de encaje. Su aspecto contrastaba con la expresión radiante que reservaba para aquellos encuentros.
+
+Se conocían desde hacía cinco meses. Habían coincidido durante una recepción de una empresa de publicidad que contrataba servicios informáticos de Ifyum. Él había conversado con ella sin pedirle una fotografía, un autógrafo ni mostrar especial interés por su fama.
+
+Desde entonces, Misa había encontrado innumerables motivos para volver a verlo.
+
+No eran novios. Al menos, nunca habían acordado serlo.
+
+En la cocina, Misa dispuso dos recipientes sobre la mesa y se sentó frente a él.
+
+Misa: —Ayer terminé una sesión para una revista. El fotógrafo dijo que las fotos quedaron preciosas. Te traje unas copias.
+
+Sacó un sobre. Ifyum examinó las fotografías durante unos instantes.
+
+Ifyum: —La iluminación es buena. Han hecho un trabajo profesional.
+
+Misa: —¿Y yo?
+
+Ifyum levantó la mirada.
+
+Ifyum: —Sales bien.
+
+Misa: —¡Qué poco entusiasmo! ¿No podrías decir que soy preciosa, al menos una vez?
+
+Ifyum: —Estoy bastante seguro de que ya sabes que eres atractiva.
+
+Ella apoyó la barbilla sobre las manos.
+
+Misa: —Pero quiero escucharlo de ti.
+
+El teléfono móvil de Misa vibró sobre la mesa. En la pequeña pantalla apareció el nombre de su representante, Sachiko Moriyama.
+
+Misa: —Ay, no…
+
+Contestó.
+
+Misa: —¡Sí, sí! Ya estoy despierta.
+
+La voz de la mujer se escuchó tenuemente desde el otro extremo.
+
+Sachiko: —Tienes una prueba de vestuario a las nueve y media. El coche estará en tu apartamento dentro de veinte minutos.
+
+Misa: —Es que estoy desayunando fuera.
+
+Sachiko: —Entonces dime dónde estás y organizaremos que te recojan. No podemos volver a retrasar al equipo.
+
+Misa miró a Ifyum, después a las fotografías.
+
+Misa: —Está bien. Te llamaré en un momento.
+
+Colgó y comenzó a comer, aunque había perdido parte de su entusiasmo.
+
+Misa: —¿Tienes mucho trabajo hoy?
+
+Ifyum: —Una reunión a las diez. Después tengo que revisar una propuesta comercial.
+
+Misa: —¿Y esta noche?
+
+Ifyum: —Todavía no lo sé.
+
+Misa: —Entonces no hagas planes. ¡Podemos cenar juntos!
+
+Antes de que él respondiera, el presentador de la televisión, encendida a bajo volumen en la sala, mencionó una vez más el nombre que llevaba meses dominando las conversaciones de Japón.
+
+Kira.
+
+El programa mostraba imágenes de archivo de la policía y un debate entre especialistas sobre las muertes inexplicables de delincuentes. La sociedad estaba dividida entre quienes consideraban a Kira un asesino y quienes lo aclamaban como un salvador.
+
+Misa dejó los cubiertos.
+
+Misa: —Creo que algunas personas estarían vivas si Kira hubiera aparecido antes.
+
+Ifyum observó el cambio de expresión de la joven.
+
+Conocía la muerte de sus padres. Ella se lo había contado meses atrás, sin entrar demasiado en los detalles.
+
+Ifyum: —Supongo que es difícil separar lo que te ocurrió de lo que piensas sobre él.
+
+Misa: —No es solo eso…
+
+Permaneció callada unos segundos. Después miró de nuevo su taza.
+
+Misa: —¿Sabes? No me gusta imaginar que pueda pasarte algo.
+
+Ifyum: —No soy un delincuente buscado por la policía, Misa.
+
+Misa: —Ya lo sé. No hablaba de Kira.
+
+El teléfono fijo del despacho sonó. Ifyum se levantó y respondió en español.
+
+María Angélica: —¡Hijo! Por fin te encuentro. Ayer intenté llamarte y no contestaste.
+
+Ifyum: —Estaba trabajando, mamá. Estoy bien.
+
+María Angélica: —Tu padre dice que podríamos viajar a Japón este año. No hemos comprado nada todavía, pero queremos hablar contigo antes.
+
+Ifyum: —Envíenme las fechas que están considerando y las reviso.
+
+Desde la cocina, Misa escuchó la conversación sin comprender el español. Cuando Ifyum regresó, lo recibió con una curiosidad que no se molestó en disimular.
+
+Misa: —¿Quién era?
+
+Ifyum: —Mi madre.
+
+Misa: —¡Oh! ¿Le has hablado de mí?
+
+Ifyum: —No.
+
+La respuesta fue tan inmediata que ella se quedó inmóvil un instante.
+
+Misa: —Ah… Bueno. Quizá cuando vengan pueda conocerlos.
+
+Guardó las fotografías en su sobre, excepto una, que dejó sobre la mesa.
+
+A las ocho y diez, el teléfono móvil de Ifyum recibió una llamada de su director de operaciones, Kenji Takamura.
+
+Kenji: —Presidente, tenemos un problema con la propuesta de Tōsei. Han cambiado las condiciones de exclusividad después de nuestra última reunión. Quieren una respuesta esta mañana.
+
+Ifyum: —Envíame el documento. Revisaré exactamente qué modificaron antes de reunirnos.
+
+Kenji: —Entendido. Hay otra cosa. Su director comercial insiste en hablar personalmente con usted. Dice que tiene una oferta que no figura en el contrato.
+
+Ifyum: —Entonces tendremos que escuchar qué ofrece antes de decidir nada.
+
+Al terminar la llamada, encontró a Misa de pie junto a la mesa, con su bolso colgado del hombro. Había recibido otro mensaje de Sachiko y ya no podía aplazar la salida.
+
+Misa: —Tengo que irme. Pero antes…
+
+Sacó de su bolso una pequeña llave sin cortar, unida a un llavero plateado. La dejó junto a la fotografía.
+
+Misa: —La compré ayer. Pensé que podrías mandar hacer una copia de la llave de tu casa para mí.
+
+Lo dijo con una sonrisa, aunque sus dedos se cerraban nerviosamente alrededor de la correa del bolso.
+
+Misa: —Así no tendría que despertarte con el timbre. Y podría venir a cocinarte algo cuando estés ocupado. No tocaría tus cosas, te lo prometo.
+
+Ifyum miró el llavero.
+
+Era una petición mucho más significativa que el desayuno, las fotografías o la cena de aquella noche.
+
+Misa bajó la voz.
+
+Misa: —No tienes que llamarme tu novia si todavía no quieres. Pero… ¿puedo tener un lugar en tu vida que no tenga nadie más?
+
+El coche de su representante acababa de llegar a la entrada del edificio. Ella seguía allí, aguardando una respuesta.
