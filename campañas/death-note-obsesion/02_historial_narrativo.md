@@ -179,3 +179,59 @@ Misa bajó la voz.
 Misa: —No tienes que llamarme tu novia si todavía no quieres. Pero… ¿puedo tener un lugar en tu vida que no tenga nadie más?
 
 El coche de su representante acababa de llegar a la entrada del edificio. Ella seguía allí, aguardando una respuesta.
+
+*Jueves, 13 de mayo de 2004. 08:15. Residencia de Ifyum.*
+
+Ifyum dejó el llavero sobre la mesa y miró directamente a la joven.
+
+**Ifyum:** —Misa, no te amo. Pero sí me atraes físicamente.
+
+La sonrisa de Misa vaciló. Abrió la boca para responder, pero él continuó.
+
+**Ifyum:** —Seré honesto. A mis treinta y seis años, tener a una modelo como tú a mi lado es un sueño. Puedes vivir conmigo si quieres, pero que conste que no te amo y que mi interés en ti es netamente físico. ¿Entiendes?
+
+Misa parpadeó dos veces.
+
+**Misa:** —Espera… ¿Acabas de decir que puedo vivir contigo?
+
+De todas sus palabras, aquellas parecían haber sido las primeras que había procesado. Sus ojos se iluminaron y dio un pequeño salto de entusiasmo.
+
+**Misa:** —¡¿De verdad?! ¡¿Podría traer mis maletas y despertar en tu casa todos los días?!
+
+Entonces volvió a mirarlo. La alegría permanecía, pero ahora había algo de inseguridad en su expresión.
+
+**Misa:** —Entiendo lo que me dices. No estás enamorado de mí.
+
+Pronunciarlo le resultó más difícil de lo que había esperado.
+
+**Misa:** —Pero yo sí estoy enamorada de ti. No puedo fingir que solamente me gustas físicamente.
+
+Se acercó y lo abrazó brevemente, antes de apartarse para buscar su mirada.
+
+**Misa:** —Quiero vivir contigo. ¡Por supuesto que quiero! Y quizá algún día te enamores de mí… Aunque sé que no me estás prometiendo eso.
+
+Su teléfono volvió a vibrar. Misa soltó un suspiro exagerado.
+
+**Misa:** —¡Sachiko va a matarme!
+
+Contestó inmediatamente.
+
+**Misa:** —¡Ya bajo! ¡Dame dos minutos!
+
+Guardó el teléfono y recuperó el llavero.
+
+**Misa:** —Tengo ropa para varias sesiones en mi apartamento. Y muchísimas cosas. No puedo trasladarlo todo esta mañana, pero esta noche podría traer una maleta.
+
+Se detuvo, mirando hacia el pasillo de la vivienda.
+
+**Misa:** —¿Hay una habitación donde pueda guardar mis cosas? No quiero que termines enfadándote porque mis vestidos ocupen todo tu armario.
+
+El entusiasmo había devuelto cierta ligereza a su voz. Sin embargo, antes de marcharse, formuló la pregunta que realmente le preocupaba.
+
+**Misa:** —Y hay algo que necesito saber… Si voy a vivir contigo, ¿seguirás viendo a otras mujeres?
+
+No sonaba como una exigencia, sino como el temor de alguien que acababa de conseguir una oportunidad que llevaba meses deseando y que, aun así, no tenía ninguna garantía de ser correspondida.
+
+Afuera, Sachiko esperaba dentro del automóvil, consultando impacientemente su reloj. En el ordenador de Ifyum acababa de entrar el correo de Kenji con el contrato revisado de Tōsei.
+
+Misa permaneció junto a la puerta, con el bolso al hombro y el llavero entre los dedos.
