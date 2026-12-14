@@ -124,3 +124,14 @@ Escrituras verificadas por comparación íntegra:
 - 02_historial_narrativo.md anterior 42976bfafa256f7551f4270979d2a4fd0241a869; commit 74aa4846006ef339b5aac045840ed7728a7cc77c; blob 6c689f218f7ff2b16ae32a0288a5adaca4e07a2d.
 - 03_estado_continuidad.md anterior fff5a55dba1b0442339276df9e980b99183f879b; commit f7029ff59e3a46d7db1035a86108fa04dec80feb; blob aabf42fd1619d2e8e9a18b57e21fad4d235c49a7.
 04 sin cambios. Persistencia de escena verificada. Auditoría se comprueba tras escritura.
+
+## Turno 8 — 14/12/2026
+Fecha narrativa: 20/09/1987, 14:40–14:50, residencia Tendō.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 4d9480658acc93daeeeccdcd84f4801ab46b93a4; 02_historial_narrativo.md 6c689f218f7ff2b16ae32a0288a5adaca4e07a2d; 03_estado_continuidad.md aabf42fd1619d2e8e9a18b57e21fad4d235c49a7; 04_modificaciones.md bd14be0570968d52398d4264bb454e4d668ddb3e; auditoría anterior acd5d52b08b95d6bef701309f898a7b293304a6a.
+Consulta web efectiva: “Ranma manga Nodoka Genma promise man among men ten years training Ranma mother Furinkan volume 22”. Resultados: https://www.furinkan.com/ranma/manga/22.html (Genma insistió en criar a Ranma lejos del afecto materno para suceder a la escuela y realizó la promesa); https://ranma.fandom.com/wiki/Nodoka_Saotome (resistencia inicial de Nodoka y promesa); https://ranma.fandom.com/wiki/Nodoka_Saotome_Intro_Arc (revelación de la promesa y consecuencias familiares). La historia de abandono de Ifyum en el extranjero procede del jugador, no del canon. La promesa adicional de permanecer junto a Ranma y petición de regreso de Genma son desarrollos originales. La identidad del panda no se revela. GATE A aprobado.
+Escrituras verificadas por comparación íntegra:
+- 02_historial_narrativo.md anterior 6c689f218f7ff2b16ae32a0288a5adaca4e07a2d; commit a58b2863a3260f10bca3cb8ab9b54b95fca41349; blob cf9a0fc10e4b703bdd4338463d73d35d3bae7374.
+- 03_estado_continuidad.md anterior aabf42fd1619d2e8e9a18b57e21fad4d235c49a7; commit 184cd215ad5bafbbda2c4dafc3a887feab4710e1; blob 6a665df3064cf1b2ca68763485bec4cf9d9db333.
+- 04_modificaciones.md anterior bd14be0570968d52398d4264bb454e4d668ddb3e; commit 351823793702328f651a7c3abb5ada56be94d604; blob f195eb53c5cb36d1c8b5d982f60194708b85e43a.
+Persistencia verificada. Auditoría se comprueba tras escritura.
