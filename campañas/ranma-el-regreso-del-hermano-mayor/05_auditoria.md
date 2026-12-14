@@ -80,3 +80,14 @@ Escrituras:
 - 03_estado_continuidad.md anterior ee7381f38658718bc7e285f6f2f77c8ad1c4871d, commit 5b2242fb5bd743d323b8d75064def918ec21f44b, blob 9b39605b05d44cf4c16ad59daba3af05c79f3aa3, comparación íntegra verdadera.
 - 04_modificaciones.md anterior 593db46fdaadd864f2dc155d52e9fe3283d3b24a, commit 28b0f60af300cd4893782b2bd1743c5e6de008cd, blob bd14be0570968d52398d4264bb454e4d668ddb3e, comparación íntegra verdadera.
 Persistencia: VERIFICADO. Auditoría verificada externamente tras escritura.
+
+## Turno 4 — 14/12/2026
+Fecha narrativa: 20/09/1987, 11:20–11:35, residencia Tendō.
+Normativa recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 4d9480658acc93daeeeccdcd84f4801ab46b93a4; 02_historial_narrativo.md 3ff7adcbf6e64881b2a1fca49e652253f024d4e4; 03_estado_continuidad.md 9b39605b05d44cf4c16ad59daba3af05c79f3aa3; 04_modificaciones.md bd14be0570968d52398d4264bb454e4d668ddb3e; auditoría anterior 8b921e7567e0bb8113f60fe1cc28fff81e3188da. No 00. Recuperación íntegra y revisión del contexto pertinente.
+Web: búsqueda “Ranma 1/2 Kasumi Tendo personality household mother older men Tendo dojo residence Nodoka official character”. Resultados: https://ranma-pr.com/character/ (perfiles oficiales); https://www.furinkan.com/ranma/characters/kasumi.html (Kasumi asume tareas domésticas tras muerte de su madre); https://ranma.fandom.com/wiki/Tendo_Dojo (residencia familiar); https://ranma12.net/personajes-3/ (Genma teme reacción de Nodoka ante maldiciones). Reacción y fecha propuesta son originales.
+GATE A: contexto y consulta web recuperados. Se incorpora intervención corregida por jugador antes de guardar; se evita reiterar preguntas sobre residencia.
+Escrituras verificadas por relectura:
+- 02_historial_narrativo.md anterior 3ff7adcbf6e64881b2a1fca49e652253f024d4e4; commit ee9879fb9f57a20b44d3d5144110fb973a4c6dfa; blob da46bac17440b79c74c53bdaafa1406dfe5a05d7.
+- 03_estado_continuidad.md anterior 9b39605b05d44cf4c16ad59daba3af05c79f3aa3; commit e3f74f2ea4e7f3c6ad9cf2253a88a92044ab9e44; blob 05eaa28df72ba05c6d7ab73f0dc71d5b6e56a37f.
+04 sin cambios de reglas. Persistencia verificada; auditoría sujeta a comprobación tras escritura.
