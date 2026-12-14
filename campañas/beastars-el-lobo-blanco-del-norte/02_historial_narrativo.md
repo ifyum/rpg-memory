@@ -4630,3 +4630,77 @@ La loba levantó el hocico con una sonrisa orgullosa.
 **Juno:** —Imagínate que conseguimos los dos mejores papeles.
 
 Sanu comenzó a repartir los textos preliminares. Por primera vez desde la desaparición de Louis, los actores tenían ante sí una oportunidad concreta de cambiar su posición dentro del club.
+
+Turno 62 | Capítulo VI | Días 42–46 | Cherryton
+
+### Día 42, jueves, 21:10 — Residencia de Riz
+
+Riz estaba sentado en su cama. Uno de sus compañeros de habitación le había agradecido la ayuda con la cena y el oso había respondido con su sonrisa habitual.
+
+Cuando se quedó solo, aquella sonrisa desapareció.
+
+Desde el domingo, las palabras de Ifyum volvían a su memoria en los momentos más inoportunos.
+
+«Mira que este cree que su presa era su amigo».
+
+Riz apretó la mandíbula.
+
+*Tem era mi amigo. Él no tiene derecho a decir lo contrario.*
+
+Lo que más le molestaba no era el empujón, aunque todavía le sorprendía la fuerza del lobo blanco. Era que Ifyum conociera la experiencia de la depredación y, aun así, rechazara por completo la interpretación que Riz daba a su relación con Tem.
+
+Había imaginado muchas veces cómo reaccionaría alguien si descubría su secreto. Nunca había imaginado que alguien pudiera descubrirlo y burlarse de él en lugar de denunciarlo.
+
+*¿Por qué me contó todo aquello?*
+
+Recordó también la invitación a Vinterhaven. La idea de vivir en un lugar donde no tuviera que justificar constantemente su naturaleza le resultaba intrigante. Sin embargo, no podía aceptar la indiferencia con que Ifyum hablaba de los herbívoros que había conocido durante sus cacerías.
+
+Para Riz, Tem era irreemplazable. Necesitaba creer que su amistad había significado algo excepcional.
+
+Y había otra contradicción que no conseguía resolver. Aquella tarde había visto al lobo blanco aplaudir el discurso de Juno y felicitarla con afecto. La joven loba defendía una convivencia que Ifyum, en privado, había descrito desde una perspectiva muy diferente.
+
+*¿Cuál de los dos es el verdadero Ifyum?*
+
+Quizá ambos.
+
+Riz no había contado a nadie lo ocurrido el domingo. Tampoco había decidido aceptar su invitación. Por el momento, prefería mantener las distancias.
+
+Pero quería volver a hablar con él. No para escuchar otra burla sobre Tem, sino porque todavía no comprendía cómo alguien podía recordar semejante pasado sin mostrar el conflicto que él sentía.
+
+### Día 46, lunes, 16:15 — Las audiciones
+
+El fin de semana transcurrió entre las actividades habituales de Cherryton. Ifyum recibió noticias de que sus padres habían llegado bien a Vinterhaven y compartió parte de su tiempo libre con Juno.
+
+El lunes, ambos se presentaron en el auditorio para las pruebas.
+
+La escena elegida por Sanu exigía interpretar a un personaje que acababa de descubrir la traición de alguien cercano, sin revelar inmediatamente sus sentimientos.
+
+Bill ofreció una interpretación enérgica y convincente. Juno destacó por la intensidad emocional de la suya. Cuando llegó el turno de Ifyum, el lobo blanco leyó el fragmento y dejó el texto a un lado.
+
+Su interpretación fue contenida al principio. Las pausas, las miradas y los cambios de voz permitieron que la tensión creciera sin necesidad de exagerar los gestos. Al terminar, Sanu consultó sus anotaciones y le pidió que repitiera el pasaje con una intención distinta.
+
+Ifyum lo hizo sin necesidad de volver a consultar el libreto.
+
+**Sanu:** —Bien. Hicaruz, quiero que prepares el personaje principal masculino. Juno, tú prepararás el principal femenino. Bill, trabajarás el otro papel central; tendrá bastante peso en la historia. El reparto definitivo lo confirmaremos después de una lectura conjunta.
+
+**Bill:** —¡Estupendo! Y yo que pensaba que hoy iba a poder presumir.
+
+**Ifyum:** —Puedes hacerlo igualmente. Nadie te lo impide.
+
+Juno rio y abrazó a su novio.
+
+**Juno:** —¡Lo sabía! Vamos a ensayar juntos, amor.
+
+Desde el equipo técnico, Riz había observado la facilidad con la que Ifyum cambiaba de expresión y transmitía emociones completamente diferentes.
+
+Recordó la sonrisa inquietante del domingo.
+
+Cuando terminó la reunión, esperó a que Juno se acercara a Sanu para consultar unas páginas del libreto. Entonces se aproximó a Ifyum.
+
+**Riz:** —Hicaruz. He estado pensando en lo que me dijiste el otro día.
+
+El oso mantuvo un tono tranquilo.
+
+**Riz:** —Hay algo que me gustaría preguntarte. ¿Alguna vez has sentido remordimientos por lo que hiciste antes de venir a Cherryton?
+
+No parecía estar bromeando.
