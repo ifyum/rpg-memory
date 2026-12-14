@@ -647,3 +647,61 @@ Poco antes de comenzar su jornada laboral, Rubén recibió un mensaje.
 Llegó otro mensaje.
 
 **Kōko (mensaje):** —Por cierto, ¿podemos vernos después de que hable con mis padres? Ya te echo de menos. ♡
+
+**Ifyum (mensaje):** —Puedes venir a mi casa cuando quieras. Te daré una llave... Y te compré una pastilla del día después.
+
+Kōko se detuvo en mitad del pasillo de la universidad.
+
+**Kōko (mensaje):** —¿¡Una llave de tu apartamento!? ¿De verdad?
+
+Tuvo que contener una exclamación de alegría. Apenas llevaban unas horas siendo novios y él ya le ofrecía acceso a su casa.
+
+**Kōko (mensaje):** —¡Me encantaría! Y gracias por acordarte de lo otro. Voy a consultar con una clínica esta mañana, porque no sé si puedo tomar esa pastilla sin más.
+
+Después de gestionar una consulta médica, Kōko resolvió el asunto de la anticoncepción de emergencia con el profesional que la atendió. Regresó a la universidad para continuar sus actividades.
+
+---
+
+*17:20. Residencia de la familia Kaga.*
+
+Su padre estaba sentado junto a su madre cuando Kōko llegó. La joven dejó el bolso y ocupó un asiento frente a ellos.
+
+**Padre de Kōko:** —Tu madre me ha contado que tienes novio. También me ha dicho que tiene treinta y seis años.
+
+**Kōko:** —Así es.
+
+**Padre de Kōko:** —¿Y lo conoces desde el lunes?
+
+**Kōko:** —Sí. ¿Qué tiene eso de malo?
+
+**Padre de Kōko:** —Que hasta el domingo estabas hablando de casarte con Mitsuo. Comprenderás que nos sorprenda.
+
+Kōko cruzó los brazos.
+
+**Kōko:** —Mitsuo nunca quiso estar conmigo. Rubén sí. Esta mañana me pidió que fuera su novia.
+
+Su madre intervino.
+
+**Madre de Kōko:** —No sabemos nada de ese hombre, cariño. Ni siquiera sabemos dónde vive.
+
+**Kōko:** —En Nakano. Trabaja como programador y vive solo. Es divertido, tiene sus propias aficiones y no necesita que nadie lo mantenga.
+
+**Padre de Kōko:** —Bien. Entonces me gustaría conocerlo.
+
+Kōko, que se había preparado para una prohibición rotunda, se quedó sorprendida.
+
+**Kōko:** —¿Conocerlo?
+
+**Padre de Kōko:** —Invítalo a cenar algún día. Prefiero hablar personalmente con él antes de sacar conclusiones.
+
+---
+
+*18:07. Apartamento de Ifyum.*
+
+Apenas había terminado la jornada laboral cuando Rubén recibió otro mensaje.
+
+**Kōko (mensaje):** —¡Sobreviví al interrogatorio! Papá quiere conocerte. Dice que quiere invitarte a cenar a casa.
+
+Pocos segundos después llegó una segunda comunicación.
+
+**Kōko (mensaje):** —Por cierto, voy hacia tu apartamento. Quiero recoger mi llave. ♡
