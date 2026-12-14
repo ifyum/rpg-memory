@@ -4212,3 +4212,53 @@ Juno leyó el mensaje cuando Ifyum le mostró la pantalla.
 **Juno:** —Vamos. Quiero saber qué les ha parecido.
 
 La función había terminado, pero el festival continuaba.
+
+Turno 54 | Capítulo V | Día 37, 19:00–19:20 | Salida del escenario y recinto del festival
+
+**Ifyum:** —Lo que me sorprende es que mi padre me quiera decir algo.
+
+Juno levantó las orejas, divertida.
+
+**Juno:** —A lo mejor le ha gustado tanto que quiere apuntarse al club.
+
+**Ifyum:** —Eso sí que sería sorprendente.
+
+Salieron juntos. María Angélica los reconoció entre los estudiantes y se acercó primero a Juno.
+
+**María Angélica:** —¡Qué bien has bailado! Y eso que esta mañana estabas nerviosa por conocernos.
+
+**Juno:** —Muchas gracias. Al final tuvimos que hacer algunos cambios en la presentación.
+
+Manuel felicitó a la joven loba por haber salido adelante con sus compañeros. Después se volvió hacia su hijo.
+
+**Manuel:** —No sabía que eras tan bueno actuando.
+
+**Ifyum:** —¿Eso era lo que querías decirme?
+
+**Manuel:** —En parte. Cuando miraste al público, dejaste de parecer un estudiante disfrazado. Era como si realmente estuvieras defendiendo tu territorio.
+
+El lobo adulto esbozó una sonrisa.
+
+**Manuel:** —Lo que más me llamó la atención fue que, cuando llegó el momento de dejar pasar a los viajeros, seguiste siendo igual de convincente. No necesitaste abandonar el carácter del guardián. Eso tiene mérito, hijo.
+
+María Angélica le dio un pequeño codazo a su marido.
+
+**María Angélica:** —¿Ves? No era tan difícil decirle que estás orgulloso.
+
+**Manuel:** —Estoy orgulloso. No necesito repetirlo veinte veces.
+
+Juno rio. Ifyum conocía suficientemente bien a su padre como para saber que aquel reconocimiento no era una cortesía.
+
+Los cuatro recorrieron los puestos del festival. Cerca de las decoraciones luminosas, Juno descubrió un puesto donde vendían velas para la tradición de las parejas.
+
+**Juno:** —¡Amor, mira! Es lo que te conté el otro día.
+
+María Angélica siguió la dirección de su mirada.
+
+**María Angélica:** —Id vosotros. Nosotros vamos a buscar algo para cenar. Nos vemos aquí después.
+
+Juno tomó la mano de Ifyum y se acercó al puesto. Entre los visitantes había parejas de distintas especies que compraban sus velas y se dirigían hacia el gran meteorito conmemorativo.
+
+**Juno:** —Quiero encender una contigo.
+
+La loba miró las velas disponibles, visiblemente ilusionada.
