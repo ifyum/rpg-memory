@@ -653,3 +653,65 @@ Miró la pantalla y después a Ifyum.
 No le habló del cuaderno. En lugar de hacerlo, dejó el teléfono sobre la mesa y volvió a abrazarlo.
 
 **Misa:** —Oye, amor… Mañana es sábado. ¿Tienes planes? Me gustaría salir contigo, como una pareja normal. Nunca hemos tenido una cita desde que somos novios.
+
+*Viernes, 14 de mayo de 2004. 20:25.*
+
+**Ifyum:** —Claro, podríamos ir a comer algo.
+
+Misa levantó la cabeza de su hombro.
+
+**Misa:** —¡Entonces tenemos una cita!
+
+Sacó el teléfono para consultar su agenda. Tenía el sábado libre y decidió que no aceptaría ningún compromiso profesional de última hora.
+
+**Misa:** —Mañana voy a ponerme algo bonito. Aunque no pienso decirte qué.
+
+*Pensamientos de Misa: «Nuestra primera cita de verdad. No tendré que inventar una excusa para verlo ni preguntarme si está demasiado ocupado. Esta vez saldremos porque los dos queremos».*
+
+---
+
+*Capítulo II — A la vista de todos*
+
+*Sábado, 15 de mayo de 2004. 12:15. Tokio.*
+
+Misa salió del vestidor con un vestido negro, una chaqueta corta y dos pequeños lazos en el cabello. Llevaba un bolso a juego y unas gafas de sol que terminó guardando antes de salir.
+
+**Misa:** —¡Estoy lista! ¿Qué te parece?
+
+Dio una vuelta sobre sí misma y, satisfecha con su elección, tomó a Ifyum del brazo.
+
+Caminaron por una concurrida avenida de Ginza hasta encontrar un restaurante tranquilo. Misa escogió una mesa junto a la ventana. Apenas habían pedido la comida cuando dos jóvenes que pasaban cerca de ellos se detuvieron.
+
+**Joven:** —Perdona… ¿Eres Misa-Misa?
+
+**Misa:** —¡Sí, soy yo!
+
+Las muchachas le pidieron un autógrafo. Misa las atendió con su habitual entusiasmo, pero una de ellas no tardó en mirar a Ifyum.
+
+**Joven:** —¿Y él es tu representante?
+
+Misa se echó a reír.
+
+**Misa:** —¡No! Es mi novio.
+
+Lo dijo sin vacilar. Las jóvenes intercambiaron una mirada de sorpresa, la felicitaron y se despidieron.
+
+Misa volvió a tomar la mano de Ifyum sobre la mesa.
+
+**Misa:** —¡Qué gracioso! Siempre creen que cualquier hombre que está conmigo trabaja para la agencia.
+
+*Pensamientos de Misa: «Me encanta poder decir que es mi novio. Quiero que la gente nos vea juntos. Durante meses sabía que era libre de conocer a cualquier otra mujer y yo no tenía ningún lugar especial en su vida. Ahora, al menos, tengo un nombre para lo que somos».*
+
+Llegó la comida. Mientras almorzaban, Misa preguntó por los platos chilenos que solía comer Ifyum y por las cosas que echaba de menos de su país.
+
+Entonces el teléfono de él comenzó a sonar. En la pantalla apareció una llamada de María Angélica.
+
+**Misa:** —¿Tu mamá?
+
+Se enderezó en su asiento con una mezcla de curiosidad y nerviosismo.
+
+**Misa:** —¿Todavía no le has contado que tienes novia?
+
+*Pensamientos de Misa: «Quiero conocer a su familia. Quiero que sepan quién soy. Pero… ¿y si les parece demasiado joven para él? ¿Y si prefieren que esté con otra persona?»*
+
+Misa apartó discretamente su plato para dejarle espacio y esperó mientras el teléfono seguía sonando.
