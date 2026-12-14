@@ -4080,3 +4080,65 @@ Louis regresó al área del club con expresión sombría. Legoshi, en cambio, se
 **Louis:** —Terminad los preparativos. Mañana debemos estar listos.
 
 Juno miró a Ifyum. La preocupación que empezaba a extenderse entre los estudiantes no tenía nada que ver con los nervios habituales de una función.
+
+Turno 52 | Capítulo V | Día 36, 17:45 – Día 37, 18:20 | Recinto del Festival del Meteorito
+
+**Ifyum:** —A ver, a ver, relajaos. Me tenéis a mí, ¿por qué tanta preocupación?
+
+El lobo blanco se encogió de hombros.
+
+**Ifyum:** —Hemos ensayado duro día tras día. No hay nada que temer. Además, después de soportar a Louis, cualquier cosa es pan comido. ¿No creéis?
+
+Bill soltó una carcajada. Aoba sonrió y varios actores dejaron de mirar hacia el lugar por donde se había marchado Legoshi.
+
+**Bill:** —¡Eso sí! Si sobrevivimos a sus ensayos, sobreviviremos al festival.
+
+**Louis:** —Me alegra saber que mis métodos son tan eficaces.
+
+El ciervo todavía estaba lo bastante cerca para oírlos. Bill se enderezó y Juno se tapó el hocico para contener la risa.
+
+**Ifyum:** —De nada.
+
+Louis lo miró unos segundos antes de volver a sus documentos. No tenía ganas de continuar aquella discusión. Los miembros del club terminaron las comprobaciones y regresaron a sus residencias.
+
+### Día 37, sábado, 10:30
+
+Los padres de Ifyum llegaron a la ciudad aquella mañana. Se encontraron con él cerca del recinto del festival, después de dejar sus cosas en el alojamiento. Juno lo acompañaba.
+
+**Ifyum:** —Mamá, papá, ella es Juno.
+
+**Juno:** —¡Encantada de conocerlos! Ifyum me ha hablado de ustedes.
+
+María Angélica sonrió y saludó afectuosamente a la joven loba.
+
+**María Angélica:** —Así que tú eres la chica de las fotografías. ¡Qué gusto conocerte!
+
+Manuel estrechó la mano de Juno.
+
+**Manuel:** —Mi hijo me ha dicho que también actúas en el festival.
+
+**Juno:** —Sí. Esta tarde bailaré con el grupo del club de teatro.
+
+**Manuel:** —Entonces tendremos dos buenas razones para venir a ver la función.
+
+Juno, que había preparado mentalmente una presentación mucho más formal, pareció relajarse. Los cuatro recorrieron parte del recinto antes de que los estudiantes tuvieran que reunirse con su club.
+
+### 18:20 — Bastidores
+
+Louis no había acudido a la reunión previa a la función. Sanu intentaba comunicarse con él, mientras Dom reorganizaba las tareas que dependían de su presencia. Legoshi y la alumna del club de jardinería habían regresado, aunque seguían circulando rumores sobre su ausencia.
+
+Juno escuchó las conversaciones durante unos minutos y tomó una decisión.
+
+**Juno:** —¡Escuchad todos! No vamos a desperdiciar semanas de trabajo porque Louis no esté aquí. Sabemos lo que tenemos que hacer. Salgamos y disfrutemos de nuestra actuación.
+
+Sanu respaldó su iniciativa y confirmó que el programa adaptado podía realizarse. Juno asumiría el número que requería sustituir a Louis, con el apoyo de los bailarines y del equipo técnico. La escena del guardián se mantendría intacta.
+
+Bill se acercó a Ifyum, ya vestido para interpretar al viajero.
+
+**Bill:** —Bueno, guardián. Parece que hoy tendremos que demostrar que podemos actuar sin que ese ciervo nos vigile.
+
+Desde el escenario llegó el anuncio de la siguiente representación. Los padres de Ifyum se encontraban entre el público. Juno le apretó brevemente la mano.
+
+**Juno:** —Haz que te recuerden, amor.
+
+El personal técnico dio la señal de preparación.
