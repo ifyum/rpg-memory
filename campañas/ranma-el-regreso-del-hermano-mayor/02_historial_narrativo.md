@@ -843,3 +843,85 @@ Nodoka miró alrededor, buscando a su marido.
 **Nodoka:** —Por cierto, ¿adónde ha ido Genma?
 
 El panda dirigió a Ifyum una mirada desesperada.
+
+### Las promesas de Genma
+
+Ifyum miró al panda con absoluta tranquilidad.
+
+**Ifyum:** —Seguro que fue a robarse algo del refrigerador. Ya sabes cómo es.
+
+Nodoka suspiró.
+
+**Nodoka:** —Hay cosas que nunca cambian.
+
+El panda juntó las patas delanteras en un gesto de agradecimiento. Nabiki tuvo que apartar la mirada para no reírse.
+
+**Ifyum:** —Por cierto, mamá, ¿por qué dejaste que papá se llevara a Ranma? A mí literalmente me abandonó fuera del país para que aprendiera artes marciales. ¿Cómo te convenció en el caso de Ranma?
+
+Nodoka dejó su taza sobre la mesa. La pregunta pareció despertar recuerdos que llevaba mucho tiempo guardando.
+
+**Nodoka:** —No fue fácil convencerme, hijo. Ranma era muy pequeño. Tu padre insistía en que, si crecía protegido por su madre, jamás adquiriría la disciplina necesaria para sucederlo como maestro de nuestra escuela.
+
+Ranma frunció el ceño.
+
+**Ranma:** —¡Como si no pudiera entrenar y vivir en casa al mismo tiempo!
+
+**Nodoka:** —Yo también se lo dije. Pero Genma me aseguró que haría de ti un hombre excepcional, digno del nombre Saotome.
+
+La expresión de Nodoka adquirió cierta solemnidad.
+
+**Nodoka:** —Incluso hizo una promesa por escrito. Juró que, si fracasaba en convertirte en un verdadero hombre entre los hombres, ambos responderían con sus propias vidas.
+
+Sōun dejó escapar una exclamación de sorpresa. Akane abrió mucho los ojos.
+
+**Akane:** —¡¿Prometió eso también en nombre de Ranma?!
+
+**Nodoka:** —Así es. En aquel momento interpreté su determinación como una demostración de honor. Confié en que cumpliría su palabra.
+
+Ranma señaló indignado hacia el jardín.
+
+**Ranma:** —¡El muy irresponsable!
+
+El panda, que hasta entonces había permanecido inmóvil, comenzó a alejarse discretamente.
+
+**Nabiki:** —Qué admirable. El panda parece sentirse personalmente ofendido por esta conversación.
+
+Kasumi se levantó con la tetera y salió hacia la galería. Sōun la siguió apresuradamente.
+
+Nodoka volvió a mirar a Ifyum.
+
+**Nodoka:** —Después de lo que ocurrió contigo, tenía motivos de sobra para preocuparme. Pero tu padre me prometió que esta vez permanecería junto a Ranma durante su formación. Nunca imaginé que tardaría tantos años en regresar.
+
+Su mirada se suavizó.
+
+**Nodoka:** —Tus cartas me tranquilizaban mucho. Saber que estabas estudiando, trabajando y construyendo tu propia vida me llenaba de orgullo. Con tu hermano, en cambio, dependía casi exclusivamente de las noticias que Genma quisiera enviarme.
+
+**Ranma:** —¡Si apenas escribía! ¡Yo tenía que recordárselo!
+
+**Nodoka:** —Entonces tendré que hablar muy seriamente con él.
+
+***
+
+Unos minutos después, Genma reapareció en su forma humana, con el cabello húmedo y las gafas ligeramente empañadas.
+
+**Genma:** —¡Aquí estoy! ¿Me buscaban?
+
+**Nodoka:** —Querido, ven a sentarte conmigo.
+
+Genma miró a Ifyum, después a Ranma y finalmente a su esposa.
+
+**Genma:** —¿De qué estaban hablando?
+
+**Ranma:** —De tus magníficas promesas, viejo.
+
+Genma se sentó lentamente.
+
+**Nodoka:** —Nuestros dos hijos han regresado. Me parece que ha llegado el momento de que dejes de viajar durante una temporada. Me gustaría que volvieras a casa conmigo.
+
+La sonrisa de Genma se quedó congelada.
+
+**Sōun:** —Pero, Saotome... ¿y nuestras partidas de shōgi?
+
+Nabiki soltó una carcajada.
+
+**Nabiki:** —Papá, creo que el señor Saotome tiene un problema bastante más importante que perder a su compañero de juego.
