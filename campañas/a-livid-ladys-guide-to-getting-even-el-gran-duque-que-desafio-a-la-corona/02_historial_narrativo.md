@@ -99,3 +99,77 @@ La música seguía suspendida. Sylvia permanecía junto al príncipe. Elizabeth 
 La declaración de Friede había sido pronunciada ante toda la aristocracia presente y numerosos dignatarios extranjeros.
 
 Ifyum se encontraba a escasos metros de ellos. Nada le impedía tomar la palabra.
+
+## Turno 2 — Una propuesta inesperada
+
+Ifyum soltó un suspiro de desaprobación y dejó la copa sobre una bandeja.
+
+**Ifyum:** —Qué desagradable. Ese comportamiento no es propio de un príncipe.
+
+El conde Varell palideció ligeramente. El gran duque no había hecho ningún esfuerzo por bajar la voz, y Friede se volvió hacia él.
+
+**Friede:** —¿Disculpe?
+
+**Ifyum:** —¿Y quién es esa otra persona?
+
+El conde respondió antes de que el príncipe pudiera hacerlo.
+
+**Conde Varell:** —Sylvia Lockit, Excelencia. Es hija del barón Lockit, reconocida e incorporada a su familia hace relativamente poco.
+
+Ifyum contempló a Sylvia y después a Elizabeth. Una baronía frente a la casa ducal del primer ministro.
+
+**Ifyum:** —¿Cómo pueden establecer un compromiso de esa manera? ¿Qué beneficio político obtiene Haldoria de esta nueva unión?
+
+**Friede:** —¡Sylvia será una reina mucho mejor que Elizabeth! Es bondadosa y se preocupa por mí. No necesito justificar mis sentimientos ante usted.
+
+**Elizabeth:** —Los sentimientos de Su Alteza no constituyen, por sí solos, una política de Estado.
+
+Friede le dirigió una mirada furiosa.
+
+**Sylvia:** —Yo solo quiero estar con Friede. ¿Acaso es tan malo querer a alguien?
+
+Ifyum reparó en cómo la joven continuaba aferrada al brazo del príncipe.
+
+**Ifyum:** —¿Y por qué esa joven, que evidentemente carece de modales, se aferra al brazo del príncipe de esa manera? Veo que este reino cae cada vez más bajo.
+
+Sylvia retiró lentamente las manos. Algunas damas ocultaron sus expresiones detrás de los abanicos. Un funcionario de palacio se acercó a los guardias para pedirles que aguardaran mientras se aclaraba la discusión con el dignatario extranjero.
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —En fin, si ya no la quiere, puedo casarme yo con ella.
+
+El conde Varell abrió la boca y volvió a cerrarla.
+
+Elizabeth giró la cabeza hacia el gran duque. Por primera vez aquella noche, su semblante mostró una sorpresa inequívoca.
+
+**Friede:** —¿Casarse con Elizabeth? ¿Con una mujer a la que acabo de repudiar?
+
+**Elizabeth:** —Alteza, acaba de renunciar públicamente a nuestro compromiso. Le agradecería que dejara de referirse a mi futuro como si todavía le perteneciera.
+
+**Friede:** —¡Está acusada de un delito!
+
+**Elizabeth:** —Acusada, no condenada.
+
+Uno de los secretarios de la corte, que hasta entonces había permanecido junto a una columna, se adelantó con evidente cautela.
+
+**Secretario real:** —Alteza, su declaración de ruptura, pronunciada en calidad de regente ante estos testigos, permite a la Casa Leiston recibir nuevas propuestas. Otra cuestión será liquidar las obligaciones del acuerdo anterior y determinar lo relativo a la acusación.
+
+**Friede:** —¡No le he pedido su opinión!
+
+Sylvia miró a Elizabeth con una expresión menos complacida que unos momentos antes. La mujer que acababa de perder la posibilidad de convertirse en reina podía terminar vinculada a una de las casas más poderosas del imperio vecino.
+
+Elizabeth se tomó unos segundos para examinar al gran duque. No lo conocía personalmente, pero sí conocía la importancia de su apellido, y la dimensión política de lo que acababa de declarar.
+
+Hizo una reverencia impecable.
+
+**Elizabeth:** —Excelencia, no esperaba recibir una propuesta de semejante naturaleza esta noche. Mi padre se encuentra fuera del reino, pero puedo recibirla en nombre propio y trasladársela formalmente.
+
+Miró brevemente al príncipe antes de continuar.
+
+**Elizabeth:** —No tengo intención de solicitar que se restablezca mi compromiso con Su Alteza. Y tampoco considero necesario que una alianza matrimonial nazca de un enamoramiento.
+
+Su expresión recuperó la serenidad habitual.
+
+**Elizabeth:** —Si su intención es seria, estoy dispuesta a negociar una alianza entre nuestras casas. Me gustaría conocer qué espera de mí como gran duquesa de Hicaruz.
+
+Friede apretó los dientes. Aquella celebración, que había organizado para humillar a su antigua prometida, acababa de convertirse en una negociación matrimonial ante la misma audiencia que había reunido para condenarla.
