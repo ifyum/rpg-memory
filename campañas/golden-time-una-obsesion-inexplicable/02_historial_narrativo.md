@@ -451,3 +451,65 @@ Después dejó el teléfono boca abajo.
 Apoyó los antebrazos sobre la mesa y lo miró con una mezcla de determinación y nerviosismo.
 
 **Kōko:** —Sé que acabamos de conocernos y que soy bastante menor que tú. Pero ¿considerarías salir conmigo algún día? No te estoy pidiendo que seas mi novio esta noche. Solo quiero saber si tengo alguna posibilidad.
+
+**Ifyum:** —Así me gustan, intensas. ¿Y si te pidiera que hoy fueras a mi apartamento?
+
+Kōko se quedó con el tenedor suspendido sobre el plato.
+
+**Kōko:** —¿A tu apartamento? ¿Hoy?
+
+Rubén asintió.
+
+La joven dejó los cubiertos y se llevó una mano al pecho. Había dedicado buena parte del día a imaginar cómo conseguir una segunda cita, pero aquella propuesta superaba sus expectativas.
+
+**Kōko:** —¡Sí! Me encantaría.
+
+Se rio al darse cuenta de la rapidez con la que había contestado.
+
+**Kōko:** —Aunque espero que no estés poniéndome a prueba. Porque pienso ir de verdad.
+
+Terminó de cenar con renovado entusiasmo. Cuando llegó la cuenta, cumplió su palabra y pagó antes de que Rubén tuviera que sacar la cartera.
+
+Al salir del restaurante, llamó a su madre.
+
+**Kōko:** —Mamá, voy a visitar a la persona con la que he cenado. Volveré un poco más tarde.
+
+**Madre de Kōko:** —¿A esta hora? ¿Quién es esa persona, Kōko?
+
+**Kōko:** —Se llama Rubén. Es el hombre del que te hablé ayer.
+
+**Madre de Kōko:** —¿Un hombre? ¿Lo conocemos?
+
+**Kōko:** —No, pero te hablaré de él cuando regrese. No te preocupes.
+
+Su madre no quedó especialmente tranquila. Le pidió que mantuviera el teléfono encendido y que avisara antes de regresar. Kōko aceptó.
+
+---
+
+*20:45. Nakano, apartamento de Ifyum.*
+
+Al entrar, Kōko se quitó los zapatos y observó el salón con auténtica curiosidad. La vitrina de figuras captó inmediatamente su atención.
+
+**Kōko:** —¡Vaya! ¿Todas estas son tuyas?
+
+**Ifyum:** —Sí. Y todavía estoy esperando otra que se ha retrasado.
+
+La muchacha se acercó al cristal para contemplarlas. Después examinó los videojuegos, los dos monitores del escritorio y la PlayStation 3.
+
+**Kōko:** —Así que aquí trabajas, juegas y pasas buena parte del día...
+
+Se volvió hacia él, satisfecha por descubrir una faceta de su vida que hasta entonces desconocía.
+
+**Kōko:** —Me gusta. Ahora puedo imaginarte cuando me dices que estás trabajando.
+
+Dejó el bolso junto al sofá y se sentó. Cuando Rubén se acercó, Kōko le hizo sitio a su lado.
+
+**Kōko:** —Por cierto, me ha gustado mucho lo que dijiste en el restaurante. Lo de que te gustan las mujeres intensas.
+
+Sonrió, algo sonrojada.
+
+**Kōko:** —Porque cuando alguien me gusta, soy bastante cariñosa. Y no se me da especialmente bien disimularlo.
+
+Le ofreció la mano, con la palma hacia arriba.
+
+**Kōko:** —¿Puedo tomarte de la mano?
