@@ -612,3 +612,38 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 3de12d0b3be4fdd5bdac9b5d98a51c4d0a64b7ac; blob 58ae2c93f832c95394288f1ec26bcd750cba6bc4; commit e4e1583cf9df917f0165020d0c413529f580cf69; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
+
+## Turno 55 — 2026-12-14
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 37, 19:20–20:15, meteorito y recinto.
+
+Normativa recuperada mediante enumeración nueva:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 80e13b0c6d72928a1095c37633246801ff8bb6fa
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — ed7f2e43a45adecb371b7e51d408371f2d660028 (53–54)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 58ae2c93f832c95394288f1ec26bcd750cba6bc4 (52–54)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 2be426383409e2463ed80894ee3be415e86636da
+No existe 00_documento_origen.md.
+
+Búsqueda web ejecutada antes de redactar: «Beastars chapter 47 meteor festival candle lovers meteorite Juno Haru Legoshi».
+Resultados efectivamente recuperados:
+- https://beastars.fandom.com/wiki/Chapter_047_%28Beastars%29 — Chapter 047 (Beastars): encender una vela es gesto de enamorados; Legoshi sigue a Haru.
+- https://beastars.fandom.com/wiki/Episode_08 — Episode 08: leyenda de bendición amorosa al dejar vela encendida junto al meteorito.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Meteor Festival (Arc): Juno desea compartir vela con Legoshi, quien prefiere estar con Haru.
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: escena romántica y ambición de Juno.
+Resultados de búsqueda secundarios, sin lectura directa del manga. La relación con Ifyum modifica el destinatario de la tradición; Legoshi y Haru mantienen trayectoria independiente. Cena, diálogos familiares y aviso del club son originales. No se revelan secretos de Louis ni se altera su trayectoria por inferencia.
+
+GATE A: consultas nuevas realizadas antes de redactar; archivos completos recuperados por conector, extractos pertinentes visibles, SHA contrastados con normativa leída anteriormente. Se integra aceptación del jugador y se conserva continuidad.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior ed7f2e43a45adecb371b7e51d408371f2d660028; blob 7ca3d6255352e5ef497be9c371923a0a3d4c52b8; commit 48ca23fa67071c033e31c7ce3e3323ab0288ade1; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 58ae2c93f832c95394288f1ec26bcd750cba6bc4; blob b7d29f0d9ad71f558e5b12f0b00478664012adc7; commit 07ebcab4db025d6467c6add5c10c205b242a34a3; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
