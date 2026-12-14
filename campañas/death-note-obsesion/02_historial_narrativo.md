@@ -967,3 +967,27 @@ Se acercó un poco más.
 **Misa:** —No quiero que cambies lo que me dijiste al principio. Pero algún día me gustaría que me preguntaras qué cosas me gustan a mí también.
 
 No se apartó de él. Tampoco había dejado de sentirse feliz por estar allí. Sus sentimientos eran genuinos, incluso cuando sus expectativas comenzaban a superar aquello que Ifyum había estado dispuesto a ofrecerle.
+
+*Lunes, 17 de mayo de 2004. 23:37. Dormitorio de Ifyum.*
+
+**Ifyum:** —¿Te refieres a la intimidad o a lo que te gusta en general?
+
+**Misa:** —A la intimidad, principalmente.
+
+Misa sonrió, algo avergonzada por tener que aclararlo.
+
+**Misa:** —En general estoy muy contenta contigo. Me encanta cuando me abrazas, cuando salimos juntos y cuando me pides que me siente en tu regazo.
+
+Jugó distraídamente con el anillo de Ifyum.
+
+**Misa:** —Pero cuando estamos solos por la noche, casi siempre eres tú quien decide. A mí me gusta estar contigo, no quiero que pienses lo contrario. Solo me gustaría que alguna vez también tuvieras curiosidad por lo que deseo yo.
+
+*Pensamientos de Misa: «¡Me está escuchando! Pensé que quizá se limitaría a decirme que ya habíamos hablado de nuestra relación. Ojalá no crea que estoy descontenta con él. Me hace tanta ilusión que quiera conocer esa parte de mí».*
+
+Le dio un beso en la mejilla y permaneció abrazada a él.
+
+**Misa:** —¿Sabes qué me gustaría especialmente? Que alguna noche no tuviéramos tanta prisa por dormir. Que nos quedáramos un ratito juntos, hablando y besándonos.
+
+Sonrió.
+
+**Misa:** —Aunque mañana tenga que levantarme temprano.
