@@ -188,3 +188,13 @@ Escrituras verificadas:
 - 02_historial_narrativo.md: anterior c0863b5178e9e0c69699d07a4f93b4020f774a33; commit c2940e0f4ac68076c8e70236110b47654f72bcaa; nuevo b4e1213f5cc8ca7363477901925d357178dc1993; coincidencia exacta true.
 - 03_estado_continuidad.md: anterior 064caa37c02ce25ee383faf1fbae31c8227e3ec1; commit 1fc84815b456f80e4a2b3fc6b21465e047540256; nuevo 9595e06b80c1dbbdee971d8076f1382b5dbfc546; coincidencia exacta true.
 Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Turno 15 — 2026-12-14
+Fecha narrativa: 17/05/2004, 23:37, residencia de Ifyum, Tokio.
+Normativa enumerada y recuperada: identificación y aislamiento fb33c797a388f1e0e717201473137d78d3b5c592; conservación prompt a57c089bc4d8f87d36b6845a139b885d1d700456; ejecución y auditoría 430ea9e06742f88696ad3ebe8ad75d3116e92b89; reglas obligatorias 7f14ffe359d4c20efa7121a12594cd0d979314e7; reglas universales d7debaa959b993dfa4f42ee8d78336fc1bdccb72. .gitkeep vacío. Contexto: índice 80e13b0c6d72928a1095c37633246801ff8bb6fa; prompt 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; historial b4e1213f5cc8ca7363477901925d357178dc1993; estado 9595e06b80c1dbbdee971d8076f1382b5dbfc546; modificaciones be8bb5a8f839077c6183c06a5be41499d8bc384e; auditoría 3e8b32c1314bec2737c6dcaf49e58e3752a5f6cc.
+Búsqueda web efectivamente ejecutada: «Death Note Misa Amane character relationship Light Rem manga VIZ personality devotion». Resultados recuperados: https://deathnote.fandom.com/wiki/Misa_Amane (carácter alegre y antecedentes); https://anibase.net/en/character/maoWb/Misa-Amane (devoción y decisión de permanecer en relación asimétrica); https://daddyjim.com/death-note/character/Misa-Amane (devoción no correspondida y cronología). Fuentes secundarias, resultados consultados, no lectura directa íntegra del manga. Diálogo y pensamientos originales de la divergencia. Sin contenido sexual explícito ni consentimiento automático. GATE A: contexto y búsqueda recuperados.
+Escrituras verificadas:
+- 02_historial_narrativo.md: anterior b4e1213f5cc8ca7363477901925d357178dc1993; commit 95c9511134b6e54595a73fc3205757580a03bd16; nuevo 622b1fffa1955aaccd65c0d1b2567d7091b73e50; coincidencia exacta true.
+- 03_estado_continuidad.md: anterior 9595e06b80c1dbbdee971d8076f1382b5dbfc546; commit bb11ee512777622cc2f5d1f34e51eea31cede80e; nuevo 3d8eb53fd046a6967ac04ca974feb83da6912a84; coincidencia exacta true.
+04_modificaciones.md sin cambios. Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
