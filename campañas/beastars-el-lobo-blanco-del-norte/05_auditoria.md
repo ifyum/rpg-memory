@@ -869,3 +869,23 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior b53d783c5af218f6aee5885cf3b393e9b77c3ff8; blob 81ead7b95f745c6eeb12861003b4abd0c31df8d1; commit 2c1e2341728c6bf37f74db34ef03e579fe9f020b; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 28776b5709557036a54b9f0f081b8dbd403d6382; blob 85d155c0379fd84100effedb4e82aafd05da9f98; commit ad134010ee69d67048cbf1e5055af3d830a28a53; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 67 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 21:06, residencia masculina.
+Normativa enumerada y recuperada en main, SHA coincidentes con versiones anteriores; extractos iniciales inspeccionados:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (17,29,49,51,91); 02_historial_narrativo.md 81ead7b95f745c6eeb12861003b4abd0c31df8d1 (turnos 65–66); 03_estado_continuidad.md 85d155c0379fd84100effedb4e82aafd05da9f98 (turnos 65–66, antecedente turno 27 recuperado en turno 65); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md c100a3a87eea868ed7444eaf1af06fc8cd95002f.
+Búsqueda web ejecutada antes de redactar: «Beastars Legoshi black market carnivore instincts Haru season 1 episode 6 episode 12 character».
+- https://beastars.fandom.com/wiki/Episode_06 — visita al mercado negro y conflicto de instintos.
+- https://www.thereviewgeek.com/beastars-s1e6review/ — negativa de Legoshi a consumir carne en mercado.
+- https://beastars.fandom.com/wiki/Episode_12 — compromiso de fortalecerse y superar sus instintos.
+- https://www.tvguide.com/tvshows/beastars/episodes-season-1/1030192142/ — conflicto instintivo de Legoshi y rescate de Haru.
+Consultados extractos de resultados, no lectura íntegra. Se interpreta «manda» como «manada» y se corrige ortografía sin cambiar intención. Diálogos originales; Legoshi recuerda hecho de campaña, no adquiere conocimientos secretos. GATE A: contexto recuperado y contraste público realizado.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 81ead7b95f745c6eeb12861003b4abd0c31df8d1; blob 923bc9367a15a723b53267a5f575d7146ce8e426; commit bd57fd15e79ab703bc405411236da7ae6159a1c1; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 85d155c0379fd84100effedb4e82aafd05da9f98; blob 2bdfb57e27dc6812aba3e8d53c1c840bea711aed; commit 5c5b30738e9defd44d472f61dede755d174a7452; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
