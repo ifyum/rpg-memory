@@ -769,3 +769,24 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 09e762973e8c9d38a960a3f32ff521b998699685; blob 391b273bc8df8fecca2e2c215cdffab390a098da; commit 537172a2fbd6b9d54ada37e9f0a6ab3ffafe3cf5; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 5d8a623a75c51201b0751a9df718a68154fb3a14; blob f79d6f0fdfcdcf6bb53f2be1524ed33da601f87f; commit 7ee4f749cf3f42b2a42edee7d7bd0ad019c54637; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 62 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Días 42–46, Cherryton.
+Normativa enumerada y recuperada en main, SHA coincidentes con las versiones leídas previamente en esta conversación:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (talento, Riz, Juno, conocimiento individual, perspectiva); 02_historial_narrativo.md 391b273bc8df8fecca2e2c215cdffab390a098da (turnos 60–61, conversación Riz previa en contexto); 03_estado_continuidad.md f79d6f0fdfcdcf6bb53f2be1524ed33da601f87f (turnos 59–61); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md db17757e693f494cd87f752361bcddb0779841a3. Archivos recuperados por conector, extractos pertinentes inspeccionados.
+Búsqueda web nueva ejecutada: «Beastars Riz personality Tem friendship drama club season 2 Bill autumn play audition Pina».
+- https://beastars.fandom.com/wiki/Riz — ficha: amistad idealizada con Tem, personalidad y miembro del club.
+- https://beastars.fandom.com/wiki/Tem/History — relación previa de confianza, distorsión del recuerdo por Riz.
+- https://beastars.fandom.com/es/wiki/Riz/Historia — nerviosismo ante sospechas y participación en club.
+- https://www.tvguide.com/tvshows/beastars/episodes-season-2/1030192142/ — descripción de episodios: Juno recibe papel principal, Riz reflexiona sobre Tem durante vida cotidiana.
+- https://beastars.fandom.com/wiki/Bill — competitividad y pertenencia al club.
+Consultados resultados de búsqueda, no páginas completas. Escena interior de Riz original y solicitada expresamente, no se atribuye al canon ni al conocimiento de Ifyum. Audición original adaptada a continuidad y salto autorizado. GATE A: APROBADO, recuperación y búsqueda realizadas.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 391b273bc8df8fecca2e2c215cdffab390a098da; blob 1a710167843a9f982eca982374913164b6998157; commit e2d1b1d547726ac2b970676dcfc3f21a09ea4b82; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f79d6f0fdfcdcf6bb53f2be1524ed33da601f87f; blob 78da5949fedbb8008d68d3ca9b1fd0b0f5419f9c; commit 5ef5745f616249af1d9625d5524a3106a79be199; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
