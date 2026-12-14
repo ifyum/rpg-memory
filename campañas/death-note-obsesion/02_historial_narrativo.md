@@ -715,3 +715,57 @@ Se enderezó en su asiento con una mezcla de curiosidad y nerviosismo.
 *Pensamientos de Misa: «Quiero conocer a su familia. Quiero que sepan quién soy. Pero… ¿y si les parece demasiado joven para él? ¿Y si prefieren que esté con otra persona?»*
 
 Misa apartó discretamente su plato para dejarle espacio y esperó mientras el teléfono seguía sonando.
+
+*Sábado, 15 de mayo de 2004. 12:30. Ginza, Tokio.*
+
+Antes de contestar, Ifyum miró a Misa.
+
+**Ifyum:** —La verdad es que mi relación con ellos es complicada. No nos llevamos necesariamente mal, pero tampoco siento mucho apego por ellos.
+
+Misa dejó los cubiertos sobre el plato.
+
+**Ifyum:** —Hubo cosas malas durante mi infancia que, con los años, ellos parecen haber olvidado. Yo no. Me llaman bastante, pero eso no significa que sienta la misma necesidad de hablar con ellos.
+
+El teléfono continuaba sonando. Ifyum finalmente atendió en español.
+
+**Ifyum:** —Sí, mamá. Estoy en una cita con mi novia y ahora no puedo hablar. Te llamo más tarde, ¿quieres?
+
+**María Angélica:** —¿Con tu novia? ¡Pero si no me habías contado nada!
+
+**Ifyum:** —Después hablamos, mamá.
+
+**María Angélica:** —Bueno, hijo. Cuídate. Salúdala de mi parte.
+
+Ifyum terminó la llamada y dejó el teléfono sobre la mesa.
+
+Misa había reconocido muy pocas palabras, pero no había pasado por alto el tono sorprendido de la mujer.
+
+**Misa:** —¿Le dijiste que estabas conmigo?
+
+**Ifyum:** —Sí. Le dije que estaba en una cita con mi novia.
+
+Misa se llevó ambas manos a las mejillas.
+
+**Misa:** —¡Le dijiste que soy tu novia!
+
+La sonrisa le duró unos segundos. Después recordó lo que Ifyum acababa de contarle sobre su infancia.
+
+*Pensamientos de Misa: «Yo daría tantas cosas por volver a escuchar la voz de mi madre… Pero él tuvo una infancia diferente a la mía. No sé qué le hicieron ni por qué se siente así. No quiero que piense que voy a obligarlo a hablar de algo que no quiere».*
+
+**Misa:** —No sabía nada de eso. Siempre me imaginé que tenías una familia bastante tradicional.
+
+Movió su silla ligeramente hacia él y tomó su mano.
+
+**Misa:** —Bueno, ¡no voy a interrogarte en nuestra primera cita! Pero me alegra que le hayas hablado de mí.
+
+Terminó el almuerzo de mejor humor. Después salieron a pasear por Ginza, con Misa aferrada a su brazo. Se detuvo frente al escaparate de una joyería, donde había dos anillos de plata de diseño sencillo.
+
+**Misa:** —¡Mira qué bonitos! Son anillos para parejas.
+
+Se inclinó para observarlos mejor.
+
+*Pensamientos de Misa: «No tienen que ser de compromiso. Solo quiero algo que los dos podamos llevar. Algo que me recuerde que estamos juntos incluso cuando no puedo verlo. Y que, cuando otras chicas lo vean, sepan que tiene novia».*
+
+**Misa:** —¿Entramos a verlos? No estoy hablando de casarnos, ¿eh?
+
+Rio, aunque no pudo evitar imaginar por un instante cómo sería que Ifyum llevara un anillo elegido por ella.
