@@ -113,3 +113,14 @@ Escrituras verificadas por comparación íntegra:
 - 02_historial_narrativo.md anterior c259310ef856e0db105b96fca77bce166b8ed6f6; commit 06d051d31b3be266b00729ff038bdaff0f220ae3; blob 42976bfafa256f7551f4270979d2a4fd0241a869.
 - 03_estado_continuidad.md anterior 0f9ae09872d68b6528ce09998fa08b5fd8c023df; commit 836348457192446f88a6226081b1dc5d4f4eb366; blob fff5a55dba1b0442339276df9e980b99183f879b.
 04 sin cambios. Persistencia verificada; auditoría se verifica tras escritura.
+
+## Turno 7 — 14/12/2026
+Fecha narrativa: 20/09/1987, 14:25–14:40, residencia Tendō.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 4d9480658acc93daeeeccdcd84f4801ab46b93a4; 02_historial_narrativo.md 42976bfafa256f7551f4270979d2a4fd0241a869; 03_estado_continuidad.md fff5a55dba1b0442339276df9e980b99183f879b; 04_modificaciones.md bd14be0570968d52398d4264bb454e4d668ddb3e; auditoría anterior a3e851c07557771224800397f89f151511732f69.
+Web efectiva: consultas “Ranma manga Nodoka Genma Ranma mother promise visit Furinkan volume 22” y “Ranma Kasumi Tendo Nodoka Saotome personality family Ranma manga”. Resultados: https://www.furinkan.com/ranma/manga/22.html (promesa y transformación con agua fría durante visita); https://ranma.fandom.com/wiki/Nodoka_Saotome_Intro_Arc (pánico de Genma ante visita); https://ranma.fandom.com/wiki/Kasumi_Tendo (papel familiar y personalidad); https://ranma.fandom.com/wiki/Nodoka_Saotome (parentesco y desconocimiento de las identidades). Escena del cubo original de esta divergencia; Nodoka no ve transformación ni conoce aún identidad del panda. Fecha de boda no confirmada.
+GATE A: aprobado.
+Escrituras verificadas por comparación íntegra:
+- 02_historial_narrativo.md anterior 42976bfafa256f7551f4270979d2a4fd0241a869; commit 74aa4846006ef339b5aac045840ed7728a7cc77c; blob 6c689f218f7ff2b16ae32a0288a5adaca4e07a2d.
+- 03_estado_continuidad.md anterior fff5a55dba1b0442339276df9e980b99183f879b; commit f7029ff59e3a46d7db1035a86108fa04dec80feb; blob aabf42fd1619d2e8e9a18b57e21fad4d235c49a7.
+04 sin cambios. Persistencia de escena verificada. Auditoría se comprueba tras escritura.
