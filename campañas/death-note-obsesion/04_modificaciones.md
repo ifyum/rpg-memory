@@ -12,3 +12,7 @@ Alcance: secciones I, V, VIII, IX (calidad, ritmo), X y evolución de la campañ
 ## Turno 10 — Aclaración familiar autorizada
 - Manuel tiene 80 años y María Angélica 76 en la cronología de esta campaña. Manejan llamadas telefónicas convencionales, no videollamadas ni tecnología avanzada.
 - Relación de Ifyum con sus padres ambivalente, sin apego emocional por experiencias negativas de infancia que ellos parecen haber olvidado. No inventar detalles concretos de esas experiencias. Los padres mantienen iniciativa propia y contacto frecuente. No forzar reconciliación ni afecto del protagonista.
+
+## Turno 14 — Aclaración de dinámica de convivencia
+- La intimidad es habitual entre los dos adultos; Ifyum suele priorizar sus propias preferencias y no prestar atención equivalente a la satisfacción de Misa. Después se dispone a dormir, aunque acepta y corresponde al contacto afectuoso cotidiano.
+- Narrar exclusivamente las consecuencias emocionales, pensamientos y conversaciones no explícitas; los encuentros íntimos quedan en elipsis. Misa puede desearlos genuinamente, pero su enamoramiento no constituye consentimiento permanente ni garantiza aceptación de cualquier situación. Mantener su voluntad, preferencias, capacidad de negarse y consentimiento libre en cada encuentro.
