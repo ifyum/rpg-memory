@@ -889,3 +889,22 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 81ead7b95f745c6eeb12861003b4abd0c31df8d1; blob 923bc9367a15a723b53267a5f575d7146ce8e426; commit bd57fd15e79ab703bc405411236da7ae6159a1c1; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 85d155c0379fd84100effedb4e82aafd05da9f98; blob 2bdfb57e27dc6812aba3e8d53c1c840bea711aed; commit 5c5b30738e9defd44d472f61dede755d174a7452; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 68 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 21:08, residencia masculina.
+Normativa enumerada y recuperada en main; SHA coincidentes con versiones previas, extractos iniciales inspeccionados:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (11,27,29,49,91); 02_historial_narrativo.md 923bc9367a15a723b53267a5f575d7146ce8e426 (turnos 66–67); 03_estado_continuidad.md 2bdfb57e27dc6812aba3e8d53c1c840bea711aed (turnos 65–67); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 47d00d4af4c14c83f80d31518e726666af01fe0c.
+Búsqueda web efectivamente ejecutada: «Beastars Legoshi carnivore instincts Haru self control black market character season 2».
+- https://beastars.fandom.com/wiki/Legoshi — carácter reservado y conflicto entre sentimientos e instintos.
+- https://beastars.fandom.com/wiki/Episode_06 — encuentro previo con Gohin y conflicto del mercado negro.
+- https://muse.jhu.edu/article/1008929 — análisis de la tensión entre ocultar instintos y construir relaciones cuidadosas.
+Se consultaron extractos de resultados, no páginas completas. Diálogo y demostración originales; afirmación de Ifyum sobre salivación es opinión del personaje en ficción, no hecho zoológico. No se adelanta entrenamiento posterior de Legoshi ni se presume que conozca pasado de Ifyum. GATE A: recuperación y contraste público realizados.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 923bc9367a15a723b53267a5f575d7146ce8e426; blob 55146b1f051081cb3d7a26fb07c5515eb7e6c9ed; commit d45c5ffd415e6fcdf644c15860b7096bcb619744; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 2bdfb57e27dc6812aba3e8d53c1c840bea711aed; blob bd52f05fa958e57a8d7dc68accf46adc24211da4; commit 5ba8420c0ccdcb63ae8fb029c2df5fae2a1dff55; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
