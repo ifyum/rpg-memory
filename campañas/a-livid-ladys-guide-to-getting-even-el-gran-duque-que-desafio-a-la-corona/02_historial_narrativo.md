@@ -623,3 +623,73 @@ Manuel miró a su hijo.
 **María Angélica:** —Y el mío. Sin fiestas, como pediste.
 
 Elizabeth sonrió. Por primera vez desde su llegada, la conversación sobre su futuro matrimonio transcurría alrededor de una mesa familiar, sin ministros, acusaciones ni exigencias de la corona.
+
+## Turno 9 — El nacimiento de Ellie Leis
+
+*Haldoria, palacio real.*
+
+La mañana posterior al destierro, Friede recibió la visita de Sylvia y Robert. Los comentarios sobre la celebración habían llegado incluso a los funcionarios que no habían asistido.
+
+**Robert:** —Alteza, algunos nobles están diciendo que el gran duque tenía razón al cuestionar las acusaciones contra Elizabeth.
+
+**Friede:** —¡Como si ese hombre tuviera derecho a juzgarme!
+
+Sylvia se sentó junto al príncipe con expresión preocupada.
+
+**Sylvia:** —Me parece muy extraño que un hombre tan importante quisiera casarse con ella después de conocerla apenas unas horas. ¿No te parece, Friede? Elizabeth siempre ha sido muy hábil con la magia.
+
+Friede levantó la mirada.
+
+**Friede:** —¿Insinúas que lo hechizó?
+
+**Sylvia:** —No lo sé. Pero ¿por qué alguien como él se arriesgaría a provocar una disputa entre dos países por una desconocida?
+
+Al abandonar el despacho, Robert llevaba consigo una explicación muy distinta de la que había presenciado la noche anterior. Antes de que terminara el día, en varios salones de la capital se discutía si Elizabeth había utilizado sus encantos o incluso alguna clase de hechizo sobre el gran duque de Yutear.
+
+***
+
+*Palacio Hicaruz, dos días después.*
+
+Durante esos dos días, Elizabeth había acompañado a María Angélica en sus reuniones administrativas. Su conocimiento del comercio y de las cuentas había despertado el interés de varios empleados de la casa. También había dedicado parte de su tiempo a ordenar sus documentos personales y estudiar las posibilidades de establecer un negocio propio.
+
+Aquella tarde, Aldren entregó a Ifyum una comunicación reservada procedente de la embajada de Yutear en Haldoria. Lucas Lebrick informaba de la circulación de nuevos rumores y advertía que algunos cortesanos intentaban presentar el incidente como una supuesta manipulación del gran duque.
+
+Ifyum y Elizabeth leyeron juntos la comunicación en uno de los salones privados.
+
+**Elizabeth:** —Primero intenté asesinar a Sylvia. Ahora resulta que he hechizado a mi prometido.
+
+Dejó el documento sobre la mesa y soltó una breve carcajada, desprovista de alegría.
+
+**Elizabeth:** —Qué conveniente. De esa manera, Friede no tiene que admitir que otro hombre me consideró digna de matrimonio cuando él acababa de repudiarme.
+
+**Mireille:** —Mi señora, ¿ni siquiera después de haberla desterrado van a dejarla en paz?
+
+**Elizabeth:** —No, Mireille. Y yo tampoco tengo intención de dejarlos en paz.
+
+Se levantó y caminó hacia la ventana.
+
+**Elizabeth:** —Durante años puse mi inteligencia, mi educación y mis capacidades al servicio de Haldoria. Ahora han convertido mi nombre en una excusa para justificar sus propios errores. No pienso perdonarlos.
+
+Volvió a mirar a Ifyum.
+
+**Elizabeth:** —Sin embargo, cada vez que aparezca públicamente como Elizabeth Leiston, podrán convertir mis actividades en un nuevo incidente diplomático. No deseo que la Casa Hicaruz tenga que responder por cada decisión que tome.
+
+Mireille aguardó mientras su señora examinaba los documentos comerciales que había preparado.
+
+**Elizabeth:** —Creo que ha llegado el momento de adoptar otro nombre. Ellie Leis. Bajo esa identidad estableceré mi propia compañía comercial. La llamaré Traitre.
+
+**Mireille:** —¿Traitre?
+
+**Elizabeth:** —Un nombre bastante apropiado, dadas las circunstancias.
+
+Una sonrisa fría cruzó su rostro.
+
+**Elizabeth:** —Haldoria me ha enseñado cuánto vale la gratitud de sus dirigentes. Ahora descubrirán cuánto valían realmente mis servicios.
+
+Elizabeth acercó una silla y se sentó frente a Ifyum.
+
+**Elizabeth:** —No le estoy pidiendo que renunciemos a nuestro compromiso. Mi identidad verdadera seguirá siendo conocida por usted, su familia y las autoridades imperiales correspondientes. Pero quisiera mantener mi identidad comercial separada de nuestra relación pública. Quienes presenciaron nuestra salida de Haldoria no olvidarán lo ocurrido, de modo que tendremos que ser prudentes.
+
+Apoyó las manos sobre la mesa.
+
+**Elizabeth:** —Quiero construir algo que me pertenezca. Y quiero vengarme de quienes me arrebataron mi vida anterior. ¿Le importaría tener por prometida a una mujer con semejantes ambiciones?
