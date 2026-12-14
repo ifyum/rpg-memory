@@ -4912,3 +4912,37 @@ Su expresión se volvió más seria.
 **Legoshi:** —Hicaruz, cuando dices que no sé lo que es cazar... ¿estás hablando por experiencia propia?
 
 Por primera vez durante aquella conversación, Legoshi dejó de prestar atención a las burlas. Quería comprender de dónde procedía aquella seguridad tan extraña en un carnívoro de su misma edad.
+
+Turno 68 | Capítulo VI | Día 46, lunes, 21:08 | Residencia masculina
+
+**Ifyum:** —Babear significa que tienes una presa delante.
+
+El lobo blanco sonrió, dejando sus colmillos a la vista.
+
+**Ifyum:** —Pero cuando aceptas que todos podrían ser tu presa...
+
+Sin apartar los ojos de Legoshi, Ifyum comenzó a salivar. Una carcajada inquietante rompió el silencio del pasillo.
+
+Legoshi se tensó. Sus orejas se inclinaron hacia atrás y, durante un instante, dejó de reconocer en aquella expresión al compañero con el que compartía el club de teatro.
+
+Entonces Ifyum dejó de reír abruptamente. Recuperó su expresión tranquila y enderezó la espalda con la elegancia habitual.
+
+**Ifyum:** —Te has reprimido demasiado. Por eso no sabes controlarte.
+
+Legoshi tardó unos segundos en responder.
+
+**Legoshi:** —¿Puedes hacer eso a voluntad?
+
+Miró el rostro de Ifyum, buscando algún vestigio de la expresión anterior. El cambio había sido tan repentino que no sabía cuánto había sido interpretación y cuánto correspondía a un impulso auténtico.
+
+**Legoshi:** —Cuando me sucede algo parecido, me cuesta muchísimo recuperar la calma.
+
+Recordó sus conversaciones con Gohin. Hasta entonces, nunca había visto a otro lobo manifestar aquella faceta de sí mismo y regresar a la tranquilidad con semejante facilidad.
+
+**Legoshi:** —No estoy de acuerdo contigo en que todos sean presas. Pero hay algo que sí quisiera entender.
+
+El gris se enderezó un poco más.
+
+**Legoshi:** —¿Siempre has tenido ese dominio sobre ti mismo o tuviste que aprenderlo cuando decidiste venir aquí?
+
+Esta vez no había vergüenza en su pregunta, sino una curiosidad cautelosa. Ifyum acababa de mostrarle una diferencia entre ambos que iba mucho más allá de la fuerza física.
