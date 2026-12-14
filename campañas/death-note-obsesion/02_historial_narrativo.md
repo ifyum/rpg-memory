@@ -1903,3 +1903,7 @@ Misa guardó silencio. Después dejó el libro sobre el tocador.
 ***Pensamientos de Misa:*** *«No quiero dejarlo. Ni siquiera estoy pensando en eso. Quiero que nuestra relación funcione. Pero no sé si haber aceptado esta vez hará que la próxima me pida algo todavía más difícil».*
 
 Rem permaneció junto a ella, observándola. La conversación del día anterior sobre matrimonio había adquirido un significado diferente para la shinigami.
+
+## Corrección de continuidad — turnos 35 y 36
+
+Corrección expresa del jugador: Rem no estaba presente durante los acontecimientos de la sala ni del vestidor de los turnos 35 y 36, el 1 de junio de 2004 por la tarde. Quedan anuladas sus apariciones, observaciones y conversaciones atribuidas en esos dos turnos. Misa estuvo sola al retirarse al vestidor. No atribuir a Rem conocimiento de esos acontecimientos. No se modifica su presencia en escenas anteriores ni se establece su ubicación actual.
