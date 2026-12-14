@@ -4788,3 +4788,55 @@ A las 16:40, mientras los estudiantes abandonaban el auditorio, Juno alcanzó a 
 **Juno:** —¿Vamos a merendar? Quiero leer el primer acto contigo antes de regresar a la residencia.
 
 La loba llevaba el libreto abierto, con varias páginas ya marcadas. Su entusiasmo por la próxima obra no había disminuido en absoluto.
+
+Turno 65 | Capítulo VI | Día 46, lunes, 16:45–21:00 | Cherryton
+
+**Ifyum:** —Sí, vamos.
+
+Juno lo condujo hasta la cafetería. Entre una bebida y algo de comer, ambos leyeron el primer acto de la obra. Juno se tomó especialmente en serio las escenas compartidas, interrumpiendo la lectura cada vez que encontraba una frase cuya interpretación quería discutir.
+
+**Juno:** —Aquí mi personaje está enfadado contigo, pero no quiere que te marches. Creo que debería notarse incluso antes de que lo diga.
+
+**Ifyum:** —Entonces tendrás que convencerme de que me quede.
+
+**Juno:** —Eso no debería resultarme demasiado difícil.
+
+La loba sonrió. Terminaron de repasar el acto antes de despedirse y regresar a sus respectivas residencias.
+
+### 21:00 — Residencia masculina
+
+Aquella noche, Ifyum encontró a Legoshi cerca de la habitación 701 y le pidió hablar un momento. Ambos se apartaron de los demás estudiantes.
+
+**Legoshi:** —¿Ocurre algo, Hicaruz?
+
+Ifyum esbozó una sonrisa ladeada.
+
+**Ifyum:** —Así que salvando a tu presa, ¿eh?
+
+Las orejas del lobo gris se levantaron. La pregunta lo tomó completamente por sorpresa.
+
+**Legoshi:** —¿Mi presa?
+
+Tardó unos segundos en comprender a qué se refería.
+
+**Legoshi:** —Ah... lo del festival.
+
+Apartó la mirada, incómodo. Después negó lentamente con la cabeza.
+
+**Legoshi:** —No es mi presa.
+
+Su respuesta fue mucho más firme de lo que Ifyum habría esperado de su tono habitual.
+
+**Legoshi:** —Es alguien importante para mí. No me pertenece y tampoco quiero hacerle daño.
+
+Legoshi guardó silencio. La elección de aquella palabra había tocado un asunto sobre el que llevaba tiempo reflexionando.
+
+**Legoshi:** —Aunque supongo que, siendo un lobo, no puedo fingir que mis instintos no existen.
+
+Se miró las manos durante un instante.
+
+**Legoshi:** —Quiero aprender a estar a su lado sin que tenga que sentir miedo de mí.
+
+Alzó la mirada hacia Ifyum, intrigado por la expresión divertida del lobo blanco.
+
+**Legoshi:** —Tú también eres un lobo, pero nunca pareces preocupado por esas cosas. ¿Cómo lo haces?
