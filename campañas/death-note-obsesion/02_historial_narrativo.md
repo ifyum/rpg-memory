@@ -313,3 +313,93 @@ Kanda deslizó una carpeta hacia Ifyum.
 **Kanda:** —Naturalmente, no esperamos que firme nada hoy. Pero nos gustaría saber si estaría dispuesto a considerar la entrada de un socio estratégico.
 
 Mientras tanto, en otro distrito de Tokio, Misa comenzaba su prueba de vestuario. Entre una fotografía y otra, ya estaba haciendo mentalmente una lista de las cosas que llevaría esa noche a su nueva residencia.
+
+*Jueves, 13 de mayo de 2004. 10:04.*
+
+**Ifyum:** —No pienso vender mi compañía.
+
+Kanda intentó averiguar si consideraría una participación menor, pero Ifyum cerró la carpeta. La propiedad de su empresa no estaba en negociación. Kenji se encargaría de las conversaciones pendientes sobre distribución.
+
+El resto de la jornada transcurrió entre asuntos habituales de trabajo.
+
+---
+
+*12:35. Estudio fotográfico, Shibuya.*
+
+Misa estaba sentada frente al espejo del camerino mientras una maquilladora le retocaba los labios. Desde aquella mañana había mirado su teléfono tantas veces que incluso la maquilladora había terminado por notarlo.
+
+**Maquilladora:** —¿Esperas una llamada importante?
+
+**Misa:** —¡Algo mucho mejor! Hoy voy a mudarme con alguien.
+
+**Maquilladora:** —¿Un novio?
+
+**Misa:** —Bueno… Todavía estamos en eso.
+
+Misa sonrió al verse reflejada. Recordó la conversación de la mañana. Durante cinco meses había intentado averiguar si Ifyum sentía alguna atracción por ella. Ahora sabía que sí.
+
+*Pensamientos de Misa: «¡Le gusto! No me ama todavía, pero me encuentra atractiva. Y quiere que viva con él. ¡Voy a poder verlo todas las mañanas!»*
+
+Su imaginación se llenó de escenas domésticas: desayunar juntos, esperarlo después del trabajo, quedarse dormida a su lado. La franqueza de Ifyum había herido sus expectativas románticas, pero también le había dado algo que llevaba mucho tiempo deseando: la certeza de que no le resultaba indiferente.
+
+Cuando quedó sola, una voz familiar interrumpió sus pensamientos.
+
+**Rem:** —Estás muy contenta hoy.
+
+**Misa:** —¡Me ha dicho que puedo vivir con él!
+
+**Rem:** —¿El hombre al que visitaste esta mañana?
+
+**Misa:** —Sí. Y por fin me dijo que le atraigo.
+
+**Rem:** —¿Eso era lo que querías saber?
+
+**Misa:** —Quería saber si tenía alguna posibilidad con él. Ahora sé que la tengo.
+
+Rem guardó silencio. Misa tomó su teléfono y comenzó a escribir un mensaje.
+
+**Misa:** —Además, quiero que sepa que no me avergüenzo de estar con él. ¡Todo lo contrario!
+
+Borró el mensaje dos veces antes de enviarlo.
+
+*«¡Esta noche llego con mis cosas! Misa está muy feliz. ♡»*
+
+Durante los siguientes veinte minutos revisó la pantalla cada vez que tuvo ocasión. No había recibido respuesta cuando la llamaron para regresar al estudio.
+
+---
+
+*19:20. Residencia de Ifyum.*
+
+El timbre sonó. Cuando Ifyum abrió, encontró a Misa con dos maletas, una bolsa de ropa y una caja de zapatos.
+
+**Misa:** —¡He llegado!
+
+**Ifyum:** —Dijiste que traerías una maleta.
+
+**Misa:** —¡Es que no sabía qué dejar! Y esto es solo lo de hoy.
+
+Entró con una expresión de absoluta felicidad. Ifyum le mostró el cuarto vacío que había ofrecido como vestidor. Misa dejó allí sus pertenencias y, unos minutos después, asomó la cabeza por la puerta del dormitorio.
+
+Miró la cama, las mesitas y el espacio que todavía no le pertenecía. Le parecía extraordinario que aquel lugar, hasta entonces reservado a la vida privada de Ifyum, pudiera convertirse también en parte de la suya.
+
+*Pensamientos de Misa: «No quiero ser una visita más. Quiero que, cuando vuelva a casa, espere encontrarme aquí. Que algún día me extrañe sin que tenga que llamarlo primero».*
+
+Regresó a la sala llevando una fotografía de sí misma.
+
+**Misa:** —¡Hoy me preguntaron si tenía novio!
+
+**Ifyum:** —¿Y qué respondiste?
+
+**Misa:** —Que hay un hombre que me gusta muchísimo. No dije tu nombre, porque quiero contártelo antes. Pero tampoco dije que estuviera soltera.
+
+Se sentó junto a él, apoyándose ligeramente en su hombro.
+
+**Misa:** —¿Sabes qué es lo que más me gusta de hoy? Que no tengo que mirar el reloj y pensar en cuándo tendré que despedirme de ti.
+
+Sacó el pequeño llavero plateado de su bolso y lo dejó sobre la mesa.
+
+**Misa:** —Aunque todavía me falta mi llave.
+
+Lo miró con una sonrisa expectante.
+
+**Misa:** —¿Me la darás mañana?
