@@ -693,3 +693,47 @@ Elizabeth acercó una silla y se sentó frente a Ifyum.
 Apoyó las manos sobre la mesa.
 
 **Elizabeth:** —Quiero construir algo que me pertenezca. Y quiero vengarme de quienes me arrebataron mi vida anterior. ¿Le importaría tener por prometida a una mujer con semejantes ambiciones?
+
+## Turno 10 — Una respuesta inesperada
+
+Ifyum soltó una carcajada.
+
+**Ifyum:** —¡Ja, ja, ja! No. De hecho, me encanta.
+
+Elizabeth lo observó con sorpresa. Había preparado argumentos para defender su independencia y explicar las implicaciones de sus proyectos, pero no había previsto una respuesta tan entusiasta.
+
+**Elizabeth:** —¿Le encanta? Confieso que esperaba una reacción algo más prudente.
+
+Ifyum se levantó, se acercó a ella y, cuando Elizabeth se puso de pie, la tomó suavemente por la cintura. Su intención resultaba evidente, pero se detuvo antes de besarla, dejándole espacio para decidir.
+
+Elizabeth bajó la mirada hacia las manos del gran duque y después volvió a mirarlo a los ojos. El rubor de sus mejillas contrastaba con la seguridad que había mostrado durante toda la conversación.
+
+**Elizabeth:** —Vaya. Tiene una manera bastante particular de concluir una negociación.
+
+Una pequeña sonrisa apareció en sus labios. Sin apartarse, apoyó una mano sobre el hombro de Ifyum.
+
+**Elizabeth:** —Adelante, querido prometido.
+
+Ella acortó voluntariamente la distancia y correspondió al beso. Fue breve y cálido. Cuando se separaron, Elizabeth conservó la mano sobre su hombro durante unos instantes.
+
+**Elizabeth:** —Debo admitir que me agrada mucho más su manera de reaccionar ante mis ambiciones que la de mi anterior prometido.
+
+Mireille recogió discretamente la bandeja del té.
+
+**Mireille:** —Creo que prepararé otra tetera.
+
+Elizabeth la miró de reojo.
+
+**Elizabeth:** —Mireille…
+
+**Mireille:** —No he dicho nada, mi señora.
+
+La doncella salió con una sonrisa apenas disimulada.
+
+Elizabeth volvió a mirar a Ifyum, todavía cerca de él.
+
+**Elizabeth:** —Mañana quisiera visitar la ciudad y buscar un local para Traitre. No pretendo convertirme en una comerciante que solo existe gracias al apellido de su esposo. Pero me gustaría que me acompañara a conocer mi nuevo hogar.
+
+Su sonrisa se tornó ligeramente traviesa.
+
+**Elizabeth:** —Aunque procuraré no hechizarlo durante el paseo. Ya tenemos suficientes rumores al respecto.
