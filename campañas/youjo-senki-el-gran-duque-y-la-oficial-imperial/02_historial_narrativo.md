@@ -557,3 +557,47 @@ Había utilizado su nombre en lugar del tratamiento habitual. Si iba a convertir
 *Bien. Llamarlo por su nombre es sencillo. Lo de los besos requerirá algo más de adaptación.*
 
 Tanya volvió a abrir la carpeta, aliviada de regresar a un terreno que dominaba perfectamente: las finanzas.
+
+## Turno 009
+
+*18 de noviembre de 1932, al caer la tarde. Palacio Hicaruz.*
+
+Más tarde, cuando María Angélica se retiró para atender una llamada, Ifyum encontró a Tanya sola en uno de los salones privados.
+
+**Ifyum:** —Noté tu rigidez por un simple beso en la mejilla. ¿Cómo harás cuando busque tus labios? ¿Y durante la luna de miel?
+
+Tanya levantó la vista de los documentos que llevaba consigo.
+
+*Magnífico. Se dio cuenta.*
+
+**Ifyum:** —Sé que no hay amor, pero recuerda nuestro acuerdo. Fuera de eso, te daré toda la libertad que desees.
+
+La coronel cerró la carpeta. Habría preferido discutir los balances de una empresa insolvente antes que explicar aquella reacción sin revelar su verdadera identidad.
+
+**Tanya:** —No he olvidado nuestro acuerdo, Ifyum. Me sorprendiste, eso es todo. No estoy acostumbrada a recibir esa clase de gestos.
+
+*En mi anterior vida, habría encontrado bastante peculiar que otro hombre me besara. Ahora resulta que ese hombre es mi prometido. ¿Qué explicación podría darle sin terminar pareciendo una demente?*
+
+**Tanya:** —He dedicado prácticamente toda mi existencia a los estudios y al ejército. Comprenderás que mi experiencia en asuntos matrimoniales sea considerablemente inferior a mi experiencia profesional.
+
+Se cruzó de brazos y ladeó ligeramente la cabeza.
+
+**Tanya:** —En cuanto a la luna de miel, conozco las expectativas de nuestro matrimonio. No pretendo fingir que estoy enamorada, pero tampoco pienso convertir cada muestra de afecto en una crisis diplomática. Si me incomoda algo, te lo diré. Espero que podamos tratarnos con esa misma franqueza.
+
+Había valorado seriamente las condiciones antes de aceptar. Lo que todavía le resultaba difícil era traducir una decisión perfectamente racional a situaciones cotidianas que nunca había experimentado.
+
+*El acuerdo económico era excelente. La parte interpersonal, en cambio, presenta una curva de aprendizaje bastante incómoda.*
+
+**Tanya:** —Por cierto, agradezco que estés cumpliendo tu palabra respecto a mi libertad. El traslado y el acceso al banco son pruebas bastante convincentes de que este matrimonio puede funcionar.
+
+Hizo una breve pausa.
+
+**Tanya:** —Pero si vuelves a besarme, preferiría que no me sorprendieras como esta tarde. No me gusta perder la compostura delante de otras personas.
+
+La última frase tenía algo de su habitual orgullo militar. Tanya no había decidido que jamás podría sentirse cómoda con Ifyum; simplemente no veía ninguna necesidad de fingir una familiaridad que aún no sentía.
+
+**Tanya:** —Supongo que no esperabas que una coronel con diez años de servicio tuviera dificultades con algo tan trivial como un beso.
+
+Una sonrisa irónica apareció en su rostro.
+
+**Tanya:** —Yo tampoco habría apostado por ello.
