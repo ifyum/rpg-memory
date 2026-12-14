@@ -942,7 +942,7 @@ Genma levantó la cabeza de inmediato.
 
 **Ranma:** —¡Tú no te metas, marimacho!
 
-Nodoka parpadeó. Akane apretó los puños, pero antes de que pudiera responder, su madre política en potencia intervino.
+Nodoka parpadeó. Akane apretó los puños, pero antes de que pudiera responder, Nodoka intervino.
 
 **Nodoka:** —Ranma, no es apropiado dirigirse así a una señorita.
 
@@ -984,7 +984,7 @@ La idea, sin embargo, parecía agradarle. Tener a sus hijos cerca después de ta
 
 ***
 
-*15:30 de la tarde.*
+*15:30.*
 
 Nodoka anunció que regresaría a su casa antes de que anocheciera y que esperaba que Genma la acompañara. Después de varios intentos infructuosos de inventar obligaciones en el dojo, él terminó aceptando.
 
