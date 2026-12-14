@@ -521,3 +521,59 @@ Sonrió ligeramente.
 Miró hacia el jardín, donde se escuchaba a Ranma protestar porque Genma se atribuía los méritos del entrenamiento.
 
 **Kasumi:** —Ahora que se hará cargo del dojo, ¿tiene pensado vivir aquí con nosotros después de casarnos? ¿O preferiría que tuviéramos nuestra propia casa?
+
+### Bajo el mismo techo
+
+Ifyum levantó una ceja.
+
+**Ifyum:** —Pienso vivir aquí. ¿Dónde más? ¿O deseas que vivamos solos?
+
+Kasumi negó suavemente con la cabeza.
+
+**Kasumi:** —Oh, no. En absoluto. Me alegra que quiera quedarse aquí. Así podré seguir cuidando de mi padre y de mis hermanas.
+
+La joven sonrió, visiblemente más tranquila.
+
+**Kasumi:** —Prepararé una habitación para usted esta tarde. Hay espacio suficiente.
+
+**Ifyum:** —Perfecto. Así también tendré el dojo cerca.
+
+Desde el salón llegó una exclamación entusiasta.
+
+**Sōun:** —¡Saotome! ¡El cuatro de octubre cae en domingo!
+
+**Genma:** —¡Una fecha magnífica para una boda!
+
+Kasumi volvió la cabeza hacia el interior de la casa.
+
+**Kasumi:** —Vaya, parece que mi padre ya ha sacado el calendario.
+
+No pudo evitar una pequeña risa.
+
+**Kasumi:** —Será mejor que les recordemos que todavía tienen que avisar a su madre.
+
+***
+
+Cuando regresaron al salón, encontraron a Sōun inclinado sobre el teléfono. Genma intentaba apartarlo del aparato.
+
+**Genma:** —¡Tendō, espera! ¡Todavía no es necesario llamar!
+
+**Sōun:** —¿Cómo que no? ¡Nodoka debe enterarse de que su hijo mayor va a casarse!
+
+Ranma, al escuchar el nombre de su madre, dejó de sonreír.
+
+**Ranma:** —Oye, viejo. ¿Qué piensas decirle?
+
+Genma miró alternativamente a sus dos hijos.
+
+**Genma:** —¡Eso es precisamente lo que estoy intentando decidir!
+
+Nabiki apoyó el mentón sobre una mano.
+
+**Nabiki:** —Qué extraño. Cualquiera pensaría que anunciar la boda de un hijo es una buena noticia.
+
+Sōun, ajeno a las miradas inquietas de Genma y Ranma, acercó nuevamente el teléfono.
+
+**Sōun:** —¡Ifyum, ven! Será mejor que seas tú quien le comunique a Nodoka la feliz noticia.
+
+Genma palideció.
