@@ -1803,3 +1803,35 @@ Recogió su libro de español, todavía abierto por las primeras páginas.
 **Misa:** —Y todavía no me has dicho si pronuncié bien «te amo».
 
 Volvió a sonreír, aunque seguía pendiente de cómo reaccionaría Ifyum a lo que acababa de decirle.
+
+*Martes, 1 de junio de 2004. 19:19. Residencia de Ifyum.*
+
+**Ifyum:** —Lo hiciste bien.
+
+Le quitó el collar antes de añadir:
+
+**Ifyum:** —La verdad, pensé que aceptarías hacer todo lo que te pidiera.
+
+Misa miró el collar en sus manos. El elogio a su pronunciación pasó momentáneamente a un segundo plano.
+
+**Misa:** —¿Todo?
+
+Su primera reacción fue querer tranquilizarlo. No le gustaba la idea de haberlo decepcionado, especialmente después de la conversación sobre matrimonio de la noche anterior.
+
+**Misa:** —Sabes que me encanta complacerte, amor. Pero me sorprendiste. No estaba preparada para eso.
+
+*Pensamientos de Misa: «¿Se habrá desilusionado conmigo? Ayer me dijo que era como un sueño hecho realidad. No quiero que deje de verme así. Pero tampoco quiero tener que fingir que algo me gusta para conservarlo».*
+
+Se sentó a su lado y tomó una de sus manos.
+
+**Misa:** —No quiero que dejes de comprarme regalos ni que pienses que no me gusta estar contigo. De hecho, el collar me pareció precioso.
+
+Intentó recuperar su habitual tono juguetón.
+
+**Misa:** —Además, llevo toda la tarde practicando español para sorprenderte. ¡Y solo me has dicho que lo hice bien!
+
+Sonrió, pero enseguida volvió a ponerse seria.
+
+**Misa:** —Ifyum… ¿te decepciona mucho que alguna vez te diga que no?
+
+La pregunta salió con una sinceridad que ella misma no había previsto. Lo que más le preocupaba en aquel momento no era el regalo, sino descubrir si la seguridad que había sentido la noche anterior podía desaparecer por una discrepancia entre ambos.
