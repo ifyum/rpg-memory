@@ -124,3 +124,15 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 5eb926bfe8112c59b63166770ba227f763130ea6; nuevo 852d9a3526f0bcba3d53e15ab47af6a63343affc; commit d27319e9489a4f8dce9b9c30622d9f4c9ef51b50.
 - 04_modificaciones.md: sin cambios.
 Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Turno 9 — 2026-12-14
+Fecha narrativa: 14/05/2004 noche–15/05/2004 mediodía, residencia y restaurante en Ginza, Tokio.
+Fuentes enumeradas y recuperadas: identificación y aislamiento fb33c797a388f1e0e717201473137d78d3b5c592; conservación prompt a57c089bc4d8f87d36b6845a139b885d1d700456; ejecución y auditoría 430ea9e06742f88696ad3ebe8ad75d3116e92b89; reglas obligatorias 7f14ffe359d4c20efa7121a12594cd0d979314e7; reglas universales d7debaa959b993dfa4f42ee8d78336fc1bdccb72. .gitkeep vacío. Versiones sin cambios.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md 6bea148d8d2ae969758c4b62b0cd80b2bc25e13e; 03_estado_continuidad.md 852d9a3526f0bcba3d53e15ab47af6a63343affc; 04_modificaciones.md 6eebffad166cc0c210a0073d91caacc25926c908; 05_auditoria.md c8a1c102f2ebca7fdbbfb40fce6cd3360230777e.
+Búsqueda web efectiva: Death Note manga Misa Amane model actress Rem personality chapter 31 VIZ. Resultados recuperados: https://daddyjim.com/death-note/manga-chapter/Chapter-31 (modelo y actriz ascendente, revistas); https://deathnote.fandom.com/wiki/Misa_Amane (espontaneidad y carrera); https://en.wikipedia.org/wiki/Misa_Amane (apodo Misa-Misa). Fuentes secundarias; no lectura íntegra directa. Cita, admiradoras y llamada familiar originales, sin alterar hechos canónicos.
+GATE A: contexto y búsqueda recuperados. Se integra aceptación de cita sin atribuir amor. Se desarrolla iniciativa de Misa y familia según reglas.
+Escrituras:
+- 02_historial_narrativo.md: anterior 6bea148d8d2ae969758c4b62b0cd80b2bc25e13e; commit db3f1157361d0f992ea94022901356bddba51dcb; nuevo f4bb7f26d162fe029917b60a91c65cfa31bfa468; coincidencia exacta true.
+- 03_estado_continuidad.md: anterior 852d9a3526f0bcba3d53e15ab47af6a63343affc; commit 50607bcb8144d75c3824443e0871dd68962feab2; nuevo 3298b3e366fb5bd5a2eeede75dad380fe44ca4e8; coincidencia exacta true.
+04_modificaciones.md sin cambios. Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
