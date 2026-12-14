@@ -409,3 +409,11 @@ Escrituras:
 - 02_historial_narrativo.md: anterior f707edd13e9c3c999a4bb696007d46357557801d, commit 13a02a1ab4ef642d280821b75defdce1c933da15, nuevo d09f6ef3193558c75bd90c64b23f09a7e1915dcd, coincidencia exacta true
 - 03_estado_continuidad.md: anterior 5aaa846d7a9dcce9c6432028649ad79ac04663b9, commit cea831296b046996bd7df686724168fee6e22560, nuevo 613783b2904f2dfaba5e791fda3d5764d2679ba5, coincidencia exacta true
 04_modificaciones.md: sin cambios. Persistencia narrativa: VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Corrección administrativa posterior al turno 36 — 2026-12-14
+Corrección expresa del jugador: Rem no estaba presente durante los acontecimientos de la sala ni del vestidor de los turnos 35 y 36, el 1 de junio de 2004 por la tarde. Quedan anuladas sus apariciones, observaciones y conversaciones atribuidas en esos dos turnos. Misa estuvo sola al retirarse al vestidor. No atribuir a Rem conocimiento de esos acontecimientos. No se modifica su presencia en escenas anteriores ni se establece su ubicación actual.
+Consulta de normativa y contexto GitHub realizada. Sin nueva escena, sin avance cronológico ni afirmación canónica externa; no se realizó búsqueda web para esta corrección de continuidad privada. Se conserva el historial original con una nota de rectificación explícita que prevalece sobre los pasajes anulados.
+- 02_historial_narrativo.md: anterior d09f6ef3193558c75bd90c64b23f09a7e1915dcd, commit 6c147d35df2dd2bf94e287ae79eeb9b27365c9ac, nuevo a4ece6bd02e369770a40bcfa4e640c0ce74bf876, coincidencia exacta true
+- 03_estado_continuidad.md: anterior 613783b2904f2dfaba5e791fda3d5764d2679ba5, commit ec401243b6768a325d5e1c2150c76ac6d067d382, nuevo 9fb377d817136c0daddc9f71491547a7f42c36fa, coincidencia exacta true
+- 04_modificaciones.md: anterior bb554e2641b8984ae1c637e767c64fb665299080, commit 8e14f87f7054bee1f5460de0820a41af964195c5, nuevo aca547bc1d53a39c10070c2a83f2910042a4cf46, coincidencia exacta true
