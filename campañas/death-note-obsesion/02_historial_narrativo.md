@@ -1982,3 +1982,39 @@ Le mostró su mano derecha, donde llevaba el anillo de plata.
 Dejó la carta sobre la mesa y le tomó la mano.
 
 **Misa:** —Amor, ¿cuándo empezaste a sentir que quizá podías enamorarte de mí?
+
+*Martes, 1 de junio de 2004. 20:25. Restaurante en Tokio.*
+
+**Ifyum:** —Mmm… es difícil. Me diste tu primera vez, me reconociste como tu novio en una entrevista sabiendo que eso afectaría a tus admiradores…
+
+Misa escuchó atentamente, sin soltar su mano.
+
+**Ifyum:** —Cuando te digo que eres mi ideal, no significa que no sienta nada.
+
+Ifyum suspiró.
+
+**Ifyum:** —Escucha, Misa. Simplemente no quiero tener que decírtelo, ¿sí? Dalo por hecho, ¿de acuerdo? Pero si quieres oírlo, lo diré.
+
+Misa abrió la boca para responder, aunque durante unos segundos no consiguió articular palabra. Después apareció una enorme sonrisa en su rostro.
+
+**Misa:** —¡Quiero oírlo! Aunque solo sea una vez esta noche.
+
+Se inclinó sobre la mesa, acercándose a él.
+
+**Misa:** —Prometo que después no te estaré preguntando a cada rato.
+
+Soltó una risita.
+
+**Misa:** —Bueno… intentaré no hacerlo.
+
+***Pensamientos de Misa:*** *«¿Cuánto tiempo llevaba sintiendo algo por mí sin decírmelo? Yo creía que solamente le atraía mi físico. Y resulta que también recuerda la entrevista y todas esas cosas que hemos vivido juntos. ¡Quiero escuchar esas dos palabras! Quiero recordar exactamente cómo las pronuncia».*
+
+Misa acarició con el pulgar el dorso de su mano. Al recordar las fotografías de la revista, volvió a sonreír.
+
+**Misa:** —Nunca me arrepentí de contarles a mis admiradores que eras mi novio. Estaba tan orgullosa de poder decirlo… Y ahora, si me preguntan por ti, podré decir que mi novio también me quiere.
+
+Bajó ligeramente la voz, como si estuviera a punto de compartir un secreto.
+
+**Misa:** —Anda, amor. Solo una vez.
+
+Se quedó contemplándolo con una sonrisa expectante, incapaz de disimular la ilusión que le producía aquella posibilidad.
