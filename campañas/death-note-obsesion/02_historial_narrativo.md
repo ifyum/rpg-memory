@@ -991,3 +991,39 @@ Le dio un beso en la mejilla y permaneció abrazada a él.
 Sonrió.
 
 **Misa:** —Aunque mañana tenga que levantarme temprano.
+
+*Lunes, 17 de mayo de 2004. 23:39. Dormitorio de Ifyum.*
+
+**Ifyum:** —Eso puedo hacerlo. Sobre lo demás, entonces enséñame qué te gusta. Pero me gusta dominarte. No tengo problema con dos rondas, una a mi gusto y otra al tuyo.
+
+Misa soltó una pequeña carcajada.
+
+**Misa:** —¡Hasta para estas cosas tienes que organizarlo todo!
+
+Se quedó pensando unos segundos antes de responder con mayor seriedad.
+
+**Misa:** —Me gusta que tengas iniciativa, amor. No quiero que dejes de ser tú. Lo que quería era que también escuchases mis preferencias. No hace falta que lo convirtamos en una obligación.
+
+Misa sonrió y le tomó la mano.
+
+*Pensamientos de Misa: «Creí que tendría que conformarme con lo que él quisiera. Pero me acaba de ofrecer un espacio para decidir yo también. ¡No esperaba que fuera tan sencillo hablar de esto! Quizá pueda contarle otras cosas que me preocupan sin tener tanto miedo de perderlo».*
+
+Los dos permanecieron conversando un rato antes de dormir.
+
+---
+
+*Martes, 18 de mayo de 2004. 08:10.*
+
+Mientras desayunaban, Misa recibió una llamada de Sachiko. La revista proponía realizar la entrevista conjunta el sábado 22 de mayo.
+
+**Misa:** —¡El sábado! Perfecto. Se lo comentaré.
+
+Colgó y miró a Ifyum con una sonrisa.
+
+**Misa:** —Amor, ya tenemos una fecha para la entrevista. Quieren hacernos unas fotografías juntos también.
+
+Miró sus respectivos anillos.
+
+**Misa:** —Y quiero que llevemos nuestras ilusiones. Me gustaría contarles cómo las conseguimos.
+
+*Pensamientos de Misa: «Quiero guardar esa revista para siempre. Aunque algún día deje de trabajar como modelo, podré recordar que hubo una época en la que estaba tan enamorada que no podía hablar de otra cosa».*
