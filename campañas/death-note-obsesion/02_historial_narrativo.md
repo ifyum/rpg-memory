@@ -1223,3 +1223,57 @@ El fotógrafo, que escuchaba desde el otro extremo del estudio, sonrió y prepar
 Misa permaneció a su lado, observándolo con atención.
 
 *Pensamientos de Misa: «Quiero que diga que está orgulloso de tenerme como novia. No necesito que finja estar enamorado delante de la cámara. Pero escuchar eso de él… sería maravilloso».*
+
+*Sábado, 22 de mayo de 2004. 11:10. Estudio de la revista.*
+
+**Ifyum:** —Me da orgullo tenerla como novia. Por eso mismo acepté esto. La verdad es que quiero que todos sepan que está conmigo… Creo que es como marcar territorio.
+
+Misa se sonrojó de inmediato.
+
+**Entrevistadora:** —¡Vaya! No esperaba una respuesta tan franca.
+
+Misa soltó una carcajada y se aferró al brazo de Ifyum.
+
+**Misa:** —¡Pues yo también quiero que todas sepan que es mi novio!
+
+**Entrevistadora:** —Por lo que veo, los anillos cumplen una doble función.
+
+**Misa:** —¡Exactamente!
+
+*Pensamientos de Misa: «Está orgulloso de mí. ¡Lo ha dicho delante de todos! Sabía que le gustaba físicamente, pero nunca lo había escuchado hablar así de nuestra relación. Quiero recordar esas palabras durante muchísimo tiempo».*
+
+La entrevista concluyó poco después. Para las últimas fotografías, Misa se acomodó junto a Ifyum y apoyó la cabeza en su hombro, mostrando sus manos entrelazadas.
+
+Cuando el fotógrafo dio por terminada la sesión, ella se volvió hacia su novio y lo besó.
+
+**Misa:** —Gracias por venir conmigo, amor. De verdad.
+
+---
+
+*Jueves, 27 de mayo de 2004. 19:15. Residencia de Ifyum.*
+
+Misa llegó a casa con tres ejemplares de la revista recién publicada. Dejó dos sobre la mesa y abrió el tercero por la entrevista.
+
+**Misa:** —¡Mira! ¡Salimos juntos!
+
+El reportaje incluía una fotografía de ambos y un pequeño recuadro dedicado a la historia de sus anillos. La frase de Ifyum sobre sentirse orgulloso de tenerla como novia aparecía destacada.
+
+**Misa:** —Hoy no han dejado de preguntarme por ti. Una maquilladora dijo que le parecías atractivo y le contesté que, por supuesto, para eso eres mi novio.
+
+Rio, aunque aquella conversación le había provocado más celos de los que estaba dispuesta a reconocer.
+
+*Pensamientos de Misa: «Cuando solo yo sabía cómo era estar con él, no tenía que pensar en estas cosas. Ahora habrá mujeres que tengan curiosidad por conocerlo. Sé que lleva nuestro anillo, pero eso no significa que todas vayan a respetarlo».*
+
+Se sentó en su regazo y le enseñó la fotografía principal.
+
+**Misa:** —Compré un ejemplar para guardarlo, otro para nosotros y otro por si quieres enviárselo a tus padres.
+
+Dejó la revista sobre sus piernas y lo abrazó.
+
+**Misa:** —¿Sabes? Ahora entiendo por qué querías que hiciera pública nuestra relación. Me gusta que nadie pueda confundirme con una mujer soltera.
+
+Se quedó contemplándolo unos instantes.
+
+**Misa:** —Aunque creo que tendré que acostumbrarme a que otras chicas también sepan quién eres.
+
+La sonrisa de Misa seguía allí, pero el último comentario había sido bastante menos juguetón que los anteriores.
