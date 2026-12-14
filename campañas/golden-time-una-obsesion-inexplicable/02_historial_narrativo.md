@@ -1,0 +1,155 @@
+# Capítulo I — El hombre que no esperaba conocer
+
+*Tokio, 5 de abril de 2010. Lunes, 08:20.*
+
+La primera dificultad de Rubén Barrera aquella mañana no tenía nada que ver con el amor. Era una consulta a una base de datos que tardaba cuarenta segundos en ejecutarse y que, según su supervisor, había funcionado perfectamente el viernes.
+
+Sentado frente a sus dos monitores, Ifyum se acomodó las gafas rectangulares y examinó por tercera vez los cambios del repositorio de su empresa. Llevaba una camiseta oscura y unos pantalones cómodos. Su abdomen descansaba contra el borde del escritorio y su barba negra conservaba todavía alguna marca de la almohada.
+
+En su apartamento de alquiler, en Nakano, había más espacio dedicado a sus aficiones que a recibir visitas. Una vitrina con figuras de anime ocupaba la pared del salón; junto al televisor descansaban una PlayStation 3 y varios videojuegos. No era una vivienda lujosa, pero era suya en el sentido que más le importaba: podía organizarla como quisiera.
+
+El auricular emitió un sonido.
+
+**Shinji Morita:** —Rubén, ¿encontraste el problema?
+
+**Ifyum:** —Sí. Alguien cambió la consulta el viernes. ¿Quieres adivinar quién?
+
+Hubo un silencio al otro lado.
+
+**Shinji Morita:** —Prefiero que me digas cómo resolverlo.
+
+**Ifyum:** —Eso imaginaba.
+
+Su supervisor soltó una risa incómoda. A las once, la incidencia estaba resuelta y Rubén había recibido otras dos tareas para la semana.
+
+Durante el descanso revisó un correo de su madre, enviado desde Chile la noche anterior.
+
+**María Angélica (correo):** —Hijo, tu papá quiere saber si podrás hablar con nosotros el fin de semana. Dice que hace días que no conversan tranquilos. Cuídate mucho.
+
+Ifyum contestó que estaba trabajando y que hablarían el sábado. Después volvió al código.
+
+A las seis de la tarde cerró la sesión de trabajo. Tenía reservada una figura en una pequeña tienda de Akihabara, pero el vendedor le había escrito para avisarle de que el pedido se retrasaría. Decidió salir igualmente: necesitaba comprar un adaptador para uno de sus equipos y no tenía ganas de preparar la cena.
+
+---
+
+*18:35. Akihabara.*
+
+Mientras Rubén recorría los escaparates de electrónica, a varios kilómetros de allí terminaba una jornada universitaria que había resultado considerablemente más complicada para otras personas.
+
+Mitsuo Yanagisawa había descubierto que cambiar de universidad sin informar a su amiga de infancia no había sido suficiente para escapar de ella. Kōko Kaga había conseguido ingresar en la misma institución.
+
+Aquella tarde, después de la ceremonia y del encuentro con Mitsuo y su nuevo amigo Banri Tada, Kōko había intentado conseguir que el primero cenara con ella. Mitsuo se había negado. Banri, todavía desconcertado por la relación entre ambos, había procurado no involucrarse demasiado.
+
+Kōko terminó saliendo sola. Tenía que comprar un obsequio para una prima y aprovechó el trayecto para acercarse a Akihabara. No había renunciado a sus planes con Mitsuo. Al menos, eso creía.
+
+El cielo empezó a oscurecerse y una lluvia inesperada dispersó a los peatones. Rubén se refugió en una cafetería pequeña situada en una calle lateral. Pidió un café, un sándwich caliente y ocupó una mesa junto a la ventana.
+
+Apenas había abierto la caja de su adaptador cuando la puerta volvió a sonar.
+
+La joven que entró llevaba una chaqueta clara, una falda elegante y un bolso cuidadosamente combinado con sus zapatos. Su largo cabello castaño claro caía en ondas sobre los hombros. A pesar de la lluvia, conservaba una presentación impecable, salvo por las puntas húmedas del cabello.
+
+**Kōko:** —Disculpe, ¿tiene alguna mesa libre?
+
+La camarera señaló la única silla disponible, frente a Rubén. Una familia acababa de ocupar la última mesa vacía.
+
+**Camarera:** —Si al caballero no le importa compartirla...
+
+Rubén levantó la mirada.
+
+**Ifyum:** —Adelante. No estoy esperando a nadie.
+
+Kōko iba a darle las gracias.
+
+No llegó a hacerlo.
+
+Durante unos segundos lo miró con una expresión extrañamente inmóvil. Sus ojos recorrieron el rostro redondeado del hombre, las gafas oscuras, la barba y la complexión corpulenta. Era un desconocido considerablemente mayor que ella, vestido sin ninguna elegancia particular y ocupado en examinar un accesorio informático.
+
+Y, sin embargo, sintió una atracción tan repentina que olvidó incluso dónde debía dejar el bolso.
+
+Quería que volviera a mirarla.
+
+El pensamiento apareció antes de que pudiera comprenderlo. Cuando Rubén bajó la vista hacia la caja, Kōko experimentó una decepción absurda, completamente desproporcionada para alguien a quien acababa de conocer.
+
+**Ifyum:** —¿O prefieres esperar otra mesa?
+
+**Kōko:** —¡No!
+
+Su respuesta fue tan enérgica que la camarera se volvió hacia ella.
+
+**Kōko:** —Quiero decir... aquí está perfectamente bien. Muchas gracias.
+
+Se sentó, alisó la falda y se llevó una mano al cabello. Por primera vez en todo el día, Mitsuo no ocupaba sus pensamientos.
+
+Quería saber el nombre de aquel hombre. Quería escuchar su voz otra vez. Quería descubrir por qué la posibilidad de marcharse de la cafetería sin conocerlo le resultaba repentinamente insoportable.
+
+**Kōko:** —¿Trabajas con ordenadores?
+
+Rubén miró el adaptador.
+
+**Ifyum:** —Soy programador. Aunque esto es para mi equipo personal.
+
+**Kōko:** —¡Qué interesante! ¿Tienes una empresa?
+
+**Ifyum:** —No. Trabajo para una. Si tuviera que dirigirla también, probablemente acabaría discutiendo conmigo mismo.
+
+Kōko soltó una carcajada. La broma no era especialmente brillante, pero su entusiasmo hizo que incluso ella se sorprendiera.
+
+**Kōko:** —Yo acabo de comenzar la universidad. Estudio Derecho.
+
+**Ifyum:** —Entonces todavía estás disfrutando de la parte en la que no tienes que estudiar para los exámenes.
+
+**Kōko:** —¡Exactamente! Bueno, pienso ser una estudiante excelente.
+
+Le sonrió. Una sonrisa deliberada, encantadora, de las que Kōko sabía utilizar cuando deseaba causar una buena impresión. Esta vez, no obstante, estaba nerviosa por saber si funcionaría.
+
+El teléfono de la joven vibró dentro del bolso. Era un mensaje de su madre preguntándole cuándo regresaría a casa.
+
+Lo leyó y contestó que cenaría fuera. Un segundo mensaje, de Mitsuo, apareció poco después: le pedía que dejara de intentar organizarle las tardes.
+
+Kōko observó la pantalla. Normalmente habría respondido de inmediato, probablemente con una explicación de varias líneas.
+
+Guardó el teléfono.
+
+**Kōko:** —Por cierto, me llamo Kōko Kaga.
+
+**Ifyum:** —Rubén Barrera. También me llaman Ifyum.
+
+**Kōko:** —Ifyum...
+
+Repitió el alias en voz baja, como si quisiera memorizar su pronunciación.
+
+**Kōko:** —¿Eres extranjero?
+
+**Ifyum:** —Chileno. Vivo aquí y trabajo desde casa.
+
+**Kōko:** —Tu japonés es muy bueno. ¿Cuántos años tienes?
+
+**Ifyum:** —Treinta y seis.
+
+La muchacha abrió ligeramente los ojos.
+
+**Kōko:** —Yo tengo diecinueve.
+
+Diecisiete años de diferencia. Era consciente de ello. También de que, si le contaba a alguien lo que estaba sintiendo, probablemente le preguntarían si había perdido la razón.
+
+Pero ninguna de esas consideraciones consiguió reducir aquella fascinación.
+
+Rubén terminó su sándwich. Kōko apenas había probado su café.
+
+Cuando él comenzó a guardar sus cosas, ella enderezó la espalda. El temor a que aquella conversación terminara le llegó con una intensidad desconcertante.
+
+**Kōko:** —¡Espera!
+
+Ifyum se detuvo.
+
+Kōko apretó el bolso contra su regazo, respiró y recuperó una expresión decidida.
+
+**Kōko:** —Sé que acabamos de conocernos, pero... me gustaría volver a verte.
+
+Sacó su teléfono y lo dejó sobre la mesa.
+
+**Kōko:** —¿Podríamos intercambiar números? No quiero que esta sea la única vez que hablemos.
+
+La lluvia había comenzado a disminuir. En la pantalla de su teléfono seguía pendiente el mensaje de Mitsuo.
+
+Kōko ni siquiera volvió a mirarlo.
