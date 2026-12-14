@@ -729,3 +729,23 @@ Escrituras:
 - 02_historial_narrativo.md: SHA anterior 50ecd73c4715cef74ea10d34711dbc3893b2ec12; blob a4f2e82a391acf2c88d1a0ebe4d33de5675c5b62; commit f297e7a67b151caad6a1c1d76c6e49264221e202; primera comprobación no coincidió, relectura posterior confirmó SHA y escena completa.
 - 03_estado_continuidad.md: SHA anterior 0ed12050d88665582f61b7b14412c55084ee72b2; blob d323d45effe5cb114a857cd6bb829c00ce99273d; commit 11545b48c259bdbebc3526553543cd428d658b8d; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 60 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Días 38–42, Cherryton.
+Normativa enumerada y recuperada en main, SHA coincidentes con versiones consultadas anteriormente en esta conversación:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (familia, Legoshi, Louis, Haru, Juno); 02_historial_narrativo.md a4f2e82a391acf2c88d1a0ebe4d33de5675c5b62 (turnos 58–59); 03_estado_continuidad.md d323d45effe5cb114a857cd6bb829c00ce99273d (turnos 58–59); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 0d917f1b96de311a2a93a083910b7ab15715e033.
+Búsquedas web efectivamente ejecutadas: «Beastars Juno stage speech Legoshi saved Haru meteor festival episode 12 carnivores rescue stage Juno»; «Beastars episode 12 Juno speech Legoshi festival stage rescued herbivore Louis disappearance after festival».
+- https://beastars.fandom.com/wiki/Episode_12 — Episode 12: discurso de Juno sobre rescate de herbívora, reconocimiento a Legoshi y pérdida de contacto con Louis.
+- https://beastars.fandom.com/wiki/Chapter_047_%28Beastars%29 — Chapter 047: defensa pública del potencial de los carnívoros.
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: repercusiones sociales del discurso.
+- https://www.thereviewgeek.com/beastars-s1e12review/ — resumen independiente del episodio 12, reconocimiento público de Legoshi.
+Consultados extractos de resultados, no páginas completas. Discurso adaptado al cierre posterior al festival según petición; no se altera rescate ya ocurrido. Escenas, diálogos y fecha de regreso de padres originales. Se interpreta transcripción ambigua como apoyo a Juno en discurso sobre rescate, y conversación de felicitación con Legoshi. Riz conserva autonomía sin introducir confrontación forzada. GATE A: APROBADO con recuperación y búsqueda actual.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior a4f2e82a391acf2c88d1a0ebe4d33de5675c5b62; blob 09e762973e8c9d38a960a3f32ff521b998699685; commit 2bc5aff1a5366f0df688d54ac995f4807447d8db; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior d323d45effe5cb114a857cd6bb829c00ce99273d; blob 5d8a623a75c51201b0751a9df718a68154fb3a14; commit 4277592bb9eb96a2f92e7a6ffc24be4cda200712; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
