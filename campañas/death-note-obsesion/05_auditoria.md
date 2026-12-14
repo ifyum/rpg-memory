@@ -59,3 +59,16 @@ GATE A: APROBADO. Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 767b20f5fe2ad0e859c3b657873feea41005083d; nuevo 0a7b222b0d96d5b0f1e34b85055a64a97ff3e053; commit c3feeeecd081945238d4c2da14e5a69e4ee09493.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de esta escritura.
+
+
+## Turno 4 — 2026-12-14
+Fecha narrativa: 13/05/2004, 10:04–19:25, oficina, estudio de Shibuya y residencia de Ifyum, Tokio.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72. Sin cambios respecto al turno anterior.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md ed07c9729386fb217d1cb10a38caa8010eaa1e71; 03_estado_continuidad.md 0a7b222b0d96d5b0f1e34b85055a64a97ff3e053; 04_modificaciones.md 97ab34e11ddbc3a3fb128c672900caa0ebecd694; 05_auditoria.md 8b4361a18c67d2e4469c24c65ca38d138f8c62df.
+Búsqueda web nueva: "Death Note Misa Amane Rem protective personality love model manga volume 4 VIZ"; "Death Note Misa Amane manga timeline May 2004 May 13". Resultados pertinentes: https://anibase.net/en/character/maoWb/Misa-Amane (personalidad expresiva, devoción amorosa); https://daddyjim.com/death-note/manga-chapter/Chapter-31 (modelo y actriz); https://www.geeksundergrace.com/books/review-death-note-vol-4/ (Rem protectora); https://daddyjim.com/death-note/manga-chapter/Chapter-27 (cronología secundaria, diario del 12 de mayo). Fuentes secundarias, contrastadas mediante resultados de búsqueda, no acceso al manga completo. Escenas y pensamientos originales. Divergencia amorosa autorizada.
+GATE A: APROBADO. El jugador solicita prioridad psicológica, pensamientos internos, entusiasmo por sentirse deseada y menos administración. Adenda permanente separada del original conforme a protocolo. 
+Escrituras verificadas por relectura exacta:
+- 04_modificaciones.md: anterior 97ab34e11ddbc3a3fb128c672900caa0ebecd694; nuevo 6eebffad166cc0c210a0073d91caacc25926c908; commit 48ffd33c096c192278d1cdee1e284329ec741d6e.
+- 02_historial_narrativo.md: anterior ed07c9729386fb217d1cb10a38caa8010eaa1e71; nuevo 3c1b06e15c00b0453e167427e81a5758543e9048; commit 89eab896239dcab5fdeb1bdb02c11c02e81b3fa0.
+- 03_estado_continuidad.md: anterior 0a7b222b0d96d5b0f1e34b85055a64a97ff3e053; nuevo 6d47f5c18ffbbe4e2e3cfa48f49941cc8acb3614; commit f5fc3aa5f5370d8b52f0905a0b074bf4b7f59d13.
+Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de esta escritura.
