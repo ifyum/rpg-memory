@@ -1,0 +1,36 @@
+# Auditoría de ejecución — Death Note — Obsesión
+
+## Turno 1 — 2026-12-14
+Fecha narrativa: 13/05/2004, Tokio, residencia de Ifyum.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72; lectura individual adicional y rango final 220–400 por truncamiento de salida conjunta. El archivo termina en frase incompleta según conector.
+- campañas/README.md — 732d41e9bea80a20533df2ede3f22cad30b963b4. Directorios fuentes y campañas enumerados mediante API; no existía Death Note — Obsesión. Primer turno, sin historial previo ni modificaciones.
+- Prompt maestro aportado directamente por jugador; archivo creado y releído con coincidencia exacta respecto al texto enviado al conector.
+
+### Búsqueda web efectiva
+Consultas: Death Note manga timeline May 2004 Misa Amane Rem second Kira May 2004 L Light manga; Death Note Misa Amane official character NTV anime model birthday manga; site:viz.com death note vol 4 second kira Misa; site:ntv.co.jp death note anime misa character; búsqueda de imágenes Misa Amane Death Note official anime character Madhouse NTV.
+- VIZ, Death Note Vol. 4: https://www.viz.com/manga-books/manga/death-note-volume-4-0/product/765 — confirma investigación de dos Kiras y participación de Light.
+- VIZ, Death Note Vol. 3: https://www.viz.com/manga-books/manga/death-note-volume-3/product/515 — aparición de un segundo Kira.
+- https://daddyjim.com/death-note/manga-chapter/Chapter-27 — resumen de capítulo y cronología secundaria, diario recibido 12 de mayo de 2004, Gelus y Rem.
+- https://daddyjim.com/death-note/manga-chapter/Chapter-28 — acontecimientos de mayo anteriores al encuentro de Misa y Light.
+- https://es.wikipedia.org/wiki/Misa_Amane — fecha de nacimiento, profesión e historia de Rem; edad calculada 19.
+- https://deathnote.fandom.com/wiki/Manga_Timeline — resultado de búsqueda recuperado; intento de apertura/búsqueda interna fallido, no se atribuye lectura íntegra. Cronología de día preciso apoyada por resúmenes secundarios, no por acceso directo a guía oficial.
+- https://www.ntv.co.jp/english/pc/2011/03/death-note-1.html — ficha oficial de anime.
+- Referencias visuales del anime recuperadas en búsqueda de imágenes (fotogramas reproducidos por terceros); no se presentan como ilustraciones nuevas ni se insertan en historial.
+Divergencia autorizada: romance obsesivo dirigido hacia Ifyum, no Light. Inicio, recepción previa, vivienda, familiares, profesionales y conflicto comercial desarrollados como contenido original.
+
+GATE A: APROBADO para inicio con datos del prompt y fuentes recuperadas, con limitación de fecha secundaria y final incompleto de una norma según fuente. La primera consulta de directorio vía fetch_file falló; se recuperó mediante fetch de API.
+
+### Escrituras verificadas por relectura exacta
+Todos los archivos de campaña bajo campañas/death-note-obsesion/; creados sin SHA anterior.
+- 01_prompt_original.md — commit 572fe8f808b8a64a96f6187628ef09ee4f0caf81; blob 6ead0c2ebbdf03c233a79f2e828a0f88b5159659.
+- 02_historial_narrativo.md — commit 6e260f1d017eae53be5fbb15dbca15caded4e958; blob 6570225e5fb9e071e43bf6a77209661495a92b8b.
+- 03_estado_continuidad.md — commit add26ec54a74ba936b699a1784ed48912871f3b4; blob 6c4bb8e8f6e1d52ecb827595dd186d4d740aa6cc.
+- 04_modificaciones.md — commit ff48f0cd92969bef76f06854c57b51575233bcdc; blob 97ab34e11ddbc3a3fb128c672900caa0ebecd694; inicializado, no modificaciones posteriores.
+- campañas/README.md — SHA anterior 732d41e9bea80a20533df2ede3f22cad30b963b4; commit f958110f6a76b45edc9891a0ec3fb7a1ff4baed7; blob 80e13b0c6d72928a1095c37633246801ff8bb6fa.
+Estado de persistencia de la narración: VERIFICADO. GATE B sujeto a comprobación externa de esta auditoría; no incluir SHA autorreferencial.
