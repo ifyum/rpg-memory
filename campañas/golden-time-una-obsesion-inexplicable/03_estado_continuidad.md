@@ -13,3 +13,6 @@ Ifyum confirmó que no tiene novia, preguntó si Kōko lo había mirado bien y l
 
 ## Turno 004 — 05/04/2010, 21:36
 Ifyum respondió preguntando hora y lugar. Kōko propuso martes 6 de abril a las 19:00, frente a Studio Alta, salida este de estación Shinjuku; restaurante cercano no identificado, ella invita. Vestimenta informal aceptada. Hora y lugar pendientes de confirmación del jugador. Kōko se entusiasma y prepara ropa, madre recuerda clases. No pareja ni reciprocidad establecida.
+
+## Turno 005 — 06/04/2010, 12:40
+Ifyum se fue a dormir sin responder; despertó 08:05, inició rutina laboral, reunión con Morita y revisión de módulo. Kōko envió mensajes 07:14 y al mediodía preguntando por trabajo y confirmación de cena, ofreció flexibilidad de hora. En universidad saludó a Mitsuo y Banri sin perseguirlos y anunció tener planes sin identificar a Ifyum. Mitsuo sorprendido y aliviado, habla de bienvenida de clubes con Banri. Kōko asiste a clase con distracción. Cena 19:00 en Studio Alta sigue pendiente de confirmación; no noviazgo ni sentimientos recíprocos establecidos.
