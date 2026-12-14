@@ -1741,3 +1741,39 @@ La modelo tardó un momento en responder.
 *Pensamientos de Misa: «Si algún día me pide matrimonio de verdad, quiero que sea porque ha decidido hacerlo. Mientras tanto, no puedo evitar imaginarlo. ¡Hasta he empezado a pensar en cómo sería mi vestido!».*
 
 Cogió su bolso y salió del apartamento. Había decidido pasar por una librería después del trabajo para comprar su primer libro de español.
+
+*Martes, 1 de junio de 2004. 19:15. Residencia de Ifyum.*
+
+Misa regresó del trabajo con un libro de español para principiantes y un pequeño diccionario. Ifyum, por su parte, había comprado un collar negro de estilo gótico acompañado de una correa, pensando en que Misa lo utilizara en casa.
+
+Cuando le mostró el regalo, ella examinó el collar con curiosidad.
+
+**Misa:** —¡Es bonito! Combinaría perfectamente con varios de mis vestidos.
+
+Al descubrir la correa dentro de la caja, arqueó las cejas.
+
+**Misa:** —Un momento… ¿también compraste esto?
+
+Miró a Ifyum y soltó una risita de sorpresa.
+
+**Misa:** —¡Vaya ocurrencias tienes, amor!
+
+*Pensamientos de Misa: «Me encanta que haya pensado en comprarme algo. El collar es muy de mi estilo, pero la correa me sorprende. ¿De verdad quiere que la utilice en casa?».*
+
+Misa se probó el collar por iniciativa propia y se contempló en el espejo. Después dejó la correa en la caja.
+
+**Misa:** —El collar sí me gusta. La correa, por ahora, prefiero dejarla aquí.
+
+Regresó junto a Ifyum y le mostró el libro que había comprado.
+
+**Misa:** —¡Mira! Ya tengo mi primer libro de español. He estado practicando algo durante el camino.
+
+Se concentró, intentando recordar la pronunciación.
+
+**Misa:** —Te… amo.
+
+Lo dijo en español, con un marcado acento japonés, y enseguida sonrió.
+
+**Misa:** —¿Lo he dicho bien?
+
+*Pensamientos de Misa: «Quiero que algún día pueda escucharme hablar con sus padres sin tener que traducir. Y quiero aprender a decirle todas las cosas bonitas que se me ocurran en su propio idioma».*
