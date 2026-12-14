@@ -403,3 +403,89 @@ Sacó el pequeño llavero plateado de su bolso y lo dejó sobre la mesa.
 Lo miró con una sonrisa expectante.
 
 **Misa:** —¿Me la darás mañana?
+
+*Jueves, 13 de mayo de 2004. 19:25. Residencia de Ifyum.*
+
+**Ifyum:** —Puedes decir que soy tu novio si quieres.
+
+Misa se quedó inmóvil. Durante un instante pareció haber olvidado por completo la pregunta que acababa de hacerle.
+
+**Misa:** —¿Mi novio?
+
+Ifyum sacó una llave y se la entregó.
+
+**Ifyum:** —Toma, ya abre. En recepción deberás ir a inscribirte como residente.
+
+Misa contempló la llave en la palma de su mano. Después levantó la mirada, sonrió y se abalanzó sobre él para abrazarlo.
+
+**Misa:** —¡Te amo! ¡Te amo muchísimo!
+
+Le dio un beso en la mejilla y volvió a mirar la llave.
+
+*Pensamientos de Misa: «¡Mi novio! ¡Puedo decir que es mi novio! Y esta es mi casa ahora. ¡Ya no tengo que inventar excusas para venir a verlo!»*
+
+**Misa:** —Mañana voy a inscribirme a primera hora. ¡Y voy a ponerle el llavero que compré!
+
+Se apartó apenas lo suficiente para unir la llave al pequeño accesorio plateado. Lo agitó delante de Ifyum, orgullosa de su nueva adquisición.
+
+**Misa:** —¡Mira! Nuestra primera llave.
+
+**Ifyum:** —Técnicamente, es tu copia de mi llave.
+
+**Misa:** —¡Déjame disfrutarlo!
+
+Soltó una carcajada y sacó su teléfono móvil. Escribió un mensaje a Sachiko.
+
+*«¡Ya es oficial! Ifyum me dijo que puedo decir que es mi novio. Y ya tengo las llaves de casa. ♡»*
+
+No esperó a recibir respuesta. Dejó el teléfono sobre la mesa y se acercó nuevamente a él.
+
+**Misa:** —¿Has cenado? Porque tengo hambre y quiero que nuestra primera cena viviendo juntos sea especial.
+
+---
+
+*20:10.*
+
+Cenaron en casa. Misa habló animadamente de su sesión fotográfica y de un vestido que había visto en el estudio. En varias ocasiones se quedó observando a Ifyum mientras él comía, sonriendo sin motivo aparente.
+
+**Ifyum:** —¿Qué miras tanto?
+
+**Misa:** —A mi novio.
+
+Parecía disfrutar especialmente de aquella palabra.
+
+**Misa:** —Mi novio, mi novio, mi novio…
+
+**Ifyum:** —Sí, ya te escuché.
+
+Misa rio y continuó comiendo.
+
+*Pensamientos de Misa: «Sé que dijo que no me ama. No se me ha olvidado. Pero esta mañana ni siquiera sabía si quería que me quedara, y ahora tengo una llave. Ojalá pudiera saber qué piensa cuando me mira».*
+
+Más tarde, mientras acomodaba sus pertenencias en el vestidor, encontró entre su ropa una fotografía de sus padres. Su expresión cambió. La sostuvo unos segundos antes de colocarla sobre una cómoda.
+
+Rem apareció junto a ella.
+
+**Rem:** —Así que vas a quedarte aquí.
+
+**Misa:** —Sí. ¿No es maravilloso?
+
+**Rem:** —Pareces feliz.
+
+**Misa:** —¡Lo soy! Hace mucho tiempo que no tenía tantas ganas de volver a casa.
+
+Misa contempló la fotografía. No había olvidado lo que había perdido, ni tampoco la gratitud que sentía hacia Kira. Pero aquella noche sus pensamientos estaban en otra parte.
+
+**Misa:** —Rem, quiero que esto funcione.
+
+Regresó a la sala con un álbum de fotografías entre las manos. Se sentó junto a Ifyum y lo abrió por la primera página.
+
+**Misa:** —Oye, nunca me has contado demasiado sobre tu vida antes de venir a Japón. ¿Cómo eras cuando eras joven? ¿Tienes fotos de cuando vivías en Chile?
+
+Le mostró una fotografía de cuando ella era niña, acompañada de sus padres.
+
+**Misa:** —Esta soy yo. Mi madre siempre decía que hablaba demasiado.
+
+Sonrió con cierta nostalgia.
+
+**Misa:** —Ahora te toca a ti. Quiero conocer más cosas de mi novio.
