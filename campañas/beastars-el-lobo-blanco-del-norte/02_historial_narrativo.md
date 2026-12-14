@@ -4312,3 +4312,45 @@ Al regresar al escenario, encontraron a Bill y Dom recogiendo parte del material
 **Sanu:** —Seguimos sin noticias de Louis. La dirección de la academia ya está informada. Por hoy, terminaremos sin él.
 
 La ausencia del ciervo había dejado de ser una simple falta de puntualidad.
+
+Turno 56 | Capítulo VI | Día 38, domingo, 10:40 | Academia Cherryton
+
+# CAPÍTULO VI — Lo que nadie había preguntado
+
+La mañana posterior al Festival del Meteorito, los miembros del club de teatro regresaron al auditorio para terminar de ordenar los materiales. Louis seguía sin aparecer y Sanu no tenía novedades que comunicar.
+
+Juno estaba junto a las bailarinas, comentando la actuación de la noche anterior, cuando Ifyum se fijó en uno de los integrantes del equipo técnico.
+
+Riz era un oso de gran tamaño, con un pelaje de tonalidad gris parduzca y un rostro habitualmente afable. A pesar de su corpulencia, solía comportarse con una tranquilidad que hacía sentirse cómodos a sus compañeros.
+
+**Ifyum:** —Riz, ¿tienes un momento? Quiero hablar contigo a solas.
+
+**Riz:** —Claro. ¿Es algo relacionado con el festival?
+
+**Ifyum:** —No exactamente.
+
+Ambos se apartaron del grupo y llegaron a un lugar tranquilo de la academia, fuera de la vista de los demás estudiantes. Riz esperaba una conversación corriente. Ifyum se volvió hacia él.
+
+**Ifyum:** —¿Sabes? Hay algo que muchos no saben, pero cuando vives en un lugar donde se come carne constantemente, aprendes a distinguir ciertos olores. Incluso puedes reconocer qué especie ha comido alguien por el olor de su aliento.
+
+La sonrisa del oso perdió parte de su naturalidad.
+
+**Riz:** —Qué cosa tan peculiar para contarme.
+
+**Ifyum:** —Tranquilo. Han pasado días y ahora ya no percibo aquel olor. Simplemente quería saber si fue tu primera vez.
+
+Durante unos segundos, Riz no contestó. La expresión amable que había mantenido al salir del auditorio dio paso a otra mucho más reservada.
+
+**Riz:** —¿Mi primera vez comiendo carne?
+
+El oso observó al lobo blanco. Ifyum no había mencionado a Tem ni había formulado una acusación explícita.
+
+**Riz:** —No sabía que habías vivido en un lugar así, Hicaruz.
+
+Su voz seguía siendo suave, aunque había desaparecido el tono despreocupado de antes.
+
+**Riz:** —Pero me parece una pregunta bastante extraña. ¿Por qué has querido hacérmela precisamente a mí?
+
+Riz aguardó la respuesta. No sonreía ya, pero tampoco hizo ademán de marcharse ni de atacar al lobo.
+
+Por primera vez desde que habían empezado a hablar, el silencio entre los dos resultó incómodo.
