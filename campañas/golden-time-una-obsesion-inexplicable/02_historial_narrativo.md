@@ -567,3 +567,83 @@ Consultó la hora y se incorporó.
 Se volvió hacia él, esta vez con una expresión menos juguetona.
 
 **Kōko:** —Después de anoche... ¿qué somos tú y yo? Porque para mí esto no ha sido una aventura de una sola noche.
+
+Ifyum mantuvo una expresión completamente seria.
+
+**Ifyum:** —Somos amigos, ¿no?
+
+Kōko dejó de sonreír.
+
+**Kōko:** —¿Amigos...?
+
+Buscó en su rostro alguna señal de que estuviera bromeando. Al no encontrarla, bajó la mirada.
+
+**Kōko:** —Pero ayer... Yo creía que también te gustaba.
+
+Intentó conservar la compostura, aunque sus ojos empezaron a humedecerse. Rubén había querido ver su reacción antes de revelar la broma.
+
+**Ifyum:** —Estoy bromeando. Ven aquí. ¿Quieres ser mi novia?
+
+Kōko levantó la cabeza de inmediato.
+
+**Kōko:** —¿¡Qué!?
+
+Una lágrima le recorrió la mejilla. Le dio un pequeño golpe con la almohada.
+
+**Kōko:** —¡Idiota! ¡Eso no tiene ninguna gracia!
+
+Se secó los ojos, todavía emocionada.
+
+**Kōko:** —¡Por supuesto que quiero ser tu novia! ¡Llevo desde ayer intentando conseguir precisamente eso!
+
+Lo abrazó y, cuando se apartó, lo señaló con el índice.
+
+**Kōko:** —Pero no vuelvas a bromear así. Me lo había creído de verdad.
+
+La indignación fue dejando paso a una sonrisa. Kōko repitió para sí misma, casi maravillada, las palabras que acababa de pronunciar.
+
+**Kōko:** —Mi novio...
+
+Lo besó antes de levantarse para prepararse.
+
+---
+
+*08:10. Residencia de la familia Kaga.*
+
+Su madre la esperaba en el salón. Kōko entró con el vestido de la noche anterior y una expresión radiante.
+
+**Madre de Kōko:** —Kōko, tenemos que hablar.
+
+**Kōko:** —Lo sé, mamá. Por cierto, ¡tengo novio!
+
+Su madre parpadeó.
+
+**Madre de Kōko:** —¿El hombre que conociste anteayer?
+
+**Kōko:** —Sí. Se llama Rubén. Es chileno, programador y lleva cuatro años viviendo aquí.
+
+**Madre de Kōko:** —¿Y cuántos años tiene?
+
+Kōko vaciló.
+
+**Kōko:** —Treinta y seis.
+
+Su madre dejó la taza sobre el plato.
+
+**Madre de Kōko:** —¿Treinta y seis?
+
+**Kōko:** —¡Y antes de que digas nada, estoy muy contenta con él!
+
+La conversación quedó interrumpida por la necesidad de llegar a clases. Su madre le anunció que la esperaría junto a su padre aquella tarde.
+
+---
+
+*08:52. Apartamento de Ifyum.*
+
+Poco antes de comenzar su jornada laboral, Rubén recibió un mensaje.
+
+**Kōko (mensaje):** —¡Buenos días otra vez, novio mío! Ya les he contado a mamá que estamos juntos. Creo que necesita un poco de tiempo para asimilarlo...
+
+Llegó otro mensaje.
+
+**Kōko (mensaje):** —Por cierto, ¿podemos vernos después de que hable con mis padres? Ya te echo de menos. ♡
