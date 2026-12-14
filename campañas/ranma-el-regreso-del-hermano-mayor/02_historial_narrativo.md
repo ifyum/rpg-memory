@@ -405,3 +405,119 @@ Al regresar al dojo, entregó a Ifyum la libreta de gastos.
 Luego miró discretamente hacia Sōun y Genma, que ya discutían sobre quién debía telefonear a Nodoka.
 
 **Kasumi:** —Ifyum-san, cuando termine de revisar el dojo, ¿podríamos conversar un momento en privado? Quisiera conocer sus planes para después de la boda.
+
+### Entre hermanos
+
+*Domingo, 20 de septiembre de 1987. 10:20 de la mañana.*
+
+Ifyum levantó brevemente la mirada de la libreta.
+
+**Ifyum:** —¿Eh? Está bien. En cuanto termine aquí.
+
+Kasumi asintió y regresó a la casa, mientras su prometido continuaba examinando las cuentas.
+
+Durante la siguiente media hora, Ifyum dejó definido un programa preliminar de enseñanza: cinturones blanco, amarillo, naranja, verde, azul, marrón y negro, con grados kyū y dan, clases diferenciadas por experiencia y exámenes periódicos. También preparó una lista de materiales y uniformes para solicitar cotizaciones antes de realizar las compras. El resto de los trámites podría resolverse durante los siguientes días.
+
+Cerró finalmente la libreta y miró a su hermano.
+
+**Ifyum:** —Bien, Ranma. Vamos a ver cuánto has mejorado.
+
+El muchacho sonrió inmediatamente.
+
+**Ranma:** —¡Ya era hora! Pero no creas que sigo siendo el niño que recuerdas.
+
+**Ifyum:** —Eso tendremos que comprobarlo.
+
+Ranma se quitó los zapatos y entró en el dojo. Akane se sentó junto a una de las paredes, mientras Genma y Sōun abandonaban su partida para observar el encuentro.
+
+**Genma:** —Presta mucha atención, Tendō. Vas a contemplar el resultado de mi extraordinario método de enseñanza.
+
+**Nabiki:** —¿El mismo método que dejó a uno convertido en panda y al otro en chica?
+
+Genma guardó silencio.
+
+Ranma adoptó su posición habitual, con una sonrisa desafiante.
+
+**Ranma:** —¡No te contengas demasiado, hermano!
+
+Ifyum permaneció relajado.
+
+**Ifyum:** —Adelante.
+
+Ranma se lanzó hacia él. En cuestión de segundos, el muchacho recorrió el dojo con una sucesión de movimientos acrobáticos que habría desconcertado a cualquier luchador ordinario. Ifyum esquivó cada embestida con una facilidad sorprendente.
+
+Ranma retrocedió, cambió el ritmo y volvió a intentarlo. Esta vez logró sorprender a Akane con un salto que lo llevó casi hasta las vigas del techo.
+
+Sin embargo, cuando regresó al suelo, encontró a Ifyum exactamente donde no esperaba verlo. Un instante después, estaba sentado sobre las tablas, mirando incrédulo a su hermano.
+
+**Ranma:** —¡¿Pero cómo…?!
+
+**Ifyum:** —Has mejorado bastante.
+
+Ranma se levantó de inmediato.
+
+**Ranma:** —¡Todavía no he terminado!
+
+El segundo intercambio fue más intenso. Ranma aprovechó toda su agilidad, improvisó y modificó sus movimientos cada vez que encontraba una dificultad. Ifyum le permitió prolongar el ejercicio, observando sus progresos sin necesidad de recurrir a sus técnicas especiales.
+
+Finalmente, una manifestación fugaz de ki rodeó el cuerpo de Ifyum. El aire estremeció las puertas del dojo y Ranma se encontró detenido en seco, ante una presión espiritual completamente distinta de cuanto había experimentado durante sus viajes.
+
+Ifyum disipó la energía.
+
+**Ifyum:** —Suficiente.
+
+Ranma respiraba agitadamente. Su hermano apenas había alterado la respiración.
+
+**Akane:** —No puede ser… Ranma ni siquiera consiguió tocarlo.
+
+**Sōun:** —Extraordinario.
+
+Genma se acomodó las gafas.
+
+**Genma:** —Como era de esperar de mi hijo.
+
+**Ranma:** —¡Viejo, tú tampoco podrías ganarle!
+
+Ifyum le ofreció la mano para ayudarlo a levantarse.
+
+**Ifyum:** —Tu velocidad y tu capacidad de improvisación han mejorado mucho. Tienes talento, Ranma. Aunque sigues siendo demasiado impaciente.
+
+Ranma aceptó la mano con una sonrisa que mezclaba frustración y entusiasmo.
+
+**Ranma:** —¡Algún día voy a alcanzarte!
+
+**Ifyum:** —Me alegrará verlo.
+
+**Ranma:** —Por cierto, ¿qué fue esa energía de hace un momento? ¡Antes no hacías eso!
+
+Antes de que pudiera insistir, Kasumi apareció en la entrada con una bandeja de té.
+
+**Kasumi:** —He preparado algo para beber. Ranma, procura no ensuciar el suelo después de que lo hemos limpiado.
+
+Ranma miró sus manos y soltó una risa nerviosa.
+
+**Ranma:** —Sí, Kasumi.
+
+Ifyum recordó la conversación pendiente.
+
+***
+
+*11:20 de la mañana. Jardín de la residencia Tendō.*
+
+Kasumi condujo a su prometido hasta la galería que daba al estanque. Allí podían conversar sin que los demás interrumpieran continuamente.
+
+Sirvió dos tazas de té y se acomodó a su lado.
+
+**Kasumi:** —Gracias por dedicarme un momento. Imagino que tiene muchas cosas que organizar después de haber regresado a Japón.
+
+Dejó la tetera sobre la bandeja.
+
+**Kasumi:** —Mi padre parece muy contento con nuestro compromiso. Ya está hablando de los preparativos con el señor Saotome.
+
+Sonrió ligeramente.
+
+**Kasumi:** —Sin embargo, todavía no sé prácticamente nada de usted. Ni siquiera sé dónde piensa vivir.
+
+Miró hacia el jardín, donde se escuchaba a Ranma protestar porque Genma se atribuía los méritos del entrenamiento.
+
+**Kasumi:** —Ahora que se hará cargo del dojo, ¿tiene pensado vivir aquí con nosotros después de casarnos? ¿O preferiría que tuviéramos nuestra propia casa?
