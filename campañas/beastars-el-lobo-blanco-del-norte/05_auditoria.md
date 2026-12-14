@@ -578,3 +578,37 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 54ab6ed4e1747166cc94d4e6780fbae00c2df4b4; blob 3de12d0b3be4fdd5bdac9b5d98a51c4d0a64b7ac; commit 80d0a0c4e8421891db4a471fa556c326effcf9f6; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 54 — 2026-12-14
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 37, 19:00–19:20, salida del escenario y festival.
+
+Normativa recuperada mediante enumeración nueva:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 80e13b0c6d72928a1095c37633246801ff8bb6fa
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (extractos familia)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — ff34fee4202a1acd3741d4f70da0ac5724da4a54 (52–53)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — 3de12d0b3be4fdd5bdac9b5d98a51c4d0a64b7ac (51–53)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — 03e77a812eca78f3e4de8f7bdf53157b7e4ad74b
+No existe 00_documento_origen.md.
+
+Búsqueda web real ejecutada antes de redactar: «Beastars chapter 46 47 meteor festival Juno performance Louis absent Legoshi Haru».
+Resultados recuperados:
+- https://beastars.fandom.com/wiki/Chapter_046_%28Beastars%29 — Chapter 046 (Beastars): Dom prepara a Juno y esta sustituye a Louis sin renunciar a su aspiración propia.
+- https://beastars.fandom.com/wiki/Chapter_047_%28Beastars%29 — Chapter 047 (Beastars): Juno quiere dejar una vela con Legoshi; el gesto está asociado a los enamorados.
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: ausencia de Louis y regreso de Legoshi y Haru.
+Resultados de búsqueda, fuentes secundarias; no lectura directa del manga. La tradición romántica se adapta a la relación autorizada con Ifyum. Familia, conversaciones, puesto y ubicación precisa son originales. No se transfieren a Ifyum acontecimientos privados de Legoshi ni se declara que Louis esté de vuelta.
+
+GATE A: APROBADO. Nueva búsqueda y recuperación completa de documentos por conector, extractos visibles, versiones cotejadas y continuidad 53 confirmada. Se integra diálogo del jugador sin resolver por él la decisión posterior sobre vela.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior ff34fee4202a1acd3741d4f70da0ac5724da4a54; blob ed7f2e43a45adecb371b7e51d408371f2d660028; commit 30326007f9ef13aea22b9be32f6885955cceeb17; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 3de12d0b3be4fdd5bdac9b5d98a51c4d0a64b7ac; blob 58ae2c93f832c95394288f1ec26bcd750cba6bc4; commit e4e1583cf9df917f0165020d0c413529f580cf69; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
