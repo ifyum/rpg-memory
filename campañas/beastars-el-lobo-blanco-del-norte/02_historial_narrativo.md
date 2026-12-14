@@ -4704,3 +4704,43 @@ El oso mantuvo un tono tranquilo.
 **Riz:** —Hay algo que me gustaría preguntarte. ¿Alguna vez has sentido remordimientos por lo que hiciste antes de venir a Cherryton?
 
 No parecía estar bromeando.
+
+Turno 63 | Capítulo VI | Día 46, lunes, 16:18 | Auditorio de Cherryton
+
+Ifyum miró a su alrededor. Juno seguía conversando con Sanu y los demás estudiantes estaban ocupados con sus libretos.
+
+Al comprobar que nadie estaba lo suficientemente cerca para escucharlos, volvió la mirada hacia Riz.
+
+**Ifyum:** —¿Qué? ¡Ja, ja, ja! No. Yo no me avergüenzo de lo que soy.
+
+El oso no compartió su risa.
+
+**Riz:** —Ya veo.
+
+Permaneció en silencio unos segundos. Había esperado que, al menos en privado, el lobo reconociera algún pesar por su pasado.
+
+**Riz:** —Yo tampoco me avergüenzo de ser un carnívoro, Hicaruz. Pero no es eso lo que te pregunté.
+
+Miró brevemente hacia el escenario.
+
+**Riz:** —Tem tenía sus propios sueños. Quería actuar, estaba enamorado de alguien... Yo conocía esas cosas de él.
+
+El oso volvió a mirar a Ifyum.
+
+**Riz:** —Supongo que esa es nuestra diferencia. Tú recuerdas cacerías. Yo recuerdo a alguien.
+
+Su expresión se volvió más distante.
+
+**Riz:** —No vuelvas a burlarte de él delante de mí.
+
+Riz se retiró hacia el equipo técnico sin esperar una respuesta.
+
+Poco después, Juno regresó con dos ejemplares del libreto entre las manos.
+
+**Juno:** —¡Amor! Sanu quiere que hagamos la primera lectura conjunta mañana. Hay una escena bastante romántica entre nuestros personajes.
+
+Le entregó uno de los ejemplares y sonrió.
+
+**Juno:** —Aunque espero que no te dé por improvisar cuando lleguemos a esa parte.
+
+Al otro extremo del auditorio, Riz retomó sus tareas. La conversación no había resuelto sus dudas sobre Ifyum, pero sí había dejado clara una diferencia entre ambos.
