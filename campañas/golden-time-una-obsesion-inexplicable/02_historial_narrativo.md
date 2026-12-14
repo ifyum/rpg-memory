@@ -513,3 +513,57 @@ Sonrió, algo sonrojada.
 Le ofreció la mano, con la palma hacia arriba.
 
 **Kōko:** —¿Puedo tomarte de la mano?
+
+Ifyum miró la mano que Kōko le ofrecía y sonrió.
+
+**Ifyum:** —¿Solo mi mano? Creo que no entiendes. Te invité para que durmamos juntos.
+
+Kōko abrió los ojos, sorprendida.
+
+**Kōko:** —¿Quieres que me quede esta noche?
+
+**Ifyum:** —Sí.
+
+Una sonrisa apareció lentamente en su rostro.
+
+**Kōko:** —Entonces quiero quedarme.
+
+Rubén la tomó por la cintura y la besó. Kōko correspondió al beso y rodeó su cuello con los brazos. Cuando se separaron, ella le tomó la mano y se levantó del sofá para acompañarlo al dormitorio.
+
+Antes de acostarse, Kōko avisó a su madre por teléfono de que pasaría allí la noche. La noticia provocó una discusión breve, pero la joven mantuvo su decisión.
+
+Aquella noche compartieron la intimidad que ambos habían elegido.
+
+---
+
+*Miércoles, 7 de abril de 2010. 07:25. Nakano.*
+
+La luz de la mañana atravesaba las cortinas del dormitorio. Kōko despertó junto a Rubén y permaneció unos instantes contemplándolo, con una sonrisa satisfecha.
+
+**Kōko:** —Buenos días...
+
+Se acomodó a su lado y le dio un beso en la mejilla.
+
+**Kōko:** —Me gustaría despertar así todos los días.
+
+Su teléfono vibró sobre la mesita. Era su madre.
+
+**Madre de Kōko:** —¿Estás bien? Tu padre quiere hablar contigo cuando vuelvas. Anoche nos dejaste bastante preocupados.
+
+**Kōko:** —Estoy perfectamente, mamá. Tengo que ir a la universidad. Hablaremos después de clases.
+
+**Madre de Kōko:** —De acuerdo. Pero queremos saber quién es ese hombre.
+
+Kōko terminó la llamada con un suspiro. No parecía arrepentida de haberse quedado, aunque sabía que tendría una conversación difícil al regresar a casa.
+
+Volvió a mirar a Rubén.
+
+**Kōko:** —Mis padres van a hacerme un interrogatorio esta tarde. Supongo que tendrán que acostumbrarse a que me gustas.
+
+Consultó la hora y se incorporó.
+
+**Kōko:** —Tengo que pasar por casa para cambiarme antes de ir a clases. Pero antes de marcharme quiero saber algo.
+
+Se volvió hacia él, esta vez con una expresión menos juguetona.
+
+**Kōko:** —Después de anoche... ¿qué somos tú y yo? Porque para mí esto no ha sido una aventura de una sola noche.
