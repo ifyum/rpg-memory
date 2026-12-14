@@ -597,3 +597,59 @@ La entrevistadora anotó la respuesta. La revista todavía tardaría en publicar
 Al terminar, Misa sacó su teléfono y envió un mensaje a Ifyum.
 
 *«¡Ya les conté que tengo novio! ♡ ¿A qué hora vuelves hoy? Tengo ganas de preparar la cena contigo».*
+
+*Viernes, 14 de mayo de 2004. 11:45.*
+
+Ifyum respondió al mensaje de Misa.
+
+*«Llego a las seis».*
+
+Ella guardó el teléfono con una sonrisa. Aprovechando que terminaría antes que él, decidió pasar por el supermercado y comprar los ingredientes para la cena.
+
+---
+
+*18:00. Residencia de Ifyum.*
+
+Apenas escuchó la puerta, Misa salió de la cocina con un delantal negro sobre su vestido.
+
+**Misa:** —¡Bienvenido a casa, amor!
+
+Lo recibió con un abrazo y un beso, tal como habían hablado la noche anterior.
+
+**Misa:** —¡Llegaste justo a la hora! Compré salmón y verduras. Aunque tendrás que ayudarme un poquito.
+
+Prepararon la cena juntos. Misa aprovechó para contarle cómo había reaccionado la entrevistadora al enterarse de su noviazgo, imitando incluso su expresión de sorpresa.
+
+Después de comer, Ifyum se acomodó en el sofá. Misa recogió su teléfono y se sentó a su lado.
+
+**Ifyum:** —Por cierto, Misa, prefiero que te sientes en mi regazo en lugar de sentarte a mi lado.
+
+Ella giró la cabeza inmediatamente.
+
+**Misa:** —¿Aquí?
+
+Señaló sus piernas con una sonrisa traviesa.
+
+**Ifyum:** —Sí, aquí.
+
+Misa se acomodó sobre su regazo de costado y le rodeó los hombros con los brazos.
+
+**Misa:** —¡Me parece muchísimo mejor!
+
+Le dio un beso y apoyó la cabeza contra su hombro.
+
+*Pensamientos de Misa: «¡Me lo ha pedido él! Ni siquiera he tenido que buscar una excusa para acercarme. Si sigue descubriéndome cosas así, voy a terminar echándolo de menos hasta cuando esté en la habitación de al lado».*
+
+Permaneció allí mientras le enseñaba las fotografías de su sesión. Cada vez que terminaba de explicar una imagen, volvía a mirarlo, más interesada en su expresión que en las propias fotografías.
+
+La televisión interrumpió la programación habitual con un informe sobre Kira. Misa dejó de hablar durante unos segundos. Su alegría dio paso a una expresión más seria.
+
+**Misa:** —A veces me pregunto qué clase de persona será Kira cuando no está haciendo todo eso.
+
+Miró la pantalla y después a Ifyum.
+
+*Pensamientos de Misa: «Kira vengó a mis padres. Siempre se lo agradeceré. Pero ahora tengo algo que no quiero perder. ¿Y si Ifyum supiera lo que sé yo? ¿Seguiría queriendo tenerme aquí?»*
+
+No le habló del cuaderno. En lugar de hacerlo, dejó el teléfono sobre la mesa y volvió a abrazarlo.
+
+**Misa:** —Oye, amor… Mañana es sábado. ¿Tienes planes? Me gustaría salir contigo, como una pareja normal. Nunca hemos tenido una cita desde que somos novios.
