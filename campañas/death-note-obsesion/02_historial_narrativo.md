@@ -1647,3 +1647,37 @@ Se quedó mirando sus manos.
 **Misa:** —Si nos casáramos, ¿querrías que fuera tu única mujer?
 
 Alzó la mirada, expectante. La posibilidad del matrimonio acababa de despertar en ella una esperanza mucho más concreta que todas las fantasías que había tenido hasta entonces.
+
+*Lunes, 31 de mayo de 2004. 20:12. Residencia de Ifyum.*
+
+**Ifyum:** —¿Eh? No había pensado en ello. Con lo tradicionales que son en este país, di por hecho que sí.
+
+Misa sonrió, aliviada, aunque su expresión cambió al escuchar lo siguiente.
+
+**Ifyum:** —Pero si quieres un trío, que sea con otra mujer. No pienso compartirte con un hombre.
+
+**Misa:** —¿¡Con otra mujer!?
+
+Infló las mejillas y le dio un pequeño golpecito en el hombro.
+
+**Misa:** —¡Estoy hablando de casarnos y tú ya estás pensando en otra chica!
+
+Luego se rio, al comprender que él había planteado aquello como una posibilidad y no como una exigencia.
+
+**Misa:** —No quiero estar con otro hombre. Y tampoco tengo ganas de compartirte con otra mujer. ¡Ya me pongo celosa cuando alguien dice que eres guapo!
+
+*Pensamientos de Misa: «Dijo que daba por hecho que sería su única mujer. Eso es lo que quería escuchar. Aunque ahora no puedo evitar imaginar a otra chica intentando llamar su atención. ¡No, no, no! No quiero pensar en eso precisamente hoy».*
+
+Se acercó a Ifyum y apoyó la frente contra la suya.
+
+**Misa:** —Quiero tenerte para mí. Si vamos a casarnos, prefiero que seamos solamente nosotros dos.
+
+La joven contempló su anillo durante unos segundos. Su expresión volvió a iluminarse.
+
+**Misa:** —Pero espera… ¿eso significa que de verdad podemos empezar a pensar en nuestra boda?
+
+La emoción regresó a su voz.
+
+**Misa:** —Porque yo sí quiero, Ifyum. ¡Muchísimo!
+
+*Pensamientos de Misa: «Quiero un vestido precioso, fotografías juntos y poder presentarme como su esposa. Nunca pensé que hoy terminaríamos hablando de matrimonio. Tengo tantas ganas de contárselo a alguien que casi no puedo quedarme quieta».*
