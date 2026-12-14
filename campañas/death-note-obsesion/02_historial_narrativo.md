@@ -1467,3 +1467,51 @@ María Angélica llamó a Manuel para que se acercara al ordenador. Cuando apare
 Misa no comprendió las preguntas, pero permaneció junto a Ifyum, sosteniendo su mano.
 
 *Pensamientos de Misa: «Son sus padres… Hacía tanto tiempo que no experimentaba algo así. Me pregunto si algún día podré sentarme a comer con ellos. Ojalá les agrade».*
+
+*Lunes, 31 de mayo de 2004. 19:50. Residencia de Ifyum.*
+
+Ifyum se volvió hacia Misa y tradujo al japonés las preguntas de su madre.
+
+**Ifyum:** —Quiere saber si vivimos juntos y qué edad tienes.
+
+**Misa:** —¡Dile que tengo diecinueve! Cumpliré veinte en diciembre.
+
+Ifyum volvió a dirigirse a sus padres en español.
+
+**Ifyum:** —Tiene diecinueve años, mamá. Sí, vive conmigo. Y lo nuestro es serio.
+
+María Angélica miró a Manuel, visiblemente sorprendida por la diferencia de edad.
+
+**María Angélica:** —Diecinueve… Es bastante joven, hijo. Pero bueno, si están bien juntos, me alegro por ustedes.
+
+**Manuel:** —Lo importante es que se lleven bien y se respeten.
+
+Ifyum tradujo sus respuestas a Misa, incluyendo su propia afirmación de que la relación era seria.
+
+La joven le apretó la mano y sonrió.
+
+*Pensamientos de Misa: «¡Les ha dicho que lo nuestro es serio! A sus padres, no a unos periodistas. No significa que me ame, pero me está dando un lugar en su vida que hace unas semanas ni siquiera tenía. Quisiera que esta noche no terminara nunca».*
+
+**María Angélica:** —¿Y sus padres? ¿Viven cerca de ustedes?
+
+Al escuchar la traducción, la sonrisa de Misa se atenuó.
+
+**Misa:** —Mis padres fallecieron hace algunos años.
+
+Hizo una breve pausa.
+
+**Misa:** —Pero dile que me alegra mucho haber podido conocerlos a ellos.
+
+María Angélica guardó silencio al recibir la traducción.
+
+**María Angélica:** —Ay, qué pena. Dile que lo siento mucho. Y que cuando vayamos a Japón nos gustaría conocerla personalmente.
+
+Misa recuperó la sonrisa cuando Ifyum le transmitió aquellas palabras.
+
+**Misa:** —¡Me encantaría! Podríamos llevarlos a conocer Tokio.
+
+Se acercó un poco más a Ifyum, claramente ilusionada.
+
+**María Angélica:** —Precisamente quería hablarte de eso, hijo. Tu padre y yo seguimos pensando en hacer el viaje este año. Tenemos que ponernos de acuerdo contigo antes de comprar los pasajes.
+
+*Pensamientos de Misa: «Si vienen, quiero aprender suficiente español para poder hablar con ellos sin que Ifyum tenga que traducir cada palabra. ¡Voy a empezar mañana mismo!».*
