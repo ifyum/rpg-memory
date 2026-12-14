@@ -4498,3 +4498,89 @@ El tigre soltó una carcajada y regresó a sus tareas. Juno volvió a mirar a su
 **Juno:** —¿Tus padres se marchan esta tarde? Me gustaría despedirme de ellos antes de que regresen al norte.
 
 Mientras tanto, Riz todavía no había vuelto al auditorio. La conversación había terminado para Ifyum, pero no para el oso.
+
+Turno 60 | Capítulo VI | Días 38–42 | Cherryton
+
+### Día 38, domingo — Despedida
+
+**Ifyum:** —Vamos a verlos juntos, amor.
+
+Una vez terminadas las tareas del club, ambos salieron de Cherryton y se reunieron con Manuel y María Angélica. Almorzaron juntos antes de acompañarlos a la estación.
+
+**María Angélica:** —Me alegra mucho haberte conocido, Juno. Espero que podamos volver a vernos pronto.
+
+**Juno:** —¡A mí también! Me gustaría conocer algún día el lugar donde creció Ifyum.
+
+Manuel miró a su hijo antes de responder.
+
+**Manuel:** —Es bastante diferente de aquí. Ya habrá ocasión de hablar de ello.
+
+María Angélica abrazó a su hijo y le recordó que le escribiera de vez en cuando. Los dos lobos adultos emprendieron el viaje de regreso al norte aquella tarde. Juno permaneció junto a Ifyum mientras el tren se alejaba.
+
+### Día 39, lunes — Una noticia inesperada
+
+Durante el almuerzo, Juno le contó a Ifyum algo que había sabido acerca de Legoshi: había intervenido para rescatar a una estudiante herbívora que se encontraba en peligro.
+
+**Juno:** —¿Te imaginas? Todos llevan semanas hablando de lo peligrosos que somos los carnívoros, pero casi nadie conoce lo que hizo Legoshi.
+
+**Ifyum:** —Es admirable, desde luego.
+
+**Juno:** —Quiero que los demás también lo sepan. No para convertirlo en un espectáculo, sino para que dejen de creer que nuestra fuerza solo sirve para hacer daño.
+
+Ifyum escuchó su propuesta. La loba quería aprovechar el acto de cierre de las actividades del festival, previsto para unos días después, para hablar públicamente del asunto.
+
+**Ifyum:** —Me parece una buena idea. Te apoyaré.
+
+Juno sonrió y le dio un beso en la mejilla.
+
+Más tarde, Ifyum encontró a Legoshi junto al equipo técnico del club.
+
+**Ifyum:** —Me han contado lo que hiciste. No esperaba que fueras capaz de algo así. Buen trabajo.
+
+Legoshi bajó ligeramente las orejas.
+
+**Legoshi:** —Gracias. Pero no hice aquello para que me felicitaran.
+
+**Ifyum:** —Eso no le quita mérito.
+
+Juno se reunió después con Legoshi y Sanu para explicar su iniciativa. Legoshi no quería que se identificara a la estudiante ni que su experiencia se convirtiera en un espectáculo. Juno aceptó esa condición, aunque no renunció a presentar el rescate como un ejemplo positivo de los carnívoros.
+
+### Día 42, jueves, 16:30 — Auditorio de Cherryton
+
+El acto de cierre del festival congregó a estudiantes de distintos clubes y cursos. Después de las intervenciones de los organizadores, Juno subió al escenario.
+
+Ifyum estaba entre los integrantes del club de teatro, cerca de Bill y Dom.
+
+**Juno:** —Desde lo que ocurrió con Tem, muchos estudiantes tienen miedo. Entiendo que sea así. Pero también ha ocurrido algo que merece nuestra atención.
+
+La loba presentó a Legoshi, quien se acercó al escenario con cierta incomodidad.
+
+**Juno:** —Uno de nuestros compañeros arriesgó su propia seguridad para proteger a una herbívora. Su fuerza, precisamente aquello que a veces provoca temor en los demás, sirvió para salvar una vida.
+
+Algunos estudiantes se miraron entre sí. Otros comenzaron a aplaudir.
+
+**Juno:** —Me siento orgullosa de ser una carnívora. Y quiero que llegue el día en que podamos sentir ese orgullo sin que nuestros compañeros tengan motivos para temernos.
+
+Ifyum aplaudió junto al resto del club. Bill silbó con entusiasmo y Dom sonrió. La intervención de Juno despertó reacciones diversas: varios herbívoros parecían conmovidos, mientras otros escuchaban con reserva. Legoshi agradeció brevemente el reconocimiento, sin extenderse sobre lo ocurrido.
+
+Cuando Juno bajó del escenario, se dirigió directamente a Ifyum.
+
+**Juno:** —¿Qué te ha parecido?
+
+**Ifyum:** —Has estado admirable, amor.
+
+La loba sonrió, satisfecha.
+
+**Juno:** —Entonces tendré que hacerlo todavía mejor la próxima vez.
+
+Riz había asistido al acto como miembro del club. Durante los últimos días había mantenido un trato formal con Ifyum en presencia de sus compañeros, sin buscar otra conversación privada. Al terminar, se marchó con el equipo técnico.
+
+La dirección de Cherryton, entretanto, continuaba intentando esclarecer la ausencia de Louis. Su nombre volvió a mencionarse cuando Sanu reunió a los miembros del club.
+
+**Sanu:** —Tenemos que reorganizar los próximos ensayos. No podemos seguir contando con que Louis regrese mañana.
+
+Bill dejó de sonreír. Juno miró hacia el escenario vacío.
+
+**Juno:** —Entonces tendremos que seguir adelante sin él, por ahora.
+
+El festival había terminado. La ausencia del ciervo, en cambio, empezaba a cambiar la vida cotidiana del club.
