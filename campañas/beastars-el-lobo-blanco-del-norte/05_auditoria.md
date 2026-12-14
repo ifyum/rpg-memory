@@ -944,3 +944,20 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 504932d20a2b503aefe48824cff99727870a00e9; blob 2fd8f9db0fb5348f6d0b5e7bfbf8d72d8ab18324; commit 6adac5dd8a54223dbbfb0f6f5b8d1c996281f556; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior a32b69297859e9185f3eb9283b6aa762264673c9; blob 1b5107f74f15589b7e450b5d0c4efd5ed00568f3; commit b484d3b6243df869eef8eaf67633855b35c1e70d; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
+
+## Turno 71 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 21:26–21:35, residencia masculina.
+Normativa enumerada y recuperada en main, SHA coincidentes con versiones consultadas anteriormente; extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+.gitkeep vacío, no normativo, SHA e69de29bb2d1d6434b8b29ae775ad8c2e48c5391.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (19,27,49,91); 02_historial_narrativo.md 2fd8f9db0fb5348f6d0b5e7bfbf8d72d8ab18324 (turno 70); 03_estado_continuidad.md 1b5107f74f15589b7e450b5d0c4efd5ed00568f3 (68–70); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 3a0733372b884121c84d4a3609e6e9f133591abc. Recuperación efectiva, extractos pertinentes inspeccionados.
+Búsqueda web efectiva previa a redacción: «Beastars Legoshi Haru Gohin conflict carnivore instincts season one official anime». Resultados efectivamente visibles: https://www.pluggedin.com/tv-reviews/beastars/ (Beastars: Legoshi lucha contra instinto hacia Haru y la atacó al inicio); https://www.tvguide.com/tvshows/beastars/episodes-season-1/1030192142/ (temporada 1: conflicto instintivo y rescate de Haru); https://beastars.fandom.com/wiki/Episode_17 (episodio posterior: rechazo a comer carne por su propósito de proteger herbívoros; no se adelanta el episodio). Se consultaron extractos de búsqueda, no páginas completas.
+Coherencia: se conserva la creencia del personaje sobre carne sin validarla como hecho científico ni añadir detalles prácticos; Legoshi admite su experiencia sin identificar a Haru y respeta juramento ante Jack. Diálogos y mensaje de Juno originales. GATE A: APROBADO, recuperación y búsqueda efectivas, con alcance de lectura indicado.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 2fd8f9db0fb5348f6d0b5e7bfbf8d72d8ab18324; blob 705b5043a68e01af9b06bb1211614774040c2ed7; commit 77a258c093a46d81b343721fba73079326ad6935; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 1b5107f74f15589b7e450b5d0c4efd5ed00568f3; blob f9bd2dc5c90e67ed89e3d29e7f0fd02b5a418a9c; commit 6d219026f68be02fefc2f0f6d77f057cfdbe9148; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
