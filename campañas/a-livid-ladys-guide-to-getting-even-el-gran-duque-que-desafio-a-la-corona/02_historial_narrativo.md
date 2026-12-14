@@ -537,3 +537,89 @@ En ese preciso momento, Ifyum entró en el comedor.
 **Manuel:** —Buenos días. Creo que tienes bastante que contarnos.
 
 Elizabeth dirigió al gran duque una mirada divertida. Evidentemente, aquella mañana no tendría que preocuparse por iniciar la conversación con sus padres.
+
+## Turno 8 — Un lugar en la familia
+
+Ifyum se acercó a la mesa, saludó a sus padres y tomó asiento junto a Elizabeth.
+
+**Ifyum:** —Por favor, madre, no hagas una celebración de esto. Sería un poco vergonzoso.
+
+**María Angélica:** —Está bien, hijo. Nada de celebraciones. Pero comprenderás que quiera conocer a la mujer con la que piensas casarte.
+
+Elizabeth sonrió mientras Aldren servía el desayuno.
+
+**Manuel:** —Lo que me interesa saber es cómo pasó de estar comprometida con el príncipe heredero a encontrarse desayunando en nuestra casa.
+
+**Ifyum:** —Ese imbécil decidió romper su compromiso delante de toda la corte y de los representantes extranjeros. Acusó a Elizabeth de maltratar a la hija de un barón, Sylvia Lockit, y anunció que se casaría con ella.
+
+Manuel dejó de untar mantequilla en su pan.
+
+**Manuel:** —¿Sin que el rey estuviera presente?
+
+**Elizabeth:** —Ni mi padre ni Su Majestad estaban en el reino. Friede ejercía la regencia.
+
+**Ifyum:** —Le pregunté qué beneficio político obtenía de aquella unión. No supo darme ninguno. Así que, puesto que ya no quería casarse con Elizabeth, le dije que podía hacerlo yo.
+
+María Angélica miró a su hijo y después a la joven.
+
+**María Angélica:** —Directamente, delante de todos.
+
+**Ifyum:** —Sí. Mi propuesta era seria y ella aceptó. El problema fue que el príncipe pretendía arrestarla por una supuesta tentativa de asesinato, sin presentar ninguna prueba aparte de lo que le había contado su nueva prometida.
+
+Elizabeth intervino con calma.
+
+**Elizabeth:** —Solicité una investigación formal. Ni siquiera se había presentado un informe médico al secretario real.
+
+**Ifyum:** —Me puse delante de los guardias y les dejé claro que no permitiría que arrestaran a mi prometida. Friede quiso obligarla a permanecer en la capital. Le dije que me la llevaría, que nuestra casa cortaría sus vínculos con Haldoria y que no toleraría que nos impidieran salir.
+
+**Manuel:** —Comprendo. ¿Y qué hizo el príncipe?
+
+**Ifyum:** —La desterró. Recogimos sus pertenencias y vinimos aquí con Mireille.
+
+El antiguo gran duque soltó un largo suspiro.
+
+**Manuel:** —Expulsar a la hija de su primer ministro mientras este se encuentra fuera del país… Bulat tendrá mucho trabajo cuando regrese.
+
+María Angélica volvió la mirada hacia Elizabeth.
+
+**María Angélica:** —Debió de ser una noche terrible para ti, querida.
+
+**Elizabeth:** —Fue decepcionante. Dediqué años a prepararme para gobernar Haldoria. Que todo terminara de esa manera resultó particularmente desagradable. Aunque ahora tengo la oportunidad de dedicar mis esfuerzos a algo distinto.
+
+**Ifyum:** —Anoche hablé con el emperador. Ha concedido su protección a Elizabeth y a Mireille. Respeta nuestra decisión respecto a los negocios con Haldoria, aunque revisará por su cuenta las relaciones del imperio. También le comenté que me preocupa la situación de su padre.
+
+Elizabeth se volvió hacia él.
+
+**Elizabeth:** —¿Habló con Su Majestad sobre mi padre?
+
+**Ifyum:** —Sí. No quiero que sufra las consecuencias de lo sucedido. Si necesita abandonar Haldoria, podríamos recibirlo aquí, siempre que él quiera.
+
+Elizabeth dejó la taza sobre la mesa. Aquel gesto del gran duque parecía haberla sorprendido más que los cumplidos de la noche anterior.
+
+**Elizabeth:** —Se lo agradezco. Aunque debo advertirle que mi padre antepone sus obligaciones como primer ministro a casi cualquier consideración personal. No sé cómo reaccionará cuando se entere de mi decisión.
+
+**Manuel:** —Entonces será importante escuchar su respuesta antes de hacer suposiciones. Si desea negociar el matrimonio, podremos recibirlo como corresponde.
+
+María Angélica acercó a Elizabeth el plato de fruta.
+
+**María Angélica:** —Mientras tanto, esta también puede ser tu casa. No tienes que limitarte a esperar noticias de Haldoria.
+
+**Elizabeth:** —Precisamente quería hablarles de eso. Me interesa conocer las actividades económicas de la Casa Hicaruz. Poseo experiencia en administración y comercio, y deseo conservar mis propias iniciativas aun después del matrimonio.
+
+María Angélica sonrió con interés.
+
+**María Angélica:** —En ese caso, tenemos mucho de qué conversar. Esta mañana pensaba reunirme con los administradores para revisar las cuentas de nuestras propiedades. Puedes acompañarme.
+
+**Elizabeth:** —Me encantaría.
+
+Aldren se acercó discretamente a Ifyum.
+
+**Aldren:** —Excelencia, los administradores comerciales solicitan instrucciones respecto a las operaciones pendientes con Haldoria. He dispuesto que preparen una relación de los contratos vigentes para su revisión.
+
+Manuel miró a su hijo.
+
+**Manuel:** —Tendrás que ocuparte de eso. En cuanto a tu compromiso, tienes mi apoyo.
+
+**María Angélica:** —Y el mío. Sin fiestas, como pediste.
+
+Elizabeth sonrió. Por primera vez desde su llegada, la conversación sobre su futuro matrimonio transcurría alrededor de una mesa familiar, sin ministros, acusaciones ni exigencias de la corona.
