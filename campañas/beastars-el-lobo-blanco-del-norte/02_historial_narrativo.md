@@ -4872,3 +4872,43 @@ El gris parecía más desconcertado que ofendido.
 Se quedó pensativo.
 
 **Legoshi:** —¿Por qué crees que yo tendría que ser diferente contigo o con alguien de mi propia especie para que me consideraras un lobo de verdad?
+
+Turno 67 | Capítulo VI | Día 46, lunes, 21:06 | Residencia masculina
+
+Ifyum mantuvo las manos en los bolsillos y ladeó ligeramente la cabeza.
+
+**Ifyum:** —No sabes lo que es vivir en manada, no sabes lo que es cazar y ni siquiera sabes mantenerte erguido como un lobo.
+
+Legoshi bajó la mirada hacia sus propios hombros. Era consciente de su costumbre de encorvarse.
+
+**Ifyum:** —¿Aprender a controlar esa parte de ti? ¡Ja, ja! Acepta esa parte de ti. Eres un lobo. No es algo que controlas, es algo que eres.
+
+El lobo blanco sonrió con aire burlón.
+
+**Ifyum:** —Apuesto a que babeas como un lobo cuando estás cerca del mercado negro. ¡Ja, ja, ja!
+
+Legoshi recordó la ocasión en que habían salido con los demás integrantes del club y habían terminado cerca del mercado.
+
+**Legoshi:** —Sí. El olor de la carne me afecta.
+
+Lo admitió con cierta dificultad.
+
+**Legoshi:** —Mucho más de lo que me gustaría.
+
+Sus orejas descendieron. Sin embargo, esta vez sostuvo la mirada de Ifyum.
+
+**Legoshi:** —Siempre he intentado esconder lo que soy para no incomodar a los demás. Quizá tengas razón en eso. No puedo dejar de ser un lobo.
+
+Se tomó unos segundos antes de continuar.
+
+**Legoshi:** —Pero aceptar mis instintos no significa que tenga que obedecerlos.
+
+El gris contempló al otro lobo con renovada curiosidad.
+
+**Legoshi:** —Aquel día, cuando llegamos al mercado negro, tú apenas parecías sorprendido. Ahora hablas de cazar como si fuera algo cotidiano.
+
+Su expresión se volvió más seria.
+
+**Legoshi:** —Hicaruz, cuando dices que no sé lo que es cazar... ¿estás hablando por experiencia propia?
+
+Por primera vez durante aquella conversación, Legoshi dejó de prestar atención a las burlas. Quería comprender de dónde procedía aquella seguridad tan extraña en un carnívoro de su misma edad.
