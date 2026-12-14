@@ -4744,3 +4744,47 @@ Le entregó uno de los ejemplares y sonrió.
 **Juno:** —Aunque espero que no te dé por improvisar cuando lleguemos a esa parte.
 
 Al otro extremo del auditorio, Riz retomó sus tareas. La conversación no había resuelto sus dudas sobre Ifyum, pero sí había dejado clara una diferencia entre ambos.
+
+Turno 64 | Capítulo VI | Día 46, lunes, 16:22–16:40 | Auditorio de Cherryton
+
+Ifyum soltó una pequeña carcajada mientras aceptaba el libreto.
+
+**Ifyum:** —¡Ja, ja! No improvisé. Lo que hice en el escenario lo tenía planeado desde que me dijiste aquello durante nuestra cita.
+
+Juno abrió los ojos, sorprendida.
+
+**Juno:** —¿En serio? ¿Desde el día del acuario?
+
+**Ifyum:** —Claro.
+
+La loba sonrió con evidente satisfacción.
+
+**Juno:** —Entonces resulta que soy tu fuente de inspiración. Me gusta eso.
+
+Le dio un beso en la mejilla antes de abrir su propio libreto.
+
+**Juno:** —Mañana quiero comprobar qué podemos conseguir juntos. Y no pienso conformarme con que seas tú quien reciba todos los aplausos.
+
+Al pasar cerca de Riz, que estaba ordenando materiales del equipo técnico, Ifyum se detuvo brevemente. Juno había continuado hacia la salida.
+
+**Ifyum:** —Esa falsa moral no te la crees ni tú. Cuando lo aceptes, dormirás mejor.
+
+Riz dejó sobre la mesa lo que tenía entre las manos.
+
+**Riz:** —Qué curioso que me digas eso tú.
+
+El oso miró hacia donde se encontraba Juno y después volvió la atención al lobo blanco.
+
+**Riz:** —Dices que no te avergüenzas de nada, pero ella ni siquiera conoce tu pasado. No eres el único que sabe guardar secretos, Hicaruz.
+
+No levantó la voz. Tampoco intentó detenerlo.
+
+**Riz:** —Y no necesito que me enseñes quién soy.
+
+Volvió a sus tareas.
+
+A las 16:40, mientras los estudiantes abandonaban el auditorio, Juno alcanzó a Ifyum y entrelazó sus dedos con los de él.
+
+**Juno:** —¿Vamos a merendar? Quiero leer el primer acto contigo antes de regresar a la residencia.
+
+La loba llevaba el libreto abierto, con varias páginas ya marcadas. Su entusiasmo por la próxima obra no había disminuido en absoluto.
