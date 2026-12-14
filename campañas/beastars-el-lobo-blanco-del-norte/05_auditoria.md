@@ -509,3 +509,37 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior df43093ed2210793458745acb64d43633a67a51c; blob f9da883d8da9e12d796d6cf20b731b08b9ec0017; commit f6bc810e01d5318379902a4a71727c9ba4090c37; relectura VERIFICADA.
 - 01 y 04 sin cambios.
 Persistencia: VERIFICADA. Auditoría anexada; comprobación mediante relectura posterior.
+
+## Turno 52 — 2026-12-13
+
+Campaña: beastars-el-lobo-blanco-del-norte. Día 36, 17:45–día 37, 18:20.
+
+Normativa recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 042d255a22dc712896ed576c758cb230b891fdb7
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (50–52)
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — d18efe197c5ea06d457af73c94261f1f63c45265 (50–51)
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — f9da883d8da9e12d796d6cf20b731b08b9ec0017 (48–51, acción pendiente 47)
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — c0358134fb7f7b94446ac94616146db81ade7819
+No existe 00_documento_origen.md.
+
+Búsqueda web efectivamente realizada antes de redactar: «Beastars Meteor Festival arc Louis absent Juno dance Legoshi Haru festival episode 11 12 manga».
+Resultados visibles:
+- https://beastars.fandom.com/es/wiki/Juno/Historia — Juno/Historia: ausencia de Louis y Legoshi el día del festival y regreso de Legoshi y Haru.
+- https://beastars.fandom.com/es/wiki/Sanou — Sanou: Juno reúne y motiva al club ante ausencia de Louis.
+- https://specterscans.me/series/beastars/chapters/046 — BEASTARS Chapter 46: Juno sustituye a Louis en la actuación.
+Fuentes secundarias, extractos de búsqueda; no lectura directa del manga. Se adapta rivalidad/romance según modificación autorizada, visita de padres y pieza del guardián originales. No se revela al protagonista información privada del rescate. Acción del turno 47 pendiente para escena inmediatamente siguiente.
+
+GATE A: enumeración y recuperación nueva de archivos completos, extractos relevantes visibles y cotejo de versiones, búsqueda web realizada. 
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior d18efe197c5ea06d457af73c94261f1f63c45265; blob 23de78b74b10973d1230b58756bcac95d71eafbb; commit 27e3bb457eac831f102188d55fa88b4f7e00bd7b; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f9da883d8da9e12d796d6cf20b731b08b9ec0017; blob 54ab6ed4e1747166cc94d4e6780fbae00c2df4b4; commit 0258620c13b2edb6f5fe13ad9c66cd3b7ffc43d9; relectura VERIFICADA.
+- 01 y 04 sin cambios.
+Persistencia: VERIFICADA. Auditoría anexada y comprobada mediante relectura posterior.
