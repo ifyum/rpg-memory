@@ -1835,3 +1835,35 @@ Sonrió, pero enseguida volvió a ponerse seria.
 **Misa:** —Ifyum… ¿te decepciona mucho que alguna vez te diga que no?
 
 La pregunta salió con una sinceridad que ella misma no había previsto. Lo que más le preocupaba en aquel momento no era el regalo, sino descubrir si la seguridad que había sentido la noche anterior podía desaparecer por una discrepancia entre ambos.
+
+*Martes, 1 de junio de 2004. 19:21. Residencia de Ifyum.*
+
+**Ifyum:** —Quizás.
+
+Se acercó a Misa con el collar en la mano.
+
+**Ifyum:** —Te compré el collar y la correa porque eres mi perra.
+
+Misa se quedó mirándolo. Ifyum le explicó que quería que llevara la correa, caminara a cuatro patas por la casa y después fueran al dormitorio.
+
+**Misa:** —¿Hablas en serio?
+
+Por un instante intentó reírse, como si se tratara de una de sus bromas. Sin embargo, al comprender que aquello era realmente lo que él esperaba de ella, la risa se desvaneció.
+
+*Pensamientos de Misa: «Quiere que haga eso… Si acepto, quizá vuelva a mirarme como ayer. ¿Por qué me importa tanto que esté satisfecho conmigo? Hace un momento estaba tan contenta de enseñarle lo que había aprendido en español».*
+
+Misa bajó la mirada hacia el anillo que ambos llevaban.
+
+**Misa:** —Me gusta que seas posesivo conmigo. Me encanta ser tu novia y saber que no quieres estar con otras mujeres.
+
+Vaciló antes de continuar.
+
+**Misa:** —Pero no quiero hacer eso ahora.
+
+Se quedó cerca de él, sin ponerse el collar. Le costaba sostenerle la mirada, porque temía encontrar en ella la decepción que tanto le preocupaba.
+
+*Pensamientos de Misa: «Lo amo. Eso no ha cambiado. Pero me da miedo que todo lo que me prometió ayer dependa de que yo haga siempre lo que él quiera. Quisiera poder creer que no es así».*
+
+En el extremo de la sala, Rem contemplaba la escena en silencio. Misa advirtió su presencia, aunque evitó mirarla directamente.
+
+El collar y la correa permanecieron sin utilizar. Misa cerró su libro de español y esperó la respuesta de Ifyum.
