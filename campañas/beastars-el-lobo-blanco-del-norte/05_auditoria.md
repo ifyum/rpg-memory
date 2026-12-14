@@ -790,3 +790,24 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 391b273bc8df8fecca2e2c215cdffab390a098da; blob 1a710167843a9f982eca982374913164b6998157; commit e2d1b1d547726ac2b970676dcfc3f21a09ea4b82; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f79d6f0fdfcdcf6bb53f2be1524ed33da601f87f; blob 78da5949fedbb8008d68d3ca9b1fd0b0f5419f9c; commit 5ef5745f616249af1d9625d5524a3106a79be199; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 63 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 16:18, auditorio.
+Normativa enumerada y recuperada en main, SHA coincidentes con versiones previamente consultadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (apartados 55, 91, 93, 94); 02_historial_narrativo.md 1a710167843a9f982eca982374913164b6998157 (turno 62); 03_estado_continuidad.md 78da5949fedbb8008d68d3ca9b1fd0b0f5419f9c (turnos 60–62); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md d999ca3a0a438a8dcb649983f548cc1fd3cf1f57. Archivos recuperados por conector; extractos pertinentes inspeccionados.
+Búsqueda web efectivamente realizada: «Beastars Riz Tem friendship denial character season 2 episode 7 drama club».
+- https://beastars.fandom.com/wiki/Riz/Relationships — vínculo previo y racionalización de Riz.
+- https://beastars.fandom.com/wiki/Tem/Relationships — confianza y temor de Tem.
+- https://beastars.fandom.com/wiki/Tem/History — participación de Tem en equipo de actuación y relación previa con Riz.
+- https://www.screenspy.com/beastars-season-2-episode-7/ — resumen de episodio y confrontación posterior de Legoshi.
+- https://es.wikipedia.org/wiki/Beastars — interés de Tem por Els.
+Se consultaron extractos de búsqueda, no páginas completas. Diálogo de Riz original, sin atribuirle confesión canónica anticipada. Escena y lectura conjunta originales. GATE A: recuperación de archivos y búsqueda nueva realizadas, coherencia comprobada.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 1a710167843a9f982eca982374913164b6998157; blob c325cf379c0f27fe5221997a4472aa61103f2a25; commit 3a8c172e830e1375a1f7454d10b030c5b90b8a06; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 78da5949fedbb8008d68d3ca9b1fd0b0f5419f9c; blob 22794328f91649171c5385aca888c4f6a7e7f371; commit d06ae5a3a889ed136fa7349ddd84819e2c6278b2; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
