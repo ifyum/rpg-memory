@@ -850,3 +850,22 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c1b9fdc4a9d6c2cbb8647e1a6f48a54e0892370a; blob b53d783c5af218f6aee5885cf3b393e9b77c3ff8; commit 59b2b1851d24f932c88699334c396ec61f10b6e5; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior e748296b7503d5b351cfed80167c8a993bd64a0f; blob 28776b5709557036a54b9f0f081b8dbd403d6382; commit 2c843203e73b8c881a9a77d4f8f1cd2b310052ef; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 66 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 21:03, residencia masculina.
+Normativa enumerada y recuperada por conector en main, SHA coincidentes con versiones previas, extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (17,29,49,51,91,93); 02_historial_narrativo.md b53d783c5af218f6aee5885cf3b393e9b77c3ff8 (turno 65); 03_estado_continuidad.md 28776b5709557036a54b9f0f081b8dbd403d6382 (turnos 63–65); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 2d4ef47fc16827acefad6b17fe2b30c4086c010f. 
+Búsqueda web efectivamente ejecutada: «Beastars Legoshi Haru episode 12 wants become stronger instincts protect Haru».
+- https://beastars.fandom.com/wiki/Chapter_047_%28Beastars%29 — promesa de Legoshi de superar sus instintos.
+- https://www.screenspy.com/beastars-season-1-episode-12/ — compromiso de fortalecerse y enfrentar sus instintos.
+- https://beastars.fandom.com/wiki/Meteor_Festival_%28Arc%29 — Legoshi distingue sus sentimientos de la depredación.
+Extractos de resultados consultados; diálogo original. Se mantiene conocimiento individual, autonomía de Legoshi y Haru; no se ejecuta sugerencia de persecución. GATE A: contexto recuperado, versiones normativas coincidentes y búsqueda efectuada.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior b53d783c5af218f6aee5885cf3b393e9b77c3ff8; blob 81ead7b95f745c6eeb12861003b4abd0c31df8d1; commit 2c1e2341728c6bf37f74db34ef03e579fe9f020b; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 28776b5709557036a54b9f0f081b8dbd403d6382; blob 85d155c0379fd84100effedb4e82aafd05da9f98; commit ad134010ee69d67048cbf1e5055af3d830a28a53; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
