@@ -1381,3 +1381,43 @@ En cuanto tuvo un momento libre, le envió un mensaje.
 *«¡Me enteré de que te esperaban periodistas en la oficina! ¿Estás bien? Sachiko me contó lo que dijiste. Gracias por hablar así de nosotros. Te amo. ♡»*
 
 Volvió a leerlo antes de guardarse el teléfono. Una parte de ella deseaba preguntarle si aquellas palabras habían sido completamente falsas, pero decidió reservar esa conversación para cuando estuvieran solos.
+
+*Lunes, 31 de mayo de 2004. 12:48. Agencia de talentos.*
+
+El teléfono de Misa vibró sobre la mesa.
+
+*«No voy a arruinar tu carrera. ¿Qué esperabas?»*
+
+Misa leyó la respuesta y soltó una risita. Era una contestación tan propia de Ifyum que casi podía imaginar su expresión mientras la escribía.
+
+*«¡Ya lo sé, tonto! Pero igualmente quería darte las gracias. ♡»*
+
+*Pensamientos de Misa: «Así que lo hizo por mi carrera. Bueno, podría haberse limitado a no responderles. No tenía ninguna obligación de decirles que nos queremos. Me gusta saber que tiene en cuenta las consecuencias que podrían tener sus palabras para mí».*
+
+**Sachiko:** —¿Está molesto por los periodistas?
+
+**Misa:** —¡Para nada! Dice que no quiere perjudicar mi carrera.
+
+**Sachiko:** —Me alegra que lo entienda. Aunque convendría que la prensa dejara de perseguirlo en su trabajo.
+
+---
+
+*19:10. Residencia de Ifyum.*
+
+Cuando Ifyum regresó, Misa salió a recibirlo y lo abrazó.
+
+**Misa:** —¡Bienvenido a casa, señor famoso!
+
+Le dio un beso y comenzó a reírse.
+
+**Misa:** —Ahora entiendes un poquito mejor lo que me pasa cuando salgo a la calle.
+
+Durante la cena, Misa evitó insistir en las declaraciones de aquella mañana. Había entendido su explicación y prefería disfrutar de su compañía.
+
+Más tarde, mientras estaba sentada en su regazo, sonó el teléfono de Ifyum. En la pantalla apareció el número de su madre, desde Chile.
+
+**Misa:** —¿Es tu mamá?
+
+Se apartó ligeramente para permitirle atender con comodidad.
+
+*Pensamientos de Misa: «Me encantaría hablar con ella algún día. Aunque no sé cómo hacerlo si no entiendo español. Quizá podría aprender algunas palabras… Quiero que su familia también sepa quién soy».*
