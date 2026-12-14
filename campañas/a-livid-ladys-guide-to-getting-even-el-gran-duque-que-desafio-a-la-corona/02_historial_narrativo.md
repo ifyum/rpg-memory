@@ -295,3 +295,71 @@ Hizo una breve pausa y añadió, con una ironía apenas perceptible:
 **Elizabeth:** —Le aseguro que el vino de mi padre es considerablemente mejor que el que sirven esta noche.
 
 Mientras tanto, el secretario ordenó preparar una relación de lo ocurrido para el rey Bulat y el duque Sieg Leiston. La ruptura del compromiso real, la acusación contra Elizabeth y el interés matrimonial de una poderosa casa de Yutear tendrían que figurar en el mismo informe.
+
+## Turno 5 — El destierro de Elizabeth
+
+Ifyum frunció el ceño. La orden de permanecer en la capital no le pareció una concesión aceptable.
+
+**Ifyum:** —No. Me llevaré a Elizabeth de este reino y cortaremos cualquier lazo con Haldoria. Lo que estoy viendo aquí no es un príncipe, sino un dictador.
+
+**Friede:** —¡Mida sus palabras!
+
+**Ifyum:** —No tiene pruebas. No tiene nada contra ella y, sin embargo, la está tratando como a una criminal.
+
+El gran duque dirigió una última mirada a los presentes.
+
+**Ifyum:** —Ahora apártense, si no quieren que los mate a todos de camino a la salida. Este reino me da asco.
+
+Los guardias se apartaron. El secretario real dejó de escribir durante unos instantes, mientras varios nobles comprendían la gravedad del incidente diplomático que acababan de presenciar.
+
+**Elizabeth:** —Excelencia, si me ofrece establecerme en Yutear, acepto. No deseo permanecer en un reino que recompensa de esta manera mis años de servicio.
+
+Friede, consciente de que no podía retenerla sin agravar el enfrentamiento, alzó la voz.
+
+**Friede:** —¡Entonces márchate! ¡Quedas desterrada de Haldoria! No quiero volver a verte en mi reino.
+
+El secretario levantó la cabeza.
+
+**Secretario real:** —Alteza, ¿debo entender que sustituye la orden de permanencia en la capital por una de destierro?
+
+**Friede:** —¡Eso he dicho!
+
+Elizabeth sostuvo la mirada de su antiguo prometido.
+
+**Elizabeth:** —Que así conste. También deberá constar que no se ha demostrado ninguna de las acusaciones formuladas contra mí.
+
+Se volvió hacia Ifyum.
+
+**Elizabeth:** —Vámonos, Excelencia.
+
+Ambos abandonaron el salón. Sylvia permaneció junto al príncipe, pero la satisfacción que había mostrado al anunciarse la ruptura había desaparecido. El secretario debía informar al rey de que su hijo acababa de expulsar a la hija del primer ministro y de provocar la ruptura de relaciones con una importante casa imperial.
+
+En el vestíbulo, Mireille Katarina aguardaba inquieta.
+
+**Mireille:** —¡Mi señora! ¿Se encuentra bien?
+
+**Elizabeth:** —Sí, Mireille. El príncipe acaba de desterrarme. He aceptado un compromiso matrimonial con el gran duque Hicaruz y voy a establecerme en Yutear.
+
+La doncella miró sorprendida a Ifyum y después volvió a dirigirse a su señora.
+
+**Mireille:** —Entonces permítame acompañarla.
+
+**Elizabeth:** —Por supuesto. Necesitaremos recuperar nuestras pertenencias.
+
+Tras una breve visita a la residencia Leiston, Elizabeth reunió sus documentos personales y las pertenencias indispensables. Dejó una carta para su padre en la que comunicaba el destierro, su decisión de abandonar Haldoria y el compromiso con Ifyum. Sus restantes bienes y negocios quedaron pendientes de administración.
+
+Poco después, Ifyum abrió un portal hacia su residencia en Yutear. Elizabeth y Mireille lo acompañaron voluntariamente.
+
+El mayordomo del palacio Hicaruz se apresuró a recibir a su señor.
+
+**Mayordomo:** —Bienvenido a casa, Excelencia. No esperábamos su regreso esta noche.
+
+Elizabeth contempló la amplia galería, los ventanales y los escudos de la familia Hicaruz.
+
+**Elizabeth:** —Hace unas horas se suponía que sería la futura reina de Haldoria. Ahora estoy desterrada y comprometida con un gran duque de Yutear.
+
+Una tenue sonrisa apareció en su rostro.
+
+**Elizabeth:** —Curiosamente, creo que dormiré mejor esta noche que en los últimos meses.
+
+En Haldoria, entretanto, el secretario preparaba el informe urgente para el rey Bulat y el duque Sieg Leiston. La Casa Hicaruz había anunciado la ruptura de sus propios vínculos con el reino; la posición oficial del Imperio de Yutear todavía correspondería determinarla al emperador.
