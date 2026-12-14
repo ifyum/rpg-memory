@@ -237,3 +237,61 @@ Friede miró directamente a Ifyum.
 **Friede:** —Excelencia, este es un asunto interno de Haldoria. ¿Pretende intervenir también en las decisiones de nuestra justicia?
 
 Elizabeth permaneció junto a ellos, sin retirar su disposición a negociar el matrimonio.
+
+## Turno 4 — Ante el gran duque
+
+Ifyum avanzó hasta situarse delante de Elizabeth, interponiéndose entre ella y los guardias de palacio.
+
+**Ifyum:** —No voy a permitir que mi prometida quede bajo arresto. Deberán pasar sobre mí.
+
+La firmeza de su voz hizo desaparecer los últimos murmullos. Los guardias se detuvieron. Hasta entonces se les había ordenado detener a una noble de su propio reino; ahora tenían delante a un gran duque extranjero cuya reputación como archimago era conocida incluso fuera de Yutear.
+
+Friede miró a Elizabeth por encima del hombro de Ifyum.
+
+**Friede:** —¿Su prometida? ¡Ni siquiera han firmado un compromiso!
+
+**Elizabeth:** —El gran duque me ha presentado una propuesta y ha confirmado públicamente su seriedad. Por mi parte, acepto el compromiso en principio. Las condiciones entre nuestras casas podrán acordarse con mi padre.
+
+Sylvia abrió los ojos de par en par.
+
+**Sylvia:** —¡Elizabeth! ¿Ya vas a casarte con otro hombre?
+
+**Elizabeth:** —¿No era precisamente eso lo que deseabas, señorita Lockit? Que dejara de ser la prometida del príncipe.
+
+Sylvia enmudeció.
+
+Robert, en cambio, se adelantó con indignación.
+
+**Robert:** —¡Apártenlo! ¡Tenemos órdenes de Su Alteza!
+
+Ninguno de los guardias se movió. El oficial que los dirigía miró primero a Robert y después a Friede.
+
+**Oficial de la guardia:** —Alteza, no tenemos una orden contra el gran duque. Si lo obligamos a apartarse por la fuerza, estaremos agrediendo a un dignatario de Yutear.
+
+**Friede:** —¡Estamos en Haldoria! ¡Aquí mando yo!
+
+**Secretario real:** —Sin duda, Alteza. Pero Su Majestad tendrá que responder ante el emperador por cualquier agresión contra su invitado. Le suplico que considere las consecuencias.
+
+Friede miró a los nobles que llenaban el salón. Algunos evitaban sus ojos; otros observaban abiertamente al gran duque. Ni siquiera Robert parecía dispuesto a ser el primero en enfrentarse personalmente a él.
+
+Elizabeth permaneció junto a Ifyum.
+
+**Elizabeth:** —He manifestado mi disposición a comparecer ante una investigación formal. No existe necesidad alguna de encerrarme esta noche. Puede remitir la acusación a mi padre y a Su Majestad.
+
+Tras unos segundos de silencio, Friede apartó la mirada.
+
+**Friede:** —¡Muy bien! No será llevada a los calabozos esta noche. Pero esto no ha terminado. Quiero que conste que deberá permanecer en la capital hasta que se resuelva la acusación.
+
+El secretario anotó la nueva orden. Los guardias retrocedieron y regresaron a sus puestos. Robert lanzó una mirada hostil a Ifyum, mientras Sylvia se acercaba nuevamente al príncipe.
+
+La amenaza inmediata de arresto había quedado suspendida.
+
+Elizabeth se colocó al lado del gran duque y recuperó la expresión serena con la que había atendido a los invitados al comienzo de la celebración.
+
+**Elizabeth:** —Excelencia, creo que ambos hemos tenido suficiente de esta recepción. Mi residencia familiar se encuentra en la capital. Me gustaría invitarlo a continuar allí nuestras negociaciones, lejos de este espectáculo.
+
+Hizo una breve pausa y añadió, con una ironía apenas perceptible:
+
+**Elizabeth:** —Le aseguro que el vino de mi padre es considerablemente mejor que el que sirven esta noche.
+
+Mientras tanto, el secretario ordenó preparar una relación de lo ocurrido para el rey Bulat y el duque Sieg Leiston. La ruptura del compromiso real, la acusación contra Elizabeth y el interés matrimonial de una poderosa casa de Yutear tendrían que figurar en el mismo informe.
