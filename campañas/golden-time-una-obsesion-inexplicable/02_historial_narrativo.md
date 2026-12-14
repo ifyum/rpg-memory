@@ -397,3 +397,57 @@ Se colocó a su lado y señaló una de las calles cercanas.
 Comenzó a caminar junto a él, mirándolo de reojo.
 
 **Kōko:** —Por cierto, ¿cuánto tiempo llevas viviendo en Japón? Ayer me quedé con tantas cosas que quería preguntarte...
+
+**Ifyum:** —Desde hace unos cuatro años. Mi trabajo remoto me lo permite.
+
+**Kōko:** —¿Cuatro años? Entonces llegaste cuando tenías treinta y dos...
+
+Hizo el cálculo en voz alta y se quedó pensativa.
+
+**Kōko:** —Yo todavía estaba en secundaria. Es extraño pensar que llevábamos tanto tiempo viviendo en el mismo país sin conocernos.
+
+Llegaron a un restaurante italiano situado en una calle menos concurrida. Kōko anunció su reserva y un camarero los condujo hasta una mesa para dos, junto a una ventana.
+
+La joven se quitó la chaqueta y abrió la carta.
+
+**Kōko:** —Pide lo que quieras. No tienes que elegir lo más barato por consideración hacia mí.
+
+**Ifyum:** —¿Siempre invitas a cenar a los hombres que conoces en cafeterías?
+
+**Kōko:** —¡Desde luego que no!
+
+La indignación duró apenas un instante. Después sonrió.
+
+**Kōko:** —De hecho, eres el primero.
+
+Pidieron la cena y, mientras esperaban, Kōko le habló de sus primeros días en la universidad. Se quejó de lo complicado que resultaba orientarse entre los edificios y presumió de que conseguiría excelentes calificaciones.
+
+**Kōko:** —Aunque todavía no he decidido qué club me interesa. Mitsuo y Tada estaban hablando del club de cine esta tarde.
+
+**Ifyum:** —¿Mitsuo?
+
+**Kōko:** —Un amigo de la infancia. Nos conocemos desde pequeños.
+
+Vaciló antes de continuar. Por primera vez, contar aquella historia no le producía el orgullo habitual.
+
+**Kōko:** —Durante mucho tiempo pensé que acabaría casándome con él. Incluso elegí la misma universidad para estar cerca de él.
+
+**Ifyum:** —Vaya. Eso explica lo que dijiste ayer sobre tener organizado tu futuro sentimental.
+
+Kōko asintió, algo avergonzada.
+
+**Kōko:** —Sí. Pero nunca fuimos novios de verdad. Él no quería y yo insistía demasiado.
+
+El camarero sirvió los platos. Kōko esperó a que se alejara antes de retomar la conversación.
+
+**Kōko:** —Lo extraño es que desde ayer no tengo ganas de perseguirlo. He pasado prácticamente todo el día pensando en esta cena.
+
+Su teléfono vibró. Era su madre, preguntándole a qué hora regresaría. Kōko respondió que estaba cenando y que avisaría cuando saliera del restaurante.
+
+Después dejó el teléfono boca abajo.
+
+**Kōko:** —Ifyum, voy a preguntarte algo directamente. No quiero que pienses que solo busco un amigo.
+
+Apoyó los antebrazos sobre la mesa y lo miró con una mezcla de determinación y nerviosismo.
+
+**Kōko:** —Sé que acabamos de conocernos y que soy bastante menor que tú. Pero ¿considerarías salir conmigo algún día? No te estoy pidiendo que seas mi novio esta noche. Solo quiero saber si tengo alguna posibilidad.
