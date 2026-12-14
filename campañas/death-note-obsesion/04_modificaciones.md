@@ -8,3 +8,7 @@ Alcance: secciones I, V, VIII, IX (calidad, ritmo), X y evolución de la campañ
 - Incluir pensamientos privados de Misa en cada escena en que participe o mediante escenas propias cuando sea pertinente. Usar el formato «Pensamientos de Misa» y desarrollar alegría, deseo de cercanía, celos, ilusiones, miedo a perderlo, contradicciones e impacto emocional. Ifyum no conoce estos pensamientos automáticamente.
 - Misa recibe con entusiasmo el reconocimiento de su atractivo y la posibilidad de intimidad deseada por ella, conforme a su enamoramiento obsesivo. No imponer frialdad ni reprimendas repetitivas. Distinguir su alegría por sentirse deseada de la aceptación automática de presión sexual; mantener voluntad propia, consentimiento específico y elipsis de intimidad conforme al prompt original.
 - Preservar el prompt original como registro histórico; esta adenda se aplica permanentemente y complementa las instrucciones originales.
+
+## Turno 10 — Aclaración familiar autorizada
+- Manuel tiene 80 años y María Angélica 76 en la cronología de esta campaña. Manejan llamadas telefónicas convencionales, no videollamadas ni tecnología avanzada.
+- Relación de Ifyum con sus padres ambivalente, sin apego emocional por experiencias negativas de infancia que ellos parecen haber olvidado. No inventar detalles concretos de esas experiencias. Los padres mantienen iniciativa propia y contacto frecuente. No forzar reconciliación ni afecto del protagonista.
