@@ -1073,3 +1073,53 @@ Miró la puerta cerrada del camerino.
 *Pensamientos de Misa: «¿Qué pensaría de mí si supiera que tengo una Death Note? No quiero mentirle para siempre, pero tampoco quiero que me mire como si fuera una desconocida».*
 
 Guardó el teléfono al escuchar que la llamaban para continuar la sesión. Por primera vez desde que había comenzado su convivencia, se preguntó cuánto tiempo podría mantener separadas aquellas dos partes de su vida.
+
+*Martes, 18 de mayo de 2004. 15:05. Tokio.*
+
+Ifyum envió un mensaje a Misa.
+
+*«Avísame cuando termines la sesión de fotos. Pasaré a buscarte en mi auto».*
+
+Misa leyó el mensaje durante un descanso y respondió enseguida.
+
+*«¡Sí! Termino aproximadamente a las seis. ¡Te esperaré! ♡»*
+
+**Sachiko:** —¿Necesitas que te lleven a casa esta tarde?
+
+**Misa:** —¡No, mi novio viene por mí!
+
+Lo anunció con tanta alegría que una de las maquilladoras se volvió hacia ella.
+
+**Maquilladora:** —Desde que tienes novio estás insoportablemente feliz, Misa.
+
+**Misa:** —¡Y pienso seguir así!
+
+*Pensamientos de Misa: «Podría haberme dicho que nos veríamos en casa, como siempre. Pero quiere venir por mí. Me encanta que también tome la iniciativa de buscarme».*
+
+---
+
+*18:05. Entrada del estudio.*
+
+Al terminar la sesión, Misa se cambió de ropa y salió acompañada de Sachiko. En cuanto reconoció el auto de Ifyum, se despidió apresuradamente de su representante.
+
+**Misa:** —¡Hasta mañana!
+
+Ifyum la esperaba junto al vehículo. Misa se acercó, lo abrazó y le dio un beso sin preocuparse por las personas que salían del edificio.
+
+**Misa:** —¡Hola, amor! ¿Cómo estuvo tu día?
+
+Sachiko los saludó desde la entrada. Misa le devolvió el saludo y subió al auto junto a Ifyum.
+
+Durante el trayecto, le contó algunas anécdotas de la sesión y le enseñó una pequeña fotografía que le habían entregado como recuerdo del trabajo.
+
+**Misa:** —Por cierto, la revista quiere publicar tu nombre y decir a qué te dedicas. Les dije que primero te preguntaría. ¿Te parece bien?
+
+Miró el anillo de plata que Ifyum llevaba puesto.
+
+**Misa:** —¡Ah! Y para la entrevista del sábado quiero elegir nuestra ropa. No te preocupes, no voy a vestirte como a uno de mis compañeros de trabajo.
+
+Rio y apoyó la cabeza contra el respaldo.
+
+*Pensamientos de Misa: «Si publican su nombre, todos sabrán quién es mi novio. Eso me encanta. Aunque también significa que otras mujeres empezarán a fijarse en él. No había pensado en eso…».*
+
+La idea le produjo una inesperada punzada de celos. Hasta entonces, había deseado que todo el mundo conociera su relación. Ahora empezaba a comprender que hacerla pública también significaba compartir con los demás cierta parte de la vida de Ifyum.
