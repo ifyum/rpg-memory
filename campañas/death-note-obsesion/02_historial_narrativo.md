@@ -1123,3 +1123,59 @@ Rio y apoyó la cabeza contra el respaldo.
 *Pensamientos de Misa: «Si publican su nombre, todos sabrán quién es mi novio. Eso me encanta. Aunque también significa que otras mujeres empezarán a fijarse en él. No había pensado en eso…».*
 
 La idea le produjo una inesperada punzada de celos. Hasta entonces, había deseado que todo el mundo conociera su relación. Ahora empezaba a comprender que hacerla pública también significaba compartir con los demás cierta parte de la vida de Ifyum.
+
+*Martes, 18 de mayo de 2004. 18:20. Tokio.*
+
+**Ifyum:** —Sí, no tengo problema con nada. Escúchame, no tienes que preguntarme por cada cosa. Haré lo que me pidas, solo no confundas eso con que te amo. No creo tener que repetir qué es lo que me gusta de estar contigo.
+
+Misa asintió. Aquella aclaración no era nueva para ella, aunque seguía deseando escuchar algo diferente.
+
+Al detenerse ante un semáforo, Ifyum se sonrojó ligeramente y desvió la mirada.
+
+**Ifyum:** —Pero… tus muestras de afecto me gustan. No te contengas…
+
+Misa abrió mucho los ojos.
+
+**Misa:** —¡Estás sonrojado!
+
+Se inclinó un poco para verle mejor la cara, divertida por haber descubierto una expresión tan poco habitual en él.
+
+**Misa:** —¡No sabía que podía ponerte así! Y eso que llevo meses diciéndote cosas bonitas.
+
+*Pensamientos de Misa: «No me ha dicho que me ama. Lo sé. Pero le gustan mis abrazos y mis besos, y le da vergüenza admitirlo. ¡Qué adorable! Pensaba que era yo la única que disfrutaba de esas pequeñas cosas».*
+
+Esperó a que llegaran a casa para abrazarlo con tranquilidad. Una vez dentro del apartamento, dejó su bolso sobre una silla y le rodeó el cuello con los brazos.
+
+**Misa:** —Entonces prepárate, porque tengo muchísimo cariño acumulado.
+
+Lo besó y se echó a reír.
+
+**Misa:** —Te amo. Y no te preocupes, sé que todavía no sientes lo mismo.
+
+El «todavía» había salido de sus labios con absoluta naturalidad.
+
+---
+
+*Capítulo III — Una historia para las cámaras*
+
+*Sábado, 22 de mayo de 2004. 11:00. Estudio de la revista.*
+
+Los días siguientes transcurrieron entre trabajo y convivencia. Misa había confirmado la entrevista con Sachiko y elegido para ambos prendas oscuras, elegantes y sencillas, procurando que sus anillos de plata quedaran visibles en las fotografías.
+
+En el estudio, la joven se acomodó junto a Ifyum y tomó su mano. El fotógrafo hizo varias tomas antes de que llegara la entrevistadora.
+
+**Entrevistadora:** —Así que este es el famoso empresario del que tanto nos habló Misa.
+
+**Misa:** —¡Sí! Se llama Ifyum Hicaruz. Es ingeniero informático y tiene su propia empresa.
+
+**Entrevistadora:** —Misa, normalmente eres muy expresiva, pero hoy pareces especialmente feliz.
+
+**Misa:** —¡Porque estoy enamorada!
+
+La entrevistadora rio y dirigió su atención a Ifyum.
+
+**Entrevistadora:** —Tengo entendido que se conocieron hace varios meses, en una recepción. Misa nos ha contado su versión, pero me gustaría escuchar la tuya. ¿Qué fue lo primero que te llamó la atención de ella?
+
+Misa giró la cabeza hacia él, expectante.
+
+*Pensamientos de Misa: «Seguramente dirá que le parecí bonita. No sería mentira. Pero tengo muchísima curiosidad por saber qué recuerda de aquel día. Yo recuerdo hasta la ropa que llevaba puesta».*
