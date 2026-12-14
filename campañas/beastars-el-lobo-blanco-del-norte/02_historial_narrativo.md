@@ -4262,3 +4262,53 @@ Juno tomó la mano de Ifyum y se acercó al puesto. Entre los visitantes había 
 **Juno:** —Quiero encender una contigo.
 
 La loba miró las velas disponibles, visiblemente ilusionada.
+
+Turno 55 | Capítulo V | Día 37, 19:20–20:15 | Meteorito y recinto del festival
+
+**Ifyum:** —Hagámoslo.
+
+Las orejas de Juno se levantaron de inmediato. Eligió una vela blanca y, después de comprarla, condujo a Ifyum hasta el meteorito.
+
+La noche empezaba a cubrir el recinto. Decenas de pequeñas llamas iluminaban la piedra y los rostros de las parejas congregadas a su alrededor.
+
+Juno encontró un espacio libre y colocó allí la vela. Los dos la encendieron juntos.
+
+**Juno:** —Se supone que esto bendice nuestro amor.
+
+La loba observó la llama durante unos segundos antes de levantar la mirada hacia Ifyum.
+
+**Juno:** —Quiero que el próximo año volvamos a hacerlo. Y para entonces pienso haber conseguido un papel todavía más importante en el festival.
+
+**Ifyum:** —Veo que ya estás haciendo planes.
+
+**Juno:** —¡Por supuesto!
+
+Juno lo abrazó y le dio un beso en los labios. Después sacó su teléfono y fotografió la vela, satisfecha con el recuerdo de aquella noche.
+
+Entre la multitud, Legoshi buscaba a Haru. Finalmente encontró a la pequeña coneja y ambos se alejaron del bullicio para hablar. Juno no tenía ningún motivo para interrumpirlos; estaba disfrutando de su propia velada.
+
+### 19:45 — Los puestos de comida
+
+Cuando regresaron al lugar acordado, María Angélica y Manuel los esperaban con la cena. Juno les enseñó la fotografía de la vela.
+
+**María Angélica:** —¡Qué bonito! No conocía esa tradición.
+
+**Manuel:** —Aquí tienen costumbres bastante diferentes a las nuestras.
+
+**Juno:** —¿En el norte no hacen algo parecido las parejas?
+
+**Manuel:** —No exactamente. Aunque tampoco somos tan poco románticos como seguramente te ha hecho creer mi hijo.
+
+**María Angélica:** —Eso dependerá del lobo.
+
+Juno rio mientras Manuel miraba a su esposa con fingida indignación.
+
+La cena transcurrió con tranquilidad. A las 20:15, Sanu envió un mensaje convocando al club para finalizar las tareas del festival. Los padres de Ifyum se despidieron temporalmente de ambos estudiantes.
+
+**Juno:** —Vamos, amor. Terminemos pronto. Todavía quiero disfrutar un poco más del festival contigo.
+
+Al regresar al escenario, encontraron a Bill y Dom recogiendo parte del material. Sanu estaba hablando por teléfono a cierta distancia. Cuando terminó la llamada, se acercó al grupo.
+
+**Sanu:** —Seguimos sin noticias de Louis. La dirección de la academia ya está informada. Por hoy, terminaremos sin él.
+
+La ausencia del ciervo había dejado de ser una simple falta de puntualidad.
