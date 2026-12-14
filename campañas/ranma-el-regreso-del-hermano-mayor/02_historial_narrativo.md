@@ -751,3 +751,95 @@ Nodoka observó a su marido durante un instante, pero decidió ocuparse primero 
 Miró a Ifyum y luego a Kasumi, con una sonrisa cálida.
 
 **Nodoka:** —Me gustaría ayudar con los preparativos. Después de tantos años sin tener a mis hijos en casa, preparar una boda familiar es una alegría que no esperaba.
+
+### Una familia casi normal
+
+Ifyum sonrió ligeramente.
+
+**Ifyum:** —Claro, ¿por qué no? Es lindo estar todos juntos.
+
+Dirigió una mirada de reojo hacia Genma.
+
+**Ifyum:** —Bueno, casi.
+
+Genma dejó de masticar.
+
+**Genma:** —¡Estoy aquí mismo, hijo!
+
+**Ranma:** —¡Por ahora!
+
+Nabiki disimuló una carcajada detrás de su taza. Akane le dio un pequeño codazo a Ranma, recordándole que su madre estaba delante.
+
+**Nodoka:** —¿Me he perdido algo?
+
+**Genma:** —¡Nada, querida! Son las bromas habituales entre padre e hijos.
+
+Nodoka sonrió y volvió a prestar atención a Kasumi.
+
+**Nodoka:** —Me han contado que eres tú quien se ocupa de esta casa.
+
+**Kasumi:** —Así es. Desde que falleció mi madre.
+
+**Nodoka:** —Debes de haber asumido muchas responsabilidades siendo todavía muy joven.
+
+**Kasumi:** —Bueno, mis hermanas también me ayudan.
+
+Nabiki miró hacia otro lado. Akane tomó un dulce de la bandeja.
+
+**Nodoka:** —Me alegra que Ifyum haya decidido quedarse aquí. Así podré visitarlos a todos con frecuencia.
+
+Genma palideció nuevamente.
+
+**Genma:** —¿Con frecuencia?
+
+**Nodoka:** —Por supuesto. ¿Acaso te molesta, querido?
+
+**Genma:** —¡Todo lo contrario!
+
+***
+
+Poco después, mientras Nodoka y Kasumi conversaban sobre los preparativos de la boda, Sōun recordó que había dejado unas herramientas junto al estanque. Genma se ofreció inmediatamente a recogerlas, encantado de encontrar un pretexto para abandonar el salón.
+
+No había contado con que Ranma saldría detrás de él.
+
+**Ranma:** —Oye, viejo. ¿De verdad piensas seguir huyendo de mamá?
+
+**Genma:** —¡No estoy huyendo de nadie!
+
+Al retroceder, Genma tropezó con el cubo que Akane había dejado junto a la galería. El agua fría le cayó encima.
+
+Un enorme panda ocupó su lugar.
+
+Desde el salón, Nabiki contempló la escena.
+
+**Nabiki:** —Y ahí termina la reunión familiar normal.
+
+**Akane:** —¡Señor Saotome!
+
+Nodoka volvió la cabeza al escuchar el grito. Genma intentó ocultarse detrás de una columna que resultaba demasiado estrecha para su nueva anatomía.
+
+**Nodoka:** —Oh, ¿tienen un panda?
+
+Kasumi permaneció con la tetera suspendida sobre la taza.
+
+Sōun comenzó a sudar.
+
+Ranma cerró los ojos con resignación.
+
+**Ranma:** —Este viejo es increíble...
+
+El panda levantó apresuradamente un cartel de madera.
+
+*Soy un panda inofensivo.*
+
+Nodoka lo leyó con asombro.
+
+**Nodoka:** —¡Incluso sabe escribir! Qué animal tan inteligente.
+
+Nabiki tuvo que cubrirse la boca con ambas manos.
+
+Nodoka miró alrededor, buscando a su marido.
+
+**Nodoka:** —Por cierto, ¿adónde ha ido Genma?
+
+El panda dirigió a Ifyum una mirada desesperada.
