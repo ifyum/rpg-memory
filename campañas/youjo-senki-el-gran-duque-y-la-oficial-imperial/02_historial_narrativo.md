@@ -505,3 +505,55 @@ No había buscado aquella oportunidad por obligación matrimonial. Después de t
 Tanya miró la carpeta y después al gran duque.
 
 **Tanya:** —Si no tiene inconveniente, me gustaría empezar por el banco de la familia. Hace tiempo que deseo trabajar con algo que no lleve un sello del Ministerio de Guerra.
+
+## Turno 008
+
+*18 de noviembre de 1932. Biblioteca del palacio Hicaruz.*
+
+Ifyum apartó los documentos que estaba revisando.
+
+**Ifyum:** —Como gustes, si eso te hace feliz.
+
+Tomó la mano de Tanya y se inclinó para besarle la mejilla.
+
+La coronel se quedó rígida durante un instante. Sus ojos se abrieron ligeramente y la respuesta que tenía preparada se le olvidó.
+
+*¿Eh?*
+
+El gesto había sido breve, pero completamente inesperado.
+
+*Ah. Cierto. Soy su prometida.*
+
+En su anterior vida, como hombre adulto en Japón, jamás había imaginado encontrarse en aquella posición. Estaba acostumbrada a tratar con hombres en calidad de compañeros, superiores o subordinados. No a recibir muestras de afecto de uno de ellos como su futura esposa.
+
+*Esto es considerablemente más extraño en la práctica que sobre el papel.*
+
+No sintió una repentina atracción. Tampoco consideró aquel beso una ofensa. La incomodidad procedía, sobre todo, de ocupar un papel interpersonal que nunca había imaginado para sí misma.
+
+Recuperó la compostura y observó a Ifyum.
+
+**Tanya:** —Gracias. Aprecio que me conceda esa libertad.
+
+María Angélica sonrió al verlos, aunque atribuyó la rigidez de la coronel a su falta de costumbre con las muestras de afecto. Tanya advirtió aquella sonrisa.
+
+*Excelente. Su madre probablemente acaba de interpretar esto como timidez. No pienso explicarle la verdadera razón.*
+
+Retiró suavemente su mano para recoger la carpeta.
+
+Lo que más le interesaba de la intervención de Ifyum no era el beso, sino las palabras que lo habían precedido. Había solicitado acceso a información financiera de una de las instituciones más importantes del patrimonio familiar y él se lo había concedido sin exigirle que justificara su interés.
+
+*«Si eso te hace feliz». Curiosa manera de responder a una petición de carácter profesional. Aunque, si realmente considera mi satisfacción un asunto de interés propio, la relación podría resultar bastante más llevadera de lo previsto.*
+
+**María Angélica:** —Mañana pediré al administrador que prepare los balances del banco. También puedo presentarte a su director.
+
+**Tanya:** —Se lo agradecería mucho. Preferiría empezar por los estados financieros de los últimos tres ejercicios.
+
+Miró de nuevo a Ifyum.
+
+**Tanya:** —Y, por cierto, Ifyum... gracias.
+
+Había utilizado su nombre en lugar del tratamiento habitual. Si iba a convertirse en miembro de aquella familia, mantener indefinidamente la distancia protocolaria de una oficial ante un aristócrata resultaba poco práctico.
+
+*Bien. Llamarlo por su nombre es sencillo. Lo de los besos requerirá algo más de adaptación.*
+
+Tanya volvió a abrir la carpeta, aliviada de regresar a un terreno que dominaba perfectamente: las finanzas.
