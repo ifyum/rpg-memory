@@ -1569,3 +1569,43 @@ Se quedó pensando durante unos segundos y luego volvió a mirarlo.
 Sonrió con picardía.
 
 **Misa:** —Además, cuando aprenda, podrás escucharme decirte que te amo en tu propio idioma.
+
+*Lunes, 31 de mayo de 2004. 20:05. Residencia de Ifyum.*
+
+**Ifyum:** —¿Por qué me amas?
+
+Misa levantó la cabeza de su hombro. Estaba acostumbrada a que Ifyum recibiera sus declaraciones de amor sin responder, pero nunca le había preguntado directamente por qué sentía aquello.
+
+**Misa:** —¿De verdad quieres saberlo?
+
+Sonrió y le tomó la mano.
+
+**Misa:** —Al principio me pareciste muy atractivo. También me gustó tu manera de hablar. Parecías tan seguro de ti mismo… y ni siquiera intentabas impresionarme.
+
+Soltó una pequeña carcajada.
+
+**Misa:** —Recuerdo que, después de conocerte, quería encontrar una excusa para volver a verte. Y cada vez que conseguía pasar un rato contigo, terminaba pensando en cuándo sería la próxima vez.
+
+Dejó de reír y acarició distraídamente el anillo de plata.
+
+**Misa:** —Después de perder a mis padres, me acostumbré a volver a una casa vacía. Tenía trabajo, amigos y admiradores, pero echaba de menos tener a alguien con quien compartir mi vida.
+
+Levantó la mirada hacia él.
+
+**Misa:** —Y ahora me encanta despertarme contigo, cenar juntos, abrazarte cuando llegas del trabajo… Incluso me gusta escucharte hablar de cosas que no entiendo demasiado.
+
+Se rio nuevamente.
+
+**Misa:** —También me gusta muchísimo cuando te sonrojas. ¡Aunque intentes esconderlo!
+
+*Pensamientos de Misa: «Me gustaría decirle que no tengo miedo de perderlo, pero sería mentira. A veces pienso demasiado en las mujeres que podría conocer o en que algún día se canse de mí. Quisiera que él sintiera tantas ganas de verme como yo de verlo».*
+
+**Misa:** —Sé que tú no estás enamorado de mí. A veces me entristece, no voy a mentirte. Pero tampoco puedo hacer desaparecer lo que siento solo porque no sea correspondido.
+
+Se acercó y le dio un beso en la mejilla.
+
+**Misa:** —Me gustas tú, Ifyum. No solamente la vida que tengo contigo. Aunque todavía hay muchas cosas de ti que quiero conocer.
+
+Permaneció unos instantes en silencio, contemplando su rostro.
+
+**Misa:** —¿Por qué querías saberlo? ¿Te cuesta tanto entender que alguien pueda enamorarse de ti?
