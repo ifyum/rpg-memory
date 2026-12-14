@@ -251,3 +251,25 @@ Un minuto después llegó otro.
 **Kōko (mensaje):** —Mañana termino las clases por la tarde. ¿Te gustaría cenar conmigo? Esta vez invito yo. Conozco un restaurante muy bonito.
 
 Kōko permaneció en su habitación, con el teléfono entre ambas manos. Había empezado a imaginar qué vestido utilizaría antes siquiera de recibir una respuesta.
+
+**Ifyum (mensaje):** —¿A qué hora y dónde?
+
+Kōko se incorporó de golpe sobre la cama. Había recibido una respuesta favorable mucho antes de lo que esperaba.
+
+**Kōko (mensaje):** —¡A las siete! Frente a Studio Alta, en la salida este de la estación de Shinjuku. El restaurante está cerca. ¿Te viene bien?
+
+Abrió su armario y contempló los vestidos que tenía colgados. Sacó uno blanco, después uno azul oscuro y los extendió sobre la cama.
+
+**Kōko (mensaje):** —No hace falta que vistas formalmente. Lo importante es que vengas.
+
+Su madre llamó a la puerta.
+
+**Madre de Kōko:** —Kōko, ¿no tienes clases mañana? No te acuestes demasiado tarde.
+
+**Kōko:** —¡Sí, mamá! Ya voy.
+
+Antes de guardar el teléfono, escribió un último mensaje.
+
+**Kōko (mensaje):** —Estoy deseando verte otra vez. Buenas noches, Ifyum. ♡
+
+Dejó el teléfono sobre la almohada y volvió a examinar los vestidos. Todavía no habían acordado definitivamente la hora, pero ella ya estaba organizando la tarde siguiente alrededor de aquella cena.
