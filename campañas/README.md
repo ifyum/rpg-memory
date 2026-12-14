@@ -43,3 +43,4 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 
 - [Cobra Kai — El estudiante que no necesitaba un dojo](cobra-kai-el-estudiante-que-no-necesitaba-un-dojo/): prompt original, historial, continuidad, modificaciones y auditoría por turno.
 - [Youjo Senki — El gran duque y la oficial imperial](youjo-senki-el-gran-duque-y-la-oficial-imperial/): continuación alternativa de la novela ligera, 1932; campaña narrativa.
+- [A Livid Lady's Guide to Getting Even — El gran duque que desafió a la corona](a-livid-ladys-guide-to-getting-even-el-gran-duque-que-desafio-a-la-corona/): novela narrativa sin dados, divergencia en ruptura pública de Elizabeth Leiston.
