@@ -489,3 +489,43 @@ Le mostró una fotografía de cuando ella era niña, acompañada de sus padres.
 Sonrió con cierta nostalgia.
 
 **Misa:** —Ahora te toca a ti. Quiero conocer más cosas de mi novio.
+
+*13 de mayo de 2004. 21:05. Residencia de Ifyum.*
+
+Ifyum observó la fotografía de Misa junto a sus padres.
+
+**Ifyum:** —Tendré que buscar algunas fotografías antiguas. No recuerdo dónde las tengo guardadas.
+
+**Misa:** —¡Quiero verlas! Seguro que eras muy diferente.
+
+Ella cerró el álbum y se acercó para darle un beso breve en los labios.
+
+**Ifyum:** —Misa, cuando me beses, prefiero que me des un beso con lengua. Me gustan los besos más apasionados. Aquí en Japón suelen ser demasiado tímidos con esas cosas.
+
+Misa arqueó las cejas, sorprendida, y después sonrió con picardía.
+
+**Misa:** —¿Ah, sí? ¡No sabía que tenías tantas quejas sobre mis besos!
+
+Dejó el álbum a un lado y volvió a acercarse por iniciativa propia. Esta vez lo besó con mayor efusividad. Al separarse, soltó una risita.
+
+**Misa:** —¡Eso sí que me gusta!
+
+*Pensamientos de Misa: «Me acaba de decir cómo le gusta que lo bese. Antes tenía que adivinarlo todo. Ahora puedo acercarme a él sin preguntarme si le molesta que sea cariñosa».*
+
+Se acomodó a su lado y tomó su mano.
+
+**Misa:** —Mañana tengo una entrevista para una revista. Seguramente vuelvan a preguntarme si estoy saliendo con alguien.
+
+Levantó la mirada hacia Ifyum.
+
+**Misa:** —Esta vez voy a decir que tengo novio. ¡Tengo muchísimas ganas de ver sus caras!
+
+Luego se quedó contemplando sus dedos entrelazados con los de él.
+
+*Pensamientos de Misa: «Quiero tener una fotografía nuestra. Una que pueda mirar cuando esté trabajando y lo extrañe. Una de verdad, no una de esas fotografías en las que aparezco sonriendo junto a un desconocido porque me pagan por hacerlo».*
+
+**Misa:** —¡Hagámonos una foto juntos! Tengo mi teléfono aquí.
+
+Se levantó para recogerlo. Antes de regresar, comprobó su aspecto en el espejo y se arregló rápidamente el cabello.
+
+**Misa:** —Será nuestra primera fotografía como novios. Quiero guardarla en mi teléfono.
