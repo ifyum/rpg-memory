@@ -1027,3 +1027,49 @@ Miró sus respectivos anillos.
 **Misa:** —Y quiero que llevemos nuestras ilusiones. Me gustaría contarles cómo las conseguimos.
 
 *Pensamientos de Misa: «Quiero guardar esa revista para siempre. Aunque algún día deje de trabajar como modelo, podré recordar que hubo una época en la que estaba tan enamorada que no podía hablar de otra cosa».*
+
+*Martes, 18 de mayo de 2004. 08:12. Residencia de Ifyum.*
+
+**Ifyum:** —Yo no me la quito más que para dormir.
+
+Misa dejó su taza sobre la mesa y miró el anillo que llevaba él.
+
+**Misa:** —¿Incluso cuando vas a la oficina?
+
+Se le escapó una sonrisa antes de que pudiera disimularla.
+
+**Misa:** —¡Yo también lo llevo siempre que puedo! Ayer tuve que explicarles a mis compañeros que no era un anillo de compromiso.
+
+Se levantó, rodeó la mesa y le dio un beso.
+
+*Pensamientos de Misa: «Lo lleva incluso cuando no estoy cerca para verlo. No se lo pone solamente para hacerme feliz cuando salimos juntos. Me pregunto si alguien de su oficina ya le ha preguntado por él».*
+
+---
+
+*14:20. Estudio de fotografía.*
+
+Durante una pausa, Sachiko se acercó a Misa.
+
+**Sachiko:** —La revista quiere saber si puede identificar a tu novio por su nombre y profesión. Tendremos que hablarlo antes del sábado.
+
+**Misa:** —Se lo preguntaré. Pero no creo que tenga problema. Él no me esconde.
+
+Cuando su representante se alejó, Misa abrió la fotografía de sus manos entrelazadas. Rem apareció cerca del espejo del camerino.
+
+**Rem:** —Últimamente miras mucho esa fotografía.
+
+**Misa:** —¿Verdad que nuestros anillos son bonitos?
+
+**Rem:** —Pareces haber olvidado el motivo por el que querías encontrar a Kira.
+
+Misa dejó de sonreír por un instante.
+
+**Misa:** —No lo he olvidado. Todavía quiero darle las gracias.
+
+Miró la puerta cerrada del camerino.
+
+**Misa:** —Pero ahora tengo una vida que me gusta. No quiero que Ifyum se vea involucrado en nada peligroso.
+
+*Pensamientos de Misa: «¿Qué pensaría de mí si supiera que tengo una Death Note? No quiero mentirle para siempre, pero tampoco quiero que me mire como si fuera una desconocida».*
+
+Guardó el teléfono al escuchar que la llamaban para continuar la sesión. Por primera vez desde que había comenzado su convivencia, se preguntó cuánto tiempo podría mantener separadas aquellas dos partes de su vida.
