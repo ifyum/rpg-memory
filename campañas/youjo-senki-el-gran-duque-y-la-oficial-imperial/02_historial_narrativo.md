@@ -601,3 +601,47 @@ La última frase tenía algo de su habitual orgullo militar. Tanya no había dec
 Una sonrisa irónica apareció en su rostro.
 
 **Tanya:** —Yo tampoco habría apostado por ello.
+
+## Turno 010
+
+*18 de noviembre de 1932, al caer la tarde. Salón privado del palacio Hicaruz.*
+
+**Ifyum:** —Voy a besarte ahora, entonces.
+
+Tanya lo miró fijamente. Al menos esta vez tenía unos segundos para reaccionar.
+
+**Tanya:** —De acuerdo.
+
+Ifyum se acercó y la besó brevemente en los labios. Tanya correspondió con cierta torpeza y, cuando se separaron, soltó el aire que había contenido involuntariamente.
+
+*Bien. Acabo de besar a un hombre. Esa es una experiencia que jamás habría previsto en mi anterior vida.*
+
+La coronel de dieciocho años se esforzó por mantener una expresión serena. La experiencia le había resultado extraña, pero su prometido había tenido la consideración de avisarle. No encontró razón para dramatizar lo sucedido.
+
+**Ifyum:** —Tienes una cara hermosa, como una muñequita, pero tu mirada es como la de un demonio. Eso me encanta.
+
+Tanya arqueó una ceja.
+
+**Tanya:** —¿Un demonio? Debo admitir que es la primera vez que alguien emplea esa comparación como un cumplido.
+
+*En el ejército, esa reputación suele provocar precisamente el efecto contrario.*
+
+Lo observó con renovada curiosidad. Ifyum conocía su historial militar y, lejos de sentirse intimidado, parecía encontrar atractivo aquel contraste. No necesitaba fingir una personalidad dulce ni disimular su carácter para satisfacer sus expectativas sociales.
+
+Eso constituía una ventaja adicional que Tanya no había considerado al aceptar el compromiso.
+
+**Tanya:** —Supongo que deberías sentirte afortunado. Al menos no tendrás que preocuparte por que tu esposa sea fácilmente intimidada.
+
+Esbozó una sonrisa irónica.
+
+*No puedo decir que besar a un hombre me resulte especialmente natural. Pero, por lo visto, mi futuro esposo aprecia precisamente aquellos rasgos que tantos problemas me han ocasionado con mis superiores.*
+
+En aquel momento llamaron a la puerta. Konrad anunció que el automóvil de María Angélica estaba preparado y que la señora esperaba a Tanya para regresar a Berun.
+
+**Tanya:** —Será mejor que me marche. Mañana tengo una cita con el director del banco y quiero revisar la documentación antes de presentarme.
+
+Recogió su carpeta.
+
+**Tanya:** —Buenas noches, Ifyum.
+
+Al salir, todavía llevaba en el rostro una expresión pensativa. El beso no había modificado sus motivos para casarse. El cumplido, sin embargo, le había revelado algo interesante sobre el hombre con quien había decidido compartir su futuro.
