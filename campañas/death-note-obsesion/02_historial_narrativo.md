@@ -1867,3 +1867,39 @@ Se quedó cerca de él, sin ponerse el collar. Le costaba sostenerle la mirada, 
 En el extremo de la sala, Rem contemplaba la escena en silencio. Misa advirtió su presencia, aunque evitó mirarla directamente.
 
 El collar y la correa permanecieron sin utilizar. Misa cerró su libro de español y esperó la respuesta de Ifyum.
+
+*Martes, 1 de junio de 2004. 19:23. Residencia de Ifyum.*
+
+Ifyum aclaró que no pretendía llevarla al dormitorio. Quería comprobar hasta dónde llegaba su disposición a obedecerlo.
+
+Misa miró el collar y la correa. Vaciló durante unos instantes antes de acceder a la prueba.
+
+El breve paseo por la casa terminó en la sala. No hubo intimidad después.
+
+Misa dejó los accesorios sobre la mesa. Su expresión era distinta de la que había tenido al llegar del trabajo.
+
+***Pensamientos de Misa:*** *«Lo he hecho. Supongo que ahora estará satisfecho conmigo. Pero ¿por qué me preocupa tanto demostrarle que soy capaz de hacer cualquier cosa? Hace apenas unos minutos estaba emocionada por decirle que lo amo en español».*
+
+**Misa:** —¿Era eso lo que querías comprobar?
+
+Intentó sonreír. Le resultaba más fácil convertir lo sucedido en una broma que reconocer cuánto le había afectado.
+
+**Misa:** —Eres bastante extraño, ¿sabes?
+
+Recogió su libro y se dirigió al vestidor para cambiarse de ropa.
+
+Rem la siguió.
+
+**Rem:** —No parecías estar divirtiéndote.
+
+**Misa:** —No tienes que entenderlo, Rem.
+
+**Rem:** —No. Pero quiero entender por qué has cambiado de opinión.
+
+Misa guardó silencio. Después dejó el libro sobre el tocador.
+
+**Misa:** —Porque me importa lo que piense de mí. Muchísimo.
+
+***Pensamientos de Misa:*** *«No quiero dejarlo. Ni siquiera estoy pensando en eso. Quiero que nuestra relación funcione. Pero no sé si haber aceptado esta vez hará que la próxima me pida algo todavía más difícil».*
+
+Rem permaneció junto a ella, observándola. La conversación del día anterior sobre matrimonio había adquirido un significado diferente para la shinigami.
