@@ -811,3 +811,22 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 1a710167843a9f982eca982374913164b6998157; blob c325cf379c0f27fe5221997a4472aa61103f2a25; commit 3a8c172e830e1375a1f7454d10b030c5b90b8a06; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 78da5949fedbb8008d68d3ca9b1fd0b0f5419f9c; blob 22794328f91649171c5385aca888c4f6a7e7f371; commit d06ae5a3a889ed136fa7349ddd84819e2c6278b2; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 64 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 16:22–16:40, auditorio.
+Normativa enumerada y recuperada por conector en main; SHA coinciden con versiones previamente consultadas en esta conversación:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (52, 55, 91, 93); 02_historial_narrativo.md c325cf379c0f27fe5221997a4472aa61103f2a25 (turnos 62–63 y referencia al festival); 03_estado_continuidad.md 22794328f91649171c5385aca888c4f6a7e7f371 (turnos 53, 56–63); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 9cf946c770833f718b88aad5b70b25d76937a715. Archivos recuperados y extractos relevantes inspeccionados.
+Búsqueda web efectivamente ejecutada antes de redactar: «Beastars Riz Tem friendship Juno drama club season 2 rehearsal».
+- https://beastars.fandom.com/wiki/Tem/History — relación previa y racionalización de Riz.
+- https://comicbook.com/anime/news/beastars-the-final-season-netflix-what-to-expect/ — caracterización de la racionalización como mecanismo de afrontamiento.
+- https://www.tvguide.com/tvshows/beastars/episodes-season-2/1030192142/ — Juno recibe papel importante en club y mantiene aspiraciones propias.
+Se inspeccionaron extractos de resultados, no páginas completas. Se conserva acción planificada de turno 47 y ejecutada en 53; respuesta de Riz y conversación de Juno originales. GATE A: recuperación de contexto y búsqueda realizada; coherencia comprobada.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c325cf379c0f27fe5221997a4472aa61103f2a25; blob c1b9fdc4a9d6c2cbb8647e1a6f48a54e0892370a; commit 9381f7e154f7680203aa87c7c3eecaddd73f0c10; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 22794328f91649171c5385aca888c4f6a7e7f371; blob e748296b7503d5b351cfed80167c8a993bd64a0f; commit 72e31fa72fa4a6172193cbc3958ad2e440ae8901; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
