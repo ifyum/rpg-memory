@@ -5030,3 +5030,35 @@ Bajó la mano y miró directamente a Ifyum.
 **Legoshi:** —Pero necesito preguntarte algo importante. Desde que llegaste a Cherryton, ¿has vuelto a comer carne o has hecho daño a algún herbívoro por ese motivo?
 
 El gris aguardó su respuesta. Ya no estaba hablando con alguien que simplemente tenía una personalidad provocadora. Ahora conocía una parte de su historia que cambiaba el significado de muchas de sus conversaciones anteriores.
+
+Turno 71 | Capítulo VI | Día 46, lunes, 21:26–21:35 | Residencia masculina
+
+**Ifyum:** —No, a ninguno. Pero sí me da curiosidad. El frío endurece la carne y el clima cálido la ablanda, o eso me enseñaron. Me da curiosidad saber qué tan tierna sería la carne aquí, donde no tienen que correr por sus vidas.
+
+Legoshi había empezado a relajarse al escuchar la primera frase. La segunda hizo que sus orejas volvieran a inclinarse hacia atrás.
+
+**Legoshi:** —Ah... tienes una manera bastante extraña de tranquilizar a alguien.
+
+Se rascó la nuca, incómodo.
+
+**Legoshi:** —Pero llevas más de un mes aquí y no has atacado a nadie. Eso también significa algo.
+
+El gris permaneció unos instantes en silencio.
+
+**Legoshi:** —Yo estuve a punto de hacerle daño a alguien que ahora me importa mucho. Desde entonces he pensado bastante en lo que significa ser un carnívoro.
+
+Miró a Ifyum con una mezcla de desconcierto y curiosidad.
+
+**Legoshi:** —Supongo que tenemos problemas completamente diferentes. Tú aprendiste a vivir aquí después de conocer la carne. Yo estoy intentando comprender mis instintos sin tener que comerla.
+
+Se escucharon unas risas procedentes de la habitación 701. Legoshi volvió la cabeza hacia la puerta.
+
+**Legoshi:** —Bueno... necesito pensar en todo lo que me has contado. No esperaba terminar la noche hablando de algo así.
+
+El lobo gris se despidió y regresó a su habitación. Jack lo recibió preguntándole dónde había estado. Legoshi respondió que había estado conversando con Hicaruz sobre algunas diferencias entre sus lugares de origen, sin revelar la confesión.
+
+Mientras tanto, el teléfono de Ifyum vibró.
+
+**Juno (mensaje):** —¡Buenas noches, amor! Mañana tenemos nuestra primera lectura juntos. No olvides el libreto. ❤️
+
+En la habitación 701, Legoshi permaneció despierto un rato más, pensando en aquel lobo que había crecido en circunstancias tan distintas de las suyas. Le inquietaba su pasado, pero también le intrigaba que hubiese sido capaz de adaptarse a Cherryton.
