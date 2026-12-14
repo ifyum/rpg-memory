@@ -187,3 +187,67 @@ Lo dijo con una franqueza que contrastaba con el rubor de sus mejillas.
 Su teléfono volvió a vibrar. Kōko lo silenció y miró directamente a Ifyum.
 
 **Kōko:** —Por cierto... ¿tienes novia?
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —No tengo. ¿Me has mirado bien? En fin...
+
+Sacó su teléfono y le dictó el número.
+
+Kōko, que estaba a punto de protestar por aquel comentario, se apresuró a introducir los dígitos. Comprobó que los había escrito correctamente y realizó una breve llamada para que Rubén también tuviera su número.
+
+**Kōko:** —¡Listo! Ahora puedes llamarme cuando quieras.
+
+Guardó el contacto con el nombre de Rubén y, después de contemplarlo unos segundos, añadió un pequeño corazón.
+
+**Kōko:** —Y sí, te he mirado bien. No necesito gafas, ¿sabes?
+
+Sonrió con cierta picardía.
+
+**Kōko:** —Además, si tuvieras novia, tendría un problema bastante inconveniente. Me alegra saber que no es así.
+
+La camarera dejó la cuenta sobre la mesa. Kōko miró la hora y recordó que todavía tenía que regresar a casa. Se despidió de Rubén a la salida de la cafetería, no sin antes anunciarle que le escribiría aquella noche.
+
+---
+
+*21:15. Residencia de la familia Kaga.*
+
+Su madre encontró a Kōko sentada frente al espejo de su habitación, examinando el teléfono con una sonrisa.
+
+**Madre de Kōko:** —¿Te ha ido bien con Mitsuo?
+
+**Kōko:** —No he cenado con Mitsuo.
+
+**Madre de Kōko:** —¿Otra discusión?
+
+**Kōko:** —No importa, mamá. Hoy he conocido a alguien.
+
+Su madre arqueó las cejas. Durante años había escuchado a su hija hablar de una sola persona cuando se trataba de asuntos sentimentales.
+
+**Madre de Kōko:** —¿Un compañero de la universidad?
+
+**Kōko:** —No exactamente.
+
+Kōko abrazó un cojín contra el pecho. Todavía no estaba dispuesta a explicar aquella diferencia de diecisiete años. Sabía perfectamente qué preguntas vendrían después.
+
+Mientras tanto, Mitsuo recibió finalmente una respuesta al mensaje que había enviado horas atrás.
+
+**Kōko (mensaje):** —Está bien, Mitsuo. Puedes hacer tus propios planes.
+
+Mitsuo leyó el mensaje dos veces. No había reproches, amenazas de aparecer al día siguiente ni una explicación interminable sobre su futuro matrimonio.
+
+**Mitsuo:** —¿Qué demonios...?
+
+---
+
+*21:32. Apartamento de Ifyum, Nakano.*
+
+Rubén estaba frente al ordenador cuando su teléfono recibió un mensaje.
+
+**Kōko (mensaje):** —¡Buenas noches, Ifyum! Soy Kōko, aunque espero que no me hayas olvidado tan pronto. Me ha encantado conocerte hoy.
+
+Un minuto después llegó otro.
+
+**Kōko (mensaje):** —Mañana termino las clases por la tarde. ¿Te gustaría cenar conmigo? Esta vez invito yo. Conozco un restaurante muy bonito.
+
+Kōko permaneció en su habitación, con el teléfono entre ambas manos. Había empezado a imaginar qué vestido utilizaría antes siquiera de recibir una respuesta.
