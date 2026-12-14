@@ -769,3 +769,43 @@ Se inclinó para observarlos mejor.
 **Misa:** —¿Entramos a verlos? No estoy hablando de casarnos, ¿eh?
 
 Rio, aunque no pudo evitar imaginar por un instante cómo sería que Ifyum llevara un anillo elegido por ella.
+
+*Sábado, 15 de mayo de 2004. 13:10. Ginza, Tokio.*
+
+**Ifyum:** —Ah, estos son los que llaman ilusiones en mi país. Sí, vamos.
+
+**Misa:** —¿Ilusiones? ¡Qué nombre tan bonito!
+
+Entró en la joyería sin soltarle la mano. Una dependienta les mostró varios juegos de anillos, algunos decorados con pequeñas piedras y otros completamente lisos.
+
+**Misa:** —En Chile, ¿las parejas llevan estos anillos antes de casarse?
+
+**Ifyum:** —Son una forma de representar la relación. No necesariamente significan que vayan a casarse.
+
+**Misa:** —¡Entonces son perfectos para nosotros!
+
+Escogió dos anillos de plata pulida, uno estrecho y otro algo más ancho. La dependienta comprobó sus tallas y Misa se probó el suyo en el dedo anular de la mano derecha.
+
+Después acercó el otro a la mano de Ifyum para comparar ambos diseños.
+
+**Misa:** —Mira, hacen juego. ¡Me encantan!
+
+*Pensamientos de Misa: «Esta mañana le dijo a su madre que soy su novia. Ahora estamos aquí, eligiendo anillos juntos. Hace apenas tres días ni siquiera sabía si me dejaría tener una llave de su casa. ¿Cómo puede decir que no me ama y hacer tantas cosas que me hacen feliz?»*
+
+Misa sacó su cartera antes de que la dependienta terminara de guardar los anillos.
+
+**Misa:** —Los pago yo. Quiero que sea mi regalo para ti.
+
+Minutos después abandonaron la joyería. Ella llevaba su anillo puesto y guardaba el de Ifyum en una pequeña caja.
+
+Mientras caminaban, levantó varias veces la mano para admirar cómo brillaba la plata bajo el sol.
+
+**Misa:** —Voy a tener que explicarles a mis compañeras qué significa. Seguro que ninguna conoce esa costumbre de Chile.
+
+Se detuvo, abrió la caja y le ofreció el otro anillo.
+
+**Misa:** —¿Quieres que te lo ponga yo?
+
+Había algo más que entusiasmo en su expresión. Para ella, aquel pequeño objeto representaba una relación que deseaba convertir en algo duradero, aunque todavía no supiera si Ifyum llegaría a corresponder sus sentimientos.
+
+*Pensamientos de Misa: «Quiero verlo con mi anillo. Quizá otras mujeres ni siquiera sepan qué significa, pero yo sí. Y él también».*
