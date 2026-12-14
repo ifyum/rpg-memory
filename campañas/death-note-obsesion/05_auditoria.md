@@ -208,3 +208,13 @@ Escrituras verificadas:
 - 02_historial_narrativo.md: anterior 622b1fffa1955aaccd65c0d1b2567d7091b73e50; commit ec904627ea3625a5923e84dd939dc8fe1cc378e1; nuevo 70036c456bd8490f5c2b7a47bd4ef70c7306ddb5; coincidencia exacta true.
 - 03_estado_continuidad.md: anterior 3d8eb53fd046a6967ac04ca974feb83da6912a84; commit db941056c498d8eb329b17baab07c6567ddf5dfb; nuevo 15a8799eb78f4b75a7b1cdf0acbec084f6f57b3f; coincidencia exacta true.
 04_modificaciones.md sin cambios. Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Turno 17 — 2026-12-14
+Fecha narrativa: 18/05/2004, 08:12–14:20, Tokio.
+Normativa enumerada y recuperada: identificación y aislamiento fb33c797a388f1e0e717201473137d78d3b5c592; conservación prompt a57c089bc4d8f87d36b6845a139b885d1d700456; ejecución y auditoría 430ea9e06742f88696ad3ebe8ad75d3116e92b89; reglas obligatorias 7f14ffe359d4c20efa7121a12594cd0d979314e7; reglas universales d7debaa959b993dfa4f42ee8d78336fc1bdccb72. .gitkeep vacío. Contexto: índice 80e13b0c6d72928a1095c37633246801ff8bb6fa; prompt 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; historial 70036c456bd8490f5c2b7a47bd4ef70c7306ddb5; estado 15a8799eb78f4b75a7b1cdf0acbec084f6f57b3f; modificaciones be8bb5a8f839077c6183c06a5be41499d8bc384e; auditoría 575a6d90609010605b680ee8213e4f694ff45f20.
+Búsqueda web realizada: «Death Note Misa Amane character model actress personality manga VIZ». Resultados observados: https://anibase.net/en/character/maoWb/Misa-Amane (Misa Amane | Death Note: carácter alegre e impulsivo, profesión, Rem y deseo de conocer a Kira); https://deathnote.fandom.com/wiki/Misa_Amane (Misa Amane | Death Note Wiki: modelo, actriz, apoyo a Kira y pérdida familiar); https://anilist.org/characters/835-misa-amane (Misa Amane (Death Note): profesión y personalidad hiperactiva). Fuentes secundarias, fragmentos de búsqueda, no lectura íntegra del manga. Diálogos y circunstancias de entrevista originales. GATE A: recuperación y búsqueda realizadas. 
+Escrituras verificadas:
+- 02_historial_narrativo.md: anterior 70036c456bd8490f5c2b7a47bd4ef70c7306ddb5; commit b0abf5f9c7b82551b46f1267a2cc97e7521c7159; nuevo 64fce8f8b7743ee205744cc8a4e649c331f651f1; coincidencia exacta true.
+- 03_estado_continuidad.md: anterior 15a8799eb78f4b75a7b1cdf0acbec084f6f57b3f; commit 60ca744aae9571022a047d2307375a1c1c47a0a8; nuevo ee6295cf9b73c2bf6c05d6cd22d8ef3900169142; coincidencia exacta true.
+04_modificaciones.md sin cambios. Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
