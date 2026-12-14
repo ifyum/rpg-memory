@@ -923,3 +923,24 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 55146b1f051081cb3d7a26fb07c5515eb7e6c9ed; blob 504932d20a2b503aefe48824cff99727870a00e9; commit 8c17ee9ba56322033e800d30ddd30e9a9257f921; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior bd52f05fa958e57a8d7dc68accf46adc24211da4; blob a32b69297859e9185f3eb9283b6aa762264673c9; commit e5d900feba653b35a0e7430b843c5c22a39b07fa; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 70 — 2026-12-14
+Campaña BEASTARS — El lobo blanco del norte. Día 46, 21:12–21:25, residencia masculina.
+Normativa enumerada y recuperada en main; SHA coincidentes con versiones anteriores:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Recuperación completa por conector, salida parcialmente truncada; protocolos de aislamiento, conservación y auditoría visibles íntegros y restantes fuentes recuperadas con SHA coincidentes. Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (13–27,49,91); 02_historial_narrativo.md 504932d20a2b503aefe48824cff99727870a00e9 (turnos 68–69 y antecedente de abstinencia); 03_estado_continuidad.md a32b69297859e9185f3eb9283b6aa762264673c9 (58,67–69); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 6ef202b01449a335de4c5941e173046cfeb55c90.
+Búsqueda web efectivamente ejecutada antes de redactar: «Beastars Legoshi personality Haru carnivore instincts Gohin episode 6 12 official anime story». Resultados visibles:
+- https://bst-anime.com/sp/story/ — índice oficial de episodios, confirma existencia de episodios 6 y 12.
+- https://beastars.fandom.com/wiki/Legoshi — Legoshi: carácter reservado y gentil, conflicto con instintos y relación con Haru.
+- https://beastars.fandom.com/wiki/Episode_06 — Episode 06: Gohin cuestiona la naturaleza de sentimientos de Legoshi.
+- https://beastars.fandom.com/wiki/Episode_11 — Episode 11: Legoshi reconoce miedo de Haru como herbívora.
+- https://beastars.fandom.com/wiki/Episode_12 — Episode 12: conflicto de relación entre especies.
+Se inspeccionaron extractos devueltos, no páginas completas. Vinterhaven y confesión son originales de campaña, no canon. Se interpreta «todo» como historia personal objeto de la pregunta, no revelación de conversaciones ajenas. Se integra juramento y confesión, sin métodos de violencia ni alteraciones de antecedentes. GATE A: recuperación, búsqueda real y coherencia comprobadas, con limitación de salida indicada.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 504932d20a2b503aefe48824cff99727870a00e9; blob 2fd8f9db0fb5348f6d0b5e7bfbf8d72d8ab18324; commit 6adac5dd8a54223dbbfb0f6f5b8d1c996281f556; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior a32b69297859e9185f3eb9283b6aa762264673c9; blob 1b5107f74f15589b7e450b5d0c4efd5ed00568f3; commit b484d3b6243df869eef8eaf67633855b35c1e70d; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
