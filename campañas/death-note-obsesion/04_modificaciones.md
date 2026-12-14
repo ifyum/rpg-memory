@@ -19,3 +19,7 @@ Alcance: secciones I, V, VIII, IX (calidad, ritmo), X y evolución de la campañ
 
 ## Turno 27 — Dato familiar confirmado por el jugador
 - Manuel cumple años el 25 de diciembre, coincidiendo con Misa Amane. Mantener edades de campaña previamente autorizadas; no fijar año de nacimiento adicional.
+
+
+## Corrección posterior al turno 36 — presencia de Rem
+- Corrección expresa del jugador: Rem no estaba presente durante los acontecimientos de la sala ni del vestidor de los turnos 35 y 36, el 1 de junio de 2004 por la tarde. Quedan anuladas sus apariciones, observaciones y conversaciones atribuidas en esos dos turnos. Misa estuvo sola al retirarse al vestidor. No atribuir a Rem conocimiento de esos acontecimientos. No se modifica su presencia en escenas anteriores ni se establece su ubicación actual.
