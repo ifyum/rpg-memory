@@ -645,3 +645,61 @@ Recogió su carpeta.
 **Tanya:** —Buenas noches, Ifyum.
 
 Al salir, todavía llevaba en el rostro una expresión pensativa. El beso no había modificado sus motivos para casarse. El cumplido, sin embargo, le había revelado algo interesante sobre el hombre con quien había decidido compartir su futuro.
+
+## Turno 011
+
+*19 de noviembre de 1932, 20:00. Palacio Hicaruz.*
+
+La visita de Tanya al banco había resultado provechosa. Su director le había entregado los balances solicitados y explicado la organización de la entidad. Aquella noche, durante una cena privada con Ifyum, la coronel habló con entusiasmo de las posibilidades que ofrecía el patrimonio familiar.
+
+En un momento de la conversación, Ifyum dejó los cubiertos sobre el plato.
+
+**Ifyum:** —Según he podido averiguar, eres huérfana. Creciste en un orfanato y después ingresaste en el ejército a una edad bastante temprana.
+
+**Tanya:** —Es correcto. La carrera militar me ofrecía mejores perspectivas que permanecer en el orfanato.
+
+**Ifyum:** —Eso explicaría por qué te resultan tan extrañas las muestras de afecto. ¿Nunca has sentido nada por nadie?
+
+Tanya hizo una pausa.
+
+*Si solo supiera hasta qué punto su explicación es incompleta. Aunque, considerando la información de la que dispone, su deducción es bastante razonable.*
+
+No podía contarle que conservaba los recuerdos de una existencia anterior. Tampoco le convenía inventar una infancia sentimental que jamás había tenido.
+
+**Tanya:** —Si te refieres al enamoramiento, no. No he tenido una relación romántica en el Imperio. Mis prioridades siempre han sido otras.
+
+Tomó un poco de agua.
+
+**Tanya:** —Pero eso no significa que sea incapaz de apreciar a otras personas. He tenido compañeros y subordinados cuya compañía valoro. La confianza es especialmente importante cuando dependes de ellos para sobrevivir.
+
+Ifyum recordó otro detalle de la trayectoria militar de su prometida.
+
+**Ifyum:** —He oído que tenías a otra mujer bajo tu mando. Puedo pedir que la trasladen aquí si eso te hace sentir más cómoda.
+
+Tanya dejó de comer.
+
+**Tanya:** —¿Te refieres a Viktoriya Ivanovna Serebryakov?
+
+**Ifyum:** —Sí, precisamente.
+
+La expresión de Tanya cambió. No fue una sonrisa sentimental, sino el reconocimiento inmediato de una posibilidad que le resultaba genuinamente agradable.
+
+**Tanya:** —Visha fue mi ayudante durante años. Es competente, leal y conoce perfectamente mi forma de trabajar. No tendría que explicarle cada procedimiento desde el principio.
+
+*Y, a diferencia de buena parte del personal militar, es capaz de preparar una taza de café decente. Eso también merece consideración.*
+
+Durante su carrera había aprendido a confiar en el criterio de Viktoriya. Su antigua ayudante había compartido con ella tanto jornadas agotadoras como momentos de descanso. La idea de contar nuevamente con una persona conocida en Berun no le desagradaba en absoluto.
+
+**Tanya:** —Me gustaría tenerla cerca, ciertamente. Si existe un puesto adecuado para ella en la capital, agradecería que hicieras la gestión. Sería conveniente consultar también sus preferencias y su situación actual; tiene su propia carrera militar.
+
+Miró a Ifyum con cierta curiosidad.
+
+**Tanya:** —Primero consigues mi traslado, después me permites estudiar las empresas de tu familia y ahora me ofreces recuperar a una colaboradora de confianza.
+
+Una pequeña sonrisa apareció en su rostro.
+
+**Tanya:** —Debo admitir que estás haciendo que la perspectiva de convertirme en gran duquesa resulte cada vez más atractiva.
+
+*No necesito enamorarme de este hombre para apreciar que se toma en serio mis intereses. Desde luego, podría haber terminado con un socio matrimonial considerablemente peor.*
+
+La conversación volvió a los asuntos del banco, aunque Tanya conservó durante el resto de la cena un interés particular por la posibilidad de reencontrarse con Visha.
