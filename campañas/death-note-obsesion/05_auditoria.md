@@ -72,3 +72,16 @@ Escrituras verificadas por relectura exacta:
 - 02_historial_narrativo.md: anterior ed07c9729386fb217d1cb10a38caa8010eaa1e71; nuevo 3c1b06e15c00b0453e167427e81a5758543e9048; commit 89eab896239dcab5fdeb1bdb02c11c02e81b3fa0.
 - 03_estado_continuidad.md: anterior 0a7b222b0d96d5b0f1e34b85055a64a97ff3e053; nuevo 6d47f5c18ffbbe4e2e3cfa48f49941cc8acb3614; commit f5fc3aa5f5370d8b52f0905a0b074bf4b7f59d13.
 Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de esta escritura.
+
+
+## Turno 5 — 2026-12-14
+Fecha narrativa: 13/05/2004, 19:25–noche, residencia de Ifyum, Tokio.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72. Sin cambios respecto al turno anterior.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md 3c1b06e15c00b0453e167427e81a5758543e9048; 03_estado_continuidad.md 6d47f5c18ffbbe4e2e3cfa48f49941cc8acb3614; 04_modificaciones.md 6eebffad166cc0c210a0073d91caacc25926c908; 05_auditoria.md 1d76f003e6e824f5e41c05b4b7cbcd02676a5cde.
+Búsqueda web efectiva nueva: "Death Note Misa Amane personality cheerful devoted model Rem manga Misa Amane". Resultados pertinentes: https://deathnote.fandom.com/wiki/Misa_Amane (personalidad alegre, profesión, pérdida de sus padres y vínculo con Rem); https://ifann.net/wiki/character/misa-amane (carácter expresivo y enérgico); https://anibase.net/en/character/maoWb/Misa-Amane (devoción amorosa e impulsividad). Fuentes secundarias; no lectura directa del manga completo. Escena doméstica y pensamientos originales, conforme a divergencia autorizada.
+GATE A: APROBADO. Se integra literalmente en intención la autorización de noviazgo público y la entrega de llave; no se infiere amor recíproco. 
+Escrituras verificadas mediante relectura exacta:
+- 02_historial_narrativo.md: anterior 3c1b06e15c00b0453e167427e81a5758543e9048; nuevo 979e89d89f56de510db1294ea2fc1194ab43b9ae; commit 9006e4dd5f1dfb7fd5977d5940c182c8c6dbef6f.
+- 03_estado_continuidad.md: anterior 6d47f5c18ffbbe4e2e3cfa48f49941cc8acb3614; nuevo 06f7164ec3f6b28e40374de08711c6761ce123c3; commit 2336918888012d0ed72a7943d67d797c5f5019f1.
+- 04_modificaciones.md: sin cambios.
+Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de esta escritura.
