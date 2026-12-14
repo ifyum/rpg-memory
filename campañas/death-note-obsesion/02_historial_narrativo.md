@@ -1319,3 +1319,65 @@ Misa dejó la hoja sobre el escritorio.
 Guardó el comentario favorable en su bolso y dejó los demás sobre la mesa.
 
 Aquella tarde decidió que, por mucho que disfrutara haciendo público su noviazgo, había cosas que deseaba conservar únicamente entre ella e Ifyum.
+
+*Lunes, 31 de mayo de 2004. 08:45. Oficinas de la empresa de Ifyum, Tokio.*
+
+Al llegar al trabajo, Ifyum encontró a tres periodistas y un fotógrafo esperando en las inmediaciones del edificio. Uno de ellos lo reconoció en cuanto descendió de su auto.
+
+**Periodista:** —¡Señor Hicaruz! ¿Podemos hacerle unas preguntas sobre Misa Amane?
+
+Los demás se acercaron inmediatamente. El fotógrafo tomó varias imágenes mientras Ifyum caminaba hacia la entrada.
+
+**Periodista:** —¿Desde cuándo mantienen una relación? ¿Es cierto que ya viven juntos?
+
+**Segunda periodista:** —Hay diecisiete años de diferencia entre ustedes. ¿Qué le llevó a iniciar una relación con ella?
+
+Ifyum se detuvo un momento.
+
+**Ifyum:** —Nos queremos. No creo que sea necesario complicar más la explicación.
+
+Respondió con naturalidad, sin mostrar incomodidad. No tenía intención de exponer ante desconocidos las condiciones privadas de su relación con Misa.
+
+**Periodista:** —Entonces, ¿la diferencia de edad no supone un problema?
+
+**Ifyum:** —Somos adultos y estamos juntos porque queremos estarlo.
+
+El fotógrafo captó una imagen de su mano derecha, en la que llevaba el anillo de plata.
+
+Tras despedirse, Ifyum entró en el edificio. Kenji lo esperaba cerca de los ascensores.
+
+**Kenji:** —Parece que tendremos que acostumbrarnos a recibir visitas de la prensa.
+
+El director de operaciones sonrió con cierta incredulidad.
+
+**Kenji:** —Debo admitir que no esperaba enterarme de su noviazgo por una revista.
+
+La jornada laboral continuó sin mayores interrupciones.
+
+---
+
+*12:40. Agencia de talentos.*
+
+Sachiko recibió una llamada de un redactor de una revista de espectáculos que quería contrastar las declaraciones de Ifyum. Después de colgar, buscó a Misa.
+
+**Sachiko:** —Esta mañana han entrevistado a tu novio al llegar al trabajo.
+
+**Misa:** —¿¡En serio!? ¿Qué les dijo?
+
+**Sachiko:** —Según el periodista, que están juntos porque se quieren. Parece que respondió con bastante tranquilidad.
+
+Misa permaneció inmóvil durante un instante.
+
+**Misa:** —¿Dijo que nos queremos?
+
+**Sachiko:** —Eso me han contado.
+
+Una sonrisa iluminó su rostro. Sin embargo, Misa conocía perfectamente la postura que Ifyum había expresado tantas veces en privado.
+
+*Pensamientos de Misa: «Sé que probablemente lo dijo para que dejaran de hacerle preguntas. No voy a confundirlo con una confesión de amor… ¡Pero qué feliz me hace saber que no negó nuestra relación ni se avergonzó de mí!».*
+
+En cuanto tuvo un momento libre, le envió un mensaje.
+
+*«¡Me enteré de que te esperaban periodistas en la oficina! ¿Estás bien? Sachiko me contó lo que dijiste. Gracias por hablar así de nosotros. Te amo. ♡»*
+
+Volvió a leerlo antes de guardarse el teléfono. Una parte de ella deseaba preguntarle si aquellas palabras habían sido completamente falsas, pero decidió reservar esa conversación para cuando estuvieran solos.
