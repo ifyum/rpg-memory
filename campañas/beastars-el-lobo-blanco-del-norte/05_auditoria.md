@@ -689,3 +689,23 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 1093c3a5c82a628a3f7fc897bb0371f5f5bd4065; blob 34087f20b6a3cfde0672dad9537651bee430d216; commit 674e357a9a907731e2187a4c5b6d62214e82df4b; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 5b40e03da0c3d05225a024853c4b7f5a1d49e5c9; blob dc91db0d13f66dac995d43d8dda7fe2ba01ae702; commit ef5db0a1f4e4d90b028028b8ae5b3436e1a08c88; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
+
+## Turno 58 — 2026-12-14
+Campaña: BEASTARS — El lobo blanco del norte. Día 38, domingo, 10:45, Cherryton.
+Normativa enumerada y recuperada completa por conector de fuentes/ main; versiones coincidentes con las ya consultadas:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (apartados 17, 27, 55); 02_historial_narrativo.md 34087f20b6a3cfde0672dad9537651bee430d216 (turnos 56–57); 03_estado_continuidad.md dc91db0d13f66dac995d43d8dda7fe2ba01ae702 (turnos 56–57); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md e386eb38ef51739505b0b303233555eec3f0820c. Recuperación completa por conector con extractos pertinentes inspeccionados; SHA normativos sin cambios.
+Búsqueda web nueva efectiva: «Beastars Riz Tem friendship bear suppressants personality season 2 anime episode».
+- https://beastars.fandom.com/wiki/Riz — ficha: oso sujeto a supresores de fuerza, interpretación distorsionada de amistad.
+- https://beastars.fandom.com/wiki/Episode_19 — episodio 19: obligación de supresores para osos de más de dos metros y contraste entre fachada social y amistad con Tem.
+- https://beastars.fandom.com/wiki/Riz/History — historia: importancia de amistad con Tem y distorsión de recuerdos.
+- https://www.screenspy.com/beastars-season-2-episode-7/ — resumen del episodio: amistad y medicación.
+Se inspeccionaron resultados de búsqueda, no páginas completas. No se verifica como hecho real la afirmación subjetiva de Ifyum sobre la textura de carne. Diálogo, mensaje y momento originales; se conserva conocimiento individual y autocontrol establecido. GATE A: APROBADO con consultas actuales, normativa y contexto recuperados.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 34087f20b6a3cfde0672dad9537651bee430d216; blob 50ecd73c4715cef74ea10d34711dbc3893b2ec12; commit 37f786cb65f4f98bc16ebae45a46d3565098c94d; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior dc91db0d13f66dac995d43d8dda7fe2ba01ae702; blob 0ed12050d88665582f61b7b14412c55084ee72b2; commit d285301de26f6c4d34f35d10e6716d310ffc3c69; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia de narración y estado: VERIFICADA.
