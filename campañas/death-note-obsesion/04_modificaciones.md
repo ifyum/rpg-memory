@@ -16,3 +16,6 @@ Alcance: secciones I, V, VIII, IX (calidad, ritmo), X y evolución de la campañ
 ## Turno 14 — Aclaración de dinámica de convivencia
 - La intimidad es habitual entre los dos adultos; Ifyum suele priorizar sus propias preferencias y no prestar atención equivalente a la satisfacción de Misa. Después se dispone a dormir, aunque acepta y corresponde al contacto afectuoso cotidiano.
 - Narrar exclusivamente las consecuencias emocionales, pensamientos y conversaciones no explícitas; los encuentros íntimos quedan en elipsis. Misa puede desearlos genuinamente, pero su enamoramiento no constituye consentimiento permanente ni garantiza aceptación de cualquier situación. Mantener su voluntad, preferencias, capacidad de negarse y consentimiento libre en cada encuentro.
+
+## Turno 27 — Dato familiar confirmado por el jugador
+- Manuel cumple años el 25 de diciembre, coincidiendo con Misa Amane. Mantener edades de campaña previamente autorizadas; no fijar año de nacimiento adicional.
