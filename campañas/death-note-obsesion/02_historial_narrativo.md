@@ -2018,3 +2018,39 @@ Bajó ligeramente la voz, como si estuviera a punto de compartir un secreto.
 **Misa:** —Anda, amor. Solo una vez.
 
 Se quedó contemplándolo con una sonrisa expectante, incapaz de disimular la ilusión que le producía aquella posibilidad.
+
+*Martes, 1 de junio de 2004. 20:27. Restaurante en Tokio.*
+
+**Ifyum:** —Te amo. Te amo mucho. Quiero que seas la madre de mis hijos.
+
+Misa se llevó ambas manos a la boca.
+
+Había esperado escuchar aquellas dos palabras durante meses, pero la última frase la dejó completamente desprevenida.
+
+**Misa:** —¿¡Tus hijos!?
+
+Se le llenaron los ojos de lágrimas. Intentó contenerlas al recordar que estaban en un restaurante, aunque apenas lo consiguió.
+
+**Misa:** —¡Ifyum!
+
+Se levantó de su asiento, rodeó la mesa y lo abrazó. Algunas personas de las mesas cercanas volvieron la cabeza, pero Misa apenas reparó en ellas.
+
+***Pensamientos de Misa:*** *«¡Me ama! ¡Lo ha dicho de verdad! Y quiere tener una familia conmigo… No solo me imagina a su lado mañana, sino también dentro de muchos años. ¿Cómo voy a dormir esta noche pensando en todo esto?».*
+
+**Misa:** —¡Yo también quiero tener una familia contigo! Quiero que nos casemos y que algún día tengamos hijos.
+
+Se secó las lágrimas con una servilleta y regresó a su asiento, riéndose de su propia reacción.
+
+**Misa:** —¡Menos mal que me prometiste decirlo solo si te lo pedía! Si llegas a soltarme algo así todos los días, voy a terminar llorando en todas nuestras citas.
+
+Durante la cena, Misa empezó a imaginar cómo sería aquella familia. Habló de fotografías, cumpleaños y vacaciones. Incluso bromeó sobre lo difícil que sería discutir los nombres de sus futuros hijos entre el español y el japonés.
+
+***Pensamientos de Misa:*** *«Me gustaría que nuestros hijos conocieran a sus abuelos. Que tuvieran todos esos recuerdos familiares que yo echo tanto de menos. Todavía no sé cuándo ocurrirá, pero ahora puedo hablar de ese futuro con él sin sentir que estoy soñando sola».*
+
+Misa levantó su vaso y sonrió.
+
+**Misa:** —Por nosotros, amor.
+
+Y, antes de beber, añadió con una expresión traviesa:
+
+**Misa:** —¡Aunque primero quiero que me pidas matrimonio como es debido! Quiero poder recordar ese día durante toda mi vida.
