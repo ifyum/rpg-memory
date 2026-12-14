@@ -705,3 +705,65 @@ Apenas había terminado la jornada laboral cuando Rubén recibió otro mensaje.
 Pocos segundos después llegó una segunda comunicación.
 
 **Kōko (mensaje):** —Por cierto, voy hacia tu apartamento. Quiero recoger mi llave. ♡
+
+*18:20. Residencia de la familia Kaga.*
+
+Después de que Kōko saliera, su madre se quedó mirando la puerta.
+
+**Madre de Kōko:** —Hay algo que no hemos hablado suficientemente. Anoche durmió en casa de un hombre al que conoció el lunes. Hoy vuelve allí como si fuera lo más normal del mundo.
+
+Su marido dejó los documentos que estaba leyendo.
+
+**Padre de Kōko:** —Lo sé. Quería que nos dijera quién era antes de entrar en ese asunto.
+
+**Madre de Kōko:** —Tiene diecinueve años. Él tiene treinta y seis. ¿No te preocupa que todo esté ocurriendo demasiado rápido?
+
+**Padre de Kōko:** —Por supuesto que me preocupa. Y precisamente por eso quiero conocerlo.
+
+Tomó el teléfono y llamó a su hija.
+
+Kōko acababa de salir de la estación de Nakano cuando atendió.
+
+**Kōko:** —¿Papá?
+
+**Padre de Kōko:** —Tu madre y yo seguimos preocupados por lo de anoche. ¿Pasaste la noche con ese hombre porque tú querías?
+
+La joven se detuvo junto a un escaparate.
+
+**Kōko:** —Sí, papá. Fue decisión mía.
+
+**Padre de Kōko:** —No voy a pedirte detalles por teléfono. Pero apenas lo conoces. No quiero que confundas dos días de entusiasmo con conocer realmente a una persona.
+
+**Kōko:** —¡No estoy diciendo que vaya a casarme mañana!
+
+**Padre de Kōko:** —Me alegra oírlo. También quiero que regreses a casa esta noche. Y necesitamos acordar esa cena con él.
+
+Kōko protestó, pero finalmente dijo que volvería antes de las diez. Colgó con el ceño fruncido.
+
+---
+
+*18:40. Apartamento de Ifyum.*
+
+Sonó el timbre. Cuando Rubén abrió, Kōko lo recibió con un abrazo.
+
+**Kōko:** —¡Hola, cariño! Mi padre acaba de llamarme otra vez. Parece que lo de anoche les ha afectado bastante.
+
+Rubén sacó la copia de la llave que había preparado y se la entregó.
+
+**Ifyum:** —Toma. Esta es la tuya.
+
+Kōko la sostuvo entre los dedos. Su expresión cambió por completo.
+
+**Kōko:** —¡Mi propia llave!
+
+Abrió el bolso, la colocó en su llavero y volvió a abrazarlo.
+
+**Kōko:** —Ahora podré venir después de clases. Incluso podría preparar la cena mientras terminas de trabajar.
+
+Entró en el salón y dejó sus cosas junto al sofá.
+
+**Kōko:** —Por cierto, papá quiere conocerte pronto. Creo que le preocupa especialmente que hayamos dormido juntos cuando apenas nos conocíamos. Mamá también está bastante nerviosa.
+
+Se sentó junto a Rubén.
+
+**Kōko:** —Les dije que regresaría antes de las diez. Pero me gustaría que vinieras a cenar con nosotros el viernes. ¿Qué te parece?
