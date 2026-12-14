@@ -4398,3 +4398,51 @@ Riz bajó la voz.
 **Riz:** —Y dime otra cosa, Hicaruz. ¿Cómo puede alguien acostumbrarse a vivir de esa manera y después venir a estudiar aquí, rodeado de herbívoros, como si nada?
 
 Esta vez, el oso parecía sinceramente interesado en escuchar la respuesta.
+
+Turno 58 | Capítulo VI | Día 38, domingo, 10:45 | Academia Cherryton
+
+**Ifyum:** —Primero me encerraron y, al principio, creí que me volvería loco. Hubo periodos en los que me daban carne y otros en los que no. Finalmente me acostumbré.
+
+Riz levantó ligeramente las orejas.
+
+**Riz:** —¿Te obligaron a dejar de comerla antes de venir aquí?
+
+**Ifyum:** —Sí. Pero, después de tantos años cazando, no es lo mismo que te sirvan la comida. Durante una cacería puedes liberar tus instintos. Y cuando compites con otros por el alimento, también necesitas pensar. No todo es instinto.
+
+Ifyum extendió los brazos y después se abrazó a sí mismo, evocando con nostalgia las sensaciones de aquellas cacerías: el olor del miedo, el sudor de quienes huían y el recuerdo de la violencia.
+
+**Ifyum:** —Cómo extraño aquella sensación…
+
+El oso lo observó en silencio.
+
+**Ifyum:** —Además, en el norte hace tanto frío que la carne se endurece. Supongo que la de Tem sería diferente, con este clima tan cálido.
+
+**Riz:** —No hables de Tem así.
+
+La interrupción fue inmediata. Riz había tolerado las preguntas anteriores, pero aquella comparación había cambiado su actitud.
+
+**Riz:** —Me preguntaste qué se sentía al comerse a un conocido. Ahora resulta que lo único que te interesa es compararlo con tus cacerías.
+
+El oso apartó la mirada durante un instante.
+
+**Riz:** —Aquí tenemos que fingir constantemente que nuestra naturaleza no existe. A los osos como yo nos obligan incluso a tomar medicamentos para reducir nuestra fuerza. Tem fue el único que me permitió hablar de lo que sentía sin tener que fingir.
+
+Volvió a mirar a Ifyum.
+
+**Riz:** —Por eso no voy a hablar de él como si fuera un plato de comida. Para mí fue mucho más que eso.
+
+Su expresión se endureció, aunque no hizo ningún movimiento agresivo.
+
+**Riz:** —Lo que me cuesta entender de ti es que extrañes aquella vida y, aun así, hayas conseguido adaptarte a esta. No pareces avergonzado de tu pasado. Tampoco pareces querer regresar.
+
+En ese momento, el teléfono de Ifyum vibró. Era un mensaje de Juno.
+
+**Juno (mensaje):** —Amor, ¿dónde estás? Ya casi terminamos de recoger. ¿Vamos a ver a tus padres después?
+
+Riz no pudo leer el mensaje, pero reconoció que la conversación estaba a punto de terminar.
+
+**Riz:** —Hay algo más que me gustaría saber. ¿Juno conoce esa parte de ti?
+
+El oso sostuvo la mirada del lobo blanco.
+
+**Riz:** —Porque una cosa es conseguir que los demás te acepten. Otra muy diferente es saber si seguirían haciéndolo después de conocerte de verdad.
