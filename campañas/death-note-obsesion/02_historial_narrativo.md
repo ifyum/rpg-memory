@@ -1421,3 +1421,49 @@ Más tarde, mientras estaba sentada en su regazo, sonó el teléfono de Ifyum. E
 Se apartó ligeramente para permitirle atender con comodidad.
 
 *Pensamientos de Misa: «Me encantaría hablar con ella algún día. Aunque no sé cómo hacerlo si no entiendo español. Quizá podría aprender algunas palabras… Quiero que su familia también sepa quién soy».*
+
+*Lunes, 31 de mayo de 2004. 19:45. Residencia de Ifyum, Tokio.*
+
+Ifyum atendió la llamada.
+
+**Ifyum** —Hola, mamá. Estoy cenando con mi novia. Te llamo de vuelta por videollamada, tú solo contesta.
+
+**María Angélica** —¿Por el computador, hijo?
+
+**Ifyum** —Sí, mamá.
+
+Al colgar, Ifyum le explicó a Misa en japonés que iba a presentársela a su madre.
+
+**Misa** —¿¡Ahora!? ¡Espera, espera!
+
+Se levantó rápidamente para arreglarse el cabello frente al espejo. Regresó poco después y se sentó junto a él, intentando ocultar sus nervios.
+
+*Pensamientos de Misa: «¡Voy a conocer a su mamá! No tengo ni idea de qué decirle. ¿Y si no le gusta que sea japonesa? ¿O que sea mucho más joven que él? ¡Quiero causarle una buena impresión!».*
+
+Ifyum inició la videollamada desde el ordenador mediante MSN Messenger. Después de unos instantes y cierta dificultad para aceptar la conexión, apareció la imagen de María Angélica. En Chile todavía era temprano por la mañana.
+
+**María Angélica** —¿Me ves, hijo? ¿Me escuchas?
+
+Ifyum le confirmó que sí y presentó a Misa como su novia.
+
+La joven se inclinó ligeramente ante la cámara.
+
+**Misa** —Hola.
+
+Fue una de las pocas palabras en español que se atrevió a pronunciar. Después sonrió y saludó con la mano.
+
+**María Angélica** —¡Pero qué bonita es! ¿Cómo estás, Misa? Mucho gusto.
+
+Ifyum tradujo el saludo al japonés.
+
+**Misa** —¡Dile que estoy muy contenta de conocerla! Y que espero poder conocerla en persona algún día.
+
+María Angélica llamó a Manuel para que se acercara al ordenador. Cuando apareció junto a ella, Misa volvió a saludar, esta vez con una sonrisa todavía más amplia.
+
+**Manuel** —Así que esta es tu novia. Encantado de conocerte, Misa.
+
+**María Angélica** —Hijo, ¿ella vive contigo? ¿Y qué edad tiene? Se ve bastante joven.
+
+Misa no comprendió las preguntas, pero permaneció junto a Ifyum, sosteniendo su mano.
+
+*Pensamientos de Misa: «Son sus padres… Hacía tanto tiempo que no experimentaba algo así. Me pregunto si algún día podré sentarme a comer con ellos. Ojalá les agrade».*
