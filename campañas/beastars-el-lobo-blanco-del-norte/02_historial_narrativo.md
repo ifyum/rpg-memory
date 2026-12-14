@@ -4840,3 +4840,35 @@ Se miró las manos durante un instante.
 Alzó la mirada hacia Ifyum, intrigado por la expresión divertida del lobo blanco.
 
 **Legoshi:** —Tú también eres un lobo, pero nunca pareces preocupado por esas cosas. ¿Cómo lo haces?
+
+Turno 66 | Capítulo VI | Día 46, lunes, 21:03 | Residencia masculina
+
+**Ifyum:** —¿Qué? ¡Ja, ja, ja! Me habría gustado saber cómo serías si te hubieras criado donde yo crecí. ¿Serías un verdadero lobo o habrías muerto?
+
+Con las manos en los bolsillos, Ifyum se mantuvo erguido frente a Legoshi. La manera en que lo miraba desde arriba era casi la de un adulto que observa a un niño.
+
+Legoshi enderezó ligeramente la espalda.
+
+**Legoshi:** —No sé qué clase de vida llevabas allí.
+
+**Ifyum:** —Hazla correr y persíguela.
+
+El lobo gris abrió los ojos. Durante unos segundos no supo si Ifyum estaba bromeando.
+
+**Legoshi:** —¿A ella? No. No quiero que vuelva a tenerme miedo.
+
+Bajó las orejas, pero no apartó la mirada.
+
+**Legoshi:** —Precisamente estoy intentando aprender a controlar esa parte de mí. No quiero convertirla en una prueba de mis instintos.
+
+Hubo una breve pausa.
+
+**Legoshi:** —Hicaruz... ¿qué significa para ti ser un verdadero lobo?
+
+El gris parecía más desconcertado que ofendido.
+
+**Legoshi:** —Cuando estás con Juno, no pareces comportarte como el animal que acabas de describir. Pareces feliz con ella.
+
+Se quedó pensativo.
+
+**Legoshi:** —¿Por qué crees que yo tendría que ser diferente contigo o con alguien de mi propia especie para que me consideraras un lobo de verdad?
