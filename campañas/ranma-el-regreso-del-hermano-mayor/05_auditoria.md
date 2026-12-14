@@ -102,3 +102,14 @@ Escrituras verificadas por comparación íntegra:
 - 02_historial_narrativo.md anterior da46bac17440b79c74c53bdaafa1406dfe5a05d7; commit ce4bc37e57a34bde7030301c5121d8fef21cc4d1; blob c259310ef856e0db105b96fca77bce166b8ed6f6.
 - 03_estado_continuidad.md anterior 05eaa28df72ba05c6d7ab73f0dc71d5b6e56a37f; commit bd8431fb8a25bc3ba65fc1aab6bc2bdf5ccf7560; blob 0f9ae09872d68b6528ce09998fa08b5fd8c023df.
 04 sin cambios. Persistencia de escena verificada; auditoría se verifica tras escritura.
+
+## Turno 6 — 14/12/2026
+Fecha narrativa: 20/09/1987, 11:40–14:25, residencia Tendō.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 4d9480658acc93daeeeccdcd84f4801ab46b93a4; 02_historial_narrativo.md c259310ef856e0db105b96fca77bce166b8ed6f6; 03_estado_continuidad.md 0f9ae09872d68b6528ce09998fa08b5fd8c023df; 04_modificaciones.md bd14be0570968d52398d4264bb454e4d668ddb3e; auditoría anterior b11e71330feb6dfed00a649cafc7814aa48a213e. Sin 00.
+Web efectiva: búsquedas “Ranma 1/2 Nodoka Saotome mother Ranma Genma promise visit Tendo manga volume 22”, “Ranma Nodoka Saotome personality mother kimono official character Ranma”; apertura de https://www.furinkan.com/ranma/manga/22.html (capítulos 225–228, promesa, visita y reacción familiar), https://www.furinkan.com/ranma/characters/nodoka.html (personalidad afectuosa y falta de correspondencia); referencia visual buscada “Ranma 1/2 1989 anime Nodoka Saotome kimono episode mother”, resultado de distribuidor https://www.telasa.jp/videos/29488. Divergencia: visita anticipada por Ifyum y primer encuentro directo con Ranma en forma masculina; Genma explica la promesa antes de la visita; boda sigue sin fecha confirmada.
+GATE A: aprobado.
+Escrituras verificadas por comparación íntegra:
+- 02_historial_narrativo.md anterior c259310ef856e0db105b96fca77bce166b8ed6f6; commit 06d051d31b3be266b00729ff038bdaff0f220ae3; blob 42976bfafa256f7551f4270979d2a4fd0241a869.
+- 03_estado_continuidad.md anterior 0f9ae09872d68b6528ce09998fa08b5fd8c023df; commit 836348457192446f88a6226081b1dc5d4f4eb366; blob fff5a55dba1b0442339276df9e980b99183f879b.
+04 sin cambios. Persistencia verificada; auditoría se verifica tras escritura.
