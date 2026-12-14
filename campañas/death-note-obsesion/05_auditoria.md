@@ -34,3 +34,16 @@ Todos los archivos de campaña bajo campañas/death-note-obsesion/; creados sin 
 - 04_modificaciones.md — commit ff48f0cd92969bef76f06854c57b51575233bcdc; blob 97ab34e11ddbc3a3fb128c672900caa0ebecd694; inicializado, no modificaciones posteriores.
 - campañas/README.md — SHA anterior 732d41e9bea80a20533df2ede3f22cad30b963b4; commit f958110f6a76b45edc9891a0ec3fb7a1ff4baed7; blob 80e13b0c6d72928a1095c37633246801ff8bb6fa.
 Estado de persistencia de la narración: VERIFICADO. GATE B sujeto a comprobación externa de esta auditoría; no incluir SHA autorreferencial.
+
+
+## Turno 2 — 2026-12-14
+Fecha narrativa: 13/05/2004, 08:15–08:18, residencia de Ifyum, Tokio.
+Normativa enumerada y recuperada nuevamente: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72. Coinciden con las versiones del turno 1. Persisten finales incompletos de las dos últimas fuentes.
+Contexto recuperado: campañas/README.md 80e13b0c6d72928a1095c37633246801ff8bb6fa; 01_prompt_original.md 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; 02_historial_narrativo.md 6570225e5fb9e071e43bf6a77209661495a92b8b; 03_estado_continuidad.md 6c4bb8e8f6e1d52ecb827595dd186d4d740aa6cc; 04_modificaciones.md 97ab34e11ddbc3a3fb128c672900caa0ebecd694; 05_auditoria.md 99b55deae7af8db09bd9c3c1597cbe42fd9e2348.
+Búsqueda web nueva: Death Note Misa Amane personality devoted model Rem protective VIZ volume 4. Resultados recuperados: https://anibase.net/en/character/maoWb/Misa-Amane (perfil, personalidad expresiva e impulsiva, devoción a Light en canon); https://deathnote.fandom.com/wiki/Misa_Amane (personalidad alegre, pérdida familiar y vínculo con Rem); https://www.geeksundergrace.com/books/review-death-note-vol-4/ (reseña, modelo y actitud protectora de Rem). Fuentes secundarias, no lectura directa del manga. Se mantiene divergencia romántica autorizada y autonomía profesional; diálogo y convivencia son originales.
+GATE A: APROBADO con fuentes vigentes recuperadas y búsqueda pertinente. 
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 6570225e5fb9e071e43bf6a77209661495a92b8b; nuevo ae42950d73f6cd266f581bee97f8ff92740519ed; commit dcdd08c3afe0ecb71eabea5590177ffe17e885ec.
+- 03_estado_continuidad.md: anterior 6c4bb8e8f6e1d52ecb827595dd186d4d740aa6cc; nuevo 767b20f5fe2ad0e859c3b657873feea41005083d; commit dedc14879dfebedee35b3905e01cdba7cccf0b24.
+- 04_modificaciones.md: no aplica, decisión narrativa no es modificación normativa.
+Persistencia narrativa VERIFICADA. GATE B sujeto a verificación de la presente escritura.
