@@ -457,3 +457,83 @@ María Angélica cerró lentamente su libro de cuentas.
 **María Angélica:** —Manuel, mañana desayunaremos con nuestro hijo.
 
 **Manuel:** —Me parece que ese desayuno será bastante interesante.
+
+## Turno 7 — Entre el deber y el afecto
+
+Ifyum se acomodó en el sillón frente al emperador.
+
+**Ifyum:** —Bueno, es hija de un primer ministro, inteligente y muy bella. ¿Quiere que sea honesto? Me enamoré a primera vista.
+
+Godwin arqueó las cejas y dejó escapar una carcajada.
+
+**Godwin:** —¡Por todos los cielos, Ifyum! De todas las explicaciones que esperaba escuchar, esa era la última.
+
+**Ifyum:** —Sí, quizá no sea yo quien deba juzgar a ese príncipe por actuar movido por sus sentimientos. Pero jamás degradaría a una persona de esa manera sin tener pruebas.
+
+La sonrisa del emperador se desvaneció parcialmente.
+
+**Godwin:** —Enamorarse de otra mujer no es lo que ha provocado este problema. Un heredero debe saber resolver sus asuntos personales sin perjudicar a quienes dependen de sus decisiones. Friede ha comprometido la estabilidad de su propio gobierno.
+
+Ifyum inclinó ligeramente la cabeza.
+
+**Ifyum:** —Perdóneme por haber actuado de una manera que quizá provoque una disputa entre nuestros países. Bajo los valores de nuestro imperio, me pareció lo adecuado. Pero no me disculparé por creer que nuestros aliados deberían compartir esos valores.
+
+Godwin se levantó y caminó hacia la ventana. La capital imperial se extendía ante él, iluminada por las lámparas de sus avenidas.
+
+**Godwin:** —Hace cinco años, Haldoria y Yutear terminaron una guerra que perjudicó a ambos. No tengo intención de repetir aquella experiencia. Pero tampoco pienso entregar a una mujer a la que su propio regente ha desterrado.
+
+Se volvió hacia el gran duque.
+
+**Godwin:** —Acepto tus disculpas por las posibles repercusiones diplomáticas, no porque considere equivocada tu decisión de acogerla. Confío en ti. Eso no significa que vaya a dejar de examinar las consecuencias para el imperio.
+
+**Ifyum:** —Ahora tengo que comunicarle a mi padre que me he comprometido. También tendré que procurar que el primer ministro, el padre de mi prometida, no sufra las consecuencias de esto. Quizá tenga que buscar la manera de traerlo a Yutear si fuese necesario.
+
+El emperador volvió a sentarse, esta vez con expresión más pensativa.
+
+**Godwin:** —Sieg Leiston no es un noble cualquiera. Ha dedicado su carrera al gobierno de Haldoria. No des por hecho que querrá abandonar su cargo, ni siquiera por su hija.
+
+**Ifyum:** —Lo tendré presente.
+
+**Godwin:** —Pediré a Lucas que nos mantenga informados también sobre la situación del duque. Si llega a necesitar refugio y decide solicitarlo, podremos estudiar su acogida. Mientras tanto, habla con Elizabeth. Ella conoce a su padre mucho mejor que nosotros.
+
+Godwin recuperó su taza.
+
+**Godwin:** —Y ahora ve a casa. Si tu madre se entera por boca de otra persona de que finalmente te has comprometido, sospecho que tendrás problemas mucho más inmediatos que los de Haldoria.
+
+***
+
+*Palacio Hicaruz, a la mañana siguiente.*
+
+El sol iluminaba los jardines cuando Elizabeth y Mireille descendieron al comedor. La joven duquesa vestía un elegante traje de día y llevaba el cabello cuidadosamente arreglado. Había descansado varias horas y su expresión era notablemente más tranquila.
+
+Manuel y María Angélica ya se encontraban allí. Aldren presentó a las invitadas.
+
+**Elizabeth:** —Es un honor conocerlos, lord y lady Hicaruz. Les agradezco la hospitalidad de su familia.
+
+**María Angélica:** —Bienvenida, querida. Aldren me ha contado que llegaste anoche con mi hijo. Espero que hayas descansado bien.
+
+**Elizabeth:** —Mucho mejor de lo que esperaba, señora.
+
+Manuel observó discretamente a la muchacha.
+
+**Manuel:** —Conocemos la reputación de tu padre. No obstante, tenía entendido que estabas comprometida con el heredero de Haldoria.
+
+Elizabeth depositó su taza sobre el platillo.
+
+**Elizabeth:** —Ese compromiso fue disuelto ayer por el propio príncipe. Posteriormente, Su Excelencia Ifyum me ofreció una alianza matrimonial que he aceptado.
+
+María Angélica permaneció inmóvil durante un instante.
+
+**María Angélica:** —¿Mi hijo te ha pedido matrimonio?
+
+**Elizabeth:** —Así es, señora.
+
+Manuel dejó el cuchillo sobre la mesa. Miró a su esposa, cuya sorpresa comenzaba a transformarse en una sonrisa de satisfacción.
+
+En ese preciso momento, Ifyum entró en el comedor.
+
+**María Angélica:** —¡Hijo! Ven aquí. Elizabeth acaba de darme una noticia extraordinaria.
+
+**Manuel:** —Buenos días. Creo que tienes bastante que contarnos.
+
+Elizabeth dirigió al gran duque una mirada divertida. Evidentemente, aquella mañana no tendría que preocuparse por iniciar la conversación con sus padres.
