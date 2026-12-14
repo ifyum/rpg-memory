@@ -177,3 +177,14 @@ Escrituras verificadas:
 - 02_historial_narrativo.md: anterior cfb0b8a71862ad3ce0cc03fe4bf2953067ee371e; commit 51bae58cd483bcc19ac4220f9bce326a4a76634c; nuevo c0863b5178e9e0c69699d07a4f93b4020f774a33; coincidencia exacta true.
 - 03_estado_continuidad.md: anterior cf4d890299a4190bbcd1e69a6763f6459e35986c; commit a2773840789718f1fe3a2be1bd6ad8b426da56ae; nuevo 064caa37c02ce25ee383faf1fbae31c8227e3ec1; coincidencia exacta true.
 04_modificaciones.md sin cambios. Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
+
+
+## Turno 14 — 2026-12-14
+Fecha narrativa: 17/05/2004, 11:20–23:35, Tokio.
+Normativa enumerada y recuperada: identificación y aislamiento fb33c797a388f1e0e717201473137d78d3b5c592; conservación prompt a57c089bc4d8f87d36b6845a139b885d1d700456; ejecución y auditoría 430ea9e06742f88696ad3ebe8ad75d3116e92b89; reglas obligatorias 7f14ffe359d4c20efa7121a12594cd0d979314e7; reglas universales d7debaa959b993dfa4f42ee8d78336fc1bdccb72. .gitkeep vacío. Contexto: índice 80e13b0c6d72928a1095c37633246801ff8bb6fa; prompt 6ead0c2ebbdf03c233a79f2e828a0f88b5159659; historial c0863b5178e9e0c69699d07a4f93b4020f774a33; estado 064caa37c02ce25ee383faf1fbae31c8227e3ec1; modificaciones cb3022a22071c27b64199c1fcf00f2c939b0b917; auditoría 0e1101c7f5efd14d895ee0d5ef6085e8e972aaad.
+Búsqueda web efectivamente ejecutada: «Death Note Misa Amane manga personality devotion Light Rem VIZ volume 4». Resultados recuperados: https://deathnote.fandom.com/wiki/Misa_Amane (personalidad alegre, trauma familiar y vínculo con Rem); https://daddyjim.com/death-note/character/Misa-Amane (devoción amorosa poco correspondida y carrera); https://ifann.net/wiki/character/misa-amane (devoción extrema). Fuentes secundarias consultadas mediante resultados de búsqueda; no lectura directa íntegra del manga. Interpretación psicológica original y divergencia romántica autorizada. Se aplica disposición expresa del prompt maestro: no convertir dependencia emocional en consentimiento sexual automático. Se incorpora la frecuencia de intimidad mediante elipsis, sin actos explícitos ni consentimiento anticipado. GATE A: aprobado con lecturas y búsqueda del turno.
+Escrituras verificadas:
+- 04_modificaciones.md: anterior cb3022a22071c27b64199c1fcf00f2c939b0b917; commit b64eb4544bff86ac5fa631cb4798fe5c76ef8757; nuevo be8bb5a8f839077c6183c06a5be41499d8bc384e; coincidencia exacta true.
+- 02_historial_narrativo.md: anterior c0863b5178e9e0c69699d07a4f93b4020f774a33; commit c2940e0f4ac68076c8e70236110b47654f72bcaa; nuevo b4e1213f5cc8ca7363477901925d357178dc1993; coincidencia exacta true.
+- 03_estado_continuidad.md: anterior 064caa37c02ce25ee383faf1fbae31c8227e3ec1; commit 1fc84815b456f80e4a2b3fc6b21465e047540256; nuevo 9595e06b80c1dbbdee971d8076f1382b5dbfc546; coincidencia exacta true.
+Persistencia narrativa VERIFICADA. GATE B sujeto a relectura de auditoría.
