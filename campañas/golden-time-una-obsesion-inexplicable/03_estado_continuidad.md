@@ -7,3 +7,6 @@ No compromisos románticos. Mantener mundo universitario y laboral autónomo. Si
 
 ## Turno 002 — 05/04/2010, aproximadamente 19:12
 Ifyum sospechó que la solicitud era una broma para YouTube y preguntó directamente; explicó lo inesperado por edad y encuentro reciente. Kōko negó grabación o broma, se mostró orgullosa y molesta por la incredulidad, confesó espontáneamente «me gustas» y preguntó si tiene novia. No sabe todavía que es soltero. Silenció una nueva vibración del teléfono sin leer remitente. No intercambiaron números; no hay pareja ni reciprocidad. Continúan en cafetería.
+
+## Turno 003 — 05/04/2010, 21:32
+Ifyum confirmó que no tiene novia, preguntó si Kōko lo había mirado bien y le dio su número. Intercambiaron números mediante llamada breve. Kōko guardó contacto con corazón, reafirmó interés y se alegró de su soltería. Se despidieron y volvieron a sus respectivas residencias. Madre de Kōko sabe que conoció a alguien ajeno a universidad, desconoce identidad y edad. Mitsuo recibió respuesta inusualmente conciliadora y desconoce motivo. Kōko envió dos mensajes a Ifyum a las 21:32; invitación a cenar mañana después de clases, ella invita, respuesta pendiente. No relación formal ni reciprocidad establecida.
