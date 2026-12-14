@@ -1681,3 +1681,63 @@ La emoción regresó a su voz.
 **Misa:** —Porque yo sí quiero, Ifyum. ¡Muchísimo!
 
 *Pensamientos de Misa: «Quiero un vestido precioso, fotografías juntos y poder presentarme como su esposa. Nunca pensé que hoy terminaríamos hablando de matrimonio. Tengo tantas ganas de contárselo a alguien que casi no puedo quedarme quieta».*
+
+*Lunes, 31 de mayo de 2004. 20:15. Residencia de Ifyum.*
+
+**Ifyum:** —Misa, tengo treinta y seis años.
+
+Se sentó antes de continuar. Misa se acomodó a su lado, prestándole atención.
+
+**Ifyum:** —Escucha. Que te diga que no te amo y que quizás nunca lo haga no significa que esté contigo por jugar. Bueno, al principio sí, pero ahora me tomo nuestra relación en serio. Es real. No voy a arruinarla ni a cambiarte por otra.
+
+Misa dejó de sonreír por un instante. No por tristeza, sino por la sorpresa de escuchar aquella afirmación.
+
+**Ifyum:** —Aunque no voy a negar que prefiero que nuestro pasatiempo sea, ya sabes… el sexo, antes que cualquier otra cosa.
+
+**Misa:** —¡Eso último ya lo había notado!
+
+Se sonrojó y soltó una carcajada. Después volvió a mirarlo con una expresión mucho más dulce.
+
+**Misa:** —Pero lo otro… lo de que no vas a cambiarme por otra… necesitaba escucharlo.
+
+Le rodeó el brazo con ambas manos y apoyó la mejilla contra su hombro.
+
+*Pensamientos de Misa: «¡No soy algo pasajero para él! Hasta ahora siempre había tenido miedo de que, cuando apareciera una mujer más interesante, terminara perdiendo todo esto. Sé que sus sentimientos son diferentes a los míos, pero al menos ahora sé qué lugar quiere darme en su vida».*
+
+**Misa:** —Entonces no voy a tener que conquistarte todos los días como si mañana fueras a despedirme.
+
+Se rio de su propia ocurrencia, aunque aquella frase revelaba una inseguridad que llevaba tiempo guardándose.
+
+**Misa:** —Y tampoco pienso renunciar a nuestras citas. ¡Quiero ir de vacaciones contigo alguna vez!
+
+Se inclinó para darle un beso.
+
+**Misa:** —Me hace feliz que te tomes lo nuestro en serio, amor.
+
+---
+
+*Martes, 1 de junio de 2004. 10:20. Vestidor de Misa.*
+
+Antes de salir hacia una sesión fotográfica, Misa terminó de preparar su bolso. Rem permanecía cerca del tocador.
+
+**Rem:** —Pareces particularmente contenta.
+
+**Misa:** —¡Hablamos de casarnos anoche!
+
+Rem la observó en silencio.
+
+**Rem:** —¿Te pidió matrimonio?
+
+**Misa:** —Todavía no. Pero me dijo que estaría dispuesto a hacerlo. Y que no piensa sustituirme por otra mujer.
+
+Misa levantó su mano derecha para contemplar el anillo.
+
+**Rem:** —¿Y eso es suficiente para ti?
+
+La modelo tardó un momento en responder.
+
+**Misa:** —Por ahora, sí. Quiero seguir viviendo con él. Quiero descubrir cómo será nuestra vida dentro de un año.
+
+*Pensamientos de Misa: «Si algún día me pide matrimonio de verdad, quiero que sea porque ha decidido hacerlo. Mientras tanto, no puedo evitar imaginarlo. ¡Hasta he empezado a pensar en cómo sería mi vestido!».*
+
+Cogió su bolso y salió del apartamento. Había decidido pasar por una librería después del trabajo para comprar su primer libro de español.
