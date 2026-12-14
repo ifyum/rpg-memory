@@ -703,3 +703,85 @@ Una pequeña sonrisa apareció en su rostro.
 *No necesito enamorarme de este hombre para apreciar que se toma en serio mis intereses. Desde luego, podría haber terminado con un socio matrimonial considerablemente peor.*
 
 La conversación volvió a los asuntos del banco, aunque Tanya conservó durante el resto de la cena un interés particular por la posibilidad de reencontrarse con Visha.
+
+## Turno 012 — Recuperación de continuidad de la escena ya narrada
+
+*25 de noviembre de 1932, 19:10. Berun.*
+
+Registro retrospectivo resumido (la escena completa fue entregada en el chat, pero no se persistió entonces): Ifyum encarga y recibe un retrato formal de ambos según la imagen aportada por el jugador: traje negro con bordados dorados, Tanya adulta de uniforme con brazos cruzados, grandes ventanales del palacio. Instalación provisional en salón interior; María Angélica lo aprueba. Ifyum gestiona traslado de Viktoriya Ivanovna Serebryakov a Berun bajo mando de Tanya; la gestión sigue pendiente. Tanya se reúne con Visha en comedor privado de una casa de huéspedes militar del distrito ministerial. Le comunica el compromiso con el gran duque y su carácter de acuerdo político, económico y profesional; Visha se sorprende mucho, pregunta si es buen acuerdo y si la tratará bien, se alegra por su seguridad y acepta encantada el traslado si se concreta. Tanya describe a Ifyum como inteligente, directo, seguro de sí y respetuoso de su carácter. Visha la llama Tanya al despedirse en privado. No se ha emitido orden de traslado aún. Boda fijada para 10 diciembre. Fuente canónica consultada en aquel turno: perfil oficial https://youjo-senki.jp/th/ (Visha ayudante de Tanya, veterana; objetivo de Tanya de seguridad en retaguardia).
+
+## Turno 013
+
+*27 de noviembre de 1932, 20:10. Residencia familiar de los Hicaruz, Berun.*
+
+La cena transcurría con tranquilidad. María Angélica había dedicado buena parte de la conversación a los preparativos de la boda, mientras Manuel comentaba las últimas novedades de la capital.
+
+Ifyum esperó a que terminaran de servir el plato principal.
+
+**Ifyum:** —Tanya, he estado hablando con mi padre sobre tu futuro en el ejército. Sigo teniendo intención de conseguir tu jubilación anticipada, pero existe otra alternativa que quizá te interese.
+
+La coronel dejó los cubiertos sobre el plato.
+
+**Tanya:** —¿Otra alternativa?
+
+**Ifyum:** —Podríamos gestionar un permiso prolongado por maternidad cuando corresponda. Me gustaría que empezáramos a formar una familia después de nuestra luna de miel. Pero, si prefieres conservar tu carrera, no veo por qué tendrías que abandonarla completamente.
+
+Manuel asintió.
+
+**Ifyum:** —Podrías continuar ejerciendo como oficial, incluso aspirar a un rango superior, sin tener que combatir personalmente. Dirigirías tropas desde la seguridad de un despacho.
+
+Tanya miró primero a Ifyum y después a su padre.
+
+*¿Un puesto de mando en retaguardia, con posibilidades reales de ascenso? Llevo años intentando conseguir exactamente eso.*
+
+**Tanya:** —Eso cambia considerablemente las perspectivas. La jubilación me permitiría desvincularme por completo del ejército. Sin embargo, conservar una posición segura también me permitiría mantener mi antigüedad, mis ingresos y mi influencia institucional.
+
+**Manuel:** —Podemos estudiar ambas alternativas. Lo importante es que tu función sea compatible con tus circunstancias familiares. Una oficial con tu experiencia no tiene por qué desperdiciar sus conocimientos.
+
+**Tanya:** —En ese caso, preferiría conservar abierta la posibilidad de continuar mi carrera. No tendría sentido renunciar definitivamente a una posición que me ha costado tantos años alcanzar si puedo ejercerla sin volver al frente.
+
+María Angélica sonrió.
+
+**María Angélica:** —Y durante el permiso tendrás toda la ayuda que necesites en casa. Ya nos ocuparemos de organizarlo cuando llegue el momento.
+
+Tanya agradeció con una inclinación de cabeza.
+
+*Una familia con recursos, libertad profesional y una posición administrativa protegida. Si las condiciones se mantienen, podría elegir mi futuro en lugar de dejarlo a merced de un general.*
+
+**Tanya:** —Por cierto, Visha está dispuesta a aceptar el traslado. Si finalmente puede incorporarse a mi departamento, contaré con una colaboradora de absoluta confianza.
+
+**Manuel:** —Me informaré sobre el estado de la solicitud.
+
+La cena continuó entre asuntos familiares y profesionales. Ninguna decisión definitiva sobre el retiro había sido necesaria aquella noche; por primera vez, Tanya disponía de dos alternativas que consideraba favorables.
+
+---
+
+*Más tarde, salón privado de la residencia.*
+
+Cuando estuvieron solos, Ifyum se acercó a su prometida.
+
+**Ifyum:** —¿Puedo darte un beso apasionado?
+
+Tanya levantó una ceja.
+
+*Al menos ahora pregunta. Y parece que la definición de un beso se está ampliando progresivamente.*
+
+Lo estudió durante un momento y dejó la carpeta que llevaba sobre una mesa.
+
+**Tanya:** —De acuerdo. Pero no esperes que tenga demasiada experiencia.
+
+Ifyum la besó. Esta vez el beso fue más prolongado que el anterior. Tanya correspondió con cierta reserva y, al separarse, tardó unos segundos en recuperar su expresión habitual.
+
+*Definitivamente, no hay nada en mi formación como oficial que me haya preparado para esto.*
+
+Se arregló el cuello del uniforme y lo miró con una mezcla de desconcierto y humor seco.
+
+**Tanya:** —Supongo que acabas de confirmar que mi experiencia en este terreno es prácticamente inexistente.
+
+No había descubierto de pronto una atracción romántica. Sin embargo, tampoco le desagradaba que Ifyum hubiera respetado su petición anterior de no sorprenderla.
+
+**Tanya:** —Te agradezco que preguntaras. Es mucho más sencillo cuando sé qué esperar.
+
+Después dirigió una mirada hacia la puerta del salón.
+
+**Tanya:** —Ahora bien, espero que tu madre no haya decidido venir a buscarnos. Tengo la impresión de que encontraría esto mucho más interesante que todos los preparativos de la boda.
