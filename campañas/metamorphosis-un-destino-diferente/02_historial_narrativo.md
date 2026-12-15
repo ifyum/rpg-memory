@@ -219,3 +219,39 @@ Kenta se rio. Al otro lado del aula, Saki guardaba sus cosas cuando Aoi se acerc
 **Saki:** —¿De verdad? Sí... me gustaría.
 
 Por primera vez aquella mañana, Saki sonrió espontáneamente.
+
+<!-- Turno 7 -->
+
+Rubén miró hacia el escritorio de Saki.
+
+**Rubén:** —Si Saki lo hace conmigo, acepto.
+
+Kenta se volvió hacia ella.
+
+**Kenta:** —¡Yoshida! ¿Te interesa ser representante de clase?
+
+Saki, que estaba guardando su estuche, levantó la cabeza al escuchar su apellido.
+
+**Saki:** —¿Yo?
+
+**Kenta:** —Barrera dice que se presentará si tú también lo haces.
+
+**Saki:** —Pero... nunca he sido representante. No sé si podría hablar delante de toda la clase.
+
+Tanaka, que todavía estaba recogiendo sus documentos, intervino.
+
+**Tanaka:** —No tienen que decidirlo ahora. Hasta el viernes pueden pensarlo. Además, serán sus compañeros quienes los elijan.
+
+**Aoi:** —Yo estoy pensando en participar en el comité del festival. Creo que será más divertido.
+
+Saki cerró su bolso y volvió a mirar a Rubén.
+
+**Saki:** —¿Qué tendríamos que hacer exactamente?
+
+**Tanaka:** —Organizar las actividades de la clase, transmitir avisos y representar a sus compañeros en algunas reuniones. Los dos representantes compartirán las responsabilidades.
+
+Saki meditó unos segundos.
+
+**Saki:** —Entonces... ¿puedo pensarlo hasta el viernes?
+
+Todavía no estaba convencida de poder asumir semejante responsabilidad, pero tampoco descartó la posibilidad.
