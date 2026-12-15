@@ -2011,30 +2011,56 @@ Iris lo observó fijamente. La facilidad con la que aceptaba semejante responsab
 
 Klaus intervino antes de que su hija continuara.
 
-**Klaus:** —En esencia, lord Aurelmont, esperamos tres cosas: lealtad a Midgar, asistencia curativa cuando la Corona os necesite y que respetéis las responsabilidades de Iris como caballera. No os exijo que abandonéis vuestras investigaciones ni que os convirtáis en un funcionario del palacio.
+**Klaus:** —En esencia, lord Aurelmont, esperamos tres cosas: lealtad a Midgar, asistencia curativa cuando la Corona os necesite y que respetéis las obligaciones de una alianza con nuestra casa. No os exijo que abandonéis vuestras investigaciones ni que os convirtáis en un funcionario del palacio.
 
 **Iris:** —Y conservaré mi puesto en la Orden. Eso no está sujeto a negociación.
 
-**Klaus:** —Por supuesto.
+**Klaus:** —Iris, tus responsabilidades como princesa están por encima de tus aspiraciones como espadachina. Tu posición se determinará conforme a los intereses del reino y a las obligaciones que contraigas mediante el matrimonio.
 
-El rey tomó su copa.
+**Iris:** —¡Padre!
 
-**Klaus:** —En cuanto a vuestra posición, mantengo mi propuesta del título de conde, las tierras, una residencia en la capital y una asignación anual. Mis consejeros prepararán las condiciones concretas. Una vez comprobados los antecedentes de vuestra casa y acordados los términos, podremos formalizar el compromiso y recibir vuestro juramento.
+**Klaus:** —No he dicho que debas abandonar la espada. Pero tampoco eres tú quien establece unilateralmente las condiciones.
 
-Iris no ocultó su disgusto por la rapidez con que avanzaba aquella conversación, pero tampoco ignoraba lo que significaban para Midgar las capacidades que había presenciado.
+## Turno 37
 
-**Iris:** —Padre, quiero examinar el acuerdo antes de que se anuncie.
+Ifyum intervino antes de que la discusión entre padre e hija continuara.
 
-**Klaus:** —Así será.
+**Ifyum:** —Sin ánimo de ofenderos, Iris, pero debéis ser consciente de que espero tener hijos. ¿Para qué más buscaría el matrimonio?
 
-La conversación pasó a los asuntos ordinarios de la corte. Al terminar la cena, Iris se despidió con una inclinación formal de cabeza.
+Iris frunció el ceño ante la franqueza del extranjero.
 
-**Iris:** —Buenas noches, lord Aurelmont.
+**Iris:** —Conozco perfectamente las responsabilidades de una princesa, lord Aurelmont. No necesitáis recordármelas.
 
-### A la salida del palacio
+**Ifyum:** —Mi magia es hereditaria. Supongo que comprendéis lo que significaría tener descendencia con mis capacidades.
 
-Lutheran aguardaba junto al carruaje. Apenas Ifyum se acercó, el profesor se levantó.
+Klaus, que hasta entonces había escuchado con expresión reservada, dejó la copa sobre la mesa.
 
-**Lutheran:** —¿Y bien, mi señor? ¿Ha conseguido la Corona presentaros una oferta lo bastante interesante?
+**Klaus:** —¿Hereditaria?
 
-Ifyum tenía ahora una propuesta dinástica sobre la mesa. Quedaban por concretar sus condiciones y confirmar el respaldo de la casa Veyrane.
+**Ifyum:** —Así es. No soy un espadachín, pero puedo combatir mientras me curo.
+
+Iris lo examinó con renovada atención. Recordaba la facilidad con que había restablecido a sus caballeros y, pese a su desagrado por el rumbo de la cena, comprendía la importancia de aquella revelación.
+
+**Iris:** —¿Podéis utilizar esa misma magia sobre vos mientras combatís?
+
+El rey no aguardó a que la conversación se desviara hacia las capacidades marciales.
+
+**Klaus:** —Iris, vuestro talento con la espada es valioso para Midgar. Pero también lo es la continuidad de nuestra casa. No confundáis vuestra posición en la Orden con vuestras obligaciones hacia la Corona.
+
+**Iris:** —¡Padre, no pretendo desentenderme de ellas!
+
+**Klaus:** —Entonces no hay motivo para discutir ahora qué responsabilidades tendréis que compaginar en el futuro.
+
+Iris guardó silencio, visiblemente contrariada. Klaus volvió la mirada hacia el sanador.
+
+**Klaus:** —Habéis introducido una consideración que cambia considerablemente el valor de vuestra propuesta, lord Aurelmont. Hasta hace un momento discutíamos los servicios de un hombre. Ahora hablamos de una capacidad que podría perdurar en nuestra dinastía.
+
+El rey hizo llamar al secretario.
+
+**Klaus:** —Que la propuesta de compromiso se prepare de manera reservada. Quiero recibir a la condesa de Veyrane cuanto antes. No se comunicará nada a la corte hasta que hayamos concluido las negociaciones.
+
+Después, se dirigió nuevamente a Ifyum.
+
+**Klaus:** —Hay algo que necesito entender. Cuando afirmáis que vuestra magia es hereditaria, ¿habláis de una predisposición excepcional para aprenderla o de que vuestros hijos podrían nacer con el mismo don curativo que poseéis?
+
+Iris, aunque seguía molesta con su padre, aguardó también la respuesta. Aquella distinción importaba tanto para ella como para el futuro de Midgar.
