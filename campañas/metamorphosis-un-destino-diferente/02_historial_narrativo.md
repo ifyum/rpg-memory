@@ -393,3 +393,33 @@ Tras un breve silencio, señaló el asiento que había dejado libre.
 **Saki:** —¿No quieres sentarte?
 
 Volvió a tomar sus palillos, todavía algo nerviosa.
+
+<!-- Turno 13 -->
+
+Rubén tomó asiento frente a Saki.
+
+**Rubén:** —Hablo en serio. Me gustas y quiero ser tu novio.
+
+Saki abrió ligeramente la boca, sorprendida por la franqueza de su compañero.
+
+**Rubén:** —Bueno, lo primero que vas a hacer es soltarte el cabello y empezar a usar lentes de contacto. Puedes empezar a maquillarte un poco.
+
+Ella se llevó una mano a sus gafas.
+
+**Saki:** —¿Maquillarme...?
+
+**Rubén:** —¿De acuerdo? ¿O quieres seguir siendo la rarita, la invisible? Al menos yo sí te veo.
+
+Saki bajó la cabeza. La palabra «rarita» le resultó especialmente dolorosa. Durante mucho tiempo había deseado cambiar su aspecto, pero escuchar aquella descripción de boca de un compañero no era lo mismo que imaginarlo frente al espejo.
+
+**Saki:** —Yo... ya había pensado en cambiar algunas cosas.
+
+Guardó silencio durante unos segundos.
+
+**Saki:** —Pero... ¿de verdad crees que soy rara?
+
+Se acomodó las gafas nuevamente. Le costaba sostener la mirada de Rubén.
+
+**Saki:** —No sé qué responderte sobre ser novios.
+
+El ruido de las conversaciones del aula continuó a su alrededor. Saki dejó su almuerzo a medio terminar, afectada por lo que acababa de escuchar.
