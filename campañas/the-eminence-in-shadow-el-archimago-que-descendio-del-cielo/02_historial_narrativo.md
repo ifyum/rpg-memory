@@ -2578,3 +2578,71 @@ Iris se adelantó ligeramente.
 **Klaus:** —Por supuesto, hija.
 
 La princesa mantenía la compostura, pero no había olvidado lo ocurrido en los jardines. Mientras el rey daba por concluida la audiencia, ella comprendía que tendría que reconsiderar cuidadosamente el futuro que hasta aquella mañana había imaginado para sí misma.
+
+## Turno 50
+
+### Día 12 — Palacio real de Midgar
+
+Ifyum firmó los documentos preliminares que recogían las condiciones acordadas y se despidió del monarca.
+
+**Ifyum:** —Entonces, nos veremos en la investidura, majestad.
+
+**Klaus:** —Así será, lord Aurelmont.
+
+Una vez que el extranjero abandonó el despacho, Iris se acercó a su padre.
+
+**Iris:** —Quiero conservar mis responsabilidades en la Orden. Y os pido que no anunciéis todavía una fecha para la boda.
+
+**Klaus:** —¿Tan mal ha ido vuestra conversación?
+
+Iris guardó silencio durante unos segundos.
+
+**Iris:** —Hay diferencias que todavía debemos resolver.
+
+Klaus meditó su petición. No deseaba perder los servicios del sanador, pero tampoco consideraba prudente precipitar una alianza dinástica cuya convivencia todavía no estaba resuelta.
+
+**Klaus:** —La investidura y la concesión territorial seguirán adelante. Respecto al matrimonio, discutiremos sus condiciones por separado.
+
+Iris asintió. Por el momento, no reveló lo que había sucedido en los jardines.
+
+### Días 13 y 14 — Light Garden
+
+Ifyum retomó la instrucción de sus tres discípulos. Fenrir progresó especialmente en el control de grandes cantidades de energía mágica; Zenon consiguió mantener sus hechizos con mayor estabilidad, mientras Lutheran avanzó en la comprensión de los principios curativos. Ninguno había alcanzado todavía el dominio de las técnicas de rejuvenecimiento y resurrección.
+
+Durante esos días llegaron los documentos definitivos de la concesión, ajustados a lo ya negociado. Ifyum los firmó.
+
+**Ifyum:** —Cuando las tierras sean oficialmente mías, quiero que los tres me acompañéis a Valdrec. Tengo intención de comenzar mis proyectos allí.
+
+**Lutheran:** —Organizaré el desplazamiento de manera que podamos conocer el territorio y regresar sin descuidar nuestras obligaciones en la capital.
+
+### Día 15 — Investidura
+
+La ceremonia se celebró ante una representación de la nobleza y varios funcionarios de la Corona. Ifyum acudió con su identidad pública de Lucien de Aurelmont, sin mostrar su armadura.
+
+Tras prestar el juramento de lealtad que había acordado anteriormente, recibió de Klaus la carta sellada que acreditaba su nueva dignidad.
+
+**Klaus:** —Desde este día, os reconozco como conde de Valdrec y titular del dominio montañoso que figura en esta concesión.
+
+La residencia en la capital, la asignación anual por sus servicios y los derechos sobre el macizo quedaron reconocidos en los documentos de la Corona. Las tres aldeas existentes continuaron bajo administración real, tal como se había negociado.
+
+La boda no fue anunciada durante la ceremonia. Las conversaciones matrimoniales permanecieron abiertas, sin fecha ni compromiso formal.
+
+### Día 16 — Al pie de las montañas de Valdrec
+
+Después del desplazamiento desde la capital, Ifyum llegó acompañado por Fenrir, Zenon y Lutheran.
+
+Ante ellos se extendía un paisaje considerablemente distinto al de Midgar. Las montañas se sucedían hasta perderse en el horizonte, cubiertas de bosques en sus zonas inferiores. Un río descendía entre las laderas y atravesaba el valle. Más arriba, sobre una elevación rocosa, podían distinguirse los restos de la antigua fortaleza señorial.
+
+Fenrir contempló las cumbres con una sonrisa.
+
+**Fenrir:** —Debo admitir que esperaba que eligierais una propiedad más lujosa, maestro.
+
+**Zenon:** —Hay espacio de sobra. Aunque la fortaleza necesitará algo más que unas cuantas reparaciones.
+
+Lutheran desplegó el mapa de la concesión.
+
+**Lutheran:** —El macizo es vuestro. Las aldeas quedan fuera de nuestros límites, pero podríamos contratar trabajadores en ellas cuando sean necesarios. No contamos todavía con un inventario de los recursos minerales ni de las construcciones existentes.
+
+El viento agitó las copas de los árboles. Ifyum tenía ante sí un territorio todavía por desarrollar, con agua, bosques y extensas laderas.
+
+**Lutheran:** —¿Qué deseáis construir aquí, maestro?
