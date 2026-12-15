@@ -979,3 +979,19 @@ Escrituras verificadas por comparación exacta y SHA:
 - 03_estado_continuidad.md 8afe64e2818c914f9a73016707ca9be51106e6e2 → 7968e7bc7fd5b4d31c22a92179aed429755d86b3; commit b7f5da03d7454bbe641caec08aa849a402928748.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 42 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, despacho real.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial 4658ce4b5f742a0708e2e0d044007e9c40bc77ee (turno 41); estado 7968e7bc7fd5b4d31c22a92179aed429755d86b3; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 209f7436028263f44bdd61fb5d07e2ae8d0a54e8. Archivos recuperados mediante conector y extractos pertinentes mostrados.
+Búsquedas web efectivamente realizadas: «The Eminence in Shadow official Iris Midgar first princess knight character Klaus Midgar king light novel» y «The Eminence in Shadow Midgar kingdom geography mountains capital». Extractos secundarios recuperados: https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (prudencia y paternidad), https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (princesa y espadachina), https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom y https://the-eminence-in-shadow.fandom.com/wiki/Alexandria (contexto territorial, Alexandria oriental). No se abrieron páginas completas. Valdrec y derechos propuestos son elementos originales. Se interpreta solicitud de montañas como concesión del macizo sin aldeas; no se adjudica aún ni se decide el compromiso por el jugador.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md 4658ce4b5f742a0708e2e0d044007e9c40bc77ee → 5ebff29fdc258087a2e78904c60311ed6d29311b; commit c111d372fc79ddb3f3c057d6fe173205f068edaa.
+- 03_estado_continuidad.md 7968e7bc7fd5b4d31c22a92179aed429755d86b3 → 5a453dc88f8549213add612b2456c8a2ff089328; commit de28f0b43e81e2d8532b588569acd7a02a7b1c60.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
