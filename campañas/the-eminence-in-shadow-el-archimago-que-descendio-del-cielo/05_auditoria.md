@@ -1061,3 +1061,20 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md d7073b41d1034379406804fadaae5076c338f454 → ba584199b861632ee080fefaf108507e97f42678; commit 39df67e75e74b082216758655413c9b875290a50.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
+
+## Turno 47 — 2026-12-15 — rectificación
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, jardines del palacio.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a (secciones 39–40); historial d99174d047f09f180581aa1ee3adab9e1b8ebcae (líneas 696–725, 780–789, 840–855, 904–927 y escena 47 existente); estado 21d668413e35998accba23b7db130b669bf21d94; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría c39ed16b0b74370fce4975ef62142dfa15d5c95d. Archivos recuperados por conector y extractos pertinentes mostrados. El historial y estado ya contenían una versión del turno 47, sin entrada de auditoría correspondiente visible al final; se conserva dicha versión y se anexa rectificación expresamente identificada, sin crear turno 48 ni afirmar que la versión anterior fue auditada.
+Búsqueda efectiva: «The Eminence in Shadow Iris Midgar first princess knight duty kingdom personality official character». Resultados indexados: https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (turn212529search1) describe deber de proteger Midgar, orgullo y valentía; https://anibase.net/en/character/l925n/Iris-Midgar (turn212529search4) confirma primera princesa y reputación marcial; https://www.crunchyroll.com/es/games/eminenceinshadow (turn212529search0) ficha indexada sin detalle suficiente. Se usan extractos secundarios, no lectura completa de páginas o PDF. El historial confirma que Iris y Alexia observaron resplandores y consecuencias del duelo; Iris informó a Klaus que el segundo combatiente era desconocido. No conoce el nombre Shadow. Reacción original: decide no informar en ese momento debido al peligro, sin consentimiento matrimonial ni renuncia permanente a sus deberes.
+GATE A: recuperación y búsqueda efectivas, limitaciones indicadas.
+Escrituras verificadas mediante relectura exacta y SHA:
+- 02_historial_narrativo.md d99174d047f09f180581aa1ee3adab9e1b8ebcae → 3620c96661d6b4ec271d42305e4bafff1330d8e1; commit 343382e1ac52c6eab999f5a7107511b70e832044.
+- 03_estado_continuidad.md 21d668413e35998accba23b7db130b669bf21d94 → 39a512cf4be56ebd43bde8621db6e5341391d906; commit 530394ebf69b614221d50167208223ea354e7bfb.
+- 04_modificaciones.md: no aplica, rectificación de escena y conocimientos establecidos.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
