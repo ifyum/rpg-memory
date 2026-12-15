@@ -1987,42 +1987,54 @@ Ifyum dejó los cubiertos sobre la mesa y sonrió.
 
 Se encogió de hombros.
 
-Iris miró al extranjero y después a su padre. Hasta aquel momento había acudido a la cena para conseguir los servicios de un sanador, no para discutir su propio matrimonio.
+Iris miró al extranjero y después a su padre.
 
-**Iris:** —Padre, apenas conocemos a este hombre.
+**Iris:** —Padre, ¿realmente consideráis comprometerme con un hombre del que apenas conocemos su procedencia?
 
-**Klaus:** —Precisamente por eso estamos negociando, hija.
+**Klaus:** —Sus capacidades representan una oportunidad considerable para Midgar.
 
-El rey entrelazó las manos sobre la mesa.
+El rey explicó que una alianza semejante exigiría lealtad a la Corona y asistencia médica cuando el reino la necesitase, sin prestar servicios equivalentes a sus enemigos. Asimismo, ordenó preparar una propuesta de título condal, residencia, dominio y asignación anual, sujeta a la comprobación de los antecedentes de Aurelmont y a la conclusión de las negociaciones.
 
-**Klaus:** —Lord Aurelmont, un matrimonio con Iris os convertiría en miembro de nuestra familia. No se trataría únicamente de concederos riquezas. La Corona esperaría vuestra lealtad y vuestra asistencia médica en situaciones de necesidad. Tampoco podríais prestar esos mismos servicios a una potencia enemiga de Midgar.
+**Iris:** —Soy consciente de ello. Pero ¿qué garantías tenemos de su lealtad?
 
-**Iris:** —Y no pienso abandonar mis responsabilidades en la Orden por convertirme en esposa de nadie.
+Iris dirigió entonces su mirada hacia Ifyum, examinándolo con seriedad.
 
-Klaus asintió.
+**Iris:** —¿Estaríais dispuesto a demostrar que sois digno de semejante posición?
 
-**Klaus:** —No es mi intención apartarte de ellas.
+## Turno 36
 
-La princesa volvió a mirar a Ifyum.
+**Ifyum:** —Por supuesto. Juraré lealtad al reino; no tendría ningún problema con eso. Bien, ¿qué más queréis?
 
-**Iris:** —Si realmente pretendéis convertiros en mi esposo, tendréis que comprender que mi deber con Midgar ocupa una parte importante de mi vida.
+Iris lo observó fijamente. La facilidad con la que aceptaba semejante responsabilidad no parecía tranquilizarla del todo.
 
-El rey llamó a un secretario que aguardaba fuera del comedor.
+**Iris:** —Espero que comprendáis la importancia de vuestra palabra. Si vais a llevar el nombre de nuestra familia, vuestros actos también comprometerán el nuestro.
 
-**Klaus:** —Preparad una propuesta para reconocer a lord Aurelmont como conde, con una residencia en la capital, un dominio territorial y una asignación anual. Incluid la posibilidad de un compromiso con la princesa Iris, sujeto a la comprobación de sus antecedentes y a la conclusión del acuerdo.
+Klaus intervino antes de que su hija continuara.
 
-El secretario inclinó la cabeza y se retiró.
+**Klaus:** —En esencia, lord Aurelmont, esperamos tres cosas: lealtad a Midgar, asistencia curativa cuando la Corona os necesite y que respetéis las responsabilidades de Iris como caballera. No os exijo que abandonéis vuestras investigaciones ni que os convirtáis en un funcionario del palacio.
 
-**Klaus:** —No veo inconveniente en iniciar formalmente las negociaciones. Pediré a la condesa de Veyrane que comparezca ante la Corona para confirmar vuestro parentesco.
+**Iris:** —Y conservaré mi puesto en la Orden. Eso no está sujeto a negociación.
 
-Iris respiró profundamente. El asunto había adquirido una seriedad que ya no permitía tratarlo como una simple conversación de sobremesa.
+**Klaus:** —Por supuesto.
 
-**Iris:** —En ese caso, lord Aurelmont, me gustaría conoceros fuera de estas audiencias. Si vamos a discutir nuestro matrimonio, preferiría no descubrir vuestra personalidad el día de la boda.
+El rey tomó su copa.
 
-**Klaus:** —Una petición razonable. Podréis reuniros mientras se prepara el acuerdo.
+**Klaus:** —En cuanto a vuestra posición, mantengo mi propuesta del título de conde, las tierras, una residencia en la capital y una asignación anual. Mis consejeros prepararán las condiciones concretas. Una vez comprobados los antecedentes de vuestra casa y acordados los términos, podremos formalizar el compromiso y recibir vuestro juramento.
 
-Iris levantó su copa.
+Iris no ocultó su disgusto por la rapidez con que avanzaba aquella conversación, pero tampoco ignoraba lo que significaban para Midgar las capacidades que había presenciado.
 
-**Iris:** —Por lo pronto, supongo que tendremos ocasión de conversar nuevamente.
+**Iris:** —Padre, quiero examinar el acuerdo antes de que se anuncie.
 
-El rey había autorizado abrir las negociaciones para un matrimonio dinástico. El compromiso todavía no era oficial, pero la posibilidad de convertir a Lucien en esposo de la primera princesa ya formaba parte de una propuesta de la Corona.
+**Klaus:** —Así será.
+
+La conversación pasó a los asuntos ordinarios de la corte. Al terminar la cena, Iris se despidió con una inclinación formal de cabeza.
+
+**Iris:** —Buenas noches, lord Aurelmont.
+
+### A la salida del palacio
+
+Lutheran aguardaba junto al carruaje. Apenas Ifyum se acercó, el profesor se levantó.
+
+**Lutheran:** —¿Y bien, mi señor? ¿Ha conseguido la Corona presentaros una oferta lo bastante interesante?
+
+Ifyum tenía ahora una propuesta dinástica sobre la mesa. Quedaban por concretar sus condiciones y confirmar el respaldo de la casa Veyrane.
