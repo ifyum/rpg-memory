@@ -55,3 +55,6 @@ Ifyum manifestó felicidad al encontrar una pareja igualmente intensa, aludió a
 
 ## Turno 017 — 09/04/2010, aproximadamente 19:35
 Ifyum explicó primer encuentro casual compartiendo mesa mientras comía. Kōko confirmó iniciativa propia, solicitud de número, sospecha de broma YouTube e invitación a cenar al día siguiente. Padres conocen esos antecedentes. Cena familiar comenzó; madre comentó trabajo remoto y contraste con horarios hospitalarios. Padre abordó pernoctación del martes y diferencia de edad, preguntó qué espera Ifyum de la relación. Respuesta pendiente. No conocen detalles íntimos, llave ni dirección exacta.
+
+## Turno 018 — 09/04/2010, aproximadamente 19:40
+Ifyum declaró ante ambos padres y Kōko su intención seria de casarse y tener hijos, condicionada a disponer primero de una casa y a que ella termine sus estudios. Kōko expresó deseo de ese futuro, sin propuesta formal, fecha de boda ni embarazo. Padre valoró estudios, mantuvo reservas por cuatro días de conocerse, no prohibió ni dio aprobación definitiva; desea conocerlo mejor. Madre expresó deseo de autonomía doméstica de hija. Kōko dijo que aprende cocina desde ayer. Padre preguntó si Ifyum planea establecerse definitivamente en Japón o regresar a Chile; respuesta pendiente. Cena sigue en curso.
