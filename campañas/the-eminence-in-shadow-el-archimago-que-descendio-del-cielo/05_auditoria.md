@@ -929,3 +929,20 @@ Escrituras verificadas mediante relectura y comparación exacta:
 - 03_estado_continuidad.md: a9570d46cf011f5f315704efc7ae7531801128b6 → e78767303ee120c0c703584039307e5ac5984b22; commit db12a00704693a8da255063a5f2ca88fbcef44f5.
 - 04_modificaciones.md: no aplica; acción narrativa, no modificación de reglas.
 Persistencia narrativa: VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 39 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 11, noche, comedor privado del palacio.
+Normativa enumerada y recuperada nuevamente:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial 3c6394dd6e3905a0a80c55dc7b7e063524f1df07 (turno 28, líneas relevantes 1607–1671, y últimos turnos); estado e78767303ee120c0c703584039307e5ac5984b22; modificaciones dd82d1f890ba067c62b7e1922f42c5c3079828cd; auditoría 076d3767706cde8ccc9f146405e4b35c5ec3ffd9. Se recuperaron archivos completos por conector y se mostraron extractos pertinentes; normas y prompt coinciden con versiones leídas anteriormente.
+Búsquedas efectivas: «The Eminence in Shadow Iris Midgar Klaus Midgar royal family magic swordsmanship personality light novel» y «The Eminence in Shadow official Iris Midgar character princess king». Resultados indexados: https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (Iris primera princesa y espadachina); https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (Klaus rey y padre); https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar/Relationships (identifica temperamento impetuoso de Iris); https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 (contexto de magia y linajes). Intento de abrir relaciones de Klaus falló; https://www.crunchyroll.com/es/games/eminenceinshadow abrió solo menú, sin ficha verificable. Se utilizan extractos secundarios, no lectura íntegra. Aurelmont, Elara y explicación genealógica son originales de campaña, no canon; la genealogía se amplía por delegación expresa del jugador y se mantiene como cobertura ficticia. No se adelanta la audiencia ni se supone conocimiento de Elara sobre la magia.
+GATE A: recuperación y búsquedas efectivas, limitaciones explícitas. Sin dados.
+Escrituras:
+- 02_historial_narrativo.md 3c6394dd6e3905a0a80c55dc7b7e063524f1df07 → 69fe88e08e9fe439f2f8e28c98562ec18b9730b8; commit ecbf92e535680e13d0d86899267fcc4d0af2ddb4; relectura exacta verificada.
+- 03_estado_continuidad.md e78767303ee120c0c703584039307e5ac5984b22 → 9238209e46ce3b5beb42278d345d7b398881bb1f; commit d0557093e7f93900bc8f943f41814d349319e568; relectura exacta verificada.
+- 04_modificaciones.md: no aplica; información narrativa de linaje y cobertura, no modificación del protocolo.
+Persistencia narrativa: VERIFICADA. Auditoría verificable por relectura y commit externo.
