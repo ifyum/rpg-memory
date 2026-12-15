@@ -1111,3 +1111,20 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md 635f56d5d3213ef7fdd4ae2c7688f000438e2ac4 → 159d95c7681bc1adac523de1d107f7cf9761be62; commit 97202e2a338cf941ba96876f4d17527dd252ec89.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 50 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Días 12–16, palacio real, Light Garden y Valdrec.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial 92f8380c95cd36f014a0881ce8ad520e287fb587 (rectificación 47 y turnos 48–49); estado 159d95c7681bc1adac523de1d107f7cf9761be62; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 1d8e6376f9fec27ead2b8e3b21e9ae89cb5549d3. Archivos recuperados con extractos pertinentes.
+Búsqueda web efectiva: «The Eminence in Shadow Fenrir Lutheran Barnett Zenon Griffey Iris Midgar Klaus Midgar light novel characters» y «site:shadow-garden-mog.jp アイリス ミドガル». Resultados utilizados: https://the-eminence-in-shadow.fandom.com/wiki/Fenrir (antiguo asesino), https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett (investigador vinculado al Culto), https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey (espadachín de la Orden), https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (rey, padre de Iris y Alexia), https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 (cronología). Solo extractos indexados, no lectura integral ni consulta de PDF. Investidura, territorio, instrucción mágica y separación de negociación matrimonial son desarrollos originales; se conserva la divergencia previa y no se presume aceptación de Iris.
+GATE A: recuperaciones y búsqueda realizadas, con limitación indicada.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md 92f8380c95cd36f014a0881ce8ad520e287fb587 → 5275526c864524522ec531df1d780735c5c79193; commit 90b8ca731e6e06170e4addc184b22bdbba8ae5ba.
+- 03_estado_continuidad.md 159d95c7681bc1adac523de1d107f7cf9761be62 → 34c3d9b43894ae48a24d0dae2a57c971974a6770; commit cb75601e3ba28c879ba0f1482f76c100111a5a17.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
