@@ -1,0 +1,37 @@
+# Auditoría — Metamorphosis: Un destino diferente
+
+## Turno 1 — 2026-12-15
+Fecha narrativa: principios de abril, Japón, instituto, primer día.
+
+### Normativa leída (rutas y SHA)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto
+Índice campañas/README.md leído: SHA 2c234b3449366f2ad13f56b547788ef2f0d7aeea. Directorios enumerados: campaña nueva, sin archivos previos. Prompt íntegro suministrado en el turno, guardado y releído. Sin historial ni modificaciones previas.
+
+### Búsquedas web realizadas
+- Japan upper secondary school entrance ceremony April homeroom student school life Japanese education
+- Metamorphosis Shindo L Saki Yoshida social isolation school literary analysis non explicit
+- Shindo L Metamorphosis Saki Yoshida shy high school social isolation story critical analysis
+
+Resultados pertinentes recuperados:
+- Web Japan, School Entrance Ceremony: https://web-japan.org/kidsweb/explore/calendar/april/en-ceremony.html — ceremonias de ingreso a principios de abril, presentación de docentes.
+- JNTO, Senior High Schools in Japan: https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/senior-high-schools-in-japan/ — secundaria superior de tres años, inicio en abril.
+- Wikipedia, Metamorphosis (manga): https://en.wikipedia.org/wiki/Metamorphosis_%28manga%29 — resumen secundario confirma que Saki es tímida, socialmente inexperta y cursa primer año. No establece aquí el año o instituto exactos. No se consultaron escenas explícitas.
+
+### Coherencia
+Cronología de divergencia según prompt, antes del encuentro con Hayato. Ceremonia, compañeros originales, aula y actividad de orientación son adaptación narrativa; año y ubicación exacta no fijados. Interacción social no sexual, sin atracción ni compromisos establecidos. GATE A: APROBADO para la escena con los datos pertinentes disponibles.
+
+### Escrituras verificadas (ruta relativa a campaña, salvo índice)
+- 01_prompt_original.md: nuevo; blob 760943e047a2da27e7fe4bc04a06315807486beb; commit 277e3009a322cedb4de180cc4737ea0b8bcfdc38; relectura idéntica.
+- 02_historial_narrativo.md: nuevo; blob 20e37cb4353c73390b4dfb25589cb9a528af1cb4; commit 2d369b9c93eb7c99aa858a8855046f438f58b8df; relectura idéntica.
+- 03_estado_continuidad.md: nuevo; blob dbb6e169e1ddb9c3dda2dc50f944ade61ac52a83; commit c10587ea8955b9300229a72f4e34b3a82bc58ba7; relectura idéntica.
+- 04_modificaciones.md: inicialización sin modificaciones; blob 15a68c5bf50a7d73af8ee8f857701b3e79834cb2; commit 2fcc087a88ddb982ca1cd9582918070135e4dd12; relectura idéntica.
+- campañas/README.md: anterior 2c234b3449366f2ad13f56b547788ef2f0d7aeea; blob 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; commit 8225be9e07ae747fc056814915c9602b015f98b7; relectura idéntica.
+- 05_auditoria.md: nueva; commit y relectura verificables externamente tras creación.
+
+Persistencia de narración: VERIFICADA. Sin incidencias de escritura en los archivos anteriores.
