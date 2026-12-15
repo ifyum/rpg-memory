@@ -1007,3 +1007,19 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 08a9168ac0cb658124df700a478b1702590f0a32; blob 7c5d6b397e7f3c4840efd4fb65da5a1d2ecf13f6; commit aaf354d8c1e7b79429814f8fb77133dbdbb24289; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior a0e69242fa14d1d35f4672ed5ea8d83e45d86fa0; blob 73fb95f56feb81970103b28c8b4003116b9a589b; commit 94bff434f290eba4341e5a98b25513198d77c021; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 75 — 2026-12-15
+Campaña BEASTARS — El lobo blanco del norte. Día 50, 16:28–17:15, Cherryton.
+Normativa enumerada y recuperada en main, SHA coincidentes con versiones previas; extractos iniciales inspeccionados:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (11,49,55,91,93,94); 02_historial_narrativo.md 7c5d6b397e7f3c4840efd4fb65da5a1d2ecf13f6 (73–74); 03_estado_continuidad.md 73fb95f56feb81970103b28c8b4003116b9a589b (72–74); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md f58e4ca1142db0e9c1d535e0b82d8762c6a33056.
+Búsqueda web real previa a redacción: «Beastars Riz Legoshi Tem investigation drama club season 2 personality». Extractos efectivamente devueltos: https://beastars.fandom.com/wiki/Riz/Relationships (relación previa de Riz y Legoshi como miembros del club, cordial pero distante); https://beastars.fandom.com/wiki/Riz/History (racionalización del vínculo con Tem); https://en.wikipedia.org/wiki/List_of_Beastars_characters (Legoshi investiga la muerte de Tem); https://comicbook.com/anime/news/beastars-the-final-season-netflix-what-to-expect/ (apariencia amistosa de Riz y descubrimiento posterior de Legoshi). Se inspeccionaron extractos, no páginas completas.
+Coherencia: actuación excelente autorizada, réplica original; se interpreta «Reese» como Riz y la advertencia como información de que Legoshi investiga. Conversación ficticia privada, sin métodos de ocultación ni consejos de evasión. Se preservan autonomía y conocimiento individual. GATE A: recuperación y búsqueda efectivas; normativa visible en extractos de versiones coincidentes.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 7c5d6b397e7f3c4840efd4fb65da5a1d2ecf13f6; blob 4bf203a0456d1b5e9819bdb0943f664da9d5f854; commit 5ae21bd186e2d9dd4b736b39987599e7b723cb9e; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 73fb95f56feb81970103b28c8b4003116b9a589b; blob 6d8bc59ce47b079d86b231d43a4697227170d35e; commit 5e7bacc2b898755145906ddcddd073a5ea738bfd; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
