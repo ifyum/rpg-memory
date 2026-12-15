@@ -1044,3 +1044,20 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md 78456df97952d3be1d0afa52d4d9a9aaf90bf538 → d7073b41d1034379406804fadaae5076c338f454; commit 714fee7adb05fe34190aab5f1403d72cc753f30d.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 46 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, jardines del palacio.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a (secciones 39–40); historial c1534584702331d145c5586ff5054d70f6bae138 (turnos 43–45); estado d7073b41d1034379406804fadaae5076c338f454; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 528e5117fbd8b441b050789715063e1caed6c4c8. Recuperación por conector con extractos pertinentes.
+Búsqueda web ejecutada: «The Eminence in Shadow Iris Midgar official character first princess sword knight pride». Extractos indexados de Iris Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (turn554080search1), y AniBase, https://anibase.net/en/character/l925n/Iris-Midgar (turn554080search4), respaldan su condición de primera princesa y reputación marcial; https://anihk.com/en/character/iris-midgar-the-eminence-in-shadow (turn554080search3) describe orgullo y responsabilidad. Fuentes secundarias, no lectura de páginas completas ni de novelas PDF. No se adelantan cargos o eventos posteriores. La provocación se interpreta como confirmación implícita para Iris; su respuesta y riesgo político son originales de campaña, sin imponer confesión explícita al jugador.
+GATE A: APROBADO, con limitación de consulta a extractos indicada.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md c1534584702331d145c5586ff5054d70f6bae138 → 4dea362a2ec604e758aae59825ffae826e9ce667; commit 990ab49045c543b8befcd325b7f38c7427aea3ff.
+- 03_estado_continuidad.md d7073b41d1034379406804fadaae5076c338f454 → ba584199b861632ee080fefaf108507e97f42678; commit 39df67e75e74b082216758655413c9b875290a50.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
