@@ -1,10 +1,10 @@
-# Estado de continuidad — turno 4
-- Día 1, media mañana, patio central de la Academia de Espadachines Mágicos de Midgar; antes de la relación fingida de Cid con Alexia.
-- Ifyum: forma humana, casco puesto, nombre y Chile declarados. Tras la declaración de arresto se ríe y desafía verbalmente a los presentes; no se le añade una nueva acción ofensiva. Armadura de hueso dracónico detiene el golpe mágico del profesor sin marca visible. Sin daños ni compromisos; equipo y capacidades intactos. Inmortalidad, linaje, origen interdimensional y potencial no revelados.
-- Instructor herido: incapacitado por rayo del turno 3; atención en curso, gravedad definitiva no establecida.
-- Segundo profesor: responde al desafío con un ataque de espada reforzada por magia; rebota contra armadura. Informa a Zenon. No ha sometido a Ifyum.
-- Zenon Griffey: llega al patio después del aviso del turno 3, se identifica, observa armadura y herido, desenfunda y manifiesta intención de intervenir; aún no se resuelve combate con Ifyum. No conoce alcance real de poderes ni procedencia interdimensional.
-- Cid: dentro con Skel y Po; oye rumores de llegada de Zenon, mantiene fachada, no observa directamente el choque.
-- Autoridades: caballeros de Midgar reciben aviso y comienzan movilización; Iris no está presente y no se afirma que haya recibido personalmente el informe. No existe aún Orden Carmesí. Alexia, Shadow Garden y Culto fuera de Zenon sin conocimiento confirmado.
-- Próxima intervención: Zenon con espada impregnada de magia frente a Ifyum; no se decide respuesta del protagonista.
-- Elementos originales: ataque del profesor, resistencia de armadura, llegada y diálogo de Zenon, recepción de aviso. Son inferencias narrativas, no hechos canónicos.
+# Estado de continuidad — turno 5
+- Día 1, media mañana; avenida de la capital de Midgar junto a la salida de la Academia de Espadachines Mágicos; primer año de Cid, antes de Alexia.
+- Ifyum: envainó espada, dijo «No valéis la pena» y caminó hacia la ciudad. Llegó a avenida sin detenerse; casco puesto, equipo y capacidades intactos. Zenon golpeó armadura con espada mágica sin penetrarla. No se establece nueva agresión de Ifyum. Identidad declarada y Chile conocidos por personal; naturaleza y potencial desconocidos. Sin afiliación, título, propiedades ni compromisos.
+- Zenon: intentó impedir retirada, golpeó armadura sin penetrarla, orgullo herido e interés aumentado; salió detrás de Ifyum, espada desenvainada, protesta ante retirada. No conoce origen ni poder real.
+- Instructor herido: atención en academia, gravedad definitiva no establecida. Segundo profesor presenció fracaso de Zenon. Funcionario redacta informe a Orden de Caballeros.
+- Caballeros: movilización del turno 4 continúa y empiezan a llegar en inmediaciones; no se determina número ni mando concreto. Iris aún sin aparición ni recepción personal confirmada. No existe Orden Carmesí.
+- Cid con Skel y Po en interior; no se le atribuye observación nueva. Alexia, Shadow Garden y Culto fuera de Zenon sin recepción confirmada.
+- Ciudadanos ven a Ifyum y alboroto; algunos se apartan. No conocen secretos.
+- Próximo punto: Ifyum ya en ciudad, Zenon tras él, caballeros llegando. No se decide siguiente acción.
+- Escena y reacciones son originales, inferidas a partir del carácter de Zenon y papel de la Orden; sin dados.
