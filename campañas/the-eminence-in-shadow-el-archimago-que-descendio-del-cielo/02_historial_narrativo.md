@@ -1319,3 +1319,57 @@ Contempló a Ifyum con una expresión mucho más seria.
 Lutheran cruzó los brazos, satisfecho. Por primera vez en mucho tiempo, veía a Fenrir tratar a otro espadachín como a un adversario digno de su atención.
 
 **Fenrir:** —Ahora mostradme de qué sois capaz, Light.
+
+## Turno 23
+
+Ifyum desenvainó por fin su espada de hueso de dragón.
+
+Fenrir sonrió y alzó Bloodfang, dispuesto a recibir el ataque que llevaba tanto tiempo deseando.
+
+Un destello atravesó la estancia.
+
+La defensa mágica del quinto asiento cedió. Ifyum lo había decapitado de un solo golpe.
+
+Mediante su magia espiritual, el archimago mantuvo brevemente la conciencia de Fenrir vinculada a aquel instante, permitiéndole contemplar cómo su propio cuerpo caía al suelo.
+
+Bloodfang resonó contra las losas.
+
+**Zenon:** —¡FENRIR!
+
+Lutheran retrocedió, atónito. Había visto caer a muchos hombres durante su vida, pero jamás había imaginado que uno de los espadachines más temidos del Culto pudiera ser derrotado con semejante facilidad.
+
+Ifyum levantó el índice. Un círculo luminoso apareció alrededor de Fenrir y el tiempo retrocedió únicamente para su cuerpo. Su espíritu volvió a reunirse con él y, segundos después, el antiguo espadachín respiraba de nuevo.
+
+Fenrir abrió los ojos y se incorporó de golpe.
+
+**Fenrir:** —¿Qué...?
+
+Se llevó una mano al cuello. No había ninguna herida. Recogió Bloodfang y permaneció unos instantes contemplando su reflejo en la hoja.
+
+**Lutheran:** —Mi señor... ¿también podéis devolver la vida a los muertos?
+
+Zenon no encontró palabras.
+
+Fenrir miró al archimago. La experiencia le había arrebatado momentáneamente toda arrogancia. Había dedicado siglos a alcanzar la cúspide de la esgrima y, sin embargo, acababa de descubrir que aún existía una distancia inmensa entre sus capacidades y las de aquel hombre.
+
+**Fenrir:** —He perdido.
+
+Pronunció aquellas palabras sin intentar justificarse. Después dejó escapar una risa incrédula.
+
+**Fenrir:** —¡Siglos de entrenamiento! Y resulta que todavía tengo tanto que aprender.
+
+Envainó Bloodfang.
+
+**Fenrir:** —Acepto unirme a Light Garden. Pero quiero que me enseñéis. No me interesa pasar la eternidad siendo un espadachín inferior a vos.
+
+Lutheran miró a Zenon, quien parecía estar reconsiderando por completo sus aspiraciones.
+
+**Lutheran:** —Mi señor, Fenrir tiene bajo su autoridad una parte considerable de las operaciones del Culto en Midgar. Su adhesión cambia nuestras posibilidades.
+
+**Fenrir:** —Habrá quienes me sigan y quienes permanezcan fieles a la Mesa Redonda. Los otros asientos no renunciarán fácilmente a sus privilegios.
+
+El quinto asiento volvió a mirar a Ifyum.
+
+**Fenrir:** —Pero ya no veo ninguna razón para seguir dependiendo de ellos.
+
+Light Garden acababa de ganar a un segundo integrante. Esta vez, se trataba de uno de los dirigentes activos del Culto de Diablos.
