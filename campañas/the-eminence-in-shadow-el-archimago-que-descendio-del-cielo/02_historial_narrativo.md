@@ -1373,3 +1373,93 @@ El quinto asiento volvió a mirar a Ifyum.
 **Fenrir:** —Pero ya no veo ninguna razón para seguir dependiendo de ellos.
 
 Light Garden acababa de ganar a un segundo integrante. Esta vez, se trataba de uno de los dirigentes activos del Culto de Diablos.
+
+## Turno 24
+
+Ifyum envainó su espada y observó a los tres hombres. Fenrir, que acababa de regresar a la vida, prestaba ahora tanta atención como Zenon y Lutheran.
+
+**Ifyum:** —Para empezar, os explicaré los fundamentos de la magia. Vuestro principal error consiste en creer que acumular poder mágico es suficiente para haceros más fuertes.
+
+**Fenrir:** —¿Insinuáis que hemos estado persiguiendo el poder de una manera equivocada durante siglos?
+
+**Ifyum:** —El organismo posee un límite de tolerancia al maná. Si introducís más energía de la que podéis controlar, provocaréis una sobrecarga mágica. Es precisamente uno de los fenómenos que observáis en los poseídos.
+
+Lutheran adoptó una expresión reflexiva. Aquello le recordaba los resultados de numerosas investigaciones del Culto.
+
+**Ifyum:** —Sin embargo, mediante un entrenamiento progresivo, es posible aumentar esa tolerancia, mejorar la circulación del maná y ampliar la capacidad mágica del organismo.
+
+**Lutheran:** —¿Convertir una condición que considerábamos una enfermedad en algo que pueda comprenderse y corregirse?
+
+Ifyum continuó con su explicación.
+
+**Ifyum:** —El segundo principio es la compresión. Una enorme reserva de maná resulta prácticamente inútil si desperdiciáis gran parte de ella. Debéis aprender a condensar vuestra energía, refinarla y mantenerla estable.
+
+Fenrir miró su espada envainada. Como maestro de esgrima, conocía la importancia de la precisión en el manejo de la magia. Sin embargo, jamás había contemplado aquellas disciplinas desde una perspectiva tan amplia.
+
+**Ifyum:** —Shadow domina estos principios. Por eso existe semejante diferencia entre sus capacidades y las vuestras.
+
+**Fenrir:** —Ya veo. No basta con poseer más poder que el adversario.
+
+**Ifyum:** —Ahora bien, yo he llevado estos fundamentos mucho más lejos. Mediante una circulación controlada de maná, puedo estimular la regeneración celular, reparar tejidos deteriorados y devolver al organismo su condición física juvenil.
+
+Lutheran contempló sus manos rejuvenecidas. Él mismo era la prueba de aquellas palabras.
+
+**Ifyum:** —El Ojo de la Avaricia que habéis desarrollado puede acumular cantidades considerables de energía, pero almacenar maná y dominarlo son dos cosas completamente diferentes.
+
+El rostro de Lutheran cambió inmediatamente.
+
+**Lutheran:** —¿También conocéis el Ojo de la Avaricia? Es un artefacto antiguo que he intentado perfeccionar durante años. Su investigación estaba destinada, entre otras cosas, a solucionar mi enfermedad.
+
+**Zenon:** —¿Y de qué serviría ahora?
+
+**Lutheran:** —Sigue teniendo un enorme valor como objeto de investigación. Pero ya no necesito utilizarlo para recuperar mi salud.
+
+Ifyum concluyó la explicación.
+
+**Ifyum:** —No necesitáis depender eternamente de Diablos. Necesitáis aumentar vuestras reservas, desarrollar vuestra tolerancia mágica y perfeccionar vuestro control. Cuando dominéis esos tres fundamentos, aprender el hechizo de rejuvenecimiento será la parte menos complicada.
+
+Fenrir soltó una carcajada.
+
+**Fenrir:** —¡Al fin una perspectiva para los próximos cien años que no consiste en esperar otra maldita perla!
+
+Zenon permaneció callado unos instantes antes de inclinar la cabeza.
+
+**Zenon:** —Señor Light, yo también deseo aprender. Renuncio a mi aspiración de ocupar un asiento en la Mesa Redonda. Si me aceptáis, prefiero alcanzar ese poder por mis propios medios.
+
+Lutheran sonrió.
+
+**Lutheran:** —Puedo poner a vuestra disposición el Ojo de la Avaricia para que lo examinéis. También sería conveniente revisar qué investigaciones podemos conservar y cuáles deben abandonarse.
+
+---
+
+### Academia de Midgar — Esa misma noche
+
+Sherry Barnett aguardaba noticias de su padre adoptivo. Había escuchado los rumores sobre los acontecimientos de la capital y la ausencia prolongada de Lutheran empezaba a preocuparla.
+
+**Sherry:** —Espero que padre se encuentre bien...
+
+Dejó sus anotaciones a un lado y decidió preguntar por él a los responsables de la academia.
+
+---
+
+### Shadow Garden
+
+Alpha y Beta consiguieron reunirse con Shadow aquella noche. Alpha no ocultó su preocupación.
+
+**Alpha:** —Lord Shadow, hemos recibido el informe de vuestro enfrentamiento. ¿Quién era aquel hombre?
+
+Cid contempló la ciudad a través de una ventana.
+
+**Shadow:** —Se hace llamar Light.
+
+Beta abrió inmediatamente su cuaderno.
+
+**Beta:** —¿Light?
+
+**Shadow:** —La luz y la sombra. Parece que nuestro mundo se ha vuelto un poco más interesante.
+
+Alpha permaneció pensativa. Aquella respuesta no aclaraba las intenciones del desconocido, pero confirmaba que Shadow había hablado con él personalmente.
+
+*¡Qué bien ha sonado eso!*, pensó Cid.
+
+Todavía ninguno de los tres sabía que, bajo las calles de Midgar, dos antiguos enemigos de Shadow Garden acababan de encontrar una nueva razón para abandonar el Culto. Y un tercero solicitaba seguirlos.
