@@ -67,3 +67,6 @@ Ifyum preguntó si padre habría invitado a cenar de tener 20 años. Padre admit
 
 ## Turno 021 — 10/04/2010, 09:15
 Ifyum susurró a Kōko que preferiría pasar el sábado juntos en la cama y se marchó tras despedirse. Kōko se sonrojó, expresó también deseo de citas fuera del apartamento. Sábado 09:15 llegó usando llave, con desayuno comprado y ropa para cambiarse, desea pasar día juntos. Madre le pidió agradecer visita de viernes, impresión inicial favorable según interpretación de Kōko, no aprobación definitiva. Llamada prometida a familia chilena sigue pendiente; sin fijar hora ni decidirla por jugador. No se narra intimidad nueva ni se presupone acuerdo sobre todo el día.
+
+## Turno 022 — 10/04/2010, aproximadamente 09:25
+Ifyum bromeó cariñosamente con Kōko, la abrazó y expresó amor; ella correspondió con afecto y un beso. Desayuno comprado: sándwiches, fruta y cafés. Kōko propone paseo para ver cerezos y primera fotografía conjunta, destino no determinado, aceptación pendiente. Madre de Ifyum envió correo recordando llamada prometida del sábado y deseo del padre de saludarlo; Kōko vio mensaje en español, pregunta si familia conoce noviazgo. Familia chilena aún no informada en escena; respuesta y hora de llamada pendientes. No se establece nueva intimidad ni otros compromisos.
