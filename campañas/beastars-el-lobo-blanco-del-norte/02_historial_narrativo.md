@@ -5142,3 +5142,41 @@ Apretó el libreto entre sus manos.
 Legoshi mantuvo la voz baja. No sabía si Ifyum estaba protegiendo al responsable, si simplemente era indiferente al asunto o si tenía alguna otra razón para guardar silencio.
 
 **Legoshi:** —No estoy haciendo esto para convertirme en Beastar, Hicaruz. Quiero saber la verdad sobre lo que le pasó a Tem.
+
+Turno 74 | Capítulo VII | Día 50, viernes, 16:25 | Auditorio de Cherryton
+
+Ifyum mantuvo la voz baja.
+
+**Ifyum:** —¿Y qué harás? ¿Tratar de convencerlo de que se entregue? Déjalo así. Lo hizo sin que nadie lo viera. Fue un buen cazador y Tem solo fue una presa...
+
+Legoshi abrió la boca, indignado.
+
+**Legoshi:** —¡Tem no era...!
+
+Se contuvo al recordar que estaban rodeados de compañeros.
+
+Ifyum se alejó entre risas.
+
+**Ifyum:** —¡Oh, qué buenos chistes cuentas, Legoshi!
+
+Bill levantó la cabeza desde el escenario.
+
+**Bill:** —¿Legoshi contando chistes? Eso sí que me gustaría verlo.
+
+El lobo gris no respondió. Permaneció unos segundos en el mismo lugar, con el libreto entre las manos.
+
+Juno recibió a Ifyum junto al escenario.
+
+**Juno:** —¡Amor! Ven, Sanu quiere que repasemos nuestra última escena antes de terminar.
+
+Mientras ambos ocupaban sus posiciones, Legoshi regresó al equipo técnico. Allí encontró a Dom, que le entregó una carpeta con las indicaciones del montaje.
+
+**Dom:** —¿Estás bien? Pareces distraído.
+
+**Legoshi:** —Sí... Perdona.
+
+Legoshi observó a sus compañeros durante el resto del ensayo. Ahora tenía la afirmación de Ifyum, pero seguía sin conocer la identidad del responsable ni disponer de pruebas. La conversación tampoco había disminuido su determinación de esclarecer la muerte de Tem.
+
+Al otro lado del escenario, Juno extendió su mano hacia Ifyum.
+
+**Juno:** —Vamos, protagonista. Demuéstrame que recuerdas tu última réplica.
