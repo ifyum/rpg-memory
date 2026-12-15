@@ -463,3 +463,23 @@ El timbre anunció el final del descanso. Saki guardó apresuradamente su almuer
 **Saki:** —Gracias por acompañarme hoy.
 
 El profesor entró en el aula y las conversaciones fueron apagándose.
+
+<!-- Turno 16 -->
+
+Antes de regresar a su asiento, Rubén besó a Saki inesperadamente en la mejilla.
+
+Ella se sobresaltó y se apartó por instinto.
+
+**Saki:** —¡Barrera-kun...!
+
+Rubén volvió a su escritorio. Saki permaneció desconcertada, con la mirada fija en su cuaderno.
+
+**Profesor:** —Bien, abran sus libros. Continuaremos con la lección.
+
+Durante la clase, Saki tuvo dificultades para concentrarse. No había esperado aquel gesto, especialmente después de haberle dicho que prefería seguir siendo compañeros.
+
+Al finalizar la asignatura, reunió valor para dirigirse a Rubén cuando pasó cerca de su escritorio.
+
+**Saki:** —Lo de antes... Por favor, no vuelvas a hacerlo sin preguntarme.
+
+Lo dijo en voz baja, evitando llamar la atención de los demás.
