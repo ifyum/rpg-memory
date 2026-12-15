@@ -351,3 +351,30 @@ Escrituras verificadas mediante relectura exacta:
 - 03_estado_continuidad.md: anterior 79b0815e39ee44ca39fe892cabc357e45cb0376a; nuevo e747e9fa075bfecceaa293cfd08ae47ce01bfcaa; commit 96cf2700ce28014e25808908a2f7f5853f0a1239.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 14 — 2026-12-14
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana avanzada, distrito comercial de Midgar.
+Normativa recuperada tras enumerar fuentes/:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (apartados pertinentes de poderes, magia extranjera, superioridad y regeneración); 02_historial_narrativo.md 61401193db07d0ac059500670e84d927ab826dab (final pertinente); 03_estado_continuidad.md e747e9fa075bfecceaa293cfd08ae47ce01bfcaa; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 0ae3a83232cabfee68be51483d79476ae35173c5. Recuperación por conector con visualización selectiva.
+Búsquedas web efectivas del turno:
+- The Eminence in Shadow light novel volume 1 I am atomic Shadow Zenon magic technique Daisuke Aizawa
+- The Eminence in Shadow Shadow atomic control episode 5 official story Yen Press volume 1
+Resultados recuperados:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial de volumen 1.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1 que identifica I AM ATOMIC.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cid_Kagenou — descripción de la técnica y diferencia entre versiones.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_5 — resumen del episodio 5.
+- https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1 — resumen secundario que confirma el uso de la técnica en el enfrentamiento canónico contra Zenon.
+Se consultaron resultados de búsqueda, no lectura íntegra de novela. El intercambio contra Ifyum, supervivencia, heridas, recreación equivalente por magia propia y consecuencias son originales. La herida y respuesta de Ifyum fueron expresamente solicitadas; se interpreta la reproducción como efecto equivalente, sin atribuir dominio automático de todos los fundamentos de la magia de Cid. Se mantienen capacidades de ambos.
+GATE A: recuperación y búsqueda efectivas; continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 61401193db07d0ac059500670e84d927ab826dab; nuevo 47f07330f7306d9aaaf018b4a37b66c478df5a14; commit fd5e46d800e6cac5d95708638df5d3de943aa28e.
+- 03_estado_continuidad.md: anterior e747e9fa075bfecceaa293cfd08ae47ce01bfcaa; nuevo 9b3966cd8bf325f61e8ca3b4317ba98512906e2a; commit 86eb076ec7f185b3ccf53918ff3675b6f15effa1.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
