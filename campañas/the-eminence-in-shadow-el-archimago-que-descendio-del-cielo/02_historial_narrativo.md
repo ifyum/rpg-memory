@@ -393,3 +393,41 @@ Su mirada permaneció fija en el archimago.
 **Iris:** —¡Bajad de ahí y dadme una explicación!
 
 No había acudido para contemplar el fenómeno celestial. Había acudido para responder por la seguridad de su reino.
+
+## Turno 8
+
+Ifyum permaneció sentado sobre las tejas. No respondió a la princesa.
+
+Iris esperó unos segundos. Al comprender que el extranjero no tenía intención de obedecerla, desenvainó su espada.
+
+**Iris:** —Muy bien. Ya os he dado la oportunidad de resolver esto hablando.
+
+**Caballero:** —¡Alteza, permitidnos acompañaros!
+
+**Iris:** —No. Ocupaos de los civiles. Si ha derrotado a Zenon, no quiero más heridos entre mis hombres.
+
+La energía mágica envolvió el cuerpo de la princesa. De un salto alcanzó el tejado, donde se encontró frente al desconocido.
+
+Ifyum seguía sentado.
+
+Iris nunca había tenido motivos para dudar de sus habilidades como espadachina. Desde sus años en la academia, su talento le había granjeado el reconocimiento de todo el reino. Ahora tenía delante a un hombre que ni siquiera se dignaba a contestarle.
+
+**Iris:** —¡No voy a permitir que hagáis cuanto os plazca en Midgar!
+
+Su espada resplandeció con una intensa luz rojiza. El golpe alcanzó la armadura de hueso de dragón y el estruendo hizo vibrar las tejas.
+
+Varias se agrietaron. La armadura, en cambio, permaneció intacta.
+
+Iris abrió los ojos con sorpresa. Había sentido la resistencia de aquel material a través de su propia espada. No se parecía a nada que hubiera encontrado durante sus años de entrenamiento.
+
+Abajo, los caballeros contemplaban la escena con incredulidad.
+
+**Caballero:** —¿La espada de Su Alteza tampoco puede atravesarla?
+
+Iris recuperó la compostura. La resistencia de aquella armadura no significaba necesariamente que su portador fuese invencible, pero tampoco podía seguir tratando el incidente como una detención ordinaria.
+
+En otro extremo de la capital, Zenon recibía atención médica. La derrota sufrida lo obligaba a permanecer apartado del enfrentamiento, circunstancia que le resultaba profundamente irritante. Un emisario de la Orden partió hacia el palacio para informar a la familia real.
+
+En el tejado, Iris volvió a concentrar su energía mágica. Su expresión se había endurecido; la sorpresa inicial había dado paso a una determinación mucho más evidente.
+
+Esta vez la princesa estaba preparada para emplear una fuerza considerablemente mayor.
