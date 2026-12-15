@@ -43,3 +43,6 @@ Ifyum aceptó cena familiar del viernes y propuso repetir intimidad, dijo que ex
 
 ## Turno 014 — 08/04/2010, aproximadamente 18:15
 Ifyum expresó por mensaje afecto recíproco: «Yo también te quiero. Ya te extraño. ❤️»; Kōko respondió con entusiasmo. No se infieren compromisos adicionales. El jueves Mitsuo y Banri conocieron por Kōko que ya tiene novio, sin conocer identidad ni edad. Kōko usó su llave por primera vez a las 16:45, llevó compras propias (importe no establecido), preparó curry y respetó horario laboral de Ifyum. Ambos cenan. Kōko propuso encontrarse en apartamento antes de cena familiar del viernes 09/04 a las 19:30. Madre preguntó por alergias alimentarias de Rubén; Kōko reconoce no haber comunicado entrega de llave. Padres conservan antecedentes y preocupaciones previas; no conocen llave ni dirección exacta. Alergias de Ifyum no establecidas.
+
+## Aclaración posterior al turno 014 — 08/04/2010, 18:15 (sin avance)
+Kōko tiene escasa habilidad culinaria y poca experiencia doméstica; la cena consistió en curry y arroz preparados que compró y calentó, no cocina competente desde cero. Conserva intención de aprender. Prevalece esta corrección frente a descripción anterior.
