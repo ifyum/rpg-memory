@@ -161,3 +161,24 @@ Escrituras verificadas por relectura:
 - 03_estado_continuidad.md: anterior 034021aa37c5960adee4f71c8318a8e58db0ea9b; nuevo 4793df759654d90dc34d4a04735543d4c4109743; commit 2c4c3b42aca67a814252312fd9c8caee4488b66c.
 - 04_modificaciones.md: no aplica.
 Persistencia de escena y estado: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 6 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana, zona comercial de Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md fc9316e4ba6a876091416b023777fb2d97d96845; 03_estado_continuidad.md 4793df759654d90dc34d4a04735543d4c4109743; 04_modificaciones.md d0ad97febed7a57feb84ef2812b29b63919fe76a; 05_auditoria.md 42e891e71b3c8a705395bddcbc5d9250d17fc36b.
+Búsquedas web efectivamente realizadas:
+- The Eminence in Shadow Zenon Griffey pride dark knight academy episode 4 Iris Midgar knights anime official
+- site:shadow-garden.jp/1st/story/ ゼノン アイリス 陰の実力者
+- The Eminence in Shadow Midgar capital city steam trains architecture Mitsugoshi first season Iris Midgar knight character official
+Resultados: https://shadow-garden.jp/1st/story/ (sinopsis oficial: Iris dirige investigaciones e interviene; Zenon se enfrenta a Shadow); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey (caballero destacado, personalidad y refuerzo mágico); https://the-eminence-in-shadow.fandom.com/wiki/Episode_4 (Zenon e Iris en academia); https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights (investigación de motores ferroviarios); https://the-eminence-in-shadow.fandom.com/wiki/Mitsugoshi_Company (desarrollo comercial); https://the-eminence-in-shadow.fandom.com/wiki/Knight_Order (jerarquía y papel de Iris). Se consultaron resultados de búsqueda, no la novela íntegra. Fire Bolt nivel diez es magia extranjera definida por jugador, no se afirma que exista en canon ni se introducen estadísticas. Resultado no letal, entorno concreto y movilización de Iris son inferencias originales. Iris aún no llega a Ifyum.
+GATE A: recuperación y contraste realizados.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior fc9316e4ba6a876091416b023777fb2d97d96845; nuevo 3abaea599164616bb677a9cb15d761d654649223; commit 0dafd90db9975a68d6a4c8007b7a739df7e1a139.
+- 03_estado_continuidad.md: anterior 4793df759654d90dc34d4a04735543d4c4109743; nuevo a76a4477283df5e28b27e450ef3508f94110fdf2; commit d4f92b3a5bd8e6249ddc98c83d593ffb99335266.
+- 04_modificaciones.md: no aplica.
+Persistencia de escena y estado: VERIFICADA. Sin incidencias de escritura.
