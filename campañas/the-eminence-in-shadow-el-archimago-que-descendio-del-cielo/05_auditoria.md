@@ -408,3 +408,36 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 9b3966cd8bf325f61e8ca3b4317ba98512906e2a; nuevo ec866858dda3ba56f65bdd342048fab1b3636513; commit 6a5de15a2e389e51187f52ae68ef1cf5e0f9d710.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 16 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, tarde; palacio, residencia de Cid, Shadow Garden e instalación del Culto en Midgar.
+Normativa enumerada y recuperada, con lectura adicional de textos completos:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (salida visible hasta parte del apartado 18; contenido recuperado completo por conector).
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 14500–20500 caracteres, más antecedentes visibles de poderes); 02_historial_narrativo.md b02e1378946d9fde298e76e3c0f7eb54ade39484 (últimos 3500 caracteres); 03_estado_continuidad.md ec866858dda3ba56f65bdd342048fab1b3636513; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 3197e39e4c1ee0938b786c89e28fc4fb230f6be3.
+Búsquedas web ejecutadas y resultados visibles en este turno:
+- The Eminence in Shadow light novel volume 1 Cult of Diablos Zenon Claire hideout Alpha Shadow Garden chronology
+- The Eminence in Shadow volume 1 light novel Yen Press Cid Alpha Alexia Iris
+- The Eminence in Shadow Fenrir faction Midgar Lutheran Barnett Zenon Cult hierarchy volume 1 Alpha Beta personality
+- site:shadow-garden.jp/1st/character アルファ ベータ シャドウ 陰の実力者
+Fuentes recuperadas en resultados de búsqueda:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial, premisa de Cid.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1, operaciones de Culto y Shadow Garden.
+- https://the-eminence-in-shadow.fandom.com/wiki/Shadow_Garden/Chronology — acciones de la organización antes y durante volumen 1.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos/Chronology — Zenon pertenece a facción de Fenrir; secuestro canónico de Alexia posterior, no ocurrido aquí.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — liderazgo de facción de Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — alto cargo del Culto y vinculación con Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Chronology — relación con instalación dirigida por Zenon y artefacto, como referencia cronológica, sin adelantar su descubrimiento.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — ambición de ascender en Culto.
+- https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1 — resumen secundario sobre carácter de Alexia y Beta.
+- https://shadow-garden.jp/1st/character/chara1.php — ficha oficial, doble identidad de Cid y disfrute de papel de Shadow.
+Se consultaron resultados de búsqueda, no el texto íntegro de la novela. Reunión real, opiniones, traslado de Zenon, presencia de Lutheran, localización por magia, recepción de informe por Alpha y presencia de Beta son desarrollos originales; no se presentan como sucesos canónicos. La instalación es local, no sede global. No se establece alianza ni ataque nuevo.
+GATE A: recuperación y búsqueda realizadas con resultados efectivos; continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior b02e1378946d9fde298e76e3c0f7eb54ade39484; nuevo 614dd3414a9e2d9f7bd098e3c5d1e4f393463029; commit 8d9b6d6a38e4b740b45bc1db7298dfc6ba40f783.
+- 03_estado_continuidad.md: anterior ec866858dda3ba56f65bdd342048fab1b3636513; nuevo 95526b247c15d2f996017e1580bedebfd207717a; commit feab336a1d53ae1f897b30a82d39170de8a64118.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
