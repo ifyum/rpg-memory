@@ -5116,3 +5116,29 @@ El gris bajó la voz.
 **Legoshi:** —¿Alguna vez has notado algo extraño entre los miembros del club desde lo de Tem?
 
 A unos metros, Riz y otros integrantes del equipo técnico seguían recogiendo los materiales del ensayo. Legoshi todavía no sabía que Ifyum ya había mantenido varias conversaciones con el oso sobre aquel asunto.
+
+Turno 73 | Capítulo VII | Día 50, viernes, 16:23 | Auditorio de Cherryton
+
+Ifyum soltó una breve carcajada. Se inclinó hacia Legoshi y le susurró al oído, procurando que los demás no lo escucharan.
+
+**Ifyum:** —¡Ja, ja! Si es por el asesino, sé quién es. Reconocí el olor de Tem en su aliento desde el principio. Pero no te lo diré.
+
+Las orejas de Legoshi se levantaron de golpe.
+
+**Legoshi:** —¿¡Qué!?
+
+Algunos miembros del equipo de iluminación volvieron la cabeza. El lobo gris se encogió ligeramente y esperó a que retomaran sus tareas.
+
+**Legoshi:** —¿Lo sabías desde entonces?
+
+Miró a Ifyum con incredulidad. Recordaba lo que le había contado sobre Vinterhaven y comprendía ahora por qué aquella experiencia podía haberle permitido reconocer un olor que él mismo no habría sabido identificar.
+
+**Legoshi:** —Tem era mi compañero. Llevo días intentando averiguar qué le ocurrió y tú me dices que ya sabes quién lo hizo...
+
+Apretó el libreto entre sus manos.
+
+**Legoshi:** —No quiero que acuses a nadie sin pruebas. Pero, si estás tan seguro, ¿por qué no quieres decírmelo?
+
+Legoshi mantuvo la voz baja. No sabía si Ifyum estaba protegiendo al responsable, si simplemente era indiferente al asunto o si tenía alguna otra razón para guardar silencio.
+
+**Legoshi:** —No estoy haciendo esto para convertirme en Beastar, Hicaruz. Quiero saber la verdad sobre lo que le pasó a Tem.
