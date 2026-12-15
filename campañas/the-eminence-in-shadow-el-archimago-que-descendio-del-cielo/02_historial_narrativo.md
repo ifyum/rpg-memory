@@ -1794,3 +1794,55 @@ Luego volvió a observarlo, ligeramente intrigada.
 **Iris:** —Por cierto... ¿nos habíamos visto antes?
 
 La primera mujer de aquella lista acababa de presentarse ante Ifyum en circunstancias muy diferentes a las de su anterior encuentro. Esta vez, ninguno de los dos había desenvainado una espada.
+
+## Turno 31
+
+**Ifyum:** —No creo que nos hayamos visto antes, alteza. Mi especialidad es la magia curativa. Si me conducís hasta los heridos, podré comprobar qué puedo hacer por ellos.
+
+Iris sostuvo su mirada unos segundos más antes de asentir.
+
+**Iris:** —Acompañadme.
+
+### Enfermería de la Orden de Caballeros
+
+En la enfermería todavía permanecían varios hombres que habían resultado heridos durante los incidentes de la capital. Los médicos habían conseguido estabilizarlos, pero algunos necesitarían semanas para recuperarse.
+
+Ifyum se acercó al primero de ellos y extendió una mano. Una corriente de luz dorada brotó de su palma y envolvió al caballero. Pequeñas partículas luminosas flotaron alrededor de su cuerpo mientras la magia reparaba sus heridas.
+
+El hombre movió el brazo que hasta entonces había mantenido inmovilizado.
+
+**Caballero:** —¡Ya no me duele!
+
+Uno de los médicos se acercó inmediatamente para examinarlo. Ifyum, entretanto, pasó al siguiente paciente.
+
+Repitió el hechizo con cada uno de los heridos, individualmente, sin mostrar señales de cansancio. Las lesiones fueron desapareciendo bajo aquella cálida luz dorada. Los médicos comprobaron los resultados y comenzaron a intercambiar miradas de incredulidad.
+
+Iris observó toda la operación sin interrumpirlo. Aquella magia era muy diferente del refuerzo corporal que ella empleaba habitualmente.
+
+**Iris:** —¿Todos están recuperados?
+
+**Médico:** —Alteza, no encuentro ninguna lesión que requiera más tratamiento. Es verdaderamente extraordinario.
+
+Uno de los caballeros se incorporó y agradeció al sanador su ayuda. Los demás hicieron lo mismo.
+
+**Ifyum:** —Bien. Eso debería ser suficiente.
+
+Lutheran sonrió, satisfecho de que los resultados respaldaran su presentación ante la Corona.
+
+**Iris:** —Lord Aurelmont, os agradezco personalmente lo que habéis hecho por mis hombres.
+
+Su expresión se había suavizado. El parecido que había advertido no desapareció de su memoria, pero ahora tenía ante ella a un hombre que acababa de devolver la salud a sus subordinados sin exigir nada previamente.
+
+La princesa dio instrucciones a uno de sus oficiales para que informase de la recuperación de los caballeros.
+
+**Iris:** —Me gustaría conversar con vos sobre la posibilidad de que prestéis vuestros servicios al reino. Naturalmente, no pretendo que trabajéis sin una remuneración adecuada.
+
+Se volvió hacia Lutheran.
+
+**Iris:** —Señor Barnett, si no os importa, quisiera hablar un momento a solas con lord Aurelmont.
+
+El profesor miró discretamente a Ifyum antes de retirarse junto a los oficiales.
+
+**Iris:** —Decidme, ¿qué os ha traído a Midgar? Un sanador con vuestro talento podría vivir cómodamente en cualquier reino.
+
+Por primera vez desde que se habían encontrado, la princesa parecía interesada en conocer algo más sobre aquel misterioso extranjero que sus capacidades mágicas.
