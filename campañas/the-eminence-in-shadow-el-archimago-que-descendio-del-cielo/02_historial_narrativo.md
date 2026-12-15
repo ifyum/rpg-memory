@@ -617,3 +617,55 @@ Bajo la capucha, Cid estaba encantado con aquella frase.
 **Shadow:** —Decidme, extranjero. ¿Es este el escenario que habéis elegido para vuestra aparición... o simplemente os aburrís?
 
 Por primera vez desde su llegada, Ifyum tenía delante a alguien que no le exigía que entregara sus armas ni pretendía arrestarlo.
+
+## Turno 12
+
+La pregunta de Shadow provocó una carcajada bajo el casco de hueso de dragón.
+
+**Ifyum:** —¡Ja, ja, ja! ¡Al fin apareces, Shadow!
+
+El archimago se levantó y desenvainó su espada.
+
+Bajo la capucha, Cid parpadeó.
+
+*¿Eh? ¿Cómo sabe mi nombre? ¡Ni siquiera me he presentado!*
+
+No tuvo tiempo de elaborar una explicación. Ifyum se abalanzó sobre él.
+
+Las dos espadas chocaron y una onda de energía recorrió el tejado. Shadow consiguió interceptar el ataque, pero la fuerza del impacto lo obligó a retroceder.
+
+*¡¿Qué?!*
+
+La sorpresa fue genuina. Aquello no tenía nada que ver con los enfrentamientos a los que estaba acostumbrado. El desconocido poseía una fuerza física extraordinaria y, además, su espada de aspecto óseo soportaba perfectamente el contacto con la hoja de slime.
+
+Cid recuperó el equilibrio. Su desconcierto dio paso a una enorme emoción.
+
+*¡Un rival misterioso que conoce mi nombre y ha venido expresamente a desafiarme! ¡Esto es magnífico!*
+
+**Shadow:** —Así que me estabais esperando.
+
+Una sonrisa apareció bajo su capucha.
+
+**Shadow:** —Interesante.
+
+Esta vez fue él quien avanzó. Su espada negra trazó un destello en el aire y las hojas volvieron a encontrarse. El intercambio reveló una diferencia fundamental respecto a los espadachines anteriores: Shadow poseía un dominio extraordinariamente refinado de su energía y de su arma.
+
+No obstante, Ifyum era superior. Cada choque entre ambos dejaba clara la ventaja física y marcial del archimago. Shadow tuvo que aumentar considerablemente su concentración para mantenerse en el enfrentamiento.
+
+Una parte de su espada de slime se deformó bajo la presión de la hoja dracónica, recuperando su forma instantes después.
+
+**Shadow:** —Hacía tiempo que no encontraba una espada tan peculiar.
+
+En la avenida, los caballeros levantaron la mirada al escuchar los nuevos estruendos.
+
+**Caballero:** —¡Hay otro espadachín en el tejado!
+
+Uno de los oficiales ordenó avisar a Iris. La figura encapuchada era desconocida para ellos y nadie podía asegurar que estuviera actuando en favor del reino.
+
+Entre quienes contemplaban el enfrentamiento desde la distancia, una agente de Shadow Garden reconoció la vestimenta de su líder. La noticia del extranjero acababa de adquirir una importancia completamente distinta para la organización.
+
+Sobre el tejado, Shadow volvió a alzar su espada. Su energía mágica creció y la diversión de Cid se hizo cada vez más difícil de ocultar.
+
+**Shadow:** —Decidme... ¿hasta dónde llega vuestro poder?
+
+Esta vez, no había ningún indicio de que quisiera fingir ser débil.
