@@ -2128,3 +2128,81 @@ Ranma volvió la cabeza hacia la cocina.
 **Ranma:** —¿Podemos dejarlo para después de comer?
 
 **Ryōga:** —¡¿OTRA VEZ VAS A HACERME ESPERAR?!
+
+### Una promesa para el sábado
+
+*Lunes, 21 de septiembre de 1987. 18:40. Dojo Tendō.*
+
+**Ifyum:** —Mira, has viajado mucho. Come y descansa. El sábado iremos a las montañas. Allí podrán pelear sin preocuparse por el entorno. Pero no comprobarás hasta dónde has llegado si peleas apenas regresas de un viaje.
+
+Ryōga permaneció en silencio. Había esperado tanto tiempo aquel enfrentamiento que la idea de aplazarlo otros cinco días le resultaba insoportable.
+
+**Ryōga:** —¿El sábado? ¿Me lo promete?
+
+**Ifyum:** —El sábado.
+
+**Ranma:** —Por mí está bien.
+
+**Ryōga:** —¡Y nada de marcharte antes de que llegue!
+
+**Ranma:** —¡Iremos juntos, cabeza hueca!
+
+Ryōga estuvo a punto de responderle, pero terminó aceptando con un movimiento de cabeza.
+
+**Ryōga:** —De acuerdo. Esperaré hasta entonces.
+
+Sōun sonrió aliviado. Al menos aquella noche las paredes del dojo permanecerían intactas.
+
+***
+
+Durante la cena, Kasumi sirvió una ración adicional a Ryōga. El muchacho, acostumbrado a comer donde podía durante sus interminables viajes, agradeció la hospitalidad con una reverencia.
+
+**Kasumi:** —Ryōga-kun, ¿tienes algún lugar donde pasar la noche?
+
+El joven dejó los palillos sobre el cuenco.
+
+**Ryōga:** —Normalmente duermo donde puedo. No se preocupe por mí.
+
+**Sōun:** —Puedes quedarte esta noche en el dojo. Tenemos un futón de sobra.
+
+**Ryōga:** —¡Muchas gracias, señor Tendō!
+
+**Nabiki:** —Será mejor que alguien le enseñe dónde está el baño. No quisiera encontrarlo mañana durmiendo en el tejado de los vecinos.
+
+**Ryōga:** —¡Mi sentido de la orientación no es tan malo!
+
+Ranma casi se atragantó con el arroz.
+
+Más tarde, mientras Akane recogía los platos, Ryōga se acercó a Ifyum.
+
+**Ryōga:** —Saotome-san, ¿puedo seguir practicando aquí durante estos días? No quiero pasarme toda la semana sin hacer nada.
+
+Había dejado de exigir un enfrentamiento inmediato. Ahora quería aprovechar el tiempo antes del sábado.
+
+***
+
+*20:15.*
+
+Genma recogió sus pertenencias para volver junto a Nodoka. Antes de salir, miró a Ranma y a Ryōga, que discutían en el corredor.
+
+**Genma:** —Muchachos, recordad que un artista marcial también necesita dormir.
+
+**Ranma:** —¡Mira quién habla! ¡Si te pasaste media tarde durmiendo junto al tablero!
+
+Genma salió sin dignarse responder.
+
+Kasumi se acercó a Ifyum con dos tazas de té.
+
+**Kasumi:** —Su madre y yo hemos hablado esta mañana sobre la boda. Parece muy ilusionada con que vuelva a reunirse toda la familia.
+
+Se sentó a su lado y le ofreció una taza.
+
+**Kasumi:** —Ha sido un día bastante agitado desde que llegó usted. Aunque debo reconocer que hacía mucho tiempo que no veía a mi padre tan entusiasmado con el dojo.
+
+Desde el corredor llegó la voz de Ryōga.
+
+**Ryōga:** —¡¿DÓNDE ESTÁ EL BAÑO?!
+
+Kasumi suspiró, sonriendo.
+
+**Kasumi:** —Por aquí, Ryōga-kun. Por aquí.
