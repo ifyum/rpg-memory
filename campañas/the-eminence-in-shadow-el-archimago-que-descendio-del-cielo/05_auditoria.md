@@ -824,3 +824,26 @@ Escrituras verificadas:
 - 03_estado_continuidad.md: e87c28ce9c95fa282d9c2a467595dcbc6f50c1de → 645bec5666ecd05902f088d385d12387344a490c; commit 0d5958fb9513a6629aecbebcc1378aee0113af9b; relectura exacta true.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Rectificación autorizada del turno 33 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 10, enfermería y palacio de Midgar, hasta anochecer. Sustituye únicamente la escena del turno 33 y su estado correspondiente por instrucción expresa del jugador; se conserva la auditoría anterior.
+Normativa enumerada dinámicamente y recuperada en esta ejecución:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (última frase truncada en visualización).
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (entrada pertinente); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (17500–21500 caracteres); historial 4134d8e7e395a796fd0f9cb6dacdf06630fb3a19 (últimos 4000 caracteres); estado 645bec5666ecd05902f088d385d12387344a490c; modificaciones c94a0385b0db738b2e64780475d55e41a7163bb5; auditoría 84676b09fcc05646dc46b4d22d61eef3c1521543.
+Búsquedas web efectivas en esta ejecución: «The Eminence in Shadow Alexia Midgar arranged marriage Zenon Iris Midgar light novel volume 1» y «The Eminence in Shadow Iris Midgar royal family political marriage Alexia Zenon».
+Extractos de resultados realmente visibles:
+- Zenon Griffey - Chronology, https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Chronology: compromiso concertado con Alexia.
+- Zenon Griffey - Relationship, https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Relationships: Alexia rechazaba el compromiso.
+- List of The Eminence in Shadow episodes, https://en.wikipedia.org/wiki/List_of_The_Eminence_in_Shadow_episodes: Alexia no deseaba casarse con Zenon.
+- Midgar Kingdom, https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom: Klaus reina y es padre de Iris y Alexia.
+- Iris Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar: primera princesa, papel marcial; no se anticipa Orden Carmesí.
+Son extractos secundarios, no lectura íntegra de novela. No confirman reglas de poligamia, procedimiento matrimonial específico ni facultad de Iris para conceder títulos. La negociación de un enlace político con casas adultas y posible vínculo dinástico es desarrollo original, no compromiso consumado. Se mantiene el final temporal anterior y la audiencia prevista. GATE A: consultas y contraste efectuados, con límites de visualización anotados.
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md: 4134d8e7e395a796fd0f9cb6dacdf06630fb3a19 → 39aa366aa2277ffb0e780e847fa1dd048bf1f637; commit cd567bc702e4861240830f968642f8e6cd1d7b99; relectura exacta true.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md: 645bec5666ecd05902f088d385d12387344a490c → 995c0ce63690fac8951cab5566e03168d5c9bc6c; commit a4e5897a8e20fa430520fa94766e14cb75761033; relectura exacta true.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md: c94a0385b0db738b2e64780475d55e41a7163bb5 → f8f1d9ea26b7e2fbf9043fe8708df8dbee75dfc3; commit d38779b49bc4afc5f5b75e6f04ae1df704447647; relectura exacta true.
+Persistencia: VERIFICADA.
