@@ -537,3 +537,83 @@ Cid sonrió.
 Todavía no había decidido presentarse ante él. Por el momento, prefirió observar.
 
 En el tejado, Ifyum continuaba sentado. Por primera vez desde su llegada, nadie intentaba interrogarlo directamente.
+
+## Turno 11
+
+Ifyum continuó sentado sobre el tejado, con los brazos descansando sobre las rodillas. No tenía intención de perseguir a Iris ni de ofrecer explicaciones a los caballeros.
+
+El sol seguía elevándose sobre Midgar. Durante la siguiente media hora, la noticia del incidente recorrió la capital.
+
+---
+
+### Academia de Espadachines Mágicos
+
+**Rose Oriana:** —¿Han comprobado que todos los alumnos estén a salvo?
+
+La princesa de Oriana, de larga cabellera rubia y uniforme académico, ayudaba a los representantes estudiantiles a organizar el regreso de los alumnos a sus residencias.
+
+**Estudiante:** —Sí, princesa Rose. Aunque algunos aseguran que el desconocido derrotó también a Su Alteza Iris.
+
+**Rose:** —No difundamos rumores hasta tener información fiable. Bastante preocupados están ya los estudiantes.
+
+Cerca de allí, Alexia Midgar acababa de recibir la confirmación de que su hermana había resultado herida.
+
+**Alexia:** —¿Iris? ¿Estás seguro?
+
+**Mensajero:** —Sí, alteza. Lord Griffey también está recibiendo atención médica.
+
+**Alexia:** —Vaya. Y yo que pensaba que Zenon era el hombre perfecto, según todos los que se empeñan en que me case con él.
+
+Su sarcasmo desapareció al preguntar por el estado de Iris. Cuando supo que su hermana estaba consciente, salió de la academia para reunirse con ella.
+
+---
+
+### Un informe que no llegaría a la corona
+
+En el lugar donde atendían a Zenon, un hombre vestido como asistente solicitó hablar con el caballero. Cuando estuvieron a solas, abandonó el tono cortés.
+
+**Asistente:** —¿Qué habéis descubierto?
+
+**Zenon:** —Su magia no se parece a ninguna que conozca. Tampoco pude dañar su armadura.
+
+**Asistente:** —¿Está relacionado con ellos?
+
+**Zenon:** —¡No lo sé!
+
+El hombre guardó silencio. Una anomalía de aquella naturaleza podía representar tanto un peligro para el Culto como una oportunidad. Antes de transmitir el informe, necesitaba saber si el extranjero tenía alguna relación con las operaciones de la organización.
+
+Zenon, por su parte, tenía motivos para temer que aquella derrota perjudicara sus ambiciones dentro del Culto.
+
+---
+
+### Distrito comercial
+
+Desde una azotea próxima, Cid había contemplado durante un buen rato al hombre de la armadura ósea.
+
+*Veamos. Un guerrero misterioso desciende del cielo, derrota a los caballeros del reino y se sienta tranquilamente sobre un edificio, como si estuviera esperando la llegada de alguien importante.*
+
+Aquello tenía un potencial dramático extraordinario.
+
+*¿Y si ese alguien fuese una eminencia en las sombras?*
+
+Cid sonrió.
+
+Su uniforme desapareció bajo una vestimenta negra formada mediante su slime. La capucha ocultó su rostro y una espada oscura tomó forma en su mano.
+
+No iba a presentarse como un caballero al servicio de Midgar. Tampoco tenía el menor interés en vengar a Zenon. Lo que quería era participar en una escena que parecía hecha a medida para su personaje.
+
+Ifyum percibió una presencia distinta de las anteriores. Una figura vestida de negro apareció sobre la cumbrera del tejado.
+
+Shadow no atacó. Clavó la mirada en el archimago y dejó transcurrir un breve silencio, satisfecho con el efecto de su entrada.
+
+**Shadow:** —Desde lo alto del cielo hasta los tejados de Midgar... Una llegada bastante peculiar.
+
+La voz que utilizaba no guardaba parecido con la del estudiante mediocre de la academia.
+
+**Shadow:** —Los caballeros de este reino han confundido vuestra paciencia con debilidad.
+
+Bajo la capucha, Cid estaba encantado con aquella frase.
+
+**Shadow:** —Decidme, extranjero. ¿Es este el escenario que habéis elegido para vuestra aparición... o simplemente os aburrís?
+
+Por primera vez desde su llegada, Ifyum tenía delante a alguien que no le exigía que entregara sus armas ni pretendía arrestarlo.
