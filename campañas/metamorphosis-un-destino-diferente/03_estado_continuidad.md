@@ -1,4 +1,4 @@
-# Estado de continuidad — turno 18
+# Estado de continuidad — turno 19
 
 - Fecha narrativa: principios de abril, segundo día, salida del instituto; año e instituto sin fijar, aula 1-B.
 - Rubén: estudiante extranjero, misma edad escolar que Saki, condición y personalidad según prompt; familia acomodada, sin coche propio, sin empleo ni empresas. Sin dados ni estadísticas. Sus padres lo acompañaron a la ceremonia; su madre pidió aviso si se queda después de clases.
@@ -24,3 +24,4 @@
 - Turno 16: Rubén besa inesperadamente a Saki en la mejilla y regresa a su asiento. Saki se sobresalta; después de clase le pide en voz baja que no repita el gesto sin preguntarle. No hay noviazgo ni aceptación del contacto. Segundo día, después de la primera clase de la tarde.
 - Turno 17: la versión vigente del turno 16 queda sustituida conforme a 04_modificaciones.md. Saki se sobresalta ante el beso y permanece en silencio; no conversa sobre él. Termina la jornada; Tanaka recuerda la elección del viernes y Kenta va al gimnasio. Rubén invita a Saki a salir después de clases; ella dice que pensaba volver a casa y se despide. No hay noviazgo ni aceptación del contacto.
 - Turno 18: Rubén insiste en la invitación; Saki responde con timidez que su madre la espera en casa, se despide hasta mañana y sale del aula. María Angélica envía mensaje a Rubén preguntando si terminó clases y por sus planes. No hay noviazgo ni salida acordada.
+- Turno 19: Rubén ignora el mensaje de su madre, alcanza a Saki cerca de la salida y ofrece acompañarla a su casa. Ella declina tímidamente y se despide; continúa hacia la estación. No se establece dirección de su vivienda, salida conjunta ni noviazgo. Mensaje de María Angélica sin respuesta.
