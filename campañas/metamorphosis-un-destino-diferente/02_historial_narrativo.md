@@ -375,3 +375,21 @@ Vaciló antes de añadir, en voz más baja:
 **Saki:** —Podemos almorzar juntos, si quieres... pero preferiría conocerte un poco más antes de responderte.
 
 Apartó su bolso del asiento contiguo.
+
+<!-- Turno 12 -->
+
+**Rubén:** —Vaya, ¿en serio vas a rechazarme?
+
+Saki se puso nerviosa y negó rápidamente con la cabeza.
+
+**Saki:** —N-No... No quería decir eso.
+
+Se quedó mirando su almuerzo, buscando las palabras.
+
+**Saki:** —Es que nunca me habían preguntado algo así. Y no sé si estás hablando en serio...
+
+Tras un breve silencio, señaló el asiento que había dejado libre.
+
+**Saki:** —¿No quieres sentarte?
+
+Volvió a tomar sus palillos, todavía algo nerviosa.
