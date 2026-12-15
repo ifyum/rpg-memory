@@ -5230,3 +5230,33 @@ Su expresión se volvió más seria.
 **Riz:** —¿Qué le has contado exactamente a Legoshi?
 
 Riz aguardó la respuesta. La noticia lo había inquietado, pero las intenciones de Ifyum le resultaban casi tan desconcertantes como la propia investigación.
+
+Turno 76 | Capítulo VII | Día 50, viernes, 17:17–17:25 | Cherryton
+
+**Ifyum:** —Le dije que sabía quién era, pero que no se lo diría. Yo vengo de un mundo donde lo que tú hiciste es perfectamente normal. Sinceramente, estos carnívoros que se reprimen me dan asco.
+
+Riz aflojó los brazos. Al menos comprendía que Legoshi todavía no conocía su identidad.
+
+**Ifyum:** —Si dejaras de tomar esa pastilla y comieras carne... ¿sabes lo fuerte que serías? En fin, cuídate.
+
+El lobo blanco se despidió y comenzó a alejarse.
+
+**Riz:** —Hicaruz.
+
+Ifyum volvió la cabeza.
+
+**Riz:** —No creas que nunca he pensado en cómo sería vivir sin esas pastillas.
+
+El oso dejó escapar una respiración pesada.
+
+**Riz:** —Pero ser fuerte nunca fue lo único que quise.
+
+Ifyum continuó su camino. Riz permaneció allí unos instantes. La advertencia del lobo había sido inesperada, especialmente después de las burlas que habían intercambiado. No sabía si considerar a Ifyum un amigo, pero empezaba a comprender que aquel carnívoro no necesitaba compartir sus sentimientos hacia Tem para mostrarle cierta solidaridad.
+
+### 17:25 — Patio de Cherryton
+
+Al salir del edificio, Ifyum recibió un mensaje de Juno.
+
+**Juno (mensaje):** —Amor, mañana es sábado. ¿Te parece si salimos juntos? Podemos olvidarnos del teatro durante unas horas.
+
+Adjunta al mensaje había una fotografía de ambos durante el festival. Juno había estado revisando las imágenes de aquella noche y había escogido una en la que aparecían sonriendo junto al meteorito.
