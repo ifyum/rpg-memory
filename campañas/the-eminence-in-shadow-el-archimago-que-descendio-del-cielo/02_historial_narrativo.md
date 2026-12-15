@@ -995,3 +995,53 @@ Lutheran observó al recién llegado. Su expresión cordial desapareció durante
 Los guardias presentes permanecieron tensos. Zenon, que ya había experimentado personalmente el poder de Ifyum, no hizo ningún intento por acercarse.
 
 **Lutheran:** —Decidme, señor Ifyum. ¿Qué asuntos os traen hasta nosotros?
+
+## Turno 17
+
+Ifyum miró a Lutheran y después a Zenon. El aspecto del instructor, todavía recuperándose de sus heridas, le recordó la enorme diferencia que existía entre los espadachines de aquel mundo y Shadow.
+
+**Ifyum:** —Shadow tiene Shadow Garden. Yo seré Light y crearé Light Garden.
+
+Lutheran perdió momentáneamente la sonrisa.
+
+**Lutheran:** —¿Shadow Garden? ¿Conocéis a esa organización?
+
+**Ifyum:** —Desde hoy, yo os lidero. Dejaréis esos experimentos estúpidos. Yo os enseñaré a ser más fuertes.
+
+El silencio que siguió a sus palabras fue absoluto.
+
+**Zenon:** —¡¿Pretendes apoderarte del Culto de Diablos?!
+
+El instructor hizo ademán de levantarse, pero Lutheran lo detuvo con una mirada.
+
+**Lutheran:** —Siéntate, Zenon. Ya has demostrado lo que ocurre cuando subestimas a nuestro visitante.
+
+Zenon obedeció de mala gana.
+
+Lutheran volvió a contemplar al archimago. No se trataba de un hombre que acudiera solicitando un puesto dentro de la organización. Acababa de reclamar autoridad sobre ella como si estuviera adquiriendo una propiedad.
+
+**Lutheran:** —Vuestra fuerza resulta indiscutible. Sin embargo, el Culto no existe únicamente para formar espadachines poderosos. Algunos de sus dirigentes llevan siglos persiguiendo la vida eterna.
+
+El anciano se tomó un instante antes de continuar.
+
+**Lutheran:** —¿Afirmáis que podéis ofrecer algo superior a lo que hemos conseguido mediante nuestras investigaciones?
+
+La pregunta tenía un significado especialmente personal para él. Ni siquiera los recursos del Culto habían conseguido librarlo de la enfermedad que deterioraba su cuerpo.
+
+**Zenon:** —¡No podéis hablar en serio! ¡Los Caballeros de la Mesa Redonda jamás aceptarían que un extranjero les diera órdenes!
+
+**Lutheran:** —Probablemente no. Pero tampoco podemos ignorar a alguien que ha sobrevivido a un enfrentamiento de semejante magnitud.
+
+Se volvió hacia uno de los asistentes.
+
+**Lutheran:** —Suspendan los experimentos de esta instalación por el momento. Nadie comenzará otro hasta nueva orden.
+
+El asistente inclinó la cabeza y salió de la estancia. La orden afectaba a aquel establecimiento, no al conjunto del Culto.
+
+**Lutheran:** —Puedo disponer de esta instalación y escuchar vuestra propuesta. No puedo entregaros una organización que no me pertenece. Fenrir dirige nuestra principal facción en Midgar, y los demás miembros de la Mesa Redonda poseen sus propios dominios.
+
+Zenon observó a Lutheran con incredulidad. El hombre que hasta hacía unos minutos lo reprendía por su derrota acababa de considerar seriamente la propuesta de su agresor.
+
+**Lutheran:** —Pero si vuestra magia puede proporcionar aquello que llevamos siglos buscando, entonces tendré motivos para escucharos con mucho interés, señor Light.
+
+Por primera vez, Lutheran utilizó el nuevo nombre del archimago. No había jurado obediencia, pero tampoco había rechazado su pretensión. Su propia ambición y su desesperada búsqueda de una cura acababan de convertir aquella conversación en algo mucho más importante que una simple disputa por el poder.
