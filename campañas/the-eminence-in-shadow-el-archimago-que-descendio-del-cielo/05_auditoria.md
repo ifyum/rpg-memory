@@ -874,3 +874,25 @@ Escrituras:
 - 03_estado_continuidad.md: 2806d3c4867c8a7c23428c8c321ad7a41a7510f5 → 8885b74f3754a390c86d5eadfb3760afa5920a0f; commit 29f4487f97c2883aa73b3629168ad198ce816784; comparación exacta true.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Rectificación del turno 35 y turno 36 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 11, noche, cena y salida del palacio real. Se interpreta la continuación del jugador desde la reacción alternativa de Iris como aceptación de esa rectificación; no se duplica el turno 35.
+Normativa enumerada dinámicamente y recuperada en el turno (últimos 1500 caracteres de cada fuente mostrados, cotejados con textos previamente presentes en conversación):
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (últimos 500 caracteres); prompt original 83e26879489ce8fb4324e87755e0d13c641cf06a (17500–21500 caracteres); historial 08b9811d7ca30b75c9cebbceb5779d745e5137f2 (últimos 3300 caracteres); estado 8885b74f3754a390c86d5eadfb3760afa5920a0f; modificaciones f8f1d9ea26b7e2fbf9043fe8708df8dbee75dfc3; auditoría bc8bdd9c1b8080147c5dd69066916bee96681a7a.
+Búsqueda web efectivamente ejecutada antes de redactar: «The Eminence in Shadow Iris Midgar Klaus Midgar personality royal family loyalty light novel». Resultados visibles:
+- Klaus Midgar/Relationships, https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar/Relationships: Klaus reconoce las limitaciones de Iris, incluido su temperamento.
+- Iris Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar: orgullo y obstinación; uniforme de caballera.
+- Klaus Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar: rey, padre de ambas princesas.
+- Klaus Midgar/Chronology, https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar/Chronology: prudencia frente a la influencia del Culto, cuyo momento de descubrimiento no se precisa.
+Son extractos indexados secundarios, no lectura íntegra de la novela. No se acredita procedimiento matrimonial o de juramento canónico específico. Las condiciones de la oferta son originales de campaña, coherentes con negociación previa; se conserva identidad pública y respuesta condicional del jugador. No se presta todavía juramento formal ni se confirma compromiso. Iris mantiene responsabilidades y carácter firme.
+GATE A: recuperación y búsqueda realizadas, con visualización normativa selectiva indicada.
+Escrituras verificadas:
+- 02_historial_narrativo.md: 08b9811d7ca30b75c9cebbceb5779d745e5137f2 → 7837f13eae8fecd4b35d6a5b4aed47fa90480211; commit 930425bd8d2bf8d8f7dc0d606c15db98ec6bbc6b; exacta true.
+- 03_estado_continuidad.md: 8885b74f3754a390c86d5eadfb3760afa5920a0f → a8ecc83cb80174ef8d57839eda65ec746fcfc670; commit f920cc5cb4a640b305b9a2c4013d93b333aff04b; exacta true.
+- 04_modificaciones.md: f8f1d9ea26b7e2fbf9043fe8708df8dbee75dfc3 → 44336870046e2eb798cf343ddcb079ffad801bde; commit 874d57869234f1efd4345587129f08674ddedb3e; exacta true.
+Persistencia: VERIFICADA.
