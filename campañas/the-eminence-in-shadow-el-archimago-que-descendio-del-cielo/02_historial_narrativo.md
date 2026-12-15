@@ -2360,3 +2360,41 @@ La princesa se volvió hacia él.
 **Iris:** —Y eso me produce cierta curiosidad. Hasta ayer apenas habíamos intercambiado unas palabras. ¿Qué os interesa de mí, Lucien? ¿Mi posición como princesa o la mujer que hay detrás de ella?
 
 Por primera vez durante el paseo, había prescindido de su título nobiliario al dirigirse a él. No parecía una pregunta destinada a evaluar sus servicios para la Corona. Esta vez quería escuchar una respuesta para sí misma.
+
+## Turno 44
+
+**Ifyum:** —La mujer.
+
+La respuesta llegó sin vacilación. Iris pareció sorprendida por su brevedad.
+
+**Iris:** —¿Tan sencillo?
+
+Ifyum sonrió, recordando aquel encuentro sobre los tejados de la capital.
+
+**Ifyum:** —Por supuesto. Aunque supongo que vos esperabais que os trajeran un hombre de verdad.
+
+Iris se detuvo. Aquella expresión le resultaba desagradablemente familiar.
+
+*«Lárgate, mocosa. Traedme un hombre de verdad».*
+
+Recordaba perfectamente las palabras del individuo de la armadura de hueso. Había algo en la voz de Lucien, en su seguridad y en aquella manera de sonreír, que volvía a inquietarla.
+
+**Iris:** —Curiosa elección de palabras.
+
+**Ifyum:** —¿Lo es?
+
+La princesa lo estudió durante unos segundos.
+
+**Iris:** —Hace unos días, un individuo bastante arrogante utilizó una expresión similar conmigo. Os aseguro que no guardo un recuerdo particularmente agradable de él.
+
+Ifyum mantuvo la sonrisa.
+
+**Ifyum:** —Entonces tendré que procurar causaros una impresión diferente.
+
+Iris entrecerró los ojos. No tenía pruebas suficientes para establecer que aquel sanador fuera el hombre de la armadura, pero tampoco estaba dispuesta a descartar la posibilidad.
+
+**Iris:** —Decidme una cosa, Lucien. ¿Qué pensáis de ese extranjero que apareció en nuestra capital y derrotó a varios de nuestros caballeros?
+
+La princesa reanudó el paseo, observándolo de reojo.
+
+**Iris:** —Me interesa especialmente vuestra opinión como sanador. Después de todo, vos habéis atendido a algunos de los hombres que resultaron heridos durante aquellos acontecimientos.
