@@ -2064,3 +2064,61 @@ Después, se dirigió nuevamente a Ifyum.
 **Klaus:** —Hay algo que necesito entender. Cuando afirmáis que vuestra magia es hereditaria, ¿habláis de una predisposición excepcional para aprenderla o de que vuestros hijos podrían nacer con el mismo don curativo que poseéis?
 
 Iris, aunque seguía molesta con su padre, aguardó también la respuesta. Aquella distinción importaba tanto para ella como para el futuro de Midgar.
+
+## Turno 38
+
+### Día 11 — Palacio real de Midgar, noche
+
+Ifyum meditó unos instantes antes de apartar su silla de la mesa.
+
+**Ifyum:** —Mmm... Bueno, ya que estamos hablando de comprometernos, supongo que puedo explicaros algo. Soy un sangre de dragón.
+
+**Klaus:** —¿Un sangre de dragón?
+
+Ifyum se levantó. Su cuerpo comenzó a transformarse ante los ojos de ambos miembros de la familia real. Las escamas rojas cubrieron su piel, su figura adquirió una musculatura mucho más pronunciada y de su espalda surgieron unas grandes alas, que mantuvo recogidas para no alcanzar el mobiliario. Una cola y unos cuernos completaron aquella apariencia dracónica.
+
+Iris se puso en pie inmediatamente, interponiéndose entre su padre y el extranjero. El secretario retrocedió, sobresaltado.
+
+**Iris:** —¡Padre, atrás!
+
+Al escuchar el movimiento de las sillas, dos guardias abrieron las puertas del comedor. Klaus tardó unos segundos en recuperar la voz.
+
+**Klaus:** —¡Esperad!
+
+El rey levantó una mano para detener a los guardias. La criatura no había mostrado hostilidad, y seguía siendo capaz de hablar con ellos.
+
+**Ifyum:** —Esta no es realmente mi verdadera apariencia. Es una habilidad, una bendición.
+
+Iris no apartó los ojos de él. La transformación era demasiado extraordinaria para confundirla con el habitual refuerzo mágico de un espadachín.
+
+**Ifyum:** —Potencia mis capacidades físicas, mi magia, mis reservas de maná, mi regeneración y otras facultades.
+
+Ante la mirada de los presentes, Ifyum recuperó su apariencia humana.
+
+**Ifyum:** —Mi sangre me proporciona una gran facilidad para aprender. Es como poseer una sensibilidad natural hacia la magia.
+
+Klaus hizo una señal a los guardias para que regresaran a sus puestos.
+
+**Klaus:** —Lo que acabáis de presenciar no saldrá de esta estancia. Retiraos. Vos también, secretario.
+
+Cuando las puertas volvieron a cerrarse, Iris permaneció de pie.
+
+**Iris:** —¿Y pretendíais que creyéramos que erais únicamente un sanador?
+
+**Klaus:** —Iris.
+
+**Iris:** —Padre, acabamos de ver a un hombre transformarse en una criatura de enormes proporciones en vuestro propio comedor. Creo que tengo motivos suficientes para hacer esa pregunta.
+
+Klaus contempló a Ifyum con una expresión mucho más seria que al principio de la cena.
+
+**Klaus:** —En efecto. La naturaleza de vuestro linaje merece una explicación. No obstante, agradezco que hayáis decidido mostrárnosla por voluntad propia.
+
+El monarca guardó silencio un momento, reconsiderando las implicaciones de aquella alianza. Iris volvió lentamente a su asiento, aunque no recuperó la tranquilidad anterior.
+
+**Klaus:** —Comprendo ahora que el verdadero valor hereditario del que habláis no se limita a la curación. Vuestra sangre podría otorgar a vuestros descendientes una facilidad excepcional para desarrollar la magia.
+
+**Iris:** —Pero queda algo por aclarar.
+
+La princesa apoyó una mano sobre la mesa.
+
+**Iris:** —Si tuviéramos hijos, ¿heredarían también esa capacidad de transformarse en dragones? ¿O únicamente la afinidad mágica de la que habláis?
