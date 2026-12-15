@@ -735,3 +735,65 @@ Cid había dejado de considerar el encuentro una simple representación. Deseaba
 La energía a su alrededor siguió aumentando.
 
 **Shadow:** —Espero que vuestra confianza no sea una mera ilusión.
+
+## Turno 14
+
+Shadow levantó su espada. El brillo violáceo que rodeaba su figura se hizo tan intenso que las sombras de los edificios desaparecieron.
+
+**Shadow:** —Técnica secreta... I AM ATOMIC.
+
+Un torrente de luz envolvió a Ifyum. El estruendo resonó por toda la capital y el tejado desapareció bajo una nube de polvo y energía.
+
+Durante unos instantes, Shadow no pudo distinguir ninguna figura entre los restos del edificio.
+
+Entonces escuchó una carcajada.
+
+**Ifyum:** —¡JA, JA, JA, JA!
+
+El archimago emergió de la luminosidad todavía de pie. Se quitó el casco de hueso de dragón y dejó al descubierto su larga cabellera negra. Un hilo de sangre descendía desde su frente, recorriendo un lado de su rostro.
+
+La técnica de Shadow había conseguido herirlo.
+
+Y, lejos de indignarse, Ifyum continuaba riéndose.
+
+Cid lo contempló en silencio.
+
+*¿En serio? ¡¿Ha recibido mi Atomic y sigue de pie?!*
+
+La expresión de diversión del joven cambió cuando reconoció una luz semejante a la suya alrededor de la espada dracónica.
+
+Ifyum, recurriendo a su propio dominio de la magia, reprodujo el efecto sobrenatural que acababa de experimentar.
+
+**Ifyum:** —¡Veamos si tú también lo aguantas!
+
+La luz volvió a inundar el distrito.
+
+Shadow reaccionó con todo su poder. Su magia se enfrentó a la del archimago y la figura encapuchada desapareció entre los destellos.
+
+Cuando la claridad disminuyó, Cid estaba apoyado sobre una rodilla entre los escombros. Su vestimenta de slime presentaba amplias zonas deterioradas y tenía sangre en el rostro. Había sobrevivido, pero el impacto había superado sus defensas.
+
+*¡Eso ha dolido de verdad!*
+
+Se incorporó lentamente. Su expresión ya no era la de alguien que controlaba por completo el espectáculo.
+
+---
+
+En una avenida alejada del enfrentamiento, Iris y Alexia contemplaron el segundo resplandor.
+
+**Alexia:** —¿Otra vez?
+
+**Iris:** —¡Que los caballeros continúen la evacuación! ¡Nadie se acerque!
+
+Una agente de Shadow Garden, visiblemente preocupada por lo que acababa de presenciar, abandonó su puesto de observación para comunicar el incidente a la organización.
+
+---
+
+Shadow volvió a materializar su espada negra. Miró a Ifyum, que permanecía con el rostro descubierto y la sangre todavía visible.
+
+**Shadow:** —Habéis conseguido devolverme mi propia técnica.
+
+Por primera vez, Cid tuvo que admitir para sí mismo que la situación excedía todas sus expectativas.
+
+*¿Quién demonios es este hombre?*
+
+Su curiosidad, sin embargo, no había desaparecido.
