@@ -113,3 +113,45 @@ Instructor: —Soy uno de los instructores de la Academia de Espadachines Mágic
 Los estudiantes seguían observando desde las galerías. Entre ellos, Cid escuchaba con una atención que su expresión indiferente disimulaba perfectamente.
 
 Instructor: —¿Podría decirnos quién es y de dónde viene?
+
+Ifyum no prestó atención a los estudiantes que abandonaban el patio. Sin dirigir la mirada hacia Cid, se colocó el casco de su armadura de hueso de dragón.
+
+Ifyum: —Me llamo Ifyum. Vengo de Chile.
+
+El instructor frunció el ceño.
+
+Instructor: —¿Chile?
+
+Miró de reojo al profesor que permanecía junto a él.
+
+Profesor: —No reconozco ese nombre. Quizá sea un territorio de ultramar.
+
+Instructor: —Es posible.
+
+El hombre volvió a contemplar al archimago. El casco terminaba de ocultar sus facciones y acentuaba el aspecto singular de su armadura. Sin embargo, Ifyum había respondido sin mostrar agresividad.
+
+Instructor: —Está usted en la capital del reino de Midgar. Esta institución se dedica a la formación de espadachines mágicos.
+
+Mientras tanto, Cid se había marchado con sus compañeros hacia el interior del edificio, obedeciendo las indicaciones de los profesores como cualquier otro alumno.
+
+Skel: —¡Suspendieron las clases! Espero que también cancelen el próximo examen.
+
+Po: —¿Acabas de ver a un hombre caer del cielo y estás pensando en el examen?
+
+Cid: —Bueno, sería bastante conveniente.
+
+Cid siguió caminando con ellos. Había conseguido mantener intacta su fachada de estudiante insignificante. Ya encontraría otra ocasión para averiguar algo sobre aquel extraño fenómeno.
+
+En el patio, un funcionario de la academia llegó apresuradamente con una libreta.
+
+Funcionario: —La administración ya está informada. ¿Tenemos noticias de algún herido?
+
+Profesor: —Ninguno, por el momento.
+
+El funcionario anotó el nombre de Ifyum y, con cierta vacilación, el de su supuesto país de origen.
+
+Instructor: —Perdone tantas preguntas, señor Ifyum. Comprenderá que no recibimos visitantes del cielo todos los días.
+
+El hombre esbozó una sonrisa algo incómoda.
+
+Instructor: —Podemos conversar en un lugar más tranquilo, si lo prefiere. Aunque antes me gustaría aclarar algo: ¿ha venido voluntariamente a Midgar o su llegada ha sido un accidente?
