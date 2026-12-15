@@ -1225,3 +1225,97 @@ No parecía intimidado. Había dedicado siglos a perfeccionar sus habilidades y 
 Lutheran permaneció junto a Ifyum, dejando claro a quién reconocía ahora como superior.
 
 **Fenrir:** —Decidme, Light. ¿Qué pretendéis obtener de nosotros a cambio de semejante poder?
+
+## Turno 21
+
+Ifyum se encogió de hombros, como si la respuesta fuera evidente.
+
+**Ifyum:** —Enfrentaros a Shadow Garden, vivir eternamente y convertiros en los más poderosos. Aunque no sé qué deseas tú personalmente. Yo quizá quiera un harén de mujeres jóvenes adultas y divertirme peleando. ¿Y tú?
+
+Fenrir permaneció en silencio durante unos segundos antes de soltar una carcajada.
+
+**Fenrir:** —¡Ja, ja, ja! Esperaba encontrarme con otro lunático obsesionado con gobernar el mundo.
+
+Lutheran sonrió discretamente. Zenon, en cambio, parecía desconcertado por la naturalidad con la que Ifyum exponía sus ambiciones.
+
+**Fenrir:** —He vivido durante siglos, Light. He conocido reyes, visto desaparecer familias nobles y derrotado a espadachines que se consideraban invencibles. Pocas cosas consiguen entretenerme actualmente.
+
+El quinto asiento apoyó una mano sobre la empuñadura de su espada.
+
+**Fenrir:** —Pero enfrentarme a adversarios poderosos y continuar perfeccionando mi espada... Eso jamás ha dejado de interesarme.
+
+**Lutheran:** —Nuestro señor pretende sustituir la dependencia de las Perlas de Diablos por el desarrollo de nuestras propias capacidades.
+
+**Fenrir:** —Una propuesta interesante, Gaunt. Especialmente ahora que puedo contemplar sus resultados.
+
+Fenrir volvió a mirar a Ifyum.
+
+**Fenrir:** —No obstante, llevo siglos perfeccionando mi esgrima. No entregaría mi autoridad a alguien sin conocer personalmente sus capacidades.
+
+Su sonrisa se ensanchó.
+
+**Fenrir:** —¿Qué os parece un enfrentamiento amistoso? Si realmente sois tan poderoso como aseguran los informes, quizá encuentre una razón para abandonar la Mesa Redonda.
+
+Zenon palideció.
+
+**Zenon:** —¡¿Aquí?!
+
+**Lutheran:** —Preferiría conservar nuestra instalación intacta, gracias.
+
+Fenrir soltó otra carcajada.
+
+**Fenrir:** —Por supuesto. Sería lamentable destruir nuestro futuro lugar de reunión.
+
+El antiguo espadachín parecía considerablemente más interesado en Ifyum que cuando había llegado. La posibilidad de vivir sin depender de las perlas era tentadora, pero encontrar a alguien capaz de superar siglos de experiencia marcial despertaba en él un entusiasmo mucho más personal.
+
+**Fenrir:** —Demostradme que todavía tengo algo que aprender, Light.
+
+## Turno 22
+
+Ifyum no cambió de posición. Ni siquiera llevó la mano a la empuñadura de su espada.
+
+**Ifyum:** —Adelante.
+
+Fenrir lo contempló durante un instante.
+
+**Fenrir:** —¿No vais a desenvainar?
+
+Al comprobar que el archimago permanecía inmóvil, el quinto asiento sonrió y desenvainó Bloodfang, una espada de dimensiones desproporcionadas respecto a su figura.
+
+**Lutheran:** —Zenon, será mejor que nos apartemos.
+
+Una intensa luz rojiza envolvió a Fenrir. El aire de la estancia vibró cuando su espada chocó contra la armadura dracónica de Ifyum.
+
+El impacto hizo resonar las paredes.
+
+Ifyum permaneció exactamente donde estaba.
+
+**Zenon:** —Otra vez...
+
+Reconocía aquella escena. Sus propios ataques habían resultado igualmente inútiles aquella mañana, pero ahora quien empuñaba la espada era uno de los integrantes de la Mesa Redonda.
+
+Fenrir examinó su arma. No había conseguido atravesar la protección del extranjero.
+
+**Fenrir:** —Interesante. No recuerdo haber encontrado jamás un material semejante.
+
+Su apariencia comenzó a cambiar. El rostro juvenil dio paso al de un anciano, mientras su presencia mágica se intensificaba de forma extraordinaria.
+
+La sonrisa de Lutheran desapareció.
+
+**Lutheran:** —Está liberando su verdadero poder...
+
+Fenrir volvió a atacar. Durante unos instantes, destellos carmesíes llenaron la estancia. Su esgrima, refinada durante siglos, habría resultado abrumadora para la mayoría de los espadachines de Midgar.
+
+La armadura de Ifyum resistió. El suelo presentó pequeñas grietas, pero el archimago no retrocedió ni desenvainó.
+
+Fenrir detuvo finalmente su espada. Lejos de enfurecerse, comenzó a reír.
+
+**Fenrir:** —¡Magnífico! ¡Ahora entiendo por qué Gaunt está tan interesado en vos!
+
+Contempló a Ifyum con una expresión mucho más seria.
+
+**Fenrir:** —Aunque esa armadura es extraordinaria, no he venido únicamente a comprobar su resistencia. Quiero conocer vuestra espada, vuestra magia... aquello que os ha permitido enfrentaros a Shadow.
+
+Lutheran cruzó los brazos, satisfecho. Por primera vez en mucho tiempo, veía a Fenrir tratar a otro espadachín como a un adversario digno de su atención.
+
+**Fenrir:** —Ahora mostradme de qué sois capaz, Light.
