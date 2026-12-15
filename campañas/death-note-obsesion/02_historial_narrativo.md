@@ -2088,3 +2088,31 @@ Guardó el diario y volvió a buscarlo.
 **Misa:** —Buenas noches, amor.
 
 Esta vez lo dijo en español, orgullosa de recordar lo que había practicado.
+
+*Martes, 1 de junio de 2004. 22:15. Residencia de Ifyum.*
+
+**Ifyum:** —Te amo.
+
+La abrazó al acomodarse para dormir. Misa levantó la cabeza, le dio un beso y volvió a recostarse junto a él.
+
+**Misa:** —Yo también te amo, cariño. Muchísimo.
+
+***Pensamientos de Misa:*** *«¡Esta vez me lo ha dicho sin que se lo pidiera! Hace unas semanas ni siquiera tenía una llave de esta casa. Ahora vivimos juntos y hablamos de nuestro futuro. Ojalá mis padres hubieran podido conocerlo».*
+
+Poco después, Misa se quedó dormida entre sus brazos.
+
+---
+
+*Miércoles, 2 de junio de 2004. 07:10.*
+
+Misa se despertó antes de que sonara el despertador. Permaneció unos minutos junto a Ifyum antes de levantarse y preparar el desayuno.
+
+Cuando él llegó a la cocina, encontró a Misa con su libro de español abierto junto a dos tazas de café.
+
+**Misa:** —¡Buenos días, mi amor!
+
+Lo saludó en español y, satisfecha con su pronunciación, le mostró una fotografía de ambos que había escogido para colocar en un marco.
+
+**Misa:** —Estaba pensando que podríamos ponerla en la sala. Todavía hay muy pocas fotografías nuestras en casa.
+
+***Pensamientos de Misa:*** *«Quiero que esta casa tenga recuerdos de los dos. Que, dentro de muchos años, podamos mirar esa fotografía y recordar cómo empezó todo».*
