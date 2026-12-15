@@ -1669,3 +1669,60 @@ En el salón se encontraban varios comerciantes, aristócratas y algunas mujeres
 **Celestine:** —Lord Aurelmont, ¿es cierto que vuestra especialidad permite tratar enfermedades que nuestros sanadores consideran incurables?
 
 La recepción acababa de comenzar. Por primera vez desde su llegada a aquel mundo, Ifyum podía conversar con la sociedad de Midgar sin llevar una armadura ni tener una espada desenvainada.
+
+## Turno 29
+
+### Día 3 — Una petición inesperada
+
+Después de la recepción, Ifyum regresó a la instalación de Light Garden. A la mañana siguiente, antes de comenzar otra sesión de entrenamiento, encargó a Lutheran, Fenrir y Zenon que preparasen una relación de mujeres adultas destacadas de aquel mundo.
+
+Zenon regresó con varias hojas. Fenrir, que había contribuido con sus conocimientos sobre otros reinos, se acomodó en una silla.
+
+**Zenon:** —Empezaré por la más conocida en Midgar: la princesa Iris. Es una mujer adulta, reconocida por su talento con la espada.
+
+**Lutheran:** —Aunque dudo que vuestra primera impresión ante ella haya sido la mejor, mi señor.
+
+Fenrir soltó una risita.
+
+**Fenrir:** —También está Annerose Nichtsehen, una espadachina de Velgalta. Y Beatrix, la elfa a la que llaman la Diosa de la Guerra. Su reputación se extiende mucho más allá de nuestras fronteras.
+
+Lutheran añadió tres nombres procedentes de antecedentes antiguos. No tenían información fiable sobre su situación actual.
+
+| Nombre conocido | Información disponible |
+|---|---|
+| Iris Midgar | Primera princesa de Midgar. |
+| Annerose Nichtsehen | Espadachina de Velgalta. |
+| Beatrix | Espadachina elfa de fama legendaria. |
+| Zinaida | Antigua militar de Velgalta. |
+| Karen von Herzog | Espadachina de familia noble, vinculada antiguamente al Culto. |
+| Olga | Antigua combatiente de Velgalta. |
+| Mary | Cazadora de vampiros mencionada en relatos antiguos. |
+| Elisabeth | Legendaria Reina de la Sangre, a la que se daba por desaparecida. |
+
+**Lutheran:** —Debo advertiros que algunos de estos antecedentes son incompletos. No podemos confirmar dónde se encuentran todas ellas ni su situación personal.
+
+Ifyum repasó tranquilamente los nombres.
+
+**Ifyum:** —Bueno, voy a tratar de sumar a todas estas a mi harén.
+
+Se encogió de hombros.
+
+Zenon levantó la mirada del informe. Lutheran dejó la pluma sobre la mesa.
+
+**Zenon:** —¿A todas?
+
+**Fenrir:** —¡Ja, ja, ja! ¡Y yo que creía que mis ambiciones eran excesivas!
+
+El espadachín señaló el nombre de Beatrix con un dedo.
+
+**Fenrir:** —Esa mujer es famosa por su amor a la espada. Me encantaría conocerla también, aunque por motivos bastante diferentes a los vuestros.
+
+**Lutheran:** —En cuanto a la princesa Iris, vuestra identidad como sanador podría brindar una ocasión para conocerla en circunstancias más... civilizadas.
+
+**Zenon:** —Puedo presentaros en algún acto de la nobleza si surge la oportunidad. Pero la princesa tiene un carácter difícil y no suele mostrar demasiado interés por los pretendientes.
+
+Fenrir se levantó y formó una pequeña esfera de maná sobre su palma.
+
+**Fenrir:** —En fin, mi señor. Vos tenéis vuestro proyecto y yo el mío. ¿Continuamos con la lección? Anoche estuve practicando la compresión y creo que he conseguido mejorar.
+
+La esfera era notablemente más pequeña que la del día anterior, aunque su luminosidad se mantenía estable.
