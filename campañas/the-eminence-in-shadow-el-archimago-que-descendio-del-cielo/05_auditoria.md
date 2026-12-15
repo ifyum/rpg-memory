@@ -295,3 +295,29 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 2a0b8f36befa27fa107894545a4eef1fa2811736; nuevo c28621e0af77c0ba9df06f7e965d1b3998bf2b80; commit 05e54d5bb6cc261c6eee7f98caa3af858b73c8d0.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Incidencia de apertura de wiki suplida por resultados y fuente editorial accesible.
+
+## Turno 12 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana avanzada, tejado comercial de Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto visible inicial, apartados 1–19); 02_historial_narrativo.md d748195e183766518388ee561d269253f3d6dd61 (final pertinente); 03_estado_continuidad.md c28621e0af77c0ba9df06f7e965d1b3998bf2b80; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 1a23217b49d01f7d08e6f96161ee87d18d7405da. Archivos recuperados mediante conector, con visualización selectiva.
+Búsquedas web efectivamente ejecutadas:
+- The Eminence in Shadow light novel volume 1 Cid Shadow slime sword Zenon combat magic control Yen Press
+- The Eminence in Shadow official Shadow Cid character slime sword anime Zenon episode 5
+Resultados recuperados:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial del volumen 1; premisa y ambición de Cid.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1; refinamiento secreto del control mágico y equipo de slime.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cid_Kagenou — vestimenta de slime de Shadow.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_5 — precedente de superioridad de Shadow frente a Zenon y versatilidad marcial, no acontecimiento ya ocurrido en esta campaña.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — reputación del instructor y confrontación canónica posterior.
+Se consultaron resultados de búsqueda, no el texto íntegro del volumen. El combate contra Ifyum es original; se conserva la superioridad del protagonista establecida expresamente en el apartado 11 sin volver incompetente a Cid. La reacción al conocimiento previo del alias y el testigo de Shadow Garden son inferencias narrativas. No se atribuyen daños, hechizos nuevos ni transformación al protagonista.
+GATE A: recuperación y búsqueda realizadas, continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior d748195e183766518388ee561d269253f3d6dd61; nuevo 11de9e2c49955923c5d3822f1ea7d52e3fde007d; commit 3bc2fb41eb991c0722f1e21cdc92a0c8b8ec3840.
+- 03_estado_continuidad.md: anterior c28621e0af77c0ba9df06f7e965d1b3998bf2b80; nuevo 79b0815e39ee44ca39fe892cabc357e45cb0376a; commit 886c4420e20ed70dfcf2a8dde054b02b45cb9aea.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
