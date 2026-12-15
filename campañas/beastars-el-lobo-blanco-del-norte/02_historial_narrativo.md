@@ -5062,3 +5062,57 @@ Mientras tanto, el teléfono de Ifyum vibró.
 **Juno (mensaje):** —¡Buenas noches, amor! Mañana tenemos nuestra primera lectura juntos. No olvides el libreto. ❤️
 
 En la habitación 701, Legoshi permaneció despierto un rato más, pensando en aquel lobo que había crecido en circunstancias tan distintas de las suyas. Le inquietaba su pasado, pero también le intrigaba que hubiese sido capaz de adaptarse a Cherryton.
+
+Turno 72 | Capítulo VII: El escenario vacío | Días 47–50 | Cherryton
+
+### Día 47, martes — La nueva obra
+
+Las clases transcurrieron con normalidad. Por la tarde, Ifyum y Juno acudieron al auditorio con sus libretos.
+
+La primera lectura conjunta duró casi dos horas. Juno demostró que no se había limitado a memorizar sus frases: había preparado distintas maneras de interpretar las emociones de su personaje. Ifyum se adaptó con facilidad a sus variaciones, mientras Bill aportaba una energía que contrastaba con la actuación de ambos.
+
+Al terminar, Sanu cerró su carpeta.
+
+**Sanu:** —Confirmaremos el reparto. Hicaruz y Juno interpretarán a los protagonistas. Bill, tu personaje será fundamental para el conflicto de la obra.
+
+**Bill:** —¡Más le vale tener buenas escenas!
+
+**Juno:** —¡Lo conseguimos, amor!
+
+Juno abrazó a Ifyum, satisfecha. Algunos compañeros se acercaron para felicitarlos. Riz también lo hizo, con su habitual cordialidad, sin mencionar sus conversaciones privadas.
+
+### Día 49, jueves — Un asunto pendiente
+
+Mientras el club recuperaba su ritmo, Legoshi tuvo un encuentro con Rokume, la vigilante de Cherryton. La serpiente le habló de la investigación inconclusa por la muerte de Tem y le pidió ayuda para esclarecerla.
+
+Legoshi aceptó. Sus dudas acerca de Ifyum no habían desaparecido, pero tampoco tenía pruebas que lo relacionaran con aquel caso. Su conversación con el lobo blanco seguía siendo privada.
+
+### Día 50, viernes, 16:20 — El próximo Beastar
+
+Durante los ensayos empezaron a circular noticias sobre una reunión del consejo interespecies. La ausencia de Louis había complicado la elección de un candidato de Cherryton, y se había planteado que resolver el asesinato de Tem sería motivo para otorgar el título de Beastar.
+
+**Bill:** —¿En serio? ¿Después de todo este tiempo?
+
+**Dom:** —Eso es lo que están diciendo. Todavía no sabemos cómo se aplicará.
+
+Juno, que estaba sentada junto a Ifyum, cerró su libreto.
+
+**Juno:** —Hasta hace unos días había estudiantes que decían que yo podía ser candidata. Ahora parece que todo depende de encontrar al responsable de lo que le ocurrió a Tem.
+
+La loba frunció el ceño, pensativa.
+
+**Juno:** —No quiero que me elijan únicamente porque Louis haya desaparecido. Quiero conseguirlo por mis propios méritos.
+
+El ensayo continuó. Poco antes de que terminara, Legoshi se acercó a Ifyum mientras Juno practicaba con las demás actrices.
+
+**Legoshi:** —Hicaruz, ¿tienes un momento?
+
+Esperó a que estuvieran apartados de los demás.
+
+**Legoshi:** —He estado pensando en lo que me contaste aquella noche. Hay algo que quisiera preguntarte, pero no tiene que ver con tu pasado.
+
+El gris bajó la voz.
+
+**Legoshi:** —¿Alguna vez has notado algo extraño entre los miembros del club desde lo de Tem?
+
+A unos metros, Riz y otros integrantes del equipo técnico seguían recogiendo los materiales del ensayo. Legoshi todavía no sabía que Ifyum ya había mantenido varias conversaciones con el oso sobre aquel asunto.
