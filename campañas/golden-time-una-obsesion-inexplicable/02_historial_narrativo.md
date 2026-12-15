@@ -827,3 +827,63 @@ Su padre suspiró. La conocía demasiado bien como para creer que una simple pro
 Kōko subió a su habitación y envió el mensaje antes de cambiarse.
 
 **Kōko (mensaje):** —¡Ya estoy en casa! Viernes a las 19:30. Y mañana quiero volver a verte. Te quiero. ♡
+
+**Ifyum (mensaje):** —Yo también te quiero. Ya te extraño. ❤️
+
+Kōko leyó la respuesta y se dejó caer sobre la cama, abrazando una almohada.
+
+**Kōko (mensaje):** —¡No me digas esas cosas cuando acabo de llegar a casa! Ahora tengo todavía más ganas de volver contigo. Buenas noches, amor. ♡
+
+Antes de dormir, colocó la llave del apartamento junto a su teléfono.
+
+---
+
+*Jueves, 8 de abril de 2010. Universidad.*
+
+Durante el descanso del mediodía, Mitsuo encontró a Kōko particularmente animada.
+
+**Mitsuo:** —¿Te fue bien con aquel hombre?
+
+**Kōko:** —¡Maravillosamente! Ahora es mi novio.
+
+**Mitsuo:** —¿Ya?
+
+**Kōko:** —¿Por qué te sorprende tanto?
+
+**Mitsuo:** —Porque hace cuatro días querías casarte conmigo.
+
+**Kōko:** —Bueno, tendrás que buscarte otra esposa.
+
+Banri soltó una carcajada. Mitsuo negó con la cabeza, entre divertido y desconcertado.
+
+**Mitsuo:** —Créeme, no supone ningún problema.
+
+Los dos muchachos continuaron hablando sobre las actividades universitarias. Kōko aprovechó el resto del descanso para decidir qué prepararía aquella tarde.
+
+---
+
+*16:45. Apartamento de Ifyum, Nakano.*
+
+Rubén estaba trabajando cuando escuchó girar la llave en la cerradura.
+
+**Kōko:** —¡Ya llegué, amor!
+
+Apareció con dos bolsas del supermercado. Al verlo frente a los monitores, dejó las compras en la cocina y se acercó para darle un beso en la mejilla.
+
+**Kōko:** —Tranquilo, sé que todavía estás trabajando. Voy a preparar algo para cenar.
+
+Durante la siguiente hora, Kōko consultó una receta, buscó los utensilios y preparó un curry japonés. Tuvo que preguntarle una vez dónde guardaba las ollas, pero por lo demás se entretuvo sola.
+
+A las seis, cuando Rubén terminó su jornada, encontró la mesa preparada para dos.
+
+**Kōko:** —¡Bienvenido a casa! Aunque técnicamente nunca has salido de ella.
+
+Se rio de su propia ocurrencia y le sirvió un plato.
+
+**Kōko:** —He pensado que mañana, antes de ir a casa de mis padres, podríamos encontrarnos aquí. Así iremos juntos.
+
+Mientras cenaban, recibió un mensaje de su madre recordándole que la cena del viernes estaba confirmada y preguntando si Rubén tenía alguna alergia alimentaria.
+
+Kōko levantó la mirada.
+
+**Kōko:** —Mamá quiere saber si hay algo que no puedas comer. Y, por cierto, todavía no les he dicho que tengo una llave de tu apartamento. Si se enteran mañana, seguramente harán otra ronda de preguntas.
