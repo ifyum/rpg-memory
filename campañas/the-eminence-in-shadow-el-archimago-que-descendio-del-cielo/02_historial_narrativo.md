@@ -156,40 +156,46 @@ El hombre esbozó una sonrisa algo incómoda.
 
 Instructor: —Podemos conversar en un lugar más tranquilo, si lo prefiere. Aunque antes me gustaría aclarar algo: ¿ha venido voluntariamente a Midgar o su llegada ha sido un accidente?
 
+## Turno 3 — versión rectificada
+
 Ifyum dejó escapar un suspiro de fastidio bajo el casco.
 
-Ifyum: —¡Pero qué mierda! Llego así y me interrogáis. ¡Sois una panda de pusilánimes!
+**Ifyum:** —¡Pero qué mierda! Llego así y me interrogáis. ¡Sois una panda de pusilánimes!
 
-Alzó una mano. Un resplandor azulado envolvió sus dedos y, antes de que el instructor pudiera responder, un relámpago de energía mágica salió de su palma.
+Alzó la mano y lanzó un relámpago mágico contra el instructor.
 
-El estruendo sacudió el patio.
+El hombre reaccionó por instinto. Su cuerpo se envolvió en energía mágica, pero su defensa no fue suficiente para detener el impacto. Cayó al suelo entre chispas, incapaz de levantarse.
 
-El instructor salió despedido y cayó sobre las losas, inconsciente. El otro profesor retrocedió sobresaltado, mientras el funcionario dejó caer su libreta.
+El otro profesor desenvainó inmediatamente su espada.
 
-Profesor: —¡Profesor! ¿Me escucha?
+**Profesor:** —¡Una agresión dentro de la academia de Midgar! ¿Es consciente de lo que acaba de hacer?
 
-Se arrodilló junto a su compañero. Al comprobar que todavía respiraba, llamó a los trabajadores que permanecían bajo la galería.
+La energía mágica recorrió su hoja. No comprendía cómo aquel desconocido había producido semejante fenómeno, pero tampoco iba a permanecer impasible ante la agresión de un compañero.
 
-Profesor: —¡Necesitamos asistencia médica!
+Otros profesores acudieron al escuchar el estruendo. Mientras atendían al herido, comenzaron a sonar las campanas de alarma.
 
-Las exclamaciones de los estudiantes volvieron a llenar el edificio. Esta vez no había curiosidad en sus voces, sino miedo. Los profesores apresuraron la evacuación del patio.
+En el interior de la academia, Skel palideció.
 
-En el interior, Cid y sus compañeros escucharon el estruendo.
+**Skel:** —¡Esto ya no parece una suspensión de clases!
 
-Po: —¡¿Ahora qué ocurre?!
+**Po:** —¡Vámonos de aquí, Cid!
 
-Skel: —¡Te dije que ese tipo era peligroso!
+**Cid:** —Sí, tienes razón. No quiero acabar en medio de una pelea entre espadachines.
 
-Cid: —Supongo que tendremos que esperar a que los profesores nos digan algo.
+Los acompañó sin protestar. Sin embargo, la expresión de miedo que había ensayado tantas veces ocultaba una creciente fascinación.
 
-Cid continuó acompañándolos. El ruido había despertado nuevamente su interés, pero no había presenciado el ataque y desconocía lo que había sucedido.
+*Un desconocido aparece desde el cielo, utiliza una magia que jamás había visto y desafía a una academia entera... ¡Esto se está poniendo interesante!*
 
-Entretanto, la noticia de que el desconocido había agredido a un instructor comenzó a circular entre los responsables de la academia.
+No necesitaba revelar su identidad. Por el momento, seguiría siendo Cid Kagenō, el estudiante mediocre.
 
-El profesor que atendía al herido miró a Ifyum desde el suelo. Su expresión había cambiado por completo.
+En el patio, el profesor mantuvo su espada desenvainada. Su compañero seguía en el suelo, atendido por los demás.
 
-Profesor: —¡Si no desea responder a nuestras preguntas, no lo haga! ¡Pero deje que atendamos a este hombre!
+**Profesor:** —¡Deje sus armas y cese toda manifestación mágica! ¡Queda bajo arresto hasta que los caballeros de Midgar esclarezcan este incidente!
 
-Dos empleados se acercaron al instructor inconsciente, visiblemente nerviosos.
+La orden no estaba respaldada por ninguna certeza de que pudiera someter a Ifyum. El profesor desconocía por completo la verdadera magnitud de su poder.
 
-Nadie volvió a interrogar al archimago. La prioridad de los presentes era atender al herido y proteger a los estudiantes. La aparición celestial acababa de convertirse en un incidente que las autoridades del reino difícilmente podrían ignorar.
+Entretanto, el informe de la agresión comenzó a circular por la academia. Zenon Griffey, uno de sus instructores de esgrima más reconocidos, recibió noticia del incidente.
+
+La aparición de un hombre capaz de manifestar una magia desconocida merecía su atención.
+
+Y no exclusivamente por sus responsabilidades académicas.
