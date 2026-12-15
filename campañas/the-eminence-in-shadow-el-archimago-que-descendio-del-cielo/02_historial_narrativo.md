@@ -2544,3 +2544,37 @@ El monarca hizo deslizar el borrador hacia Ifyum.
 **Klaus:** —¿Deseáis que vuestros futuros hijos pertenezcan a la casa Aurelmont, o que los hijos de esta unión lleven el apellido Midgar?
 
 Iris levantó la mirada. Aquella cuestión tenía implicaciones que iban mucho más allá de los preparativos de una boda.
+
+## Turno 49
+
+**Ifyum:** —No tengo ningún problema en adoptar el apellido de mi futura esposa, ni en que mis hijos lo lleven también. Además, os conviene más. Después de todo lo que me vais a conceder, prefiero garantizar los beneficios de la Corona. ¿No es así?
+
+Klaus dejó la pluma sobre el escritorio. La respuesta parecía haberle complacido.
+
+**Klaus:** —En efecto. No esperaba que estuvierais dispuesto a renunciar al uso de vuestro apellido con tanta facilidad.
+
+**Ifyum:** —No tengo especial apego a esas cuestiones.
+
+**Klaus:** —Entonces, de celebrarse el matrimonio, seríais Lucien Midgar. Vuestro título de conde y el dominio de Valdrec serían independientes del apellido. Los derechos de sucesión al trono, naturalmente, constituirían un asunto distinto.
+
+El rey indicó al secretario que incorporara aquella disposición al borrador de las capitulaciones.
+
+Iris contempló al hombre que hacía apenas unos minutos había amenazado con destruir su reino. La facilidad con la que ahora hablaba de favorecer a la Corona le resultaba desconcertante.
+
+**Iris:** —Qué generoso por vuestra parte, lord Aurelmont.
+
+Klaus no advirtió el significado que encerraba aquella respuesta.
+
+**Klaus:** —Sin duda, Iris. La posibilidad de que nuestros descendientes conserven el nombre de Midgar y posean una afinidad mágica excepcional merece nuestra consideración.
+
+El secretario reunió los documentos.
+
+**Klaus:** —Os enviaré una copia de las condiciones económicas y territoriales para que podáis revisarlas antes de la investidura. No veo necesidad de prolongar esta audiencia por hoy.
+
+Iris se adelantó ligeramente.
+
+**Iris:** —Padre, cuando lord Aurelmont se retire, quisiera hablar con vos sobre mis obligaciones en la Orden.
+
+**Klaus:** —Por supuesto, hija.
+
+La princesa mantenía la compostura, pero no había olvidado lo ocurrido en los jardines. Mientras el rey daba por concluida la audiencia, ella comprendía que tendría que reconsiderar cuidadosamente el futuro que hasta aquella mañana había imaginado para sí misma.
