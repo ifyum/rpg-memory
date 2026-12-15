@@ -2078,3 +2078,53 @@ Ranma se colocó frente a Ryōga.
 **Ranma:** —Bueno, ¿qué te parece, hermano? ¿Podemos resolver esto aquí?
 
 Ryōga también volvió la mirada hacia Ifyum. A pesar de toda su impaciencia, no había olvidado que aquel hombre lo había recibido, alimentado y comenzado a enseñar.
+
+### La fuerza no lo es todo
+
+*18:35. Dojo Tendō.*
+
+**Ifyum:** —Vas a perder, Ryōga. Te falta equilibrio. Has concentrado demasiado tu entrenamiento en la fuerza y la resistencia. Tu preparación está desbalanceada.
+
+Ryōga abrió los ojos, sorprendido.
+
+**Ryōga:** —¡¿Cómo que voy a perder?! ¡He entrenado durante meses!
+
+**Ifyum:** —No estoy diciendo que seas débil. Al contrario, tienes una fuerza extraordinaria. Pero eso no significa que hayas desarrollado todas tus capacidades por igual.
+
+Ranma sonrió de oreja a oreja.
+
+**Ranma:** —¡Hasta mi hermano se ha dado cuenta!
+
+**Ifyum:** —Y tú tampoco eres un artista marcial completo, Ranma. No te entusiasmes tanto.
+
+La sonrisa del muchacho desapareció.
+
+**Akane:** —¡Bien dicho!
+
+Genma se acomodó junto a Sōun, interesado en escuchar la evaluación de su hijo mayor.
+
+**Genma:** —El muchacho tiene una constitución impresionante. No conviene subestimarlo.
+
+Ryōga miró sus manos. Le molestaba recibir semejante pronóstico precisamente del hombre cuya fuerza había admirado aquella tarde.
+
+**Ryōga:** —Entonces... ¿cree que entrenando en este dojo podría superar a Ranma?
+
+**Ifyum:** —Podrías convertirte en un artista marcial mucho más completo. Superarlo dependerá de ti.
+
+**Ranma:** —¡Oye, que yo también voy a seguir entrenando!
+
+**Ryōga:** —¡No pienso quedarme atrás!
+
+Sōun se acarició el bigote, satisfecho al ver cómo la rivalidad entre ambos empezaba a convertirse también en una motivación para aprender.
+
+**Ryōga:** —Pero primero quiero enfrentarme a él. Aunque pierda, quiero comprobar hasta dónde he llegado.
+
+Esta vez lo dijo sin gritar. Su mirada seguía siendo desafiante, pero había algo distinto en su actitud: por primera vez estaba dispuesto a considerar que quizá necesitaba cambiar su manera de entrenar.
+
+**Kasumi:** —¡La cena está lista!
+
+Ranma volvió la cabeza hacia la cocina.
+
+**Ranma:** —¿Podemos dejarlo para después de comer?
+
+**Ryōga:** —¡¿OTRA VEZ VAS A HACERME ESPERAR?!
