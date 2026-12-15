@@ -1023,3 +1023,18 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 7c5d6b397e7f3c4840efd4fb65da5a1d2ecf13f6; blob 4bf203a0456d1b5e9819bdb0943f664da9d5f854; commit 5ae21bd186e2d9dd4b736b39987599e7b723cb9e; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 73fb95f56feb81970103b28c8b4003116b9a589b; blob 6d8bc59ce47b079d86b231d43a4697227170d35e; commit 5e7bacc2b898755145906ddcddd073a5ea738bfd; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 76 — 2026-12-15
+Campaña BEASTARS — El lobo blanco del norte. Día 50, 17:17–17:25, Cherryton.
+Normativa enumerada y recuperada en main, SHA coincidentes; extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (19,49,55,91,93,94); 02_historial_narrativo.md 4bf203a0456d1b5e9819bdb0943f664da9d5f854 (75); 03_estado_continuidad.md 6d8bc59ce47b079d86b231d43a4697227170d35e (73–75); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 9c5f9b4666cc3edbb08b5feb0b001077d33cf0d8.
+Búsqueda web real ejecutada antes de redactar: «Beastars Riz Tem bear strength suppressants Legoshi personality anime». Extractos devueltos: https://beastars.fandom.com/wiki/Riz (Riz: fuerza y racionalización de muerte de Tem); https://beastars.fandom.com/wiki/Episode_19 (Episode 19: conversación de Riz y Tem sobre supresores); https://en.wikipedia.org/wiki/List_of_Beastars_characters (List of Beastars characters: obligación de supresores ficticios para osos de más de dos metros y efectos adversos); https://beastars.fandom.com/wiki/Riz/History (Riz/History: vínculo con Tem y conflicto con Legoshi). Se inspeccionaron extractos, no páginas completas. No se altera medicación de Riz ni se adelanta revelación canónica. Diálogos y mensaje de Juno originales; se interpreta error de dictado como «si dejaras de tomar esa pastilla». Foto compatible con acontecimiento previo; propuesta de salida, no aceptación automática. Recuperación y búsqueda efectuadas; normativa visible en extractos, con SHA coincidentes.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 4bf203a0456d1b5e9819bdb0943f664da9d5f854; blob c91e69195eca52613f666bbb598ff65a56fb168a; commit 91017d2c7058e157810ee3ca9f2eac0bf8fbafed; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 6d8bc59ce47b079d86b231d43a4697227170d35e; blob 7908349ea1ce42b2063b6e7fc6b2e598ac555a3b; commit 23cfee38c272d9d5c167f08ec4aa14738610ded1; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
