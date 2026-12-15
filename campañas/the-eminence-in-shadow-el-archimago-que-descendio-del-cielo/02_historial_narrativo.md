@@ -155,3 +155,41 @@ Instructor: —Perdone tantas preguntas, señor Ifyum. Comprenderá que no recib
 El hombre esbozó una sonrisa algo incómoda.
 
 Instructor: —Podemos conversar en un lugar más tranquilo, si lo prefiere. Aunque antes me gustaría aclarar algo: ¿ha venido voluntariamente a Midgar o su llegada ha sido un accidente?
+
+Ifyum dejó escapar un suspiro de fastidio bajo el casco.
+
+Ifyum: —¡Pero qué mierda! Llego así y me interrogáis. ¡Sois una panda de pusilánimes!
+
+Alzó una mano. Un resplandor azulado envolvió sus dedos y, antes de que el instructor pudiera responder, un relámpago de energía mágica salió de su palma.
+
+El estruendo sacudió el patio.
+
+El instructor salió despedido y cayó sobre las losas, inconsciente. El otro profesor retrocedió sobresaltado, mientras el funcionario dejó caer su libreta.
+
+Profesor: —¡Profesor! ¿Me escucha?
+
+Se arrodilló junto a su compañero. Al comprobar que todavía respiraba, llamó a los trabajadores que permanecían bajo la galería.
+
+Profesor: —¡Necesitamos asistencia médica!
+
+Las exclamaciones de los estudiantes volvieron a llenar el edificio. Esta vez no había curiosidad en sus voces, sino miedo. Los profesores apresuraron la evacuación del patio.
+
+En el interior, Cid y sus compañeros escucharon el estruendo.
+
+Po: —¡¿Ahora qué ocurre?!
+
+Skel: —¡Te dije que ese tipo era peligroso!
+
+Cid: —Supongo que tendremos que esperar a que los profesores nos digan algo.
+
+Cid continuó acompañándolos. El ruido había despertado nuevamente su interés, pero no había presenciado el ataque y desconocía lo que había sucedido.
+
+Entretanto, la noticia de que el desconocido había agredido a un instructor comenzó a circular entre los responsables de la academia.
+
+El profesor que atendía al herido miró a Ifyum desde el suelo. Su expresión había cambiado por completo.
+
+Profesor: —¡Si no desea responder a nuestras preguntas, no lo haga! ¡Pero deje que atendamos a este hombre!
+
+Dos empleados se acercaron al instructor inconsciente, visiblemente nerviosos.
+
+Nadie volvió a interrogar al archimago. La prioridad de los presentes era atender al herido y proteger a los estudiantes. La aparición celestial acababa de convertirse en un incidente que las autoridades del reino difícilmente podrían ignorar.
