@@ -2766,3 +2766,69 @@ Iris leyó una copia del informe. No necesitaba que nadie le explicara cómo aqu
 Por su parte, en Mitsugoshi, Gamma recibió noticias de la futura ruta comercial y solicitó a sus empleados que estudiaran las posibilidades de negocio que ofrecía Valdrec.
 
 El proyecto comenzaba a llamar la atención fuera de las montañas.
+
+## Turno 53
+
+### Días 24 a 30 — Condado de Valdrec
+
+Durante la siguiente semana, Ifyum continuó trabajando en sus tierras y formando a sus discípulos. Lutheran se ocupó de los contratos y suministros, mientras Fenrir supervisaba al personal de la organización.
+
+El camino comercial quedó transitable. Los primeros carruajes comenzaron a atravesar el macizo, y la administración del condado preparó el registro de las primeras recaudaciones. En el castillo quedaron habilitadas las dependencias necesarias para residir y recibir visitas, aunque la decoración y las obras secundarias continuaban. Las instalaciones de investigación de Light Garden recibieron nuevo equipamiento.
+
+Zenon regresó a la capital para atender sus obligaciones en la academia, sin interrumpir su vinculación con Ifyum.
+
+### Academia de Espadachines Mágicos de Midgar
+
+**Skel:** —¡Vamos, Cid! Una apuesta es una apuesta.
+
+**Po:** —Tienes que declararte a la princesa Alexia.
+
+Cid contempló a sus amigos con expresión resignada. Una confesión destinada al fracaso encajaba perfectamente con el papel de estudiante insignificante que llevaba tanto tiempo cultivando.
+
+Sin embargo, cuando finalmente se presentó ante Alexia, las cosas no salieron como esperaba.
+
+**Alexia:** —De acuerdo. Acepto.
+
+Cid parpadeó.
+
+**Cid:** —¿Perdón?
+
+Alexia sonrió. Su compromiso concertado con Zenon seguía vigente, y aquel estudiante de escasa posición social le proporcionaba una excelente oportunidad para manifestar su descontento.
+
+La noticia de la inesperada pareja se propagó rápidamente por la academia.
+
+### Palacio real
+
+**Iris:** —¿Un estudiante de la casa Kagenō?
+
+**Alexia:** —Sí. ¿Algún problema?
+
+Iris dejó sobre la mesa el informe que estaba leyendo.
+
+**Iris:** —Tienes un compromiso concertado con lord Griffey.
+
+**Alexia:** —Lo recuerdo perfectamente, hermana. Precisamente por eso.
+
+Iris suspiró. Entre sus propias negociaciones matrimoniales y la actitud de Alexia, las cuestiones dinásticas comenzaban a resultar particularmente incómodas para ambas.
+
+### Día 30 — Castillo de Valdrec
+
+Zenon llegó al condado con noticias de la capital. Encontró a Ifyum y Lutheran revisando el avance de las obras.
+
+**Zenon:** —Maestro, la princesa Alexia ha iniciado una relación con un estudiante de la academia. Cid Kagenō, hijo de un barón. Parece que pretende utilizarlo para oponerse a nuestro compromiso.
+
+Fenrir soltó una carcajada.
+
+**Fenrir:** —¡Vaya! El prestigioso instructor real desplazado por un estudiante.
+
+Zenon le dirigió una mirada molesta.
+
+**Zenon:** —No es eso lo que me preocupa. Desde que suspendimos las investigaciones anteriores, algunos de mis antiguos superiores han comenzado a exigir explicaciones. No todos están satisfechos con los cambios que estamos introduciendo.
+
+Lutheran dejó de escribir.
+
+**Lutheran:** —Era de esperar. El resto del Culto no está bajo nuestra autoridad.
+
+**Zenon:** —Así es. Por eso he querido informaros personalmente. No sabemos todavía qué decidirán hacer.
+
+En el exterior del castillo, los trabajadores continuaban sus labores. Valdrec prosperaba, pero los acontecimientos de la capital empezaban a seguir un rumbo propio.
