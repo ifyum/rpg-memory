@@ -1493,3 +1493,39 @@ Su expresión se volvió más animada.
 **Fenrir:** —¡Precisamente por eso pienso aprender!
 
 El antiguo espadachín permaneció frente a Ifyum, dispuesto a recibir el mismo hechizo que había transformado a Lutheran.
+
+## Turno 26
+
+**Ifyum:** —Iba a dejarte con la edad que aparentaba tu ilusión, unos diecisiete años. Pero ya que quieres veinticinco...
+
+El archimago comenzó a trazar runas luminosas con el índice. Fenrir permaneció inmóvil mientras los símbolos se cerraban a su alrededor.
+
+La energía mágica recorrió su organismo. Las arrugas desaparecieron, su espalda recuperó la rectitud y su musculatura volvió a adquirir el vigor de su juventud. Cuando las runas se extinguieron, ante Ifyum se encontraba un hombre de veinticinco años, de cabello plateado.
+
+Fenrir contempló sus manos y cerró los puños. Después realizó unos movimientos con los brazos, sorprendido por la naturalidad con la que respondía su cuerpo.
+
+**Fenrir:** —Extraordinario. No tengo que recurrir a la magia para ocultar mi edad.
+
+**Lutheran:** —Bienvenido a los veinticinco, Fenrir.
+
+**Fenrir:** —¡Ja, ja, ja! ¡Quién habría imaginado que terminaríamos siendo jóvenes otra vez!
+
+Su experiencia marcial permanecía intacta. No había adquirido conocimientos adicionales ni aumentado automáticamente sus reservas mágicas, pero había recuperado su condición física juvenil.
+
+Zenon contempló a los dos hombres rejuvenecidos. Aquella segunda demostración disipaba cualquier duda que todavía pudiera albergar sobre la capacidad de Light.
+
+**Fenrir:** —Mi señor, mañana convocaré a los responsables de mi facción. Quiero saber cuántos están dispuestos a seguirme. No tiene sentido continuar nuestras investigaciones sobre Diablos como si nada hubiera cambiado.
+
+**Lutheran:** —Y yo tendré que regresar a casa. Mi hija debe de estar preocupada por mi ausencia.
+
+Fenrir lo miró de arriba abajo.
+
+**Fenrir:** —Me gustaría presenciar su reacción cuando te vea.
+
+**Lutheran:** —Te aseguro que no será tan divertido para mí.
+
+Zenon aprovechó el momento para dirigirse nuevamente al archimago.
+
+**Zenon:** —Señor Light, sigo esperando vuestra respuesta. ¿Me permitiréis formar parte de vuestra organización?
+
+El instructor, que aquella misma mañana había intentado detener a Ifyum en la academia, aguardó esta vez con una actitud considerablemente más respetuosa.
