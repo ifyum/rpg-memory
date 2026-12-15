@@ -2116,3 +2116,39 @@ Lo saludó en español y, satisfecha con su pronunciación, le mostró una fotog
 **Misa:** —Estaba pensando que podríamos ponerla en la sala. Todavía hay muy pocas fotografías nuestras en casa.
 
 ***Pensamientos de Misa:*** *«Quiero que esta casa tenga recuerdos de los dos. Que, dentro de muchos años, podamos mirar esa fotografía y recordar cómo empezó todo».*
+
+*Miércoles, 2 de junio de 2004. 07:15. Residencia de Ifyum.*
+
+**Ifyum:** —Claro, puedes poner cosas y decorar sin preguntarme. Esta es tu casa también.
+
+Misa dejó la fotografía sobre la mesa y sonrió.
+
+**Ifyum:** —Y recuerda que apenas llevamos una semana desde que hicimos pública nuestra relación. Tenemos mucho tiempo para llenarla de fotos. Quizá tendremos que comprar un álbum, porque no podremos ponerlas todas enmarcadas en la casa.
+
+**Misa:** —¡Un álbum! ¡Me encanta la idea!
+
+Se acercó a Ifyum y lo abrazó por detrás.
+
+***Pensamientos de Misa:*** *«Nuestra casa… Me gusta tanto escucharlo decir eso. Antes venía de visita y siempre tenía que despedirme. Ahora puedo comprar cosas para nosotros, decorar la sala y esperar a que vuelva del trabajo».*
+
+**Misa:** —Compraré uno grande. Y escribiré debajo de cada fotografía dónde estábamos y qué hicimos ese día.
+
+Le dio un beso antes de volver a su desayuno.
+
+---
+
+*18:40. Residencia de Ifyum.*
+
+Al regresar del trabajo, Misa trajo un álbum de cubierta negra, varios marcos y algunas fotografías impresas. Colocó en la sala una de las imágenes de su entrevista conjunta, en la que aparecían tomados de la mano.
+
+En la primera página del álbum escribió: «Ifyum y Misa — Nuestros recuerdos».
+
+También reservó unas páginas para las fotografías de la futura visita de los padres de Ifyum.
+
+***Pensamientos de Misa:*** *«Cuando vengan sus padres, quiero que vean lo feliz que soy aquí. Me encantaría tener una fotografía de los cuatro juntos».*
+
+Mientras organizaba las imágenes, se detuvo ante una de las fotografías que él le había permitido tomar la primera noche que compartieron casa. Decidió conservarla en el álbum, en lugar de exhibirla.
+
+Cuando volvió a reunirse con Ifyum, llevaba el álbum entre las manos.
+
+**Misa:** —¡Mira, amor! Ya tenemos nuestras primeras páginas. Y este sábado quiero que salgamos a algún sitio bonito para hacernos más fotografías.
