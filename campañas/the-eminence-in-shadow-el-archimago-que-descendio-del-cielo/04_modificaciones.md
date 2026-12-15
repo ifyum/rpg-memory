@@ -31,3 +31,6 @@ El jugador aporta tres referencias visuales y aclara que la transformación most
 
 ## 2026-12-15 — Turno 52: construcción territorial y recursos
 El jugador aclara que Ifyum puede escanear y excavar con magia, procesar materiales y delegar labores mágicas en discípulos según sus conocimientos; Light Garden dispone de recursos organizativos importantes. No imponer métodos manuales ni microgestión, resumir obras rutinarias y movilizar recursos disponibles sin inventar cantidades ilimitadas ni asumir control de todos los Rounds. Interpretar «imagen» como magia por contexto; minerales no especificados con precisión se desarrollan narrativamente. No modificar capacidades previas ni el prompt original.
+
+## 2026-12-15 — Turno 57: enseñanza diferenciada
+Fenrir avanza a mayor ritmo por experiencia milenaria y reservas de maná; no esperar al resto para impartir nuevas lecciones. Evaluar progresos individualmente sin dominio automático. Segunda lección iniciada en turno 57.
