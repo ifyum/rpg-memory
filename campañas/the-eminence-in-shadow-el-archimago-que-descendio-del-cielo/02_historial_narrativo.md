@@ -2998,3 +2998,45 @@ El monarca hizo colocar sobre la mesa un borrador de las capitulaciones.
 Klaus entrelazó las manos sobre la mesa.
 
 **Klaus:** —Confío en que podamos alcanzar un acuerdo satisfactorio para nuestra casa y para la vuestra.
+
+## Turno 58
+
+### Día 35 — Palacio real de Midgar
+
+Ifyum cruzó las piernas y dirigió la mirada hacia Iris.
+
+**Ifyum:** —Bueno, mientras tengamos hijos, no tengo problema con que continuéis siendo caballera. Pero tengo una pregunta. Cuando llegue el momento de la sucesión, ¿qué sucederá? ¿No os corresponderá gobernar como reina? ¿Me dejaréis entonces todo el poder a mí?
+
+Klaus dejó de examinar los documentos. La conversación acababa de adquirir una dimensión política mucho más importante.
+
+**Ifyum:** —Creo que es hora de madurar y considerar qué es más importante: vuestra carrera como caballera o vuestro deber con el reino.
+
+Iris frunció el ceño.
+
+**Iris:** —No considero que proteger Midgar con mi espada sea incompatible con mis responsabilidades como princesa.
+
+**Klaus:** —Sin embargo, el conde plantea una cuestión legítima, Iris. Gobernar un reino exige mucho más que dirigir una orden de caballería.
+
+La princesa guardó silencio durante unos instantes.
+
+**Iris:** —Si algún día debo asumir la Corona, cumpliré con mis obligaciones. Pero eso no significa que vaya a entregar toda mi autoridad a mi esposo.
+
+Klaus asintió lentamente.
+
+**Klaus:** —Lucien, aceptar el apellido Midgar os integraría en nuestra dinastía, pero no os convertiría automáticamente en soberano. Otra cuestión sería la autoridad que se os concediera mediante las capitulaciones matrimoniales o una futura disposición de la Corona.
+
+El rey se levantó y caminó hacia la ventana.
+
+**Klaus:** —Reconozco vuestro talento administrativo. Lo que habéis conseguido en Valdrec constituye una demostración considerable de vuestras capacidades. No descartaría que asumierais responsabilidades importantes en el gobierno del reino.
+
+Iris miró a su padre.
+
+**Iris:** —¿Estáis considerando concederle autoridad sobre el gobierno?
+
+**Klaus:** —Estoy considerando el futuro de nuestra dinastía, hija. Si contraéis matrimonio, ambos tendréis responsabilidades que estarán por encima de vuestras preferencias personales.
+
+El monarca regresó a la mesa y miró directamente a Ifyum.
+
+**Klaus:** —Decidme, conde. ¿Estáis interesado en ejercer como rey consorte con atribuciones de gobierno o aspiraríais a compartir la autoridad de la Corona con Iris cuando llegue el momento de mi sucesión?
+
+Iris permaneció atenta a vuestra respuesta. Aquello ya no era una simple negociación matrimonial, sino una discusión sobre el futuro gobierno de Midgar.
