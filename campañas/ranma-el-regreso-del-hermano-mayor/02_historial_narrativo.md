@@ -2206,3 +2206,51 @@ Desde el corredor llegó la voz de Ryōga.
 Kasumi suspiró, sonriendo.
 
 **Kasumi:** —Por aquí, Ryōga-kun. Por aquí.
+
+### Cinco días después
+
+*Martes 22 al viernes 25 de septiembre de 1987.*
+
+Durante los días siguientes, Ifyum mantuvo su rutina de entrenamiento y publicidad por Nerima. Las consultas sobre el dojo aumentaron y Furinkan aprobó el programa piloto, cuyas clases comenzarían el martes siguiente. Los preparativos se resolvieron sin alterar la vida familiar.
+
+Con el permiso de Sōun, Ryōga permaneció como invitado hasta el sábado. Recuperó fuerzas y practicó la percepción del ki junto a Ranma y Akane. Ranma consiguió repetir su breve manifestación luminosa; Ryōga logró distinguir su propia energía con mayor claridad y Akane mejoró su concentración. Ninguno dominaba todavía el Hadōken.
+
+En Furinkan, Kunō pidió información sobre las futuras clases, alegando que un espadachín de su categoría debía conocer todas las disciplinas dignas de estudio.
+
+Kasumi y Nodoka continuaron con los preparativos de la boda. Por las noches, Kasumi e Ifyum compartieron momentos tranquilos tomando té después de cenar, mientras el ruido de los entrenamientos se convertía nuevamente en parte de la vida de la residencia Tendō.
+
+***
+
+### El día del duelo
+
+*Sábado, 26 de septiembre de 1987. 15:30. Montañas al oeste de Tokio.*
+
+Después de las clases de la mañana, Ifyum, Ranma y Ryōga emprendieron la excursión acordada. Akane quiso acompañarlos para presenciar el combate y Kasumi preparó comida para el grupo.
+
+Al llegar a una explanada de montaña, el aire fresco y el rumor de las hojas sustituyeron el bullicio de Nerima.
+
+Ryōga dejó su mochila sobre una roca y contempló a Ranma.
+
+**Ryōga:** —Por fin. Esta vez hemos llegado los dos.
+
+**Ranma:** —Porque has venido con nosotros. Si hubieras salido solo, probablemente estarías en Hokkaidō.
+
+**Ryōga:** —¡Cállate!
+
+Akane dejó la cesta de comida junto a Ifyum.
+
+**Akane:** —Espero que después de esto dejen de discutir por lo menos durante un día.
+
+**Ranma:** —Eso depende de él.
+
+Ifyum examinó el lugar y se dirigió a ambos.
+
+**Ifyum:** —Bien. Han tenido tiempo de descansar. Quiero ver hasta dónde han llegado como artistas marciales, no una pelea sin control. Yo supervisaré el encuentro.
+
+Ranma se adelantó con una sonrisa confiada. Ryōga respiró profundamente y dejó su paraguas junto a la mochila.
+
+**Ryōga:** —Ranma, llevo mucho tiempo esperando este momento.
+
+**Ranma:** —Pues aquí me tienes.
+
+Ambos quedaron frente a frente. Akane observó desde el lado de Ifyum, expectante. El duelo todavía no había comenzado.
