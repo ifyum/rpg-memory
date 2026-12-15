@@ -2398,3 +2398,33 @@ Iris entrecerró los ojos. No tenía pruebas suficientes para establecer que aqu
 La princesa reanudó el paseo, observándolo de reojo.
 
 **Iris:** —Me interesa especialmente vuestra opinión como sanador. Después de todo, vos habéis atendido a algunos de los hombres que resultaron heridos durante aquellos acontecimientos.
+
+## Turno 45
+
+Ifyum ladeó ligeramente la cabeza.
+
+**Ifyum:** —Que quizá, cuando os lancen un puñetazo, deberíais cubriros la cara.
+
+Iris se detuvo en seco.
+
+**Iris:** —¿Qué habéis dicho?
+
+Durante unos segundos, la princesa contempló al sanador en absoluto silencio. Recordó el golpe que había recibido sobre aquel tejado y la indiferencia con la que su adversario había vuelto a sentarse.
+
+**Iris:** —Primero lo de un hombre de verdad y ahora esto...
+
+Volvió a examinar sus facciones. El parecido que había advertido durante su primera audiencia adquiría de pronto una importancia muy distinta. También estaba aquella transformación dracónida que había presenciado la noche anterior.
+
+**Iris:** —Decidme, ¿quién os contó que aquel hombre me golpeó en el rostro?
+
+La princesa se cruzó de brazos. Su expresión había perdido cualquier rastro de diversión.
+
+**Iris:** —Porque empiezo a tener la desagradable impresión de que no es la primera vez que conversamos.
+
+Miró alrededor. Los guardias del palacio permanecían a cierta distancia, fuera del alcance de una conversación normal.
+
+**Iris:** —Ayer me asegurasteis que no nos habíamos visto antes. Voy a daros la oportunidad de responderme nuevamente.
+
+Sus ojos rojos se clavaron en los de Ifyum.
+
+**Iris:** —¿Sois vos el hombre de la armadura de hueso?
