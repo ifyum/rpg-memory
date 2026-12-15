@@ -1,4 +1,4 @@
-# Estado de continuidad — turno 3
+# Estado de continuidad — turno 4
 
 - Fecha narrativa: principios de abril, primer día de educación secundaria superior; año exacto sin fijar. Japón, instituto de nombre no establecido, clase 1-B, alrededor de las 10.
 - Rubén: estudiante extranjero, misma edad escolar que Saki, condición y personalidad según prompt; familia acomodada, sin coche propio, sin empleo ni empresas. Sin dados ni estadísticas. Sus padres lo acompañaron a la ceremonia; su madre pidió aviso si se queda después de clases.
@@ -9,3 +9,4 @@
 - Adaptación no sexual de drama escolar. Los nombres de secundarios, aula y actividad son elementos originales.
 - Turno 2: Rubén dijo a Saki que era linda y preguntó si tenía novio; ella respondió que no, se mostró sorprendida y redirigió la conversación al recorrido escolar. No hay cambio de relación ni consentimiento romántico. Biblioteca probablemente en segundo piso. Kenta salió con su compañero.
 - Turno 3: Rubén bromeó sobre su apariencia y la respuesta de Saki; ella aclaró que no lo considera feo, que apenas lo conoce y que no sabe responder a ese tipo de preguntas. No se establece atracción. Salieron al pasillo; un cartel indica que la biblioteca fue trasladada al edificio contiguo. Aoi y su compañera propusieron recorrer juntos ese tramo; Saki asintió, falta respuesta de Rubén.
+- Turno 4: Rubén se presentó a la compañera de Aoi y preguntó por sus preferencias generales. Miyu Nakamura, personaje original, conoce a Aoi desde secundaria, valora la conversación tranquila; Aoi valora el sentido del humor. Sin relación romántica establecida. Los cuatro cruzan al edificio contiguo; Saki comparte su afición por la lectura tras pregunta de Aoi.
