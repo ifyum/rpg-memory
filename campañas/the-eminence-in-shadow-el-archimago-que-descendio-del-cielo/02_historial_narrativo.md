@@ -295,3 +295,57 @@ En el interior de la institución, entretanto, un funcionario completaba un info
 La noticia ya no podía quedar reducida a los rumores de los estudiantes.
 
 Ifyum había alcanzado la ciudad. Zenon seguía tras él, y las autoridades comenzaban a hacerse presentes.
+
+## Turno 6
+
+Ifyum continuó caminando. La insistencia de Zenon comenzaba a resultar molesta.
+
+Sin desenvainar la espada, el archimago manifestó un hechizo de su repertorio.
+
+*Fire Bolt, nivel diez.*
+
+Una esfera de fuego surgió a su lado y se precipitó contra Zenon mientras Ifyum seguía contemplando los edificios de la capital.
+
+**Zenon:** —¡¿Qué clase de magia es...?!
+
+El caballero se envolvió en energía mágica. El impacto desbordó su defensa y una llamarada iluminó la avenida. Zenon terminó tendido sobre el pavimento, con la espada fuera de su alcance y la ropa chamuscada. Todavía estaba consciente, pero había perdido la capacidad de continuar el enfrentamiento.
+
+Por primera vez desde que había salido de la academia, no tuvo nada que decir.
+
+Los caballeros que acudían al incidente se encontraron con una escena desconcertante: uno de los espadachines más reconocidos de Midgar había sido derrotado por un desconocido que ni siquiera había interrumpido su paseo.
+
+**Caballero:** —¡Es Lord Griffey! ¡Sigue vivo!
+
+Zenon intentó incorporarse, pero acabó apoyándose nuevamente sobre el suelo.
+
+**Zenon:** —Ese desgraciado...
+
+La aparición de semejante individuo ya no representaba únicamente una humillación personal. Si realmente poseía un sistema mágico desconocido, su existencia podía tener un valor extraordinario para el Culto. Sin embargo, en aquel momento Zenon apenas podía mantenerse consciente.
+
+Mientras tanto, Ifyum avanzaba por las calles de Midgar.
+
+La ciudad presentaba una curiosa mezcla de arquitectura señorial y desarrollo industrial. Había comercios con grandes escaparates, carruajes, edificios de varias plantas y, por encima de algunos tejados, columnas de vapor procedentes de instalaciones más modernas.
+
+No era exactamente el mundo medieval que su primer vistazo a la academia podía haber sugerido.
+
+A su paso, los ciudadanos se apartaban. Algunos cerraban sus negocios; otros observaban desde las ventanas. La noticia de la agresión se propagaba mucho más deprisa que cualquier explicación sobre el origen del extranjero.
+
+Poco después, en una dependencia de la Orden de Caballeros, un oficial compareció ante Iris Midgar.
+
+**Oficial:** —Alteza, tenemos un incidente en la academia. El desconocido que apareció esta mañana ha herido a un instructor y acaba de derrotar a Zenon Griffey.
+
+**Iris:** —¿A Zenon?
+
+La princesa dejó los documentos que estaba examinando.
+
+**Oficial:** —Los testigos hablan de magia eléctrica y de fuego. No sabemos a qué nación pertenece.
+
+Iris se levantó de inmediato.
+
+**Iris:** —Que atiendan a los heridos. No permitiré que esto se extienda por la capital.
+
+La princesa se dispuso a intervenir personalmente. Zenon no era un espadachín cualquiera, y la noticia de su derrota merecía ser tomada en serio.
+
+En la avenida, entretanto, Ifyum alcanzó una zona comercial más amplia. Los escaparates exhibían telas, artículos de uso doméstico y productos que sugerían una economía bastante más desarrollada de lo que cabría esperar de un reino medieval.
+
+Los caballeros presentes mantenían la vigilancia. La noticia de lo sucedido a Zenon había puesto fin a cualquier expectativa de una detención sencilla, pero el reino no había renunciado a intervenir.
