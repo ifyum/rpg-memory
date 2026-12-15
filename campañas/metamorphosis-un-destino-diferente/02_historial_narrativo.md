@@ -129,3 +129,31 @@ Saki examinó el cartel y después su propia hoja.
 **Aoi:** —¡Tienes razón! Menos mal que te encontramos. ¿Vamos juntos hasta allí?
 
 Saki asintió discretamente y miró a Rubén, esperando saber si también le parecía bien.
+
+<!-- Turno 4 -->
+
+Rubén se volvió hacia la compañera de Aoi.
+
+**Rubén:** —¿Qué tal? Soy Rubén. ¿Eres amiga de Aoi?
+
+**Chica:** —Soy Miyu Nakamura. Estudiamos juntas durante la secundaria.
+
+**Rubén:** —¿Y cómo les gustan los chicos?
+
+Miyu parpadeó, sorprendida. Aoi soltó una pequeña carcajada.
+
+**Aoi:** —¡Vaya! No pierdes el tiempo, Barrera-kun.
+
+**Miyu:** —Pues... prefiero a alguien con quien pueda conversar tranquilamente. Pero ahora mismo me interesa más encontrar la biblioteca.
+
+**Aoi:** —A mí me gusta la gente con sentido del humor.
+
+Saki permaneció al lado de ellas, escuchando en silencio. Aoi reparó en el plano que llevaba.
+
+**Aoi:** —Yoshida, ¿te gusta leer?
+
+**Saki:** —S-Sí. Bastante.
+
+**Miyu:** —Entonces quizás conozcas alguna novela interesante. Últimamente no encuentro nada que me guste.
+
+Mientras cruzaban hacia el edificio contiguo, Saki comenzó a hablarles, todavía con cierta timidez, sobre los libros que había leído durante las vacaciones.
