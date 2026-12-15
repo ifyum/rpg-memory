@@ -1934,3 +1934,65 @@ Sacó una libreta.
 **Profesor:** —También podemos informar a las familias sobre su dojo, por si desean continuar allí fuera del horario escolar. ¿Qué condiciones tendría usted para colaborar con nosotros?
 
 A poca distancia, Ranma y Ryōga seguían discutiendo sobre quién conseguiría dominar primero el Hadōken. Kunō, en cambio, observaba sus propias manos con una expresión inusualmente reflexiva.
+
+### La espada que dividió el cielo
+
+*Lunes, 21 de septiembre de 1987. 17:12. Instituto Furinkan.*
+
+**Ifyum:** —Sí, pero antes... Kunō, préstame tu espada de madera.
+
+El capitán del club de kendō se volvió hacia él.
+
+**Kunō:** —¿Deseas demostrar también tu habilidad con la espada? ¡Muy bien! Te concederé el honor de utilizar mi bokutō.
+
+Ifyum recibió la espada y regresó al centro del espacio reservado para la exhibición. Los alumnos que comenzaban a marcharse se detuvieron.
+
+Una luz azulada envolvió la madera. Ranma reconoció inmediatamente aquella energía.
+
+**Ranma:** —¡Está usando ki otra vez!
+
+Ifyum miró una extensa nube que ocultaba el sol de la tarde. La espada describió un arco luminoso y una media luna de energía sobrenatural ascendió hacia el cielo.
+
+La nube se dividió en dos. Sus bordes comenzaron a dispersarse hasta dejar una amplia abertura por la que descendió la luz del sol, iluminando el patio de Furinkan.
+
+Nadie aplaudió inmediatamente. Todos estaban mirando hacia arriba.
+
+**Ryōga:** —¡Ha cortado una nube!
+
+**Akane:** —¡Con una espada de madera!
+
+Kunō permaneció inmóvil, con una expresión de absoluta incredulidad.
+
+Ifyum dejó disiparse la luminosidad y le devolvió el bokutō intacto.
+
+**Ifyum:** —Lo que acaban de ver no depende de la espada. La impregné con mi ki. Es la misma energía que utilicé para el Hadōken, pero manifestada a través de un objeto.
+
+Kunō examinó cuidadosamente su espada.
+
+**Kunō:** —¿Afirmas que semejante prodigio procede de tu energía espiritual y no de una espada legendaria?
+
+**Ifyum:** —Exactamente. Es tu misma espada de madera.
+
+El joven espadachín miró de nuevo el cielo.
+
+**Kunō:** —¡Extraordinario! ¡Una técnica digna del camino de la espada! Saotome, quizá deba reconsiderar mi opinión sobre tus enseñanzas.
+
+**Ranma:** —¡Ja! ¡Ahora resulta que también quieres aprender de mi hermano!
+
+**Kunō:** —¡No confundas mi interés por la excelencia marcial con una admiración hacia ti, miserable Saotome!
+
+Nabiki observó a los estudiantes que rodeaban al profesor para preguntar cómo incorporarse a las futuras clases.
+
+**Nabiki:** —A este ritmo, vamos a necesitar una libreta bastante más grande.
+
+***
+
+En el exterior del instituto, algunos vecinos también habían visto la extraña abertura entre las nubes. Sin embargo, desconocían su origen.
+
+El profesor de educación física tardó unos segundos en recuperar el hilo de la conversación.
+
+**Profesor:** —Saotome-san... después de esto, creo que tendré que hablar personalmente con el subdirector. Tenemos mucho interés en contar con usted.
+
+Ifyum volvió junto a él, mientras Kunō seguía contemplando su bokutō como si acabara de descubrir que había tenido un tesoro entre las manos durante toda su vida.
+
+**Profesor:** —Bien. Respecto a esas dos sesiones semanales, me gustaría conocer sus condiciones.
