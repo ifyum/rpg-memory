@@ -1603,3 +1603,69 @@ Lutheran le aseguró que se encontraba bien. Sherry, aliviada, empezó enseguida
 No le habló del Culto, de Light Garden ni de la muerte y resurrección de Fenrir. Para Sherry, su padre acababa de recuperarse gracias a un descubrimiento mágico extraordinario.
 
 Y para Lutheran, aquella misma explicación podía convertirse en el comienzo de una nueva reputación pública para Ifyum.
+
+## Turno 28
+
+### Día 2 — El nacimiento de la casa Hicaruz
+
+A la mañana siguiente, Ifyum guardó su armadura, espada y escudo dracónicos en su almacenamiento dimensional. En su lugar, vistió una camisa blanca, un chaleco negro y un abrigo de corte aristocrático con bordados dorados.
+
+**Ifyum:** —Me presentaré como Light Hicaruz, un noble extranjero especializado en magia curativa. No mostraré mi armadura en público. Sería demasiado evidente.
+
+Lutheran, que había regresado a la instalación, asintió.
+
+**Lutheran:** —Una excelente elección. Mi recuperación respaldará vuestra reputación como sanador.
+
+**Ifyum:** —Conseguidme una familia que me reconozca como pariente. Y preparad un emblema para mi casa.
+
+Fenrir había consultado a varios de sus conocidos entre la nobleza. Una de ellos, la condesa adulta Elara de Veyrane, había accedido a respaldar la presentación de Light como un pariente lejano de una rama extranjera de su familia, la casa Hicaruz. A cambio, deseaba conocer personalmente al hombre que había rejuvenecido a Lutheran.
+
+**Fenrir:** —La casa Veyrane posee una residencia en la capital. Su condesa organizará una recepción privada esta noche.
+
+Lutheran desplegó un boceto sobre la mesa. El escudo mostraba un sol dorado de ocho rayos dentro de un círculo plateado, sobre un campo negro.
+
+**Lutheran:** —La casa Hicaruz. He pensado que este emblema sería apropiado para vuestro nombre.
+
+**Ifyum:** —Bien. Ahora dejemos los asuntos nobiliarios y empecemos con vuestra formación.
+
+### Primera jornada de entrenamiento
+
+Fenrir y Zenon se mostraron particularmente entusiasmados. Lutheran preparó un cuaderno para registrar lo que aprendiera.
+
+Ifyum dedicó la mañana a enseñarles a percibir y estabilizar su propia energía mágica. El ejercicio consistía en formar pequeñas esferas luminosas de maná y conservar su forma sin desperdiciar energía.
+
+Fenrir logró mantener una esfera estable antes que los demás, gracias a su extensa experiencia. Zenon generó una esfera mayor, pero le costó mantenerla uniforme. Lutheran, aunque menos destacado en aquella práctica, comenzó a identificar y registrar las diferencias.
+
+**Ifyum:** —No os he pedido que hagáis la esfera más grande. Os he pedido que la controléis. La potencia vendrá después.
+
+**Zenon:** —Entendido...
+
+Al terminar la sesión, los tres habían comprendido el ejercicio, aunque ninguno dominaba todavía los fundamentos al nivel necesario para practicar el rejuvenecimiento.
+
+**Fenrir:** —¡Volver a ser un aprendiz! Hacía siglos que no me sentía así.
+
+Después del entrenamiento, Fenrir se marchó para reunirse con los responsables de su facción. Algunos se mostraron receptivos ante su nueva propuesta; otros exigieron explicaciones. La incorporación de toda la facción a Light Garden todavía estaba lejos de resolverse.
+
+---
+
+### Residencia Veyrane — Esa noche
+
+La condesa Elara de Veyrane, una mujer de veintinueve años, viuda, de cabello castaño oscuro y ojos verdes, recibió personalmente a Lutheran y a Ifyum.
+
+Llevaba un vestido azul profundo y observaba con evidente curiosidad al recién llegado.
+
+**Elara:** —Debo admitir, señor Barnett, que todavía me cuesta creer que seáis vos.
+
+**Lutheran:** —Os presento a mi amigo, lord Light Hicaruz. Él es el responsable de mi recuperación.
+
+**Elara:** —Entonces los rumores son ciertos. Resulta que tenemos un sanador extraordinario en la familia.
+
+La condesa le ofreció la mano cortésmente.
+
+**Elara:** —Bienvenido a Midgar, lord Hicaruz.
+
+En el salón se encontraban varios comerciantes, aristócratas y algunas mujeres adultas de distintas familias nobles. La aparición de Lutheran rejuvenecido despertó inmediatamente su interés. Entre los invitados se encontraba también lady Celestine Arven, una noble de veintisiete años que administraba las propiedades de su familia y había acudido por motivos comerciales.
+
+**Celestine:** —Lord Hicaruz, ¿es cierto que vuestra especialidad permite tratar enfermedades que nuestros sanadores consideran incurables?
+
+La recepción acababa de comenzar. Por primera vez desde su llegada a aquel mundo, Ifyum podía conversar con la sociedad de Midgar sin llevar una armadura ni tener una espada desenvainada.
