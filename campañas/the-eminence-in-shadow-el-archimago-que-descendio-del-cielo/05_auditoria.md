@@ -203,3 +203,23 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior a76a4477283df5e28b27e450ef3508f94110fdf2; nuevo 25c19ec412b2a13b4ef6e0298929e76089caba69; commit 5ac36560dce42ce33c5f96ecdd8582c4c513b35d.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Incidencia menor de apertura de fuente secundaria, información disponible en resultados de búsqueda.
+
+## Turno 8 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana, tejado de edificio comercial de Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (segunda lectura, apartados 7–11, 16, 39 y reglas narrativas pertinentes); 02_historial_narrativo.md f7e9b76bcf40b39b56bbce0d3ff8ee3fac7bb82c; 03_estado_continuidad.md 25c19ec412b2a13b4ef6e0298929e76089caba69; 04_modificaciones.md d0ad97febed7a57feb84ef2812b29b63919fe76a; 05_auditoria.md 5814b6b1f6d1b54c0f15eabf978eec99e0be0802.
+Búsquedas ejecutadas:
+- The Eminence in Shadow Iris Midgar character official knight princess academy attack episode 9 Iris
+- site:shadow-garden.jp/1st/ アイリス ミドガル キャラクター
+Resultados: https://shadow-garden.jp/1st/story/ (sinopsis oficial, contexto de actividades de Iris); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (primera princesa, espadachina destacada); https://the-eminence-in-shadow.fandom.com/wiki/Episode_5 (precedente de intervención personal y orden de retirada de caballeros ante peligro); https://the-eminence-in-shadow.fandom.com/wiki/Episode_9 (intervención limitada por circunstancias mágicas del ataque a academia); https://the-eminence-in-shadow.fandom.com/wiki/Episode_19 (sentido de responsabilidad y frustración por limitaciones). Consulta de resultados de búsqueda, no lectura completa de novelas. Se utiliza precedentes como referencias de conducta, sin adelantar acontecimientos. Golpe de Iris, resistencia de armadura y emisario al palacio son inferencias originales. Silencio del protagonista respetado.
+GATE A: recuperación y contraste realizados.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior f7e9b76bcf40b39b56bbce0d3ff8ee3fac7bb82c; nuevo 6e209487602a1c6142bce4a60181ba8476ec8a75; commit 522103d8e1f7ae9eb271fca4afadfcd0ff4ae558.
+- 03_estado_continuidad.md: anterior 25c19ec412b2a13b4ef6e0298929e76089caba69; nuevo 337b8ca3d328d615455dce20229d32a4373932e7; commit 693c18d29b2ef2f691b8c97b713b85b0d1031961.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
