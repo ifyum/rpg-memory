@@ -321,3 +321,33 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior c28621e0af77c0ba9df06f7e965d1b3998bf2b80; nuevo 79b0815e39ee44ca39fe892cabc357e45cb0376a; commit 886c4420e20ed70dfcf2a8dde054b02b45cb9aea.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 13 — 2026-12-14
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana avanzada, distrito comercial de Midgar.
+
+Normativa recuperada tras enumerar fuentes/:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto pertinente de apartados 10–17); 02_historial_narrativo.md 11de9e2c49955923c5d3822f1ea7d52e3fde007d (final pertinente); 03_estado_continuidad.md 79b0815e39ee44ca39fe892cabc357e45cb0376a; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 57a7a647b517e7fc3e34e41392d99d7850c4776f. Contenidos recuperados mediante conector con visualización selectiva.
+
+Búsquedas web ejecutadas en el turno:
+- The Eminence in Shadow light novel volume 1 Shadow Cid sword slime magic combat Zenon Yen Press
+- The Eminence in Shadow Shadow Cid combat Beatrix Iris episode 20 official story
+Resultados recuperados:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial del volumen 1, premisa y motivación de Cid.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1; entrenamiento y equipo de slime.
+- https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1?report_issues=true — resumen secundario sobre control mágico y equipo de slime.
+- https://tv.apple.com/us/episode/la-llegada-del-demonio/umc.cmc.jdcuklcpuqf1rqnrx7xw4901?l=es&showId=umc.cmc.1o5p3ggtpztidlsuc93v4zqtu — sinopsis del episodio 20, precedente de daños a la capital durante combate sobrenatural.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_20 — resumen secundario de episodio posterior, precedente de evacuación y daños.
+Se emplearon los resultados de búsqueda, no lectura íntegra del volumen. Los sucesos de episodio 20 no han ocurrido en esta cronología; solo se usan como precedentes de escala y reacción. Duelo, daños concretos, herida leve de Shadow, reunión de las princesas y preparación de técnica son originales. El protagonista conserva superioridad establecida, y no se añade intención de atacar civiles. La técnica no se ejecuta aún.
+GATE A: recuperación y búsqueda efectuadas; continuidad contrastada.
+
+Escrituras verificadas mediante relectura exacta:
+- 02_historial_narrativo.md: anterior 11de9e2c49955923c5d3822f1ea7d52e3fde007d; nuevo 61401193db07d0ac059500670e84d927ab826dab; commit 51bfffba37aa57868f291ab00a25f657429a5233.
+- 03_estado_continuidad.md: anterior 79b0815e39ee44ca39fe892cabc357e45cb0376a; nuevo e747e9fa075bfecceaa293cfd08ae47ce01bfcaa; commit 96cf2700ce28014e25808908a2f7f5853f0a1239.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
