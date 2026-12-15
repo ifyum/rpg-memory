@@ -5336,3 +5336,43 @@ La loba guardó silencio.
 **Juno:** —Me cuesta creer que fuera él.
 
 Ifyum conocía desde hacía tiempo aquello que ahora empezaban a descubrir sus compañeros. Juno, en cambio, no tenía motivos para sospechar que su novio conocía la verdad desde antes de la investigación.
+
+Turno 78 | Capítulo VII | Principios de enero, tarde | Auditorio de Cherryton
+
+**Ifyum:** —Quién lo diría... ¿no?
+
+El lobo blanco volvió a prestar atención a sus anotaciones. La detención de Riz no alteraba sus planes.
+
+Juno observó el libreto que sostenía su novio.
+
+**Juno:** —Tú siempre consigues concentrarte, incluso cuando ocurren cosas así.
+
+La loba suspiró y guardó su teléfono.
+
+**Juno:** —Bueno, tienes razón en una cosa. No podemos dejar que el club se venga abajo otra vez.
+
+Se sentó junto a él y abrió su propio libreto. Aunque seguía afectada por la noticia, tenía sus propias aspiraciones y no pensaba abandonar el teatro.
+
+Durante los días siguientes, Ifyum continuó practicando. Mientras algunos compañeros discutían lo sucedido con Riz, él dedicaba su tiempo a perfeccionar la expresión corporal y la interpretación de sus personajes.
+
+Sin embargo, los acontecimientos empezaron a afectar al funcionamiento de Cherryton.
+
+Legoshi decidió abandonar la academia. La noticia de su marcha llegó al club a través de sus compañeros. Poco después, comenzaron a discutirse nuevas medidas de separación entre carnívoros y herbívoros.
+
+Sanu reunió a los integrantes del club.
+
+**Sanu:** —La dirección está reconsiderando las actividades que reúnen a estudiantes de distintas especies. Todavía no sabemos cómo afectará esto a nuestras próximas representaciones.
+
+**Bill:** —¿Y qué pretenden? ¿Que tengamos dos clubes de teatro?
+
+Juno cerró su libreto con evidente disgusto.
+
+**Juno:** —¡No pueden hacer eso! ¿Qué sentido tiene un club como el nuestro si nos obligan a actuar por separado?
+
+Sanu pidió tranquilidad. Juno permaneció junto a Ifyum, pensativa, hasta que terminó la reunión.
+
+**Juno:** —Amor, no pienso renunciar a actuar contigo. Pero tampoco quiero que nos quiten a la mitad de nuestros compañeros.
+
+La loba miró el escenario vacío.
+
+**Juno:** —Si la dirección termina aprobando esas medidas, quiero hablar con ellos. No hemos trabajado tanto para que ahora nos desmantelen el club.
