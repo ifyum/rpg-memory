@@ -2454,3 +2454,27 @@ Respiró profundamente. Su orgullo le exigía responder a la provocación, pero 
 La princesa dio media vuelta, dispuesta a regresar al despacho del rey, pero se detuvo después de unos pasos.
 
 **Iris:** —¿Vais a explicarme por qué ocultasteis vuestra identidad o tendré que ser yo quien se lo comunique a mi padre?
+
+## Turno 47
+
+**Ifyum:** —Id y decídselo. Destruiré este reino, con vuestro padre y sus habitantes dentro. Será mejor que guardéis silencio.
+
+Iris se quedó inmóvil.
+
+La indignación de su rostro dio paso a una expresión mucho más grave. Recordaba los edificios destruidos durante el enfrentamiento entre los dos desconocidos y sabía que aquella amenaza no podía descartarse como una simple fanfarronada.
+
+**Iris:** —¿Estáis amenazando a mi padre y a todo Midgar?
+
+La princesa sostuvo su mirada. Esta vez no llevó la mano a la espada.
+
+**Iris:** —Ayer ofrecisteis vuestra lealtad al reino. Curasteis a mis hombres y negociasteis una alianza con nuestra familia. ¿Y ahora amenazáis con destruir todo aquello que dijisteis estar dispuesto a proteger?
+
+El sonido del agua de la fuente llenó el silencio entre ambos. Iris miró hacia el palacio, donde Klaus continuaba preparando los documentos de la propuesta.
+
+**Iris:** —No voy a provocar un enfrentamiento aquí. No arriesgaré la vida de los habitantes de Midgar por mi orgullo.
+
+Volvió a mirar a Ifyum.
+
+**Iris:** —Pero necesito saber algo antes de regresar ante mi padre. ¿Realmente queréis estableceros en nuestro reino y formar parte de nuestra familia, o pretendéis que vivamos bajo vuestra amenaza?
+
+Su voz era contenida, aunque seguía visiblemente enfadada. Ya no estaba discutiendo acerca de su capacidad con la espada. Estaba tratando de determinar qué clase de hombre tenía delante y qué peligro representaba para Midgar.
