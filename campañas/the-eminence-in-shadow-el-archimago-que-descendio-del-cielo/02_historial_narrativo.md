@@ -1885,44 +1885,48 @@ Ifyum enumeró sus condiciones con la misma tranquilidad con la que había habla
 
 **Ifyum:** —Dinero, tierras, títulos, mujeres... ¿Creéis que vuestros enemigos no me ofrecerían eso y más?
 
-Iris alzó una ceja, particularmente sorprendida por lo último.
+Iris alzó una ceja.
 
 **Iris:** —Veo que no sois un hombre de ambiciones modestas.
 
-**Ifyum:** —Imaginad un reino que pudiera ir a la guerra sin tener que preocuparse por esperar la recuperación de sus heridos. Si pudieran sanar inmediatamente, ¿durante cuánto tiempo podrían combatir?
+**Ifyum:** —Imaginad un reino que pudiera ir a la guerra sin preocuparse por la recuperación de sus heridos, porque pudiera sanarlos inmediatamente. ¿Durante cuánto tiempo podrían combatir?
 
-La princesa dejó de sonreír. Volvió la mirada hacia la enfermería, donde los caballeros que acababan de recuperar la salud conversaban animadamente con los médicos.
+La princesa dejó de sonreír. Volvió la mirada hacia la enfermería, donde los caballeros que acababan de recuperar la salud conversaban con los médicos.
 
-**Iris:** —Comprendo perfectamente lo que representaría vuestro don para Midgar. Y también lo que significaría que otro reino dispusiera de él.
+**Iris:** —Comprendo el valor de vuestro don. Y también las consecuencias políticas de que otro reino dispusiera de él.
 
-Cruzó los brazos.
+Cruzó los brazos y volvió a examinar al extranjero.
 
-**Iris:** —En cuanto a vuestra primera petición, puedo defender ante mi padre la concesión de tierras, una fortuna y un título adecuado. Respecto a las mujeres, puedo facilitar vuestra entrada en los círculos de la nobleza. Lo que suceda entre vos y las damas que conozcáis dependerá de ambos.
+**Iris:** —Una fortuna, un feudo y un título son asuntos que puedo plantearle a mi padre. En cuanto a los matrimonios, existen casas nobles que estarían muy interesadas en emparentar con un hombre de vuestras capacidades.
 
-Lo miró con una expresión ligeramente desafiante.
+La princesa hizo una breve pausa.
 
-**Iris:** —Aunque me sorprende que un hombre capaz de devolver la juventud necesite la ayuda de la Corona para encontrar esposa.
+**Iris:** —Aunque hay una diferencia considerable entre obtener una esposa de una familia noble y establecer un vínculo matrimonial con la familia real. ¿Hasta dónde llegan vuestras ambiciones, lord Aurelmont?
 
-La princesa se permitió una breve sonrisa antes de recuperar la seriedad.
+La franqueza del extranjero le resultaba desconcertante, pero los matrimonios concertados por conveniencia política no eran una novedad para la corte de Midgar. Su propia familia había recurrido a ellos.
 
-**Iris:** —Hablaré con mi padre esta misma tarde. Prefiero que escuchéis una propuesta directamente del rey antes de continuar vuestro viaje.
+**Iris:** —En cualquier caso, hablaré con mi padre esta misma tarde. Prefiero que escuchéis nuestra propuesta antes de continuar vuestro viaje.
 
 ### Palacio real — Al anochecer
 
 Iris presentó a Klaus el informe de los médicos y le explicó las pretensiones del sanador extranjero.
 
-**Klaus:** —¿Tierras y un título? ¿Y qué sabemos de su familia?
+**Klaus:** —¿Tierras, un título y una alianza matrimonial?
 
-**Iris:** —La condesa de Veyrane respalda su parentesco y Lutheran Barnett responde por sus capacidades. Yo misma he presenciado sus tratamientos.
+**Iris:** —Entre otras cosas. La condesa de Veyrane respalda su parentesco y Lutheran Barnett responde por sus capacidades. Yo misma he presenciado sus tratamientos.
 
 El rey examinó el documento con atención.
 
-**Klaus:** —Eso justifica recibirlo. No significa que debamos entregarle un territorio sin conocer primero sus intenciones.
+**Klaus:** —¿Ha mencionado alguna familia en particular?
 
-**Iris:** —Lo comprendo, padre. Pero tampoco podemos tratarlo como a un sanador corriente.
+**Iris:** —No, padre. Todavía no ha especificado nombres.
 
-Klaus dejó los informes sobre la mesa.
+Klaus dejó el informe sobre la mesa.
 
-**Klaus:** —Invitadlo a una audiencia privada. Quiero escuchar sus condiciones personalmente.
+**Klaus:** —Habrá casas que consideren provechoso semejante matrimonio. Pero si pretende emparentar con nuestra dinastía, estaremos hablando de un asunto de Estado.
+
+**Iris:** —Lo comprendo. Tampoco podemos tratarlo como a un sanador corriente.
+
+**Klaus:** —Invitadlo a una audiencia privada. Quiero escuchar sus condiciones personalmente antes de determinar qué estamos dispuestos a concederle.
 
 Antes de que terminara la jornada, Lutheran recibió una invitación de la Casa Real dirigida a lord Lucien de Aurelmont para la mañana siguiente.
