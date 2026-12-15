@@ -1229,3 +1229,89 @@ En algún lugar de Tokio, un viajero exhausto desplegaba un mapa por tercera vez
 **Viajero:** —¡Esta vez seguro que voy en la dirección correcta!
 
 El cartel de la estación indicaba que acababa de alejarse nuevamente de Nerima.
+
+### La energía que llevamos dentro
+
+**Ifyum:** —Sí, puedo, Ranma.
+
+El muchacho se incorporó inmediatamente. Akane, interesada, se acercó también.
+
+**Ifyum:** —Lo que sentiste esta mañana fue mi ki. Es una energía vital que poseen los seres vivos. Los artistas marciales experimentados pueden llegar a percibirla y utilizarla conscientemente. Yo he desarrollado un estilo que se basa en dominar esa energía.
+
+**Ranma:** —¿Energía vital? ¿Como cuando siento que tengo fuerzas para seguir peleando, aunque esté agotado?
+
+**Ifyum:** —Algo parecido. Pero no es simplemente resistencia física. El estado mental y las emociones también influyen en el ki. Lo interesante es que puedes aprender a manifestarlo fuera de tu cuerpo.
+
+Ifyum abrió una mano. Una pequeña esfera azulada apareció sobre su palma, iluminando su rostro y las tablas del dojo.
+
+Ranma se inclinó hacia delante con los ojos muy abiertos.
+
+**Ranma:** —¡¿Qué demonios?!
+
+**Akane:** —¡Es luz de verdad!
+
+Ifyum dejó que la esfera se desvaneciera.
+
+**Ifyum:** —Entre otras cosas, el ki permite reforzar el cuerpo, percibir la presencia de otros artistas marciales y crear proyecciones de energía. Una de las técnicas de mi escuela se llama Hadōken.
+
+**Ranma:** —¡Enséñame esa!
+
+**Ifyum:** —Primero tendrás que aprender a percibir tu propia energía. Tienes un talento extraordinario para las artes marciales, pero esto es una disciplina distinta.
+
+**Akane:** —¿Y yo también podría aprender?
+
+**Ifyum:** —Por supuesto. No es una capacidad exclusiva de los Saotome.
+
+**Ranma:** —¡Entonces veremos quién aprende primero!
+
+**Akane:** —¡No todo tiene que ser una competición contigo!
+
+Durante el resto de la sesión, Ifyum les presentó los fundamentos de aquella disciplina sobrenatural. Ranma mostró una facilidad notable para percibir cambios en su propia energía, aunque su entusiasmo dificultaba mantenerla estable. Akane tardó algo más en distinguirla, pero se mostró perseverante.
+
+Al cabo de un rato, un débil resplandor apareció alrededor de las manos de Ranma. Desapareció casi inmediatamente.
+
+**Ranma:** —¡Lo viste, hermano! ¡Lo conseguí!
+
+**Ifyum:** —Has conseguido manifestar una pequeña parte de tu ki. Es un buen comienzo.
+
+Ranma miró sus manos con una sonrisa enorme.
+
+**Akane:** —¡Yo también voy a conseguirlo!
+
+Sōun, que había acudido al dojo al escuchar las exclamaciones, contempló a los tres con evidente interés.
+
+**Sōun:** —¡Extraordinario! Saotome nunca me habló de semejante dominio de la energía espiritual.
+
+**Ifyum:** —Desarrollé mi propio estilo después de separarme de él.
+
+**Sōun:** —Comprendo. ¡Mañana tendré que contárselo!
+
+Ranma se echó a reír.
+
+**Ranma:** —¡Seguro que el viejo dirá que fue él quien te enseñó!
+
+***
+
+*21:20. Residencia Tendō.*
+
+Kasumi apareció en el umbral del dojo.
+
+**Kasumi:** —Ranma, Akane, mañana tienen clases. Será mejor que no se queden entrenando hasta demasiado tarde.
+
+**Ranma:** —¡Pero Kasumi, estoy a punto de aprender una técnica increíble!
+
+**Kasumi:** —Entonces podrás seguir practicando mañana.
+
+Akane recogió sus cosas, mientras Ranma miraba a su hermano con cierta resignación.
+
+**Ranma:** —Mañana continuamos, ¿eh? No creas que voy a conformarme con hacer brillar las manos.
+
+Cuando los dos jóvenes salieron, Kasumi se quedó junto a Ifyum.
+
+**Kasumi:** —Parece que le hace mucha ilusión tenerlo aquí. Ranma habla de usted con bastante orgullo, aunque procure disimularlo.
+
+Desde el pasillo llegó la voz del muchacho.
+
+**Ranma:** —¡Te estoy escuchando, Kasumi!
+
+Ella sonrió, divertida.
