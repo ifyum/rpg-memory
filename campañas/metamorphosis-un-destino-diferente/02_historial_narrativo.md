@@ -483,3 +483,27 @@ Al finalizar la asignatura, reunió valor para dirigirse a Rubén cuando pasó c
 **Saki:** —Lo de antes... Por favor, no vuelvas a hacerlo sin preguntarme.
 
 Lo dijo en voz baja, evitando llamar la atención de los demás.
+
+<!-- Turno 17: reemplazo autorizado de la escena del turno 16 y continuación. -->
+
+Antes de regresar a su asiento, Rubén besó inesperadamente a Saki en la mejilla.
+
+Saki se sobresaltó. Abrió la boca como si quisiera decir algo, pero no encontró las palabras. Bajó la mirada hacia su cuaderno mientras Rubén regresaba a su escritorio.
+
+No mencionó lo ocurrido durante el resto de las clases.
+
+Al terminar la jornada, Tanaka recordó a los estudiantes que el viernes elegirían a los representantes de la clase. Kenta recogió sus cosas y salió hacia el gimnasio.
+
+Saki guardó sus libros en el bolso. Cuando estaba a punto de marcharse, Rubén se acercó a ella.
+
+**Rubén:** —¿Quieres salir conmigo después de clases?
+
+Saki levantó la mirada, sorprendida por la invitación.
+
+**Saki:** —Ah... hoy pensaba volver a casa.
+
+Sujetó el bolso con ambas manos.
+
+**Saki:** —Lo siento, Barrera-kun.
+
+Hizo una pequeña inclinación de cabeza antes de despedirse.
