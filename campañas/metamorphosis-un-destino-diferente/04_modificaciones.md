@@ -10,3 +10,6 @@ El jugador exige respetar la personalidad de Saki según la sección 7 del promp
 
 ## Corrección de escena — turno 17, 2026-12-15
 Por petición expresa del jugador, se sustituye la reacción verbal posterior al beso del turno 16 por una reacción silenciosa y de sobresalto; no inicia conversación sobre el beso. El turno 17 contiene la versión vigente y la continuación hasta la salida del instituto. El silencio no establece consentimiento ni atracción. El jugador invita a Saki a salir después de clase; su respuesta es una escena original, no un hecho canónico. Se conserva el registro anterior como versión reemplazada.
+
+## Corrección de escena — turno 21, 2026-12-15
+El jugador aclara que Rubén caminaba abiertamente al lado de Saki, no la seguía de manera encubierta. Se sustituye el turno 20 por la versión del turno 21: trayecto público compartido, sin intervención del empleado ni llamada a la madre de Saki. Se conserva la autonomía de ambos personajes; Saki se despide antes del trayecto hacia su domicilio. No se establece dirección, visita ni relación romántica. El historial anterior queda como versión reemplazada.
