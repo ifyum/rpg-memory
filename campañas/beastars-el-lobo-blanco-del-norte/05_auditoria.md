@@ -1038,3 +1038,19 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 4bf203a0456d1b5e9819bdb0943f664da9d5f854; blob c91e69195eca52613f666bbb598ff65a56fb168a; commit 91017d2c7058e157810ee3ca9f2eac0bf8fbafed; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 6d8bc59ce47b079d86b231d43a4697227170d35e; blob 7908349ea1ce42b2063b6e7fc6b2e598ac555a3b; commit 23cfee38c272d9d5c167f08ec4aa14738610ded1; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 77 — 2026-12-15
+Campaña BEASTARS — El lobo blanco del norte. Día 50 a inicio del nuevo año, Cherryton.
+Normativa enumerada y recuperada en main, SHA coincidentes; extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (11,24,49,50,52,55,56,91,93,94,100); 02_historial_narrativo.md c91e69195eca52613f666bbb598ff65a56fb168a (75–76); 03_estado_continuidad.md 7908349ea1ce42b2063b6e7fc6b2e598ac555a3b (74–76); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 0d1cda60e42e7dd08e7cffc35e50a1ef51d42414.
+Búsquedas web realmente ejecutadas: «Beastars season 2 episode 15 16 17 19 24 Legoshi Riz Pina autumn drama club ending Tem», «Beastars official anime season 2 story Riz Legoshi New Year's Eve episode 24», «Beastars season 2 Juno Louis visit black market autumn performance drama club Juno episode 16 17 20» y «Beastars season 2 Juno Pina autumn play drama club performance episode». Abierta https://bst-anime.com/sp/story/ (STORY oficial, líneas 3–21, investigación de Legoshi y ausencia de Louis). Extractos efectivamente devueltos: https://beastars.fandom.com/wiki/Episode_17 (Juno intenta convencer a Louis de volver); https://beastars.fandom.com/wiki/Episode_19 (Legoshi descubre a Riz, Pina involucrado); https://beastars.fandom.com/wiki/Episode_24 (desenlace en Año Nuevo); https://en.wikipedia.org/wiki/List_of_Beastars_characters (Riz se entrega a autoridades); https://www.netflix.com/tudum/articles/beastars-final-season-release-date-news?inapp=trueOs (Legoshi posteriormente deja escuela, no adelantado en escena).
+Coherencia: salto amplio interpretado como avanzar hasta conclusión del conflicto, sin fijar fecha relativa exacta; no intervención adicional de Ifyum; obra y cita originales, conserva noviazgo y familia; visita de Juno a Louis y desenlace de investigación adaptados. Pina mencionado indirectamente, no primera aparición escénica. GATE A: búsqueda y recuperación efectivas, inspección normativa visible limitada a extractos de versiones coincidentes.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c91e69195eca52613f666bbb598ff65a56fb168a; blob daf849b3da9c09578f302d6425ae3eafe1ed97f4; commit fe1b974adf212ab4a8715080ee5a3df8ee2f18e2; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 7908349ea1ce42b2063b6e7fc6b2e598ac555a3b; blob e8ae4ededc97dfeec1a368ad9d4fff0e9d9dfe0e; commit fe4ba37f94176b9340ddb7e695aa18c09f36d80d; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
