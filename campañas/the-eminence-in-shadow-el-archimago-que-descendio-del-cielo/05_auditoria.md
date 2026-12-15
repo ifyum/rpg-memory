@@ -496,3 +496,30 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 73c249b5e9cb8b8ce50a9b17001019a79caa5d75; nuevo 2dd76bdf92b81cbaaa86f5996cd7875800615aad; commit 80400ff92dac31e43106bbfb0ca369f6e2c32a8f.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 19 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, tarde, instalación local del Culto en Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado por conector: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto visible caracteres 3800–8300); 02_historial_narrativo.md f916eb6f7e98bd72384463ab5f337018f7143cf5 (últimos 3500 caracteres); 03_estado_continuidad.md 2dd76bdf92b81cbaaa86f5996cd7875800615aad; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 765584db93708c8d8a1524fa461033ec0e07bba4. Se recuperaron textos completos con visualización selectiva; fuentes normativas sin cambios respecto de la lectura completa del turno 16.
+Búsqueda web efectivamente ejecutada antes de redactar:
+- The Eminence in Shadow light novel volume 1 Lutheran Barnett illness former twelfth seat Sherry Zenon
+- The Eminence in Shadow Cult of Diablos Beads immortality Fenrir Lutheran Barnett light novel
+Resultados devueltos y examinados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — Lutheran Barnett: antiguo duodécimo asiento, subdirector de academia, padre adoptivo de Sherry y ambición de recuperar posición.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Chronology — cronología: enfermedad, búsqueda de cura y relación con dependencia de Zenon.
+- https://the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos — perlas no curaron enfermedad de Lutheran.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — aspiración al asiento duodécimo.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos — objetivos de fuerza e inmortalidad y Rounds.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology — quinto asiento, influencia en Midgar y dependencia anual de las perlas.
+Fuentes secundarias consultadas mediante extractos devueltos; no se leyó la novela íntegra. Explicación de los dos mecanismos de rejuvenecimiento y envejecimiento normal posterior procede del jugador, es magia ficticia de esta campaña y no biología real ni canon de la obra. Diálogos e implicaciones para jerarquía, reacción de Zenon y preocupación de Lutheran por Sherry son inferencias originales.
+GATE A: recuperación y búsqueda ejecutadas; continuidad contrastada.
+Escrituras:
+- 02_historial_narrativo.md: anterior f916eb6f7e98bd72384463ab5f337018f7143cf5; nuevo f4e48219d9abc52bc19eca394989dcbdddeee4ef; commit e195da8a17495a242ffbbaebdc15e9d4dcae5168. Primera relectura devolvió versión anterior; reintento en main y consulta por commit coincidieron en nuevo SHA y escena íntegra del turno 19. No se duplicó la escritura.
+- 03_estado_continuidad.md: anterior 2dd76bdf92b81cbaaa86f5996cd7875800615aad; nuevo e6b3644cf9d43e6834b1237eb2a05a2799f0884c; commit c5397f6413409e36f94437332fdcbdaee68c0c69; relectura exacta confirmada.
+- 04_modificaciones.md: no aplica; aclaración narrativa de magia registrada en continuidad.
+Persistencia: VERIFICADA tras reintento de lectura.
