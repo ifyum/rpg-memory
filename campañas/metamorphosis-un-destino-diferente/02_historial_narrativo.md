@@ -183,3 +183,39 @@ Al llegar al edificio contiguo, Miyu encontró por fin el letrero de la bibliote
 **Saki:** —Ahí está. Tenemos que anotar el nombre de la profesora encargada, ¿verdad?
 
 Consultó la hoja de actividades y se acercó al mostrador.
+
+<!-- Turno 6 -->
+
+Rubén contempló las casillas que todavía faltaban por completar en la hoja de orientación.
+
+**Rubén:** —¿En serio debemos hacer todo esto en Japón? En Chile solo te quedas en un salón y los maestros vienen.
+
+**Miyu:** —Aquí también. Normalmente permanecemos en nuestra aula y los profesores vienen a enseñarnos.
+
+**Aoi:** —Excepto para educación física, los laboratorios y algunas otras asignaturas. Esto es porque somos estudiantes nuevos.
+
+**Rubén:** —Ah, entonces no tendremos que recorrer medio instituto todas las mañanas.
+
+Saki regresó del mostrador con la información que necesitaban.
+
+**Saki:** —La profesora se llama Keiko Matsuda. También nos explicó cómo pedir libros prestados.
+
+El grupo terminó el recorrido sin mayores dificultades. A las diez y cuarenta y cinco, los cuatro regresaron al aula y entregaron sus respectivas hojas.
+
+Tanaka dedicó el resto de la mañana a explicar los horarios, las normas y las actividades de los clubes. Kenta consiguió hacerse con un folleto del equipo de baloncesto, mientras Aoi y Miyu acordaron visitar juntas el club de fotografía durante la semana.
+
+Poco antes de finalizar la jornada, el profesor anunció que el viernes elegirían a los representantes de clase.
+
+**Tanaka:** —Necesitaremos dos estudiantes responsables. Pueden presentarse voluntariamente o proponer a algún compañero.
+
+**Kenta:** —¡Barrera! Tú pareces bastante seguro de ti mismo. ¿No te interesa?
+
+**Rubén:** —¿Ya quieres asignarme trabajo adicional?
+
+Kenta se rio. Al otro lado del aula, Saki guardaba sus cosas cuando Aoi se acercó a ella.
+
+**Aoi:** —Yoshida, mañana podemos almorzar juntas, si quieres.
+
+**Saki:** —¿De verdad? Sí... me gustaría.
+
+Por primera vez aquella mañana, Saki sonrió espontáneamente.
