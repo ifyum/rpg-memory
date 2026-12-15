@@ -441,3 +441,32 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior ec866858dda3ba56f65bdd342048fab1b3636513; nuevo 95526b247c15d2f996017e1580bedebfd207717a; commit feab336a1d53ae1f897b30a82d39170de8a64118.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 17 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, tarde, instalación local del Culto de Diablos en Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto caracteres 14500–20500); 02_historial_narrativo.md 614dd3414a9e2d9f7bd098e3c5d1e4f393463029 (últimos 3000 caracteres); 03_estado_continuidad.md 95526b247c15d2f996017e1580bedebfd207717a; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md b92c5d32ffa947a0a90615f19fc96aab1757f018. Se recuperaron los contenidos por conector y se mostraron extractos pertinentes; las fuentes normativas conservan los mismos SHA del turno anterior.
+Búsquedas web efectivamente ejecutadas:
+- The Eminence in Shadow Lutheran Barnett Zenon Griffey Cult of Diablos Knights of Rounds immortality light novel volume 1
+- site:yenpress.com The Eminence in Shadow volume 1 light novel Daisuke Aizawa
+- The Eminence in Shadow Cult of Diablos Knights of Rounds immortality beads Fenrir sect hierarchy wiki
+Resultados recuperados y contrastados:
+- https://yenpress.com/titles/9781975359065-the-eminence-in-shadow-vol-1-light-novel — ficha editorial de la novela de Daisuke Aizawa.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — antiguo duodécimo asiento de los Rounds; aspiración de recuperar su posición.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Chronology — relación con la base de Zenon y enfermedad.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — aspirante al duodécimo asiento.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — referencia secundaria de cronología.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos — objetivos de fuerza e inmortalidad, investigaciones y jerarquía.
+- https://the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos — enfermedad de Lutheran no resuelta por las perlas.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — quinto asiento de los Rounds y líder de la principal facción de Midgar.
+Los intentos de apertura de las fichas de Lutheran y Zenon devolvieron error de acceso, por lo que se emplearon los extractos efectivamente recuperados y resultados complementarios; no se leyó la novela íntegra. Las reacciones, suspensión local, diálogos y propuesta Light Garden son originales de esta continuidad. No se confunde la autoridad local de Lutheran con el control de todo el Culto. GATE A: consultas recuperadas y contraste efectuado con limitación de apertura indicada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 614dd3414a9e2d9f7bd098e3c5d1e4f393463029; nuevo 709784d1d584b3ba718a440809e14a2da0f02765; commit a5fc758cbe9d4bd96ec8ea6d0d0ad53f090fd53e.
+- 03_estado_continuidad.md: anterior 95526b247c15d2f996017e1580bedebfd207717a; nuevo 73c249b5e9cb8b8ce50a9b17001019a79caa5d75; commit 0db0c4591a239fd0173635aacbef723e66667e47.
+- 04_modificaciones.md: no aplica; es una decisión narrativa.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
