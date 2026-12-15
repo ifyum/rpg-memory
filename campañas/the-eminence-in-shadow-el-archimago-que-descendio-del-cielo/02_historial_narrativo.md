@@ -1045,3 +1045,55 @@ Zenon observó a Lutheran con incredulidad. El hombre que hasta hacía unos minu
 **Lutheran:** —Pero si vuestra magia puede proporcionar aquello que llevamos siglos buscando, entonces tendré motivos para escucharos con mucho interés, señor Light.
 
 Por primera vez, Lutheran utilizó el nuevo nombre del archimago. No había jurado obediencia, pero tampoco había rechazado su pretensión. Su propia ambición y su desesperada búsqueda de una cura acababan de convertir aquella conversación en algo mucho más importante que una simple disputa por el poder.
+
+## Turno 18
+
+Ifyum arqueó una ceja.
+
+**Ifyum:** —¿Vida eterna? ¿Es por algo tan estúpido?
+
+Lutheran estuvo a punto de replicar, pero el archimago levantó el índice y comenzó a trazar unas líneas luminosas frente a él. Los símbolos se enlazaron formando un círculo mágico que ninguno de los presentes reconoció.
+
+**Zenon:** —¿Qué clase de hechizo es ese?
+
+La luz envolvió a Lutheran. Su cabello recuperó el color, las arrugas desaparecieron y su postura se enderezó. En cuestión de segundos, el hombre que había perdido su posición entre los Caballeros de la Mesa Redonda debido a una enfermedad se encontraba ante ellos con el cuerpo de un adulto de veinticinco años.
+
+Lutheran bajó la mirada hacia sus manos.
+
+**Lutheran:** —No puede ser...
+
+Flexionó los dedos y respiró profundamente. El malestar que llevaba tanto tiempo acompañándolo había desaparecido. Su cuerpo volvía a responderle como en sus mejores años.
+
+Se acercó a un espejo de la estancia y se quedó contemplando su reflejo.
+
+**Lutheran:** —¡Mi juventud! ¡Mi fuerza!
+
+Zenon se levantó de su asiento, olvidando momentáneamente sus propias heridas.
+
+**Zenon:** —¡Pero ni siquiera las Perlas de Diablos pueden hacer eso!
+
+Lutheran apenas lo escuchó. Había dedicado años a investigar artefactos y buscar una solución a su deterioro. Ahora, un desconocido acababa de devolverle la juventud con un movimiento del dedo.
+
+**Lutheran:** —¿Sin artefactos? ¿Sin las perlas? ¿Sin necesidad de los experimentos del Culto?
+
+Volvió la mirada hacia Ifyum. Su interés inicial se había convertido en una ambición completamente nueva.
+
+**Lutheran:** —He servido durante años a una organización que me apartó en cuanto dejé de serle útil. Vos acabáis de devolverme lo que ellos no pudieron.
+
+El antiguo duodécimo asiento se arrodilló ante el archimago.
+
+**Lutheran:** —Mi señor Light, tenéis mi lealtad. Pondré esta instalación y cuanto esté bajo mi autoridad al servicio de Light Garden.
+
+Zenon lo miró con una mezcla de indignación y fascinación.
+
+**Zenon:** —¡Lutheran! ¿Sois consciente de lo que acabáis de declarar?
+
+**Lutheran:** —Perfectamente. ¿O acaso Fenrir te ha mostrado alguna vez una magia como esta?
+
+Zenon no respondió. Su aspiración de ocupar un asiento en la Mesa Redonda seguía intacta, pero acababa de descubrir que aquella organización quizá no fuera la única capaz de concederle el poder que deseaba.
+
+Lutheran volvió a levantarse, todavía maravillado por su nuevo cuerpo.
+
+**Lutheran:** —Si me lo permitís, señor Light, puedo concertar un encuentro con Fenrir. Pero antes debo preguntaros algo. ¿Este rejuvenecimiento es permanente? ¿O volveré a envejecer como cualquier otro hombre?
+
+La demostración había resuelto su problema inmediato. La posibilidad de alcanzar una juventud verdaderamente eterna, sin depender de las Perlas de Diablos, era algo que no estaba dispuesto a pasar por alto.
