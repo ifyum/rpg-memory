@@ -5260,3 +5260,79 @@ Al salir del edificio, Ifyum recibió un mensaje de Juno.
 **Juno (mensaje):** —Amor, mañana es sábado. ¿Te parece si salimos juntos? Podemos olvidarnos del teatro durante unas horas.
 
 Adjunta al mensaje había una fotografía de ambos durante el festival. Juno había estado revisando las imágenes de aquella noche y había escogido una en la que aparecían sonriendo junto al meteorito.
+
+Turno 77 | Capítulo VII | Día 50 hasta el comienzo del nuevo año | Cherryton
+
+### Día 50, viernes — Una respuesta
+
+**Ifyum (mensaje):** —Claro que sí, amor. Salgamos mañana.
+
+**Juno (mensaje):** —¡Perfecto! Esta vez elijo yo adónde vamos.
+
+### Día 51, sábado — Lejos del escenario
+
+Juno escogió una tarde de paseo por el centro comercial, una comida juntos y una visita a una tienda de ropa. Se probó un abrigo frente al espejo y giró hacia Ifyum.
+
+**Juno:** —¿Qué te parece? Aunque supongo que para alguien del Ártico esto no cuenta como ropa de invierno.
+
+**Ifyum:** —En mi ciudad probablemente lo llamarían ropa de entretiempo.
+
+Juno soltó una carcajada.
+
+**Juno:** —Pues cuando conozca tu ciudad, tendrás que ayudarme a elegir algo apropiado.
+
+Pasaron el resto de la tarde juntos y regresaron a Cherryton antes del cierre de las residencias.
+
+### Las semanas siguientes — La compañía de teatro
+
+Ifyum concentró sus esfuerzos en sus estudios y en la actuación. Los ensayos se hicieron más exigentes a medida que se acercaba la función. Sanu empezó a confiarle escenas complejas, y la coordinación entre él y Juno mejoró considerablemente.
+
+Por su parte, Juno logró localizar a Louis y trató de convencerlo de regresar a Cherryton. El ciervo se negó. Cuando volvió al club, la loba estaba decepcionada.
+
+**Juno:** —Lo encontré. Pero no quiere regresar. Parece que ya tomó su decisión.
+
+No insistió en que Ifyum fuera a buscarlo. El club debía continuar sin su antiguo protagonista.
+
+Durante una llamada familiar, Manuel preguntó por los estudios y María Angélica por Juno.
+
+**María Angélica:** —¿Siguen juntos? Me agradó mucho conocerla.
+
+**Ifyum:** —Sí. Incluso nos dieron los papeles principales en la próxima obra.
+
+**Manuel:** —Entonces espero que la representación esté a la altura de lo que vimos en el festival.
+
+Los padres expresaron su deseo de recibir noticias cuando se acercaran las vacaciones.
+
+### Una nueva función
+
+El día de la representación, Juno e Ifyum ofrecieron una actuación sólida. En la escena final, la loba consiguió transmitir la emoción contenida de su personaje, e Ifyum respondió con una interpretación que mantuvo la atención del auditorio hasta la caída del telón.
+
+Los aplausos se prolongaron mientras los integrantes del reparto saludaban al público. Bill recibió también una ovación por su papel.
+
+**Juno:** —¡Lo hicimos!
+
+Ya entre bastidores, abrazó a su novio.
+
+**Juno:** —Quiero que el próximo año hagamos algo todavía mejor.
+
+Mientras tanto, la investigación de Legoshi siguió su curso. Sus pesquisas acabaron por conducirlo a Riz, y Pina quedó involucrado en el conflicto. Ifyum no intervino ni recibió información privada sobre sus enfrentamientos.
+
+### Comienzo del nuevo año
+
+La noticia llegó a Cherryton después de las celebraciones: Riz había sido detenido en relación con la muerte de Tem. Legoshi también se había visto implicado en el incidente que condujo a su arresto.
+
+El club quedó conmocionado. Algunos integrantes se resistían a creer que el oso con el que habían trabajado durante tanto tiempo fuera el responsable.
+
+Juno buscó a Ifyum cuando recibió la noticia.
+
+**Juno:** —Amor... ¿te enteraste de lo de Riz?
+
+Se sentó junto a él, todavía con el teléfono en la mano.
+
+**Juno:** —Era tan amable con todos. Recuerdo que incluso nos felicitó cuando conseguimos los papeles principales.
+
+La loba guardó silencio.
+
+**Juno:** —Me cuesta creer que fuera él.
+
+Ifyum conocía desde hacía tiempo aquello que ahora empezaban a descubrir sus compañeros. Juno, en cambio, no tenía motivos para sospechar que su novio conocía la verdad desde antes de la investigación.
