@@ -7,3 +7,6 @@ Aclaración de continuidad y aplicación de autonomía familiar (apartados 45–
 
 ## 14/12/2026 — turno 013
 Reafirmación expresa del jugador: mantener a los padres canónicos de Kōko, conforme a apartados 45–47. Verificado en novela ligera (traducción secundaria, vol. 3 cap. 1 y vol. 6 cap. 1): ambos médicos respetados; padre cirujano cardíaco, madre neurocirujana; comprometidos profesionalmente, estrictos ante imprudencias, responsables y activos ante problemas de su hija. No inventar nombres ni otros antecedentes como canon. Las conversaciones específicas de la relación alternativa son originales.
+
+## 14/12/2026 — corrección canónica posterior al turno 014
+El jugador señala que Kōko no sabe cocinar. Confirmado en novela ligera, volumen 5 capítulo 2 (traducción Baka-Tsuki, líneas 399–400, 441–447, 468–477): tiene dificultades básicas, su asistenta prepara el curry yakisoba y ella lo recalienta; quiere mejorar. El episodio 13 del anime conserva el incidente. No atribuirle destreza culinaria automática. Corregir mediante adenda, sin borrar historial ni avanzar tiempo.
