@@ -2646,3 +2646,123 @@ Lutheran desplegó el mapa de la concesión.
 El viento agitó las copas de los árboles. Ifyum tenía ante sí un territorio todavía por desarrollar, con agua, bosques y extensas laderas.
 
 **Lutheran:** —¿Qué deseáis construir aquí, maestro?
+
+## Turno 51 — Día 16, Valdrec (recuperación de escena entregada)
+
+Ifyum contempló el macizo durante unos instantes, como si ya viera la obra terminada sobre la piedra desnuda.
+
+**Ifyum:** —Vamos a construir aquí. Haremos un túnel. Usaremos cemento... una mezcla basada en piedra caliza molida con agua, y por dentro pondremos fierros de metal para reforzarlo. Abriremos un paso a través de toda la montaña y cobraremos por el tránsito. En el interior podremos crear una base oculta, y afuera levantaremos un castillo. Además, explotaremos los minerales. Con magia, las excavaciones serán sencillas.
+
+Durante unos segundos, solo se oyó el viento entre los árboles.
+
+Fenrir fue el primero en sonreír.
+
+**Fenrir:** —Ahora sí suena como algo digno de vos.
+
+Zenon volvió la vista hacia la ladera rocosa.
+
+**Zenon:** —Atravesar toda la montaña será una locura... pero si de verdad podéis acelerar la excavación con magia, dejaría de ser imposible.
+
+Lutheran, en cambio, entrecerró los ojos con una expresión mucho más analítica.
+
+**Lutheran:** —Si esa mezcla funciona como decís, necesitaríamos hornos para procesar la piedra caliza, canteras auxiliares, agua abundante y una fundición para producir barras metálicas en cantidad. También convendría definir desde el principio qué partes serán públicas y cuáles permanecerán ocultas.
+
+Ifyum señaló con la mano la ladera inferior, donde el valle se estrechaba.
+
+**Ifyum:** —El acceso principal irá por allí. Quiero una ruta amplia, suficiente para carruajes. El túnel será una vía comercial y militar. La base interior no deberá ser visible desde la entrada principal. El castillo quedará afuera, dominando el valle.
+
+Zenon siguió la dirección de su mano.
+
+**Zenon:** —Si abrimos el paso en ese punto, conectaremos mejor con el otro lado del macizo. También sería más fácil levantar después un puesto de peaje.
+
+**Fenrir:** —Y si el castillo queda arriba, cualquiera que quiera atravesar la montaña tendrá que pasar bajo nuestra sombra. Me gusta.
+
+Lutheran desplegó de nuevo el mapa y comenzó a anotar.
+
+**Lutheran:** —Entonces las prioridades serían cuatro:  
+primero, reconocimiento del terreno y de la veta mineral;  
+segundo, campamento base y almacenes;  
+tercero, acceso inicial al túnel;  
+cuarto, producción de materiales.  
+Si vamos a mantener en secreto una base interior, necesitaremos compartimentar a los trabajadores o hacer la parte más delicada solo con gente de confianza.
+
+Ifyum asintió.
+
+**Ifyum:** —La parte oculta la haremos nosotros. Para lo demás podremos contratar mano de obra más adelante.
+
+Se internaron unos metros más, hasta llegar a una pared rocosa donde la piedra gris sobresalía entre raíces y maleza. Ifyum apoyó una mano sobre la montaña, cerró los ojos un instante y dejó que la magia recorriera la masa pétrea. La roca le devolvió su respuesta: densidad, vetas, huecos naturales, humedad subterránea.
+
+Cuando retiró la mano, ya tenía una idea mucho más clara de lo que se ocultaba dentro del macizo.
+
+**Ifyum:** —Hay espacio de sobra. Algunas vetas útiles. La montaña servirá.
+
+Fenrir sonrió con ferocidad.
+
+**Fenrir:** —Entonces abramos la primera herida.
+
+Ifyum alzó la mano. La magia se reunió en torno a sus dedos, vibrando con un tono grave. La roca frente a ellos crujió, luego se estremeció como si algo gigantesco empujara desde dentro. Un bloque completo se abrió hacia atrás con un estruendo sordo, dejando al descubierto una cavidad inicial y un túnel en bruto de varios metros de profundidad.
+
+El polvo se alzó en el aire.
+
+Zenon soltó una carcajada incrédula.
+
+**Zenon:** —...Sí. Supongo que las excavaciones sí serán sencillas.
+
+Lutheran observó la abertura recién creada con fascinación casi académica.
+
+**Lutheran:** —Si podéis repetir esto de forma controlada, el mayor obstáculo pasará a ser la organización, no la excavación.
+
+Fenrir dio un paso hacia la sombra del hueco recién abierto.
+
+**Fenrir:** —Podemos limpiar esto ahora mismo. Después levantaremos un campamento aquí abajo.
+
+Ifyum contempló la entrada inicial de su futuro dominio subterráneo. A sus espaldas, el valle seguía intacto; delante, la montaña ya había empezado a ceder.
+
+**Lutheran:** —Maestro, si os parece, puedo ocuparme de dividir las tareas. Fenrir y Zenon pueden asegurar la zona mientras yo preparo un registro de materiales, herramientas y futuras contrataciones.
+
+El aire olía a roca rota y tierra fresca.
+
+La obra acababa de comenzar.  
+Y con ella, el macizo de Valdrec empezaba a transformarse en algo mucho más ambicioso que unas simples tierras montañosas.
+
+## Turno 52
+
+### Día 16 — Valdrec
+
+**Ifyum:** —No necesitamos hacerlo todo de forma convencional. Puedo localizar los yacimientos con magia, excavar la montaña y procesar los materiales. Vosotros también podéis aplicar lo que os he enseñado. Lutheran, movilizad los recursos de nuestra organización.
+
+**Lutheran:** —Entendido, maestro. Pondré en marcha nuestros contactos comerciales y al personal disponible.
+
+Ifyum extendió su percepción mágica por el macizo. La exploración reveló depósitos de hierro, cobre, caliza y arcilla, además de pequeñas concentraciones de minerales todavía sin identificar.
+
+Con su dominio de la tierra y la transmutación, comenzó a dar forma al futuro paso comercial. La roca se desplazaba por efecto de su voluntad. No necesitaba repetir manualmente cada tarea.
+
+Fenrir y Zenon colaboraron en las obras mediante los conocimientos mágicos adquiridos durante su instrucción, mientras Lutheran coordinaba el abastecimiento, los artesanos y los trabajadores de confianza de Light Garden.
+
+### Días 17 a 23 — Una semana de transformación
+
+Los recursos comenzaron a llegar desde la capital. Caravanas transportaban herramientas, provisiones y materiales; los especialistas de la organización establecieron talleres y almacenes. La magia de Ifyum permitió acelerar la fabricación de materiales, incluyendo hormigón reforzado, sin depender exclusivamente de los métodos tradicionales.
+
+Al cabo de una semana, el túnel comercial comunicaba ambos lados de la montaña. Sus paredes estaban revestidas y los trabajos finales del camino seguían adelante. Lutheran inició los trámites comerciales del futuro peaje.
+
+En el interior del macizo, Ifyum había creado las primeras dependencias de Light Garden. La base disponía ya de salas de reunión, alojamiento, almacenes y espacios de investigación, aunque su equipamiento continuaba llegando.
+
+En el exterior, la antigua fortaleza había dado paso a las primeras estructuras del castillo. Las obras continuaban sin requerir la presencia constante del archimago.
+
+**Fenrir:** —Una semana. Y pensar que otros nobles tardarían generaciones en transformar estas tierras.
+
+**Zenon:** —Cuando esté abierta la ruta, los comerciantes tendrán un motivo para venir a Valdrec.
+
+**Lutheran:** —La extracción de hierro y cobre ya ha comenzado, maestro. Los ingresos del tránsito se sumarán cuando entre en funcionamiento el peaje. A partir de ahora podemos continuar las obras mientras vos atendéis otros asuntos.
+
+### Día 23 — Capital de Midgar
+
+La noticia de las obras llegó a la corte a través de los comerciantes y de los funcionarios encargados de los dominios reales.
+
+Klaus examinó con interés el informe sobre el nuevo conde. Había esperado que la propiedad tardara años en producir beneficios.
+
+Iris leyó una copia del informe. No necesitaba que nadie le explicara cómo aquel hombre había podido avanzar tan deprisa.
+
+Por su parte, en Mitsugoshi, Gamma recibió noticias de la futura ruta comercial y solicitó a sus empleados que estudiaran las posibilidades de negocio que ofrecía Valdrec.
+
+El proyecto comenzaba a llamar la atención fuera de las montañas.
