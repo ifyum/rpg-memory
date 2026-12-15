@@ -946,3 +946,20 @@ Escrituras:
 - 03_estado_continuidad.md e78767303ee120c0c703584039307e5ac5984b22 → 9238209e46ce3b5beb42278d345d7b398881bb1f; commit d0557093e7f93900bc8f943f41814d349319e568; relectura exacta verificada.
 - 04_modificaciones.md: no aplica; información narrativa de linaje y cobertura, no modificación del protocolo.
 Persistencia narrativa: VERIFICADA. Auditoría verificable por relectura y commit externo.
+
+## Turno 40 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 11 noche a día 12 tarde; palacio e instalaciones Light Garden.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial 69fe88e08e9fe439f2f8e28c98562ec18b9730b8 (turnos recientes); estado 9238209e46ce3b5beb42278d345d7b398881bb1f; modificaciones dd82d1f890ba067c62b7e1922f42c5c3079828cd; auditoría c612349d1c6af0faac34a7e1ba138343b229ea7c. Archivos recuperados con extractos pertinentes mostrados; normativa y prompt coinciden con versiones leídas previamente. Referencias visuales de la intervención actual y aclaración expresa del jugador.
+Búsquedas ejecutadas: «The Eminence in Shadow Iris Midgar Klaus Midgar king princess personality Alexia Zenon official anime character» y «陰の実力者になりたくて アイリス ミドガル キャラクター 公式». Fuente oficial abierta: https://www.shadow-garden-mog.jp/dmg/ líneas 320–329, Iris primera princesa, espadachina de la Orden y carácter justiciero; 308–316, Alexia segunda princesa. Extracto indexado de https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar confirma rey y padre; apertura directa falló. No se presentan como canónicos títulos, ofertas, parentescos ni escenas originales. Forma dracónida precisada sin suprimir poderes; no se cambia heráldica pública. Elara confirma cobertura previamente acordada; no se inventa verificación documental ni acuerdo definitivo.
+GATE A: recuperación y búsquedas efectivas, limitación de acceso a ficha secundaria de Klaus declarada.
+Escrituras verificadas por comparación exacta y SHA:
+- 02_historial_narrativo.md 69fe88e08e9fe439f2f8e28c98562ec18b9730b8 → a7efbb248e8f8fbc0fc3fd89cd53f85561fbbee7; commit a32b4ede9dcbb752d3a4c39e66de4cec36d8ca24.
+- 03_estado_continuidad.md 9238209e46ce3b5beb42278d345d7b398881bb1f → 8afe64e2818c914f9a73016707ca9be51106e6e2; commit 524ff270d333e40824859a93dfd3395e2deafc02.
+- 04_modificaciones.md dd82d1f890ba067c62b7e1922f42c5c3079828cd → a73191c393362ab46eb82411192b2f2114840c2e; commit fbc036b5c63ecb51cbbe3fbb6172347d64364d3a.
+Persistencia narrativa VERIFICADA. Auditoría verificable por relectura y commit externo.
