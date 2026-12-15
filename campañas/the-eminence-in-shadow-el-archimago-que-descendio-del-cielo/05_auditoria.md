@@ -1012,3 +1012,19 @@ Escrituras:
 - 03_estado_continuidad.md 5a453dc88f8549213add612b2456c8a2ff089328 → f22488141391bdb5a722f4f1898bb139ab33e80f; commit b0d8aea72058ea2486de40b569a9dc0b52d2aa30; primera comparación no confirmó igualdad, segunda comparación reconstruida desde el commit anterior de continuidad de28f0b43e81e2d8532b588569acd7a02a7b1c60 confirmó coincidencia exacta de 14864 caracteres y SHA.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa: VERIFICADA. Auditoría verificable por relectura y commit externo.
+
+## Turno 44 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, jardines del palacio.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial d7b9ace86cd0cce576f47c46ffa863d2a98b31c9, lectura específica líneas 397–522 (turnos 8–10) y final turno 43; estado f22488141391bdb5a722f4f1898bb139ab33e80f; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 646fece250ae03c1c2cfa0667fdebdd069ae8024. Archivos recuperados por conector; salida conjunta parcialmente truncada, con lectura específica posterior del enfrentamiento.
+Búsqueda web ejecutada: «The Eminence in Shadow Iris Midgar official character knight first princess personality». Resultados indexados: https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (primera princesa, espadachina, turn762479search1); https://anibase.net/en/character/l925n/Iris-Midgar (reconocida espadachina, turn762479search2); https://www.crunchyroll.com/es/games/eminenceinshadow (ficha indexada, sin descripción sustantiva, turn762479search0). No se abrieron páginas completas. El diálogo recuperado pertenece al historial original de la campaña, no al canon de la obra. Se reutiliza fragmento exacto «un hombre de verdad» para una alusión, no una confesión.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md d7b9ace86cd0cce576f47c46ffa863d2a98b31c9 → a292eee056bc152f5cfcbfd516eebe03092e7cd2; commit 50b8bc58ada57a8029430ce6f4b4e50ce8c24f7b.
+- 03_estado_continuidad.md f22488141391bdb5a722f4f1898bb139ab33e80f → 78456df97952d3be1d0afa52d4d9a9aaf90bf538; commit 475d6c2297738b45ff5d39ab4f939a2301f11077.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
