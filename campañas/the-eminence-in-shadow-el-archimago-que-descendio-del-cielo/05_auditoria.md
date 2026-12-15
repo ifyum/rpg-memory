@@ -807,3 +807,20 @@ Escrituras:
 - 03_estado_continuidad.md: 99394d14537ae6f92cd48d6003885e13ec877a5f → e87c28ce9c95fa282d9c2a467595dcbc6f50c1de; commit 2eedb501b17629979fac50b45f2ed68680e5c21c; comparación exacta true.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Turno 33 — 2026-12-15
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 10, tarde y anochecer, enfermería y palacio de Midgar.
+Normativa enumerada dinámicamente y recuperada; lecturas adicionales de los cinco textos:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (última frase truncada en visualización).
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (entrada pertinente); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (17500–21000 caracteres); 02_historial_narrativo.md 384a6438fd34b63e9c09fe47755de9d0ab1a77c5 (últimos 2500 caracteres); 03_estado_continuidad.md e87c28ce9c95fa282d9c2a467595dcbc6f50c1de; 04_modificaciones.md c94a0385b0db738b2e64780475d55e41a7163bb5; 05_auditoria.md 9015e7a22690f456760c8a02fae61761663f1429.
+Búsqueda web efectivamente ejecutada antes de redactar: The Eminence in Shadow Iris Midgar personality first princess Klaus Midgar king light novel. Extractos devueltos: Iris Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (primera princesa, Klaus padre); Klaus Midgar, https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (rey, padre de Iris y Alexia, autoridad política); Iris Midgar - Relationships, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Relationships (responsabilidades reales y relación tensa con su padre). Son referencias secundarias indexadas, no lectura íntegra de novela. No se trasladan acontecimientos posteriores ni se afirma un procedimiento canónico de concesión de títulos.
+GATE A: recuperación y búsqueda realizadas, con límite de visualización señalado. Se conserva identidad civil, curación previa y autonomía de Iris y Klaus. Diálogo, negociación y audiencia son originales, sin compromisos efectivos ni romance impuesto. La posibilidad de facilitar encuentros sociales no equivale a garantizar relaciones.
+Escrituras verificadas:
+- 02_historial_narrativo.md: 384a6438fd34b63e9c09fe47755de9d0ab1a77c5 → 4134d8e7e395a796fd0f9cb6dacdf06630fb3a19; commit b6e0280476a8c1384f700e049a9c764996699cfa; relectura exacta true.
+- 03_estado_continuidad.md: e87c28ce9c95fa282d9c2a467595dcbc6f50c1de → 645bec5666ecd05902f088d385d12387344a490c; commit 0d5958fb9513a6629aecbebcc1378aee0113af9b; relectura exacta true.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
