@@ -1,10 +1,11 @@
-# Estado de continuidad — turno 5
-- Día 1, media mañana; avenida de la capital de Midgar junto a la salida de la Academia de Espadachines Mágicos; primer año de Cid, antes de Alexia.
-- Ifyum: envainó espada, dijo «No valéis la pena» y caminó hacia la ciudad. Llegó a avenida sin detenerse; casco puesto, equipo y capacidades intactos. Zenon golpeó armadura con espada mágica sin penetrarla. No se establece nueva agresión de Ifyum. Identidad declarada y Chile conocidos por personal; naturaleza y potencial desconocidos. Sin afiliación, título, propiedades ni compromisos.
-- Zenon: intentó impedir retirada, golpeó armadura sin penetrarla, orgullo herido e interés aumentado; salió detrás de Ifyum, espada desenvainada, protesta ante retirada. No conoce origen ni poder real.
-- Instructor herido: atención en academia, gravedad definitiva no establecida. Segundo profesor presenció fracaso de Zenon. Funcionario redacta informe a Orden de Caballeros.
-- Caballeros: movilización del turno 4 continúa y empiezan a llegar en inmediaciones; no se determina número ni mando concreto. Iris aún sin aparición ni recepción personal confirmada. No existe Orden Carmesí.
-- Cid con Skel y Po en interior; no se le atribuye observación nueva. Alexia, Shadow Garden y Culto fuera de Zenon sin recepción confirmada.
-- Ciudadanos ven a Ifyum y alboroto; algunos se apartan. No conocen secretos.
-- Próximo punto: Ifyum ya en ciudad, Zenon tras él, caballeros llegando. No se decide siguiente acción.
-- Escena y reacciones son originales, inferidas a partir del carácter de Zenon y papel de la Orden; sin dados.
+# Estado de continuidad — turno 6
+- Día 1, media mañana, minutos después de salida de academia; zona comercial de la capital de Midgar. Primer año de Cid, antes de Alexia.
+- Ifyum: ejecutó Fire Bolt nivel diez, hechizo extranjero de fuego, contra Zenon mientras siguió caminando y observando ciudad. No se establece escala cuantitativa ni sistema RPG. Espada envainada, casco puesto, armadura y equipo intactos, sin daños, afiliación, títulos, propiedades ni compromisos. Nombre y Chile declarados; linaje, inmortalidad, origen interdimensional y verdadero potencial desconocidos.
+- Zenon: defensa mágica desbordada por Fire Bolt; vivo, consciente al principio pero incapacitado para continuar, gravedad definitiva pendiente; caballeros lo encuentran. Interés por posible valor de la magia para Culto, sin transmisión confirmada. No se presume muerte ni uso de drogas del Culto.
+- Instructor original herido: atención en academia, gravedad no establecida.
+- Orden de Caballeros: llega y encuentra a Zenon derrotado. Vigila a Ifyum. Oficial informa a Iris de aparición, agresión, derrota de Zenon y magia de fuego/eléctrica.
+- Iris: recibe informe en dependencia de Orden, decide intervenir personalmente y atender heridos. Todavía no ha alcanzado a Ifyum. Orden Carmesí aún no creada.
+- Cid, Skel, Po: en academia en último estado confirmado; no se les atribuye observación nueva. Alexia, Shadow Garden, resto del Culto sin recepción confirmada.
+- Ciudadanos: observan y se apartan; negocios afectados, rumores crecientes. No se establecen daños a terceros por el hechizo.
+- Próximo punto: Ifyum pasea por zona comercial; caballeros vigilan; Iris se dispone a intervenir. No se fija acción siguiente.
+- Originales: resultado del hechizo, informe, respuesta de Iris y descripción concreta de avenida. Entorno industrial y papel de Iris y Zenon coherentes con referencias canónicas.
