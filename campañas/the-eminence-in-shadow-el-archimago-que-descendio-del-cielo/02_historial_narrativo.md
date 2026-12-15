@@ -2326,3 +2326,37 @@ Klaus asintió.
 La princesa se volvió hacia Ifyum.
 
 **Iris:** —¿Me acompañáis a los jardines?
+
+## Turno 43
+
+### Día 12 — Jardines del palacio real
+
+Ifyum aceptó la invitación y acompañó a Iris por una galería que desembocaba en los jardines. La luz de la tarde se reflejaba en las fuentes, y el murmullo del agua se hacía más perceptible a medida que se alejaban del palacio.
+
+**Ifyum:** —¿Un paseo por los jardines? ¿Os habéis puesto romántica?
+
+Iris le dirigió una mirada de soslayo.
+
+**Iris:** —No os hagáis ilusiones, lord Aurelmont. Aquí podemos conversar sin que mi padre intervenga cada vez que abro la boca.
+
+Ifyum sonrió.
+
+**Ifyum:** —Qué decepción.
+
+La princesa soltó un breve suspiro, aunque la comisura de sus labios se movió ligeramente.
+
+**Iris:** —Veo que os divierte provocarme.
+
+Continuaron caminando hasta llegar a una fuente rodeada de rosales. Iris aminoró el paso.
+
+**Iris:** —Mi padre considera que esta unión beneficiaría al reino, y no niego que tenga razón. He visto lo que vuestra magia puede hacer por mis hombres. Sería absurdo ignorar su valor.
+
+Se detuvo junto a la fuente.
+
+**Iris:** —Sin embargo, cuando os ofrecieron tierras, dinero y un título, lo que realmente despertó vuestro interés fue la posibilidad de comprometeros conmigo.
+
+La princesa se volvió hacia él.
+
+**Iris:** —Y eso me produce cierta curiosidad. Hasta ayer apenas habíamos intercambiado unas palabras. ¿Qué os interesa de mí, Lucien? ¿Mi posición como princesa o la mujer que hay detrás de ella?
+
+Por primera vez durante el paseo, había prescindido de su título nobiliario al dirigirse a él. No parecía una pregunta destinada a evaluar sus servicios para la Corona. Esta vez quería escuchar una respuesta para sí misma.
