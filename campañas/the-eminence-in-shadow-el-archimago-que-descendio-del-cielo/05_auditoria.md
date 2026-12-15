@@ -470,3 +470,29 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 95526b247c15d2f996017e1580bedebfd207717a; nuevo 73c249b5e9cb8b8ce50a9b17001019a79caa5d75; commit 0db0c4591a239fd0173635aacbef723e66667e47.
 - 04_modificaciones.md: no aplica; es una decisión narrativa.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 18 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, tarde, instalación local del Culto en Midgar.
+Normativa recuperada tras enumerar fuentes/:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto caracteres 3900–8500); 02_historial_narrativo.md 709784d1d584b3ba718a440809e14a2da0f02765 (últimos 3400 caracteres); 03_estado_continuidad.md 73c249b5e9cb8b8ce50a9b17001019a79caa5d75; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 30829f2c10665079b969ad3eb8d27c9ef701841d. Contenidos recuperados mediante conector con visualización selectiva.
+Búsquedas web ejecutadas con resultados devueltos:
+- The Eminence in Shadow Lutheran Barnett former twelfth seat illness age Sherry light novel
+- The Eminence in Shadow volume 1 Lutheran Barnett disease immortality beads Diablos
+Resultados relevantes:
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — Lutheran Barnett; antiguo duodécimo asiento, pérdida de posición por enfermedad y obsesión por recuperarla.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Chronology — Lutheran Barnett - Chronology; búsqueda de cura y relación con la instalación de Zenon.
+- https://the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos — Beads of Diablos; ineficacia para curar la enfermedad de Lutheran.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Relationships — Zenon Griffey - Relationships; aspiración de Zenon al asiento y vínculo con Lutheran.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Relationships — Lutheran Barnett - Relationships; relación oportunista con Sherry y antecedentes de autoridad entre ambos miembros.
+Se consultaron extractos de búsqueda, no texto íntegro de la novela. El rejuvenecimiento real a 25 años es acción del jugador coherente con magia temporal y curativa; desaparición de malestar, juramento pragmático y oferta local son desarrollos originales. No se confunde rejuvenecimiento con inmortalidad ni se afirma diagnóstico definitivo. La adhesión de Lutheran no implica adhesión de todo el Culto.
+GATE A: recuperación y búsqueda con resultados efectivos; continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 709784d1d584b3ba718a440809e14a2da0f02765; nuevo f916eb6f7e98bd72384463ab5f337018f7143cf5; commit 4ad8b05e8efcab2a5968a739a466b17946c49d7e.
+- 03_estado_continuidad.md: anterior 73c249b5e9cb8b8ce50a9b17001019a79caa5d75; nuevo 2dd76bdf92b81cbaaa86f5996cd7875800615aad; commit 80400ff92dac31e43106bbfb0ca369f6e2c32a8f.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
