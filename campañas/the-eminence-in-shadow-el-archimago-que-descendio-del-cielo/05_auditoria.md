@@ -1028,3 +1028,19 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md f22488141391bdb5a722f4f1898bb139ab33e80f → 78456df97952d3be1d0afa52d4d9a9aaf90bf538; commit 475d6c2297738b45ff5d39ab4f939a2301f11077.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
+
+## Turno 45 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, jardines del palacio.
+Normativa enumerada y recuperada nuevamente:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a (sección 39); historial a292eee056bc152f5cfcbfd516eebe03092e7cd2 (líneas 481–522 y final turno 44); estado 78456df97952d3be1d0afa52d4d9a9aaf90bf538; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría f6d56db9c79ab083dd13cfd4a088a47c1b2f9654. Archivos recuperados por conector con extractos pertinentes mostrados.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar character first princess knight pride official». Extractos indexados de https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (turn618338search1) y https://anibase.net/en/character/l925n/Iris-Midgar (turn618338search3): primera princesa, espadachina y orgullo asociado a sus capacidades; https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Chronology (turn618338search11): reputación y obstinación. No se abrieron páginas completas. Puñetazo confirmado en turno 10 de la campaña, no acontecimiento canónico de la obra. Iris formula sospecha directa sin confirmar la identidad ni decidir respuesta del protagonista.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md a292eee056bc152f5cfcbfd516eebe03092e7cd2 → c1534584702331d145c5586ff5054d70f6bae138; commit ac46aaa6965bd29a2d63b5fbcbd0523ee9a3641d.
+- 03_estado_continuidad.md 78456df97952d3be1d0afa52d4d9a9aaf90bf538 → d7073b41d1034379406804fadaae5076c338f454; commit 714fee7adb05fe34190aab5f1403d72cc753f30d.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
