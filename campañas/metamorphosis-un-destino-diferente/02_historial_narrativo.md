@@ -585,3 +585,23 @@ Vaciló un instante antes de despedirse.
 **Saki:** —Hasta mañana, Barrera-kun.
 
 Mientras tanto, el mensaje de la madre de Rubén continuaba sin respuesta.
+
+<!-- Turno 22 -->
+
+Rubén continuó caminando junto a Saki.
+
+**Rubén:** —Te estoy acompañando a tu casa. ¿Por qué me rechazas tanto? ¿Sabes cuántas chicas se me han declarado ya?
+
+Saki lo miró por encima de sus gafas.
+
+**Saki:** —¿Muchas...?
+
+Pareció sorprendida. Durante unos segundos se quedó pensando en qué responderle.
+
+**Saki:** —Yo nunca he tenido novio, Barrera-kun. Ni siquiera sé cómo se supone que debo comportarme cuando alguien me dice esas cosas.
+
+Al llegar a un cruce, Saki se detuvo.
+
+**Saki:** —Em... ¿podemos hablar mañana en clase? Tengo que volver a casa.
+
+Le dedicó una pequeña inclinación de cabeza.
