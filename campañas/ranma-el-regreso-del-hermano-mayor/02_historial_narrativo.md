@@ -1426,3 +1426,83 @@ Mientras tanto, a varias calles del instituto Furinkan, un muchacho con una moch
 Se despidió de la mujer y echó a andar con paso decidido.
 
 En la dirección equivocada.
+
+### Los primeros alumnos
+
+*Lunes, 21 de septiembre de 1987. 09:15. Residencia Tendō.*
+
+Después de desayunar, Ifyum tomó la libreta de consultas y utilizó el teléfono de la casa. Explicó a los interesados que el dojo ofrecería clases los lunes, miércoles, viernes, sábados y domingos, de siete a ocho de la noche para principiantes y hasta las nueve para avanzados. La primera hora combinaría fundamentos comunes y ejercicios por nivel; la segunda sería exclusiva de los avanzados. Cada alumno podría elegir los días que mejor se ajustaran a sus obligaciones.
+
+La primera llamada fue a un trabajador de un taller del barrio.
+
+**Interesado:** —A las siete podría llegar algunos días, pero los sábados también trabajo. ¿Podría asistir los miércoles y domingos?
+
+**Ifyum:** —Por supuesto. No es necesario venir todos los días. Estamos preparando los grupos y le avisaremos cuando comencemos.
+
+**Interesado:** —Perfecto. Hace años que no practico karate. Me gustaría volver a entrenar.
+
+La segunda persona era una madre que buscaba una actividad deportiva para su hijo adolescente.
+
+**Madre:** —Tiene actividades en el instituto. Los viernes y domingos le vendrían bien.
+
+**Ifyum:** —Puede comenzar en el grupo de principiantes. Cuando tenga los fundamentos necesarios, podrá avanzar de grado.
+
+Ambos confirmaron su interés y quedaron pendientes de la fecha de apertura y las tarifas. Ifyum dejó anotadas sus preferencias y se ocupó del resto de los preparativos sin dedicarles más tiempo del necesario.
+
+Sōun contempló la libreta con una sonrisa que parecía imposible de borrar.
+
+**Sōun:** —¡Dos personas interesadas en el primer día de publicidad! ¡La escuela Tendō volverá a florecer!
+
+**Ifyum:** —Todavía no son alumnos inscritos, Sōun-san. Pero ya tenemos por dónde empezar.
+
+***
+
+*10:30. Dojo Tendō.*
+
+Genma apareció por la entrada principal con una expresión particularmente abatida.
+
+**Genma:** —¡Tendō! ¡Necesito descansar!
+
+**Sōun:** —¿Qué te sucede, Saotome?
+
+**Genma:** —¡Nodoka me ha hecho ordenar el almacén de nuestra casa desde primera hora de la mañana!
+
+Kasumi, que pasaba por allí con una bandeja, sonrió.
+
+**Kasumi:** —Qué considerado de su parte ayudarla, señor Saotome.
+
+Genma se dejó caer junto al tablero de shōgi.
+
+**Genma:** —Sí… considerado.
+
+Sōun le contó que Ifyum había recorrido Nerima cargando cien kilogramos y que ya había dos interesados en las clases.
+
+**Genma:** —¡Naturalmente! Mi primogénito siempre tuvo una excelente preparación física. Recuerdo perfectamente cuando...
+
+**Ifyum:** —¿Cuando me dejaste en el extranjero?
+
+Genma se quedó con la boca abierta.
+
+**Sōun:** —¿Lo dejaste en el extranjero?
+
+**Genma:** —¡Era parte de un programa de formación altamente especializado!
+
+Desde la cocina llegó el sonido del teléfono. Kasumi respondió y reconoció enseguida la voz de Nodoka. Tal como había prometido el día anterior, llamaba para conversar sobre los preparativos de la boda.
+
+Genma dirigió una mirada cautelosa hacia el pasillo.
+
+**Genma:** —No le digáis que estoy descansando.
+
+***
+
+*Instituto Furinkan. Mediodía.*
+
+Durante el descanso escolar, Ranma descubrió que varios compañeros querían saber si su hermano realmente podía correr llevando cien kilos encima. Akane confirmó el peso que habían visto anunciado y añadió que Ifyum se encargaría de la reapertura.
+
+La noticia comenzaba a difundirse entre los estudiantes.
+
+Fuera del recinto, un muchacho con una pesada mochila finalmente se detuvo ante el nombre del instituto escrito junto a la entrada.
+
+**Muchacho:** —¡Furinkan! ¡Al fin!
+
+Apretó el mango de su paraguas y sonrió con una determinación que nada tenía que ver con las clases del dojo Tendō.
