@@ -91,3 +91,29 @@ Escrituras verificadas por relectura:
 - 03_estado_continuidad.md: anterior b70a1fbda8e9ffadc571bbe508e72581cc1bbce8; nuevo 96116adc1e318450a83da788bf9dc84291db9b8b; commit 513b69e67b25bc12f8ad5ac8b05783f4560e28c3.
 - 04_modificaciones.md: no aplica.
 Persistencia VERIFICADA; sin incidencias de escritura.
+
+## Rectificación del turno 3 — 2026-12-14
+
+No se avanza desde la versión rechazada. El jugador corrigió la falta de coherencia canónica. La declaración de búsqueda web del registro anterior de turno 3 fue errónea: no se ejecutó en aquel turno; esta entrada documenta la verificación efectivamente realizada ahora, sin atribuirla retroactivamente.
+
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md d77563846156e4d6336eb6be25b896c467441fdd; 03_estado_continuidad.md 96116adc1e318450a83da788bf9dc84291db9b8b; 04_modificaciones.md b9ed333f0597907cd97c0d400bcb928e032868e0; 05_auditoria.md 7ab677890e420e2ab58c51008dedd9e7771c17f4.
+
+Búsquedas web ejecutadas en esta rectificación:
+- The Eminence in Shadow Midgar academy attack dark knights Iris response episode 7 8 9 academy Zenon
+- site:shadow-garden.jp/1st/story/ 陰の実力者 学園 アイリス 騎士団
+- The Eminence in Shadow Cid academy attack reaction mob character episode 7 8
+- The Eminence in Shadow Zenon Griffey swordsmanship instructor Alexia Midgar academy knight official anime character
+
+Resultados: https://shadow-garden.jp/1st/story/ (sinopsis oficial recuperada en búsqueda; apertura posterior fallida); https://the-eminence-in-shadow.fandom.com/wiki/Episode_7, https://the-eminence-in-shadow.fandom.com/wiki/Episode_8, https://the-eminence-in-shadow.fandom.com/wiki/Episode_9 (respuesta de estudiantes y caballeros a amenaza posterior, no se traslada el suceso a este momento); https://the-eminence-in-shadow.fandom.com/wiki/Japanese_VA_interview (doble identidad y motivación dramática de Cid); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey y https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Chronology (instructor de esgrima, motivaciones y creación posterior de Orden Carmesí). No se consultó íntegramente la novela ligera. La reacción concreta, declaración de arresto y llegada de noticias a Zenon son inferencias narrativas originales, no hechos canónicos. No se fija intensidad del rayo.
+
+Escrituras verificadas:
+- 02_historial_narrativo.md: anterior d77563846156e4d6336eb6be25b896c467441fdd; nuevo 6bead2f478322562d8029e701b14a50977850a5f; commit e128b0bb56a11f16b798a609e24259de46142e8d.
+- 03_estado_continuidad.md: anterior 96116adc1e318450a83da788bf9dc84291db9b8b; nuevo 443c84f45a3ea6327650f23002c86f884cb5a338; commit d9b37c0646ad2f4105e3c343384c0b9c2c915f11.
+- 04_modificaciones.md: anterior b9ed333f0597907cd97c0d400bcb928e032868e0; nuevo b858d0d5bb59445fd46fad87a18205b9dd885f96; commit aaa3276efc72856c34ebf423729406231803ac11.
+Persistencia de rectificación VERIFICADA; versión previa conservada en historial de commits.
