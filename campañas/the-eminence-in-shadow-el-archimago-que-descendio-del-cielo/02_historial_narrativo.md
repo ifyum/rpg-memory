@@ -349,3 +349,47 @@ La princesa se dispuso a intervenir personalmente. Zenon no era un espadachín c
 En la avenida, entretanto, Ifyum alcanzó una zona comercial más amplia. Los escaparates exhibían telas, artículos de uso doméstico y productos que sugerían una economía bastante más desarrollada de lo que cabría esperar de un reino medieval.
 
 Los caballeros presentes mantenían la vigilancia. La noticia de lo sucedido a Zenon había puesto fin a cualquier expectativa de una detención sencilla, pero el reino no había renunciado a intervenir.
+
+## Turno 7
+
+Ifyum alzó la vista hacia uno de los edificios comerciales. Con un ligero impulso de su energía mágica ascendió hasta el tejado y se sentó sobre las tejas, contemplando la capital.
+
+No parecía tener ninguna prisa.
+
+Desde aquella altura podía distinguir las torres de la academia, los edificios señoriales y el movimiento de los carruajes en las avenidas más alejadas. La ciudad continuaba con su actividad, aunque en las calles cercanas reinaba una inquietud evidente.
+
+**Caballero:** —¡Se ha sentado en el tejado!
+
+**Otro caballero:** —¿Está esperando a alguien?
+
+Ninguno tenía una respuesta. Después de lo ocurrido con Zenon, la tranquilidad del extranjero resultaba especialmente desconcertante.
+
+Transcurrieron varios minutos.
+
+Finalmente, la llegada de una mujer de cabello rojo y ojos del mismo color provocó un cambio inmediato en la actitud de los caballeros.
+
+**Caballero:** —¡Princesa Iris!
+
+La primera princesa de Midgar llevaba su uniforme de caballero y una espada a la cintura. Al enterarse de que el desconocido permanecía sentado sin atacar a nadie más, frunció el ceño.
+
+**Iris:** —¿Y Griffey?
+
+**Caballero:** —Lo están atendiendo, alteza. No estaba en condiciones de combatir.
+
+Iris miró hacia el tejado. Le costaba aceptar que alguien hubiera derrotado a Zenon con tanta facilidad. Sin embargo, el estado del caballero y los testimonios coincidían.
+
+**Iris:** —Entendido. Que los civiles se mantengan alejados.
+
+La princesa avanzó y alzó la voz, con una firmeza que no dejaba lugar a dudas sobre su autoridad.
+
+**Iris:** —¡Ifyum! Soy Iris Midgar, primera princesa de este reino. Me han informado de que habéis agredido a dos de nuestros espadachines.
+
+Al no recibir una respuesta inmediata, la pelirroja apoyó una mano sobre la empuñadura de su espada.
+
+**Iris:** —Si teníais algún motivo para atacar a nuestros hombres, quiero escucharlo. Pero no confundáis mi disposición a hablar con la voluntad de tolerar nuevas agresiones contra los habitantes de Midgar.
+
+Su mirada permaneció fija en el archimago.
+
+**Iris:** —¡Bajad de ahí y dadme una explicación!
+
+No había acudido para contemplar el fenómeno celestial. Había acudido para responder por la seguridad de su reino.
