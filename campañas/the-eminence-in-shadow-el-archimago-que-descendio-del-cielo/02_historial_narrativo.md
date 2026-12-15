@@ -1846,3 +1846,35 @@ El profesor miró discretamente a Ifyum antes de retirarse junto a los oficiales
 **Iris:** —Decidme, ¿qué os ha traído a Midgar? Un sanador con vuestro talento podría vivir cómodamente en cualquier reino.
 
 Por primera vez desde que se habían encontrado, la princesa parecía interesada en conocer algo más sobre aquel misterioso extranjero que sus capacidades mágicas.
+
+## Turno 32
+
+Ifyum se encogió de hombros con absoluta naturalidad.
+
+**Ifyum:** —Exactamente eso. Simplemente estoy viendo qué reino me ofrece las mejores condiciones.
+
+Iris arqueó una ceja. No esperaba una respuesta tan franca.
+
+**Iris:** —Entonces, ¿todavía no habéis decidido dónde estableceros?
+
+**Ifyum:** —No tengo ningún motivo para precipitarme.
+
+La princesa guardó silencio durante unos segundos. Después de presenciar la recuperación de sus caballeros, comprendía perfectamente el valor que tendría aquel sanador para cualquier nación.
+
+**Iris:** —Supongo que sería ingenuo esperar que alguien con vuestro talento se conformase con un sueldo ordinario.
+
+Se acercó a una de las ventanas de la enfermería.
+
+**Iris:** —Midgar podría ofreceros una residencia digna de vuestra posición, instalaciones para vuestras investigaciones y una remuneración considerable. Naturalmente, tendría que discutir las condiciones con mi padre.
+
+Volvió a mirarlo.
+
+**Iris:** —Pero antes quisiera saber qué esperáis recibir exactamente. ¿Dinero? ¿Tierras? ¿Un reconocimiento nobiliario por parte de la Corona?
+
+No había hostilidad en su voz. Iris estaba acostumbrada a tratar con aristócratas que ocultaban sus ambiciones detrás de discursos sobre el honor y el deber. La franqueza de Lucien resultaba, cuando menos, poco habitual.
+
+**Iris:** —No os pediré que juréis lealtad a Midgar sin conocer nuestra oferta. Aunque debo admitir que preferiría teneros de nuestro lado antes que descubrir que habéis decidido estableceros en Velgalta.
+
+La princesa sonrió ligeramente.
+
+**Iris:** —Decidme, lord Aurelmont. ¿Qué tendría que ofreceros Midgar para que decidierais quedaros?
