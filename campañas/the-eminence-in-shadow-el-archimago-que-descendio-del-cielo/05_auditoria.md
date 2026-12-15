@@ -645,3 +645,23 @@ Escrituras verificadas mediante relectura exacta:
 - 03_estado_continuidad.md: anterior 340125033b2703a6f61dd39dd1c0b516ffc13f51; nuevo 0dd7c0d6f90e610ef1e181e696c4b2b7e3903371; commit 7fce2675c9bdf98954f6a531a14ffb0d68231ac3.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Turno 26 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, noche, instalación local del Culto en Midgar.
+Normativa enumerada y recuperada con visualización selectiva de encabezados y contraste con versiones previas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 3800–8200 caracteres); 02_historial_narrativo.md 221975b7f585d56fef831e32a127d8dec788a9b2 (últimos 2200 caracteres); 03_estado_continuidad.md 0dd7c0d6f90e610ef1e181e696c4b2b7e3903371; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 0b6fb1c9f4b36981199b0e0e4aaab45688c59625.
+Búsqueda web ejecutada: The Eminence in Shadow Fenrir appearance youthful old fifth seat light novel volume 5. Resultados recuperados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — Fenrir: apariencia juvenil de cabello plateado, aspecto verdadero anciano, quinto asiento, afición al combate.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_5 — Light Novel - Volume 5: debut de Fenrir.
+Consulta de extractos; no lectura íntegra de novela. No se confirma edad aparente exacta de 17 años, que se conserva como estimación del protagonista. Interpretación de la frase del jugador: rejuvenecer a 25 conforme a petición previa explícita de Fenrir. Hechizo y reacciones originales. Convocatoria y regreso a casa son intenciones de personajes, no hechos consumados. No se decide aceptación de Zenon ni transferencia de recursos.
+GATE A: consultas efectuadas con visualización selectiva.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 221975b7f585d56fef831e32a127d8dec788a9b2; nuevo 09101b1282cc4166d99fc831843700f88d865fa7; commit ed5d206805b036b1c1f1e5024288ecba50460465.
+- 03_estado_continuidad.md: anterior 0dd7c0d6f90e610ef1e181e696c4b2b7e3903371; nuevo 93f6edd3d26d5115fc455526799cdc3df1adcf9f; commit 4ab5a270d9d2b4698863baae524c28407ea7d387.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
