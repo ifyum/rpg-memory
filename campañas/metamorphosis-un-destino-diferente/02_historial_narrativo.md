@@ -281,3 +281,43 @@ Mientras los estudiantes recogían sus pertenencias, Aoi le preguntó a Saki por
 Kenta se acercó a Rubén con el folleto del club de baloncesto en la mano.
 
 **Kenta:** —Oye, Barrera, ¿vas directamente a casa? Voy a echar un vistazo al gimnasio antes de marcharme.
+
+<!-- Turno 9 -->
+
+**Rubén:** —Te acompaño. Quizás podamos jugar un poco.
+
+**Kenta:** —¡Perfecto! ¿También juegas al baloncesto?
+
+**Rubén:** —Algo habrá que hacer con la pelota, ¿no?
+
+Antes de salir del aula, Rubén envió un mensaje a su madre avisándole de que se quedaría un rato en el instituto.
+
+El gimnasio estaba ocupado por estudiantes de segundo y tercer año. El sonido de las zapatillas contra el suelo de madera se mezclaba con los rebotes de los balones.
+
+Kenta se acercó a uno de los jugadores, un muchacho alto de cabello corto.
+
+**Kenta:** —Disculpa, somos de primero. ¿Podemos probar un poco?
+
+**Estudiante:** —Claro. Soy Daichi Takahashi, de segundo. Pueden utilizar aquella canasta mientras terminamos de organizar el entrenamiento.
+
+Durante los siguientes quince minutos, Rubén y Kenta practicaron lanzamientos y disputaron un pequeño partido amistoso. Kenta tenía mayor experiencia específica en baloncesto, mientras que Rubén destacó por su condición física y rapidez de reacción.
+
+**Kenta:** —¡Vaya! Para alguien que practica artes marciales, te mueves bastante bien.
+
+**Rubén:** —Y tú corres demasiado. ¿No sabes cansarte?
+
+Ambos terminaron riéndose.
+
+Desde la otra mitad de la cancha, Daichi les lanzó otro balón.
+
+**Daichi:** —Nos falta una pareja para un partido de práctica. ¿Se animan? Jugaremos dos contra dos, hasta siete puntos.
+
+Mientras tanto, camino a la estación, Aoi y Saki conversaban sobre los clubes del instituto.
+
+**Aoi:** —¿Has pensado en entrar en alguno?
+
+**Saki:** —Quizás en el de literatura... aunque todavía no estoy segura.
+
+**Aoi:** —Podemos ir a conocerlo mañana, después de almorzar.
+
+Saki aceptó. Por primera vez en mucho tiempo, tenía un plan para compartir con una compañera al día siguiente.
