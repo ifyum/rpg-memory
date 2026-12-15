@@ -1529,3 +1529,77 @@ Zenon aprovechó el momento para dirigirse nuevamente al archimago.
 **Zenon:** —Señor Light, sigo esperando vuestra respuesta. ¿Me permitiréis formar parte de vuestra organización?
 
 El instructor, que aquella misma mañana había intentado detener a Ifyum en la academia, aguardó esta vez con una actitud considerablemente más respetuosa.
+
+## Turno 27
+
+Ifyum miró a Zenon con cierta incredulidad.
+
+**Ifyum:** —¿En serio me lo preguntas? Si me apodero de la organización y tú formas parte de ella, la pregunta está de más.
+
+Zenon inclinó la cabeza, aliviado.
+
+**Zenon:** —Entendido, mi señor. Serviré a Light Garden.
+
+**Ifyum:** —Por otra parte, tengo curiosidad por saber cómo explicará Lutheran su juventud.
+
+Fenrir sonrió de inmediato.
+
+**Fenrir:** —No soy el único, por lo visto.
+
+Ifyum reflexionó unos instantes.
+
+**Ifyum:** —También me pregunto si recordarán bien mi rostro. Me gustaría presentarme como un noble extranjero. Podríais investigar cómo conseguirlo. Tenéis conexiones con la nobleza; incluso podríais presentarme como familiar de alguna de vuestras casas o alterar los documentos. Sois una organización grande por alguna razón.
+
+**Zenon:** —Vuestro rostro es conocido por algunos caballeros y por las princesas. Muchos de los testigos de esta mañana, en cambio, solo vieron vuestra armadura y vuestro casco.
+
+**Lutheran:** —La Corona conoce vuestro nombre y vuestra procedencia declarada. Una presentación ante la nobleza podría ser perfectamente posible, aunque no borraría lo sucedido hoy.
+
+Fenrir apoyó los brazos sobre la mesa.
+
+**Fenrir:** —Tenemos influencia entre numerosas familias. Mañana averiguaré cuáles están dispuestas a respaldar vuestra presentación. No veo por qué nuestro señor tendría que vivir como un desconocido sin posición social.
+
+**Lutheran:** —Y, si lo deseáis, también puedo presentaros como un archimago extranjero que ha colaborado conmigo. Mi propia recuperación demostraría que poseéis conocimientos extraordinarios.
+
+**Zenon:** —Entonces podríamos conseguir que os recibieran como un invitado distinguido, en lugar de trataros como a un intruso.
+
+Los tres acordaron investigar las posibilidades de una identidad nobiliaria reconocida. Por el momento, Ifyum conservaría su nombre, sin quedar vinculado a ninguna familia ni recibir un título que todavía no había aceptado.
+
+---
+
+### Residencia de los Barnett — Más tarde
+
+Sherry levantó la cabeza al escuchar que alguien entraba en la casa.
+
+**Sherry:** —¿Padre?
+
+Al ver a un hombre joven en lugar de Lutheran, se quedó inmóvil.
+
+**Sherry:** —Disculpe... ¿Quién es usted?
+
+**Lutheran:** —Soy yo, Sherry.
+
+La joven retrocedió un paso.
+
+**Sherry:** —¿Padre?
+
+**Lutheran:** —Sé que resulta difícil de creer. Hoy he conocido a un mago extranjero que posee conocimientos muy superiores a los nuestros. Ha conseguido devolverme la juventud.
+
+Sherry lo examinó detenidamente. La voz, los gestos y la forma de dirigirse a ella le resultaban familiares, pero aquello contradecía todo lo que conocía sobre la magia.
+
+**Sherry:** —¿Devolveros la juventud? ¿De verdad? ¿No es una ilusión?
+
+**Lutheran:** —No, querida. Me encuentro mejor de lo que me he encontrado en muchos años.
+
+Después de conversar con él y escucharle recordar acontecimientos de su vida familiar, Sherry comenzó a aceptar que realmente estaba ante su padre adoptivo.
+
+**Sherry:** —¡Estaba tan preocupada! Nadie sabía decirme dónde estabais.
+
+Lutheran le aseguró que se encontraba bien. Sherry, aliviada, empezó enseguida a formular preguntas sobre el misterioso tratamiento.
+
+**Sherry:** —¿Podría conocer a ese mago? ¡Me gustaría comprender cómo lo ha hecho!
+
+**Lutheran:** —Se lo preguntaré cuando vuelva a verlo.
+
+No le habló del Culto, de Light Garden ni de la muerte y resurrección de Fenrir. Para Sherry, su padre acababa de recuperarse gracias a un descubrimiento mágico extraordinario.
+
+Y para Lutheran, aquella misma explicación podía convertirse en el comienzo de una nueva reputación pública para Ifyum.
