@@ -2122,3 +2122,57 @@ El monarca guardó silencio un momento, reconsiderando las implicaciones de aque
 La princesa apoyó una mano sobre la mesa.
 
 **Iris:** —Si tuviéramos hijos, ¿heredarían también esa capacidad de transformarse en dragones? ¿O únicamente la afinidad mágica de la que habláis?
+
+## Turno 39
+
+Ifyum volvió a acomodarse en su silla.
+
+**Ifyum:** —La capacidad de transformarse, sí. Pero dependerá de cada uno aprender a utilizarla. Es una magia hereditaria que presenta cierta dificultad incluso dentro de nuestro linaje. No todos han conseguido dominarla.
+
+**Klaus:** —Entiendo. Se hereda la capacidad, pero no el dominio de la técnica.
+
+**Ifyum:** —Exactamente. Aunque, bueno, eso se puede solucionar teniendo más de un hijo.
+
+Iris arqueó una ceja.
+
+**Iris:** —Sois bastante despreocupado al hablar de asuntos que todavía ni siquiera hemos acordado.
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —En fin. Sí, soy un simple sanador. Nunca dije que no pudiera combatir.
+
+**Iris:** —Existe una diferencia considerable entre saber defenderse y poseer una transformación como esa.
+
+Klaus intervino antes de que volvieran a discutir.
+
+**Klaus:** —¿Desde cuándo existe esa magia en vuestra familia? Si vamos a emparentar nuestras casas, comprenderéis mi interés en conocer vuestros antecedentes.
+
+**Ifyum:** —Me temo que no podría daros una respuesta exacta sobre sus orígenes. Es un secreto que mi familia ha guardado durante generaciones. Por parte de mi padre pertenezco a la casa Aurelmont, una rama establecida fuera de Midgar. Una de mis antepasadas paternas pertenecía a la casa Veyrane. De ahí mi parentesco con la condesa.
+
+El rey escuchó atentamente.
+
+**Ifyum:** —La magia dracónica pertenece a los Aurelmont. La condesa puede corroborar nuestro parentesco, pero los conocimientos mágicos de mi rama familiar nunca han sido de dominio público. Mi padre fue quien me transmitió esas enseñanzas.
+
+**Klaus:** —¿Debo entender entonces que vuestra familia ha mantenido una tradición mágica independiente?
+
+**Ifyum:** —Así es. No hemos acostumbrado a divulgarla. Os la he mostrado porque estamos considerando una alianza matrimonial.
+
+Klaus asintió lentamente.
+
+**Klaus:** —No pretendo que divulguéis vuestros conocimientos familiares ante la corte. Me interesa establecer quién sois y qué obligaciones podría contraer Midgar mediante esta unión.
+
+Volvió la vista hacia su hija.
+
+**Klaus:** —Recibiré mañana a la condesa de Veyrane. Si confirma el parentesco, podremos seguir adelante con las negociaciones.
+
+Iris cruzó los brazos.
+
+**Iris:** —Y antes de que concluyan, padre, también quisiera conocer al hombre con el que estáis considerando comprometerme. Hasta esta noche creía que era un sanador extranjero. Ahora resulta que pertenece a un linaje de magos capaces de adoptar la forma de un dragón.
+
+**Klaus:** —Tendrás ocasión de hacerlo, Iris.
+
+La princesa volvió su atención hacia Ifyum.
+
+**Iris:** —Espero que no tengáis la costumbre de reservar semejantes sorpresas para cada una de nuestras conversaciones, lord Aurelmont.
+
+Por primera vez desde la transformación, Klaus retomó los cubiertos. La cena todavía no había terminado, pero las condiciones de aquella posible alianza habían adquirido una dimensión que ninguno de los dos miembros de la familia real había previsto.
