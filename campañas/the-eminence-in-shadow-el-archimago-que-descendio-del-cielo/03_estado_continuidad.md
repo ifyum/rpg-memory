@@ -1,12 +1,12 @@
-# Estado de continuidad — turno 1
+# Estado de continuidad — turno 2
 
-- Cronología: primer año académico de Cid Kagenō, poco antes de la relación fingida con Alexia. Día 1 de la campaña, media mañana; fecha absoluta no establecida.
-- Ubicación: patio central, Academia de Espadachines Mágicos de Midgar, capital.
-- Ifyum: llegó físicamente, en forma humana; capacidades, recuerdos y equipo intactos; sin afiliación, título, compromisos ni propiedades locales. Inventario conforme a sección 16 del prompt. Moneda local no establecida. No ha revelado su identidad, procedencia, inmortalidad, sangre dracónica ni poderes. Sin heridas observadas.
-- Cid: presente como estudiante con Skel y Po; observó la anomalía y la armadura; fascinado por la espectacularidad y desconoce alcance del poder, identidad y origen. No ha revelado su identidad de Shadow ni interactuado con Ifyum.
-- Skel y Po: testigos; especulaciones sin conocimiento verdadero.
-- Instructor y profesores originales: suspendieron clases, alejaron estudiantes; uno informa a administración. Instructor sin nombre solicita identidad y procedencia con cautela, sin detención ni hostilidad.
-- Guardia anónimo: vio el fenómeno desde la calle y se dispuso a avisar a superiores; no se confirma todavía recepción de informes. Rumores posibles; testigos públicos del fenómeno no conocen detalles privados.
-- Alexia: relación con Cid aún no iniciada. Shadow Garden, Siete Sombras y Culto de Diablos mantienen actividades independientes; no consta que hayan recibido información de la llegada.
-- Próximo punto de intervención: respuesta de Ifyum al instructor.
-- Elementos originales: fenómeno celestial, ubicación exacta en patio y hora relativa, reacciones, instructor y guardia anónimos. No son hechos canónicos. No hay tiradas ni estadísticas.
+- Cronología: día 1, media mañana; primer año de Cid, antes de su relación fingida con Alexia. Fecha absoluta indeterminada.
+- Ubicación: patio central de la Academia de Espadachines Mágicos, capital de Midgar.
+- Ifyum: en forma humana, equipo y capacidades intactos, se puso su casco de hueso de dragón (parte de la armadura, acción confirmada por jugador). Se identificó como Ifyum y dijo venir de Chile. No miró a Cid ni interactuó con él. Sin afiliación, título, compromisos, heridas ni propiedades locales. Moneda local no establecida. Inmortalidad, linaje, potencial y origen interdimensional no revelados.
+- Instructor y profesor: escucharon nombre y procedencia declarada; desconocen Chile. Profesor especula sobre territorio de ultramar, no hecho confirmado. Informaron a Ifyum de que está en la capital de Midgar y en la academia. Instructor ofrece conversar en lugar tranquilo y pregunta si la llegada fue voluntaria o accidental; ninguna aceptación ni respuesta todavía.
+- Funcionario original: administración informada; anotó nombre y procedencia; no se han reportado heridos por el momento.
+- Cid: observó llegada desde el patio en turno 1; ahora se retiró al interior con Skel y Po, conservando fachada. No consta que oyera la presentación; desconoce nombre y procedencia. No ha interactuado con Ifyum.
+- Guardia anónimo: en turno 1 salió a informar a superiores; recepción no confirmada.
+- Alexia, Shadow Garden, Siete Sombras y Culto: mantienen situación previa, sin confirmación de conocimiento del fenómeno.
+- Próximo punto de intervención: respuesta de Ifyum al instructor sobre voluntariedad de llegada y propuesta de conversación.
+- Elementos originales: diálogo, funcionario, reacciones y acciones administrativas. No hay dados ni estadísticas.
