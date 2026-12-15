@@ -351,3 +351,27 @@ El docente comprobó las respuestas y le entregó un ejercicio adicional, algo m
 Las horas transcurrieron hasta el descanso del almuerzo. Los estudiantes comenzaron a reunir sus escritorios en pequeños grupos. Kenta se acercó a unos compañeros que hablaban del club de baloncesto.
 
 Saki sacó su almuerzo y permaneció en su propio asiento. Todavía no había establecido una amistad con nadie en el instituto. De vez en cuando miraba a los grupos que conversaban, sin encontrar una forma natural de incorporarse a ellos.
+
+<!-- Turno 11 -->
+
+Rubén se levantó de su asiento con el almuerzo y se acercó al escritorio de Saki.
+
+**Rubén:** —¿Quieres salir conmigo?
+
+Saki se quedó inmóvil, con los palillos entre los dedos. Levantó lentamente la mirada hacia él.
+
+**Saki:** —¿S-Salir contigo? ¿Como una cita?
+
+Miró de reojo a los demás estudiantes. La mayoría estaba entretenida con sus propias conversaciones.
+
+**Saki:** —Pensé que lo de ayer era una broma...
+
+Dejó los palillos sobre su recipiente y se acomodó las gafas. No estaba acostumbrada a recibir una invitación semejante.
+
+**Saki:** —No sé qué decirte, Barrera-kun. Apenas nos conocemos.
+
+Vaciló antes de añadir, en voz más baja:
+
+**Saki:** —Podemos almorzar juntos, si quieres... pero preferiría conocerte un poco más antes de responderte.
+
+Apartó su bolso del asiento contiguo.
