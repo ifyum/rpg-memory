@@ -692,3 +692,22 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 93f6edd3d26d5115fc455526799cdc3df1adcf9f; nuevo 1748919e586e2789ff580bc30b049aee78c90399; commit 20ed174c7d397470539cccfd6dab6127a614c5f9.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Turno 28 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 2, mañana y noche, instalación local y residencia Veyrane.
+Normativa enumerada y recuperada por conector con visualización selectiva y versiones coincidentes con textos previos: IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72. Todas en fuentes/.
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (17500–21500 caracteres); 02_historial_narrativo.md 0830fc8fe3eb37cba0fe692c4da7a35b1747ab44 (últimos 4900 caracteres); 03_estado_continuidad.md 1748919e586e2789ff580bc30b049aee78c90399; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 190de39cce6c09171cb8bef2a96d3026705185f0.
+Búsquedas efectivas: The Eminence in Shadow Lutheran Barnett vice principal Zenon Griffey Midgar nobility magic control Shadow Garden light novel; The Eminence in Shadow Midgar noble houses Duke of Midgar Cult Diablos Fenrir light novel.
+Resultados efectivamente recuperados y examinados:
+- https://yenpress.com/series/the-eminence-in-shadow-light-novel — ficha editorial de serie, descripción de Thirteen Nightblades y conexiones nobiliarias con Culto.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — cargo académico y paternidad adoptiva.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — espadachín, fuerza mágica.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — quinto asiento, jefe de facción principal de Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Thirteen_Nightblades — familias nobles conectadas con facción Fenrir.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — familia noble de Cid, magia.
+Se utilizaron extractos de resultados, no lectura íntegra de novela ni procedimiento nobiliario canónico confirmado. Casa Veyrane, Elara, Celestine, parentesco social y emblema son invenciones narrativas; no hay título territorial o reconocimiento real confirmado. La identidad Light Hicaruz y guardar armadura responden a instrucción del jugador; entrenamiento de esferas y recepción son desarrollos originales. Cid y Alpha/Beta ya conocen alias Light, no nueva identidad pública. GATE A: recuperación y búsqueda efectivas con visualización selectiva.
+Escrituras:
+- 02_historial_narrativo.md: anterior 0830fc8fe3eb37cba0fe692c4da7a35b1747ab44; nuevo 97edfa1d260891716e2b9eee3b49cae08dc72778; commit 330257fdbf49c98886c3bb35c2208960c3739392; relectura exacta true.
+- 03_estado_continuidad.md: anterior 1748919e586e2789ff580bc30b049aee78c90399; nuevo 247eb6de9088d7bf3c3455a7f63f7d5270f69063; commit 602a2602554589d34d25181d417d46bd65c822d4; relectura exacta true.
+- 04_modificaciones.md: no aplica, decisiones narrativas registradas en continuidad.
+Persistencia: VERIFICADA.
