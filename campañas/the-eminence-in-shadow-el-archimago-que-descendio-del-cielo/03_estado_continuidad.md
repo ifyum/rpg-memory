@@ -1,9 +1,9 @@
-# Estado de continuidad — turno 8
-- Día 1, media mañana, tejado de edificio comercial de la capital de Midgar. Primer año de Cid, antes de relación fingida con Alexia.
-- Ifyum: permaneció sentado sin responder a Iris, conforme a instrucción expresa del jugador. Espada envainada y casco puesto; armadura de hueso dracónico resiste un golpe reforzado por magia de Iris sin marca ni penetración. Sin daño establecido ni nueva acción ofensiva. Capacidades, inventario, identidad declarada y situación patrimonial sin cambios.
-- Iris: ante silencio, decide intervenir personalmente, ordena a caballeros atender seguridad civil, salta al tejado con refuerzo mágico y golpea la armadura. Sorprendida por resistencia, no concluye invulnerabilidad. Sigue con espada desenvainada y energía concentrada, determinada a aplicar más fuerza; siguiente golpe aún no ejecutado. Conoce informes y resistencia observada, no origen ni potencial de Ifyum.
-- Tejado: varias tejas agrietadas por impacto; sin lesión civil establecida. Caballeros observan desde calle y mantienen protección civil. No hay Orden Carmesí todavía.
-- Zenon: bajo atención médica, incapacitado para volver al combate por ahora, gravedad definitiva pendiente. Instructor original sigue en atención, estado sin nueva confirmación.
-- Familia real: emisario de Orden parte hacia palacio; no se confirma recepción del informe. Cid, Skel, Po, Alexia, Shadow Garden y resto del Culto sin novedades confirmadas.
-- Próximo punto: Iris concentra magia ante Ifyum sentado. No se decide acción del protagonista.
-- Originales: reacción específica al silencio, golpe y su resultado, daño menor del tejado, emisario. Inferencias de carácter y capacidades, no hechos de canon. Sin dados.
+# Estado de continuidad — turno 9
+- Día 1, media mañana, tejado de edificio comercial de Midgar; primer año de Cid, previo a relación fingida con Alexia.
+- Ifyum: sentado, casco puesto y espada envainada; dijo «Lárgate, mocosa. Traedme un hombre de verdad». No se añade acción ofensiva ni decisión nueva. Armadura resistió segundo golpe de Iris, sin fisura observada. Sin daño establecido; capacidades, inventario, patrimonio y situación de afiliación sin cambios.
+- Iris: responde con indignación y orgullo; ejecuta ataque de mayor potencia, armadura intacta. Advierte daño a propiedad y no continúa aumentando fuerza en este momento; permanece en tejado, espada desenvainada, exige conocer intención y si busca guerra. No supone que Ifyum sea invencible ni conoce sus secretos.
+- Tejado: más tejas quebradas y fragmentos desprendidos; no se afirma colapso ni lesiones civiles. Caballeros mantienen seguridad civil y esperan órdenes.
+- Cid, Skel y Po: en academia, conocen rumores no confirmados personalmente sobre incapacidad de Iris para detener al extranjero. Cid considera observar sin revelar su identidad; todavía no ha salido ni intervenido.
+- Zenon e instructor: en atención, gravedad definitiva pendiente. Emisario al palacio en camino desde turno 8; recepción no confirmada. Alexia, Shadow Garden y resto del Culto sin información nueva confirmada. Orden Carmesí aún no creada.
+- Próximo punto: Iris frente a Ifyum pregunta por intenciones; no se fija respuesta del protagonista.
+- Originales: segundo golpe, resistencia concreta de armadura, daño menor al edificio, rumores y diálogos. Sin dados.
