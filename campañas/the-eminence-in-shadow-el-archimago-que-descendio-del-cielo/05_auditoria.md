@@ -1095,3 +1095,19 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md 39a512cf4be56ebd43bde8621db6e5341391d906 → 635f56d5d3213ef7fdd4ae2c7688f000438e2ac4; commit 444124d3abf350470dda9f131e326f0b24a5ce96.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 49 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, despacho real.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a (secciones 39–40); historial d7ac1685956a7a03973d43e6b90ed7c095a8dd30 (rectificación 47 y turno 48); estado 635f56d5d3213ef7fdd4ae2c7688f000438e2ac4; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 4a33afe7de3076fb8df591da84b55b3c0c4e7825. Archivos recuperados mediante conector, extractos pertinentes mostrados.
+Búsqueda efectiva: «The Eminence in Shadow Iris Midgar Klaus Midgar royal family first princess official character». Fuentes indexadas: https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (turn693621search3: rey y padre de Iris y Alexia, prudencia política); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (turn693621search1: primera princesa y orgullo marcial); https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom (turn693621search4: dinastía reinante); https://anibase.net/en/character/l925n/Iris-Midgar (turn693621search7: importancia de continuidad dinástica en caracterización de Klaus). Extractos secundarios, no lectura integral de páginas ni PDF. Las cláusulas de apellido, título y sucesión se presentan como propuestas originales de campaña, no leyes canónicas verificadas. Iris no presta consentimiento al matrimonio.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md d7ac1685956a7a03973d43e6b90ed7c095a8dd30 → 92f8380c95cd36f014a0881ce8ad520e287fb587; commit 0d6ddf7482f9b6b4e16b3d54cc5f48f103be1dc7.
+- 03_estado_continuidad.md 635f56d5d3213ef7fdd4ae2c7688f000438e2ac4 → 159d95c7681bc1adac523de1d107f7cf9761be62; commit 97202e2a338cf941ba96876f4d17527dd252ec89.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
