@@ -1,0 +1,79 @@
+<!-- Turno 1 -->
+
+# CAPÍTULO I — UN NUEVO COMIENZO
+
+*Principios de abril, Japón. Primer día de instituto.*
+
+El despertador sonó a las seis y media. Desde la ventana del dormitorio de Rubén se distinguían los tejados vecinos y las ramas de un cerezo que comenzaba a florecer.
+
+Después de ducharse y ponerse el uniforme, bajó al comedor. Su padre revisaba unos documentos de trabajo mientras su madre terminaba de preparar el desayuno.
+
+**María Angélica:** —Hoy te acompañaremos los dos. Tu padre consiguió aplazar una reunión.
+
+**Rubén:** —¿Los dos? Parece que voy a recibir un título universitario.
+
+**Manuel:** —Con lo que costó organizar tu matrícula, casi.
+
+María Angélica sonrió mientras dejaba una taza sobre la mesa.
+
+**María Angélica:** —Y avísame si vas a quedarte después de clases. Tengo una reunión por la tarde, pero llevaré el teléfono.
+
+**Rubén:** —Está bien. Todavía ni siquiera sé si hay algún club que me interese.
+
+El viaje transcurrió sin contratiempos. Frente al instituto, varias familias esperaban para fotografiarse junto al cartel de bienvenida. Algunos estudiantes ya se conocían; otros examinaban las listas de clase buscando algún apellido familiar.
+
+***
+
+En otro extremo de la entrada, Saki Yoshida sostenía su bolso escolar con ambas manos.
+
+**Madre de Saki:** —¿Encontraste tu nombre?
+
+**Saki:** —Sí... estoy en primero B.
+
+Su madre le acomodó distraídamente el cuello del uniforme.
+
+**Madre de Saki:** —Intenta hablar con alguien hoy.
+
+**Saki:** —Lo intentaré.
+
+No añadió nada más. Había imaginado aquel primer día durante semanas, convencida de que una escuela nueva le permitiría dejar atrás los años en los que apenas había hablado con sus compañeros.
+
+Sin embargo, al ver a otros estudiantes conversar con tanta facilidad, las palabras que había ensayado dejaron de parecerle naturales.
+
+***
+
+La ceremonia de ingreso terminó poco antes de las diez. Los padres se despidieron y los estudiantes regresaron a sus aulas.
+
+El profesor encargado de primero B, Hiroshi Tanaka, escribió su nombre en la pizarra.
+
+**Tanaka:** —Durante este año compartirán muchas más horas con sus compañeros de las que probablemente imaginan. Espero que aprendan a trabajar juntos, aunque no tengan los mismos intereses.
+
+Las presentaciones comenzaron por orden de asiento.
+
+Un muchacho llamado Kenta Mori anunció que quería ingresar al club de baloncesto. Aoi Fujimoto, una estudiante de carácter sociable, dijo que disfrutaba de la fotografía y esperaba participar en el festival cultural.
+
+Cuando llegó el turno de Rubén, varios compañeros levantaron la cabeza al escuchar su apellido extranjero.
+
+**Rubén:** —Soy Rubén Barrera. Vengo de Chile. Hablo japonés, español e inglés. Practico boxeo y taekwondo. Espero llevarme bien con ustedes.
+
+**Kenta:** —¿En serio hablas tres idiomas?
+
+**Rubén:** —Sí. Aunque ninguno me permitirá escapar de los exámenes.
+
+Algunos estudiantes rieron. Tanaka tuvo que pedir silencio antes de continuar.
+
+Unas filas más atrás, Saki se puso de pie cuando llegó su turno.
+
+**Saki:** —Y-Yoshida Saki... Espero que podamos llevarnos bien.
+
+Hizo una breve reverencia y volvió a sentarse. Había olvidado mencionar los pasatiempos que había preparado la noche anterior.
+
+Al finalizar las presentaciones, Tanaka entregó varias hojas y anunció una actividad de orientación por parejas: recorrer parte del edificio, localizar las instalaciones principales y regresar antes de las once.
+
+**Tanaka:** —Barrera, Yoshida, ustedes irán juntos.
+
+Saki levantó la mirada, sorprendida. Recogió sus hojas y se acercó al escritorio de Rubén. Permaneció unos segundos en silencio, buscando la manera de iniciar la conversación.
+
+**Saki:** —Eh... Barrera-kun... ¿empezamos por la biblioteca?
+
+Le mostró el plano, señalando una de las escaleras. A su alrededor, las demás parejas ya comenzaban a abandonar el aula.
