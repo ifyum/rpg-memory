@@ -219,3 +219,16 @@ Contexto recuperado: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0b
 Búsqueda web efectiva: Japanese high school lunch break classroom school life Stanford SPICE. Resultado recuperado: Daily Life in Japanese High Schools, Stanford FSI, https://spice.fsi.stanford.edu/docs/daily_life_in_japanese_high_schools — ambiente animado del aula durante descansos y almuerzo. Contexto escolar; diálogo original, no nueva afirmación canónica.
 GATE A: APROBADO. Se conserva continuidad y voluntad independiente de Saki.
 Escrituras: [{"file":"02_historial_narrativo.md","previous":"7d15814852ebed720bf6dcac461797aa22e151fd","commit":"3199e5f21fc1789aae91e50c0efdb99d8421b1fb","sha":"f20df2f1e546e030bb9179f6316262f404c873e7","verified":true},{"file":"03_estado_continuidad.md","previous":"6bff0821dbd1c6f003b2115d3f7e11421d24b3bd","commit":"3f55f5ae278d605e99e2cca74f2292865a182c0d","sha":"aec97486b5fdc3c1656b7641395b64979492842c","verified":true}]. 04 no aplica. Persistencia: VERIFICADA; auditoría verificable tras escritura.
+
+## Turno 16 — 2026-12-15
+Fecha narrativa: principios de abril, segundo día, aula 1-B, inicio y final de primera clase tras almuerzo.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; carpeta enumerada; 01_prompt_original.md 760943e047a2da27e7fe4bc04a06315807486beb; 02_historial_narrativo.md f20df2f1e546e030bb9179f6316262f404c873e7; 03_estado_continuidad.md aec97486b5fdc3c1656b7641395b64979492842c; 04_modificaciones.md 12e819b3c03d6cbd68e1b422468ea999aabbb715; 05_auditoria.md c86adafe3fe27154d75f08aedfa6c0d3bed3b225.
+Búsqueda web efectiva: Japan high school daily life classroom lunch break Stanford SPICE. Stanford FSI, Daily Life in Japanese High Schools, https://spice.fsi.stanford.edu/docs/daily_life_in_japanese_high_schools — extracto confirma almuerzo habitual en aula base. NCES, Chapter 5, https://nces.ed.gov/pubs97/timss/97198-8.asp — extracto confirma aula base y desplazamiento de profesores por asignatura. Contexto escolar, no nueva afirmación sobre canon; reacción original acorde a continuidad y autonomía.
+GATE A: APROBADO.
+Escrituras: [{"file":"02_historial_narrativo.md","previous":"f20df2f1e546e030bb9179f6316262f404c873e7","commit":"17b983544c7a413d255be0f978fd42dea258cd12","sha":"20006c29150c577515a70156c36a60005a7101ea","verified":true},{"file":"03_estado_continuidad.md","previous":"aec97486b5fdc3c1656b7641395b64979492842c","commit":"01ecaad0dea4c56e4c3d9d40fbdd5c368ace7007","sha":"8727807c629e1e680bee3e67cc02d72357db0174","verified":true}]. 04 no aplica. Persistencia: VERIFICADA; auditoría verificable tras escritura.
