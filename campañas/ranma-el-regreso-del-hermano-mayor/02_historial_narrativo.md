@@ -1506,3 +1506,91 @@ Fuera del recinto, un muchacho con una pesada mochila finalmente se detuvo ante 
 **Muchacho:** —¡Furinkan! ¡Al fin!
 
 Apretó el mango de su paraguas y sonrió con una determinación que nada tenía que ver con las clases del dojo Tendō.
+
+### El hombre que saltaba por Nerima
+
+*Lunes, 21 de septiembre de 1987. 12:25. Residencia Tendō.*
+
+**Ifyum:** —Iré al instituto Furinkan. Quizá pueda trabajar allí como maestro de artes marciales. Si no tienen un club adecuado, podríamos llegar a algún acuerdo con la escuela.
+
+Sōun levantó la cabeza del tablero de shōgi.
+
+**Sōun:** —¡Una colaboración con el instituto! ¡Eso sería magnífico para nuestra escuela!
+
+Genma observó cómo su hijo volvía a colocarse las cuatro pesas de veinticinco kilos y el cartel publicitario.
+
+**Genma:** —¿Vas a salir a correr otra vez?
+
+**Ifyum:** —Esta vez, a saltar.
+
+Kasumi se asomó a la entrada.
+
+**Kasumi:** —Que le vaya bien, Ifyum-san.
+
+***
+
+Los vecinos de Nerima, que aquella mañana habían visto al musculoso recién llegado trotando por el barrio, tuvieron una segunda sorpresa. Ahora avanzaba a saltos de rana, cargando los mismos cien kilogramos y anunciando el dojo Tendō.
+
+Un ciclista redujo la velocidad para observarlo. Dos comerciantes salieron a la puerta de sus negocios.
+
+**Comerciante:** —¡Es el instructor del que te hablé esta mañana!
+
+Ifyum mantuvo su recorrido hasta Furinkan. Al llegar al acceso del instituto, dejó de saltar y se presentó en la entrada.
+
+**Ifyum:** —Buenas tardes. Soy Ifyum Saotome, del dojo Tendō. Quisiera hablar con algún responsable de las actividades deportivas.
+
+Un empleado del instituto contempló primero el cartel y luego las pesas.
+
+**Empleado:** —¿Es usted familiar del alumno Saotome?
+
+**Ifyum:** —Su hermano mayor.
+
+El empleado lo condujo a la oficina administrativa. El director titular se encontraba ausente, de modo que fue atendido por el subdirector y un profesor de educación física.
+
+**Profesor:** —Tenemos un club de kendō, cuyo capitán es Tatewaki Kunō. No puedo asegurarle que haya demanda para otro club, pero una actividad que complemente las existentes podría resultar interesante.
+
+**Ifyum:** —Mi intención no es sustituirlas. Podemos estudiar una colaboración entre el dojo y el instituto, ya sea con un club de artes marciales o con sesiones extracurriculares.
+
+**Subdirector:** —Para una plaza docente formal necesitaríamos comprobar sus credenciales de enseñanza. Una colaboración puntual sería más sencilla, siempre que contemos con un profesor responsable y la aprobación del centro.
+
+El profesor de educación física miró nuevamente las pesas.
+
+**Profesor:** —¿Esas forman parte de su entrenamiento?
+
+**Ifyum:** —Sí. Veinticinco kilos cada una.
+
+El profesor guardó silencio unos segundos.
+
+**Profesor:** —Entiendo... En ese caso, me interesaría presenciar una demostración. Podríamos organizarla después de las clases, sin alterar las actividades de los demás clubes.
+
+El subdirector anotó el nombre del dojo y el número de contacto. Todavía no había un contrato ni un compromiso económico, pero la propuesta había despertado un interés genuino.
+
+***
+
+En el patio, entretanto, Ranma acababa de reconocer al muchacho de la mochila.
+
+**Ranma:** —¡¿Ryōga?!
+
+**Ryōga:** —¡Finalmente te encuentro, Ranma Saotome!
+
+**Ranma:** —¡Pero si te esperé cuatro días en aquel terreno! ¿Dónde demonios te habías metido?
+
+**Ryōga:** —¡Eso no importa! ¡Tenemos un duelo pendiente!
+
+Akane observó al recién llegado con desconcierto.
+
+**Akane:** —Ranma, ¿quién es este?
+
+Antes de que pudiera contestarle, un estudiante que había visto llegar a Ifyum se acercó corriendo.
+
+**Estudiante:** —¡Saotome! ¡Tu hermano está hablando con los profesores! ¡Ha venido dando saltos con todas esas pesas!
+
+Ranma miró hacia el edificio administrativo y después a Ryōga.
+
+**Ranma:** —Vaya día para aparecer, idiota.
+
+***
+
+En la oficina, el profesor se levantó de su asiento.
+
+**Profesor:** —Saotome-san, ¿estaría dispuesto a ofrecernos esa demostración esta misma tarde? Podríamos invitar a los alumnos interesados y valorar después la creación del club.
