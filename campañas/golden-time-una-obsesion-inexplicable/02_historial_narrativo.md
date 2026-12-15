@@ -1148,3 +1148,33 @@ Kōko acompañó a su novio hasta la entrada. Allí lo abrazó, procurando habla
 Le dio un beso y sonrió.
 
 **Kōko:** —Mañana es sábado. Quiero tener una cita contigo, pero esta vez sin interrogatorios, sin curry instantáneo y sin que tengas que trabajar. ¿Vamos a algún sitio juntos?
+
+**Ifyum:** —¿Una cita?
+
+Rubén se acercó a su oído y le susurró que, si dependiera de él, preferiría pasar el sábado entero juntos en la cama.
+
+Kōko se sonrojó y miró rápidamente hacia el comedor.
+
+**Kōko:** —¡Rubén! ¡Mis padres están ahí dentro!
+
+Le dio un golpecito en el brazo, incapaz de contener la sonrisa.
+
+**Kōko:** —Pero también quiero salir contigo alguna vez. ¡Tengo vestidos que todavía no has visto!
+
+Rubén se despidió con un beso y emprendió el camino de regreso a Nakano. Kōko permaneció en la entrada hasta que lo perdió de vista.
+
+---
+
+*Sábado, 10 de abril de 2010. 09:15. Nakano.*
+
+El ruido de la cerradura anunció la llegada de Kōko. Llevaba una bolsa con el desayuno y otra con ropa para cambiarse.
+
+**Kōko:** —¡Buenos días, amor! He venido preparada para pasar el día contigo.
+
+Dejó las bolsas en el salón y se acercó a saludarlo.
+
+**Kōko:** —Por cierto, mamá me ha pedido que te dé las gracias por la cena de ayer. Creo que les has causado una impresión bastante mejor de la que esperaban.
+
+En el teléfono de Rubén seguía pendiente el recordatorio de la llamada familiar que había prometido para aquel sábado. Entretanto, Kōko comenzó a sacar el desayuno de la bolsa.
+
+**Kōko:** —Hoy no voy a fingir que he cocinado nada. ¡Lo he comprado todo!
