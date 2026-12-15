@@ -423,3 +423,25 @@ Se acomodó las gafas nuevamente. Le costaba sostener la mirada de Rubén.
 **Saki:** —No sé qué responderte sobre ser novios.
 
 El ruido de las conversaciones del aula continuó a su alrededor. Saki dejó su almuerzo a medio terminar, afectada por lo que acababa de escuchar.
+
+<!-- Turno 14 -->
+
+Rubén se encogió de hombros.
+
+**Rubén:** —No creo que seas rara. De hecho, me gustas. Por mí, no cambies. Así me gustan, tímidas y calladas.
+
+Saki levantó la mirada, confundida.
+
+**Saki:** —¿Incluso con las gafas?
+
+Tocó distraídamente la montura. Había pasado bastante tiempo preguntándose qué debía cambiar de sí misma para encajar entre sus compañeros.
+
+**Saki:** —Es que... me gustaría poder hablar más con los demás. Siempre termino quedándome callada.
+
+Tomó nuevamente sus palillos.
+
+**Saki:** —Gracias por venir a almorzar conmigo, Barrera-kun.
+
+Poco a poco, la conversación recuperó un tono más tranquilo. Saki miró el almuerzo de Rubén con curiosidad.
+
+**Saki:** —Por cierto... ¿es muy diferente estudiar en Chile?
