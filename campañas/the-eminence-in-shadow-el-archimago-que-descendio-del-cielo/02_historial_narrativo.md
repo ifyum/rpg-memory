@@ -1606,11 +1606,11 @@ Y para Lutheran, aquella misma explicación podía convertirse en el comienzo de
 
 ## Turno 28
 
-### Día 2 — El nacimiento de la casa Hicaruz
+### Día 2 — El nacimiento de la casa Aurelmont
 
 A la mañana siguiente, Ifyum guardó su armadura, espada y escudo dracónicos en su almacenamiento dimensional. En su lugar, vistió una camisa blanca, un chaleco negro y un abrigo de corte aristocrático con bordados dorados.
 
-**Ifyum:** —Me presentaré como Light Hicaruz, un noble extranjero especializado en magia curativa. No mostraré mi armadura en público. Sería demasiado evidente.
+**Ifyum:** —Me presentaré como Lucien de Aurelmont, un noble extranjero especializado en magia curativa. No mostraré mi armadura en público. Sería demasiado evidente.
 
 Lutheran, que había regresado a la instalación, asintió.
 
@@ -1618,15 +1618,15 @@ Lutheran, que había regresado a la instalación, asintió.
 
 **Ifyum:** —Conseguidme una familia que me reconozca como pariente. Y preparad un emblema para mi casa.
 
-Fenrir había consultado a varios de sus conocidos entre la nobleza. Una de ellos, la condesa adulta Elara de Veyrane, había accedido a respaldar la presentación de Light como un pariente lejano de una rama extranjera de su familia, la casa Hicaruz. A cambio, deseaba conocer personalmente al hombre que había rejuvenecido a Lutheran.
+Fenrir había consultado a varios de sus conocidos entre la nobleza. Una de ellos, la condesa adulta Elara de Veyrane, había accedido a respaldar la presentación de Ifyum como un pariente lejano de una rama extranjera de su familia, la casa Aurelmont. A cambio, deseaba conocer personalmente al hombre que había rejuvenecido a Lutheran.
 
 **Fenrir:** —La casa Veyrane posee una residencia en la capital. Su condesa organizará una recepción privada esta noche.
 
 Lutheran desplegó un boceto sobre la mesa. El escudo mostraba un sol dorado de ocho rayos dentro de un círculo plateado, sobre un campo negro.
 
-**Lutheran:** —La casa Hicaruz. He pensado que este emblema sería apropiado para vuestro nombre.
+**Lutheran:** —La casa Aurelmont. Un anillo plateado rodea el sol dorado; será vuestro emblema familiar.
 
-**Ifyum:** —Bien. Ahora dejemos los asuntos nobiliarios y empecemos con vuestra formación.
+**Ifyum:** —Bien. Primero necesito establecer mi posición en sociedad. También me interesa conocer mujeres. Ahora dejemos los asuntos nobiliarios y empecemos con vuestra formación.
 
 ### Primera jornada de entrenamiento
 
@@ -1656,16 +1656,16 @@ Llevaba un vestido azul profundo y observaba con evidente curiosidad al recién 
 
 **Elara:** —Debo admitir, señor Barnett, que todavía me cuesta creer que seáis vos.
 
-**Lutheran:** —Os presento a mi amigo, lord Light Hicaruz. Él es el responsable de mi recuperación.
+**Lutheran:** —Os presento a mi amigo, lord Lucien de Aurelmont. Él es el responsable de mi recuperación.
 
 **Elara:** —Entonces los rumores son ciertos. Resulta que tenemos un sanador extraordinario en la familia.
 
 La condesa le ofreció la mano cortésmente.
 
-**Elara:** —Bienvenido a Midgar, lord Hicaruz.
+**Elara:** —Bienvenido a Midgar, lord Aurelmont.
 
 En el salón se encontraban varios comerciantes, aristócratas y algunas mujeres adultas de distintas familias nobles. La aparición de Lutheran rejuvenecido despertó inmediatamente su interés. Entre los invitados se encontraba también lady Celestine Arven, una noble de veintisiete años que administraba las propiedades de su familia y había acudido por motivos comerciales.
 
-**Celestine:** —Lord Hicaruz, ¿es cierto que vuestra especialidad permite tratar enfermedades que nuestros sanadores consideran incurables?
+**Celestine:** —Lord Aurelmont, ¿es cierto que vuestra especialidad permite tratar enfermedades que nuestros sanadores consideran incurables?
 
 La recepción acababa de comenzar. Por primera vez desde su llegada a aquel mundo, Ifyum podía conversar con la sociedad de Midgar sin llevar una armadura ni tener una espada desenvainada.
