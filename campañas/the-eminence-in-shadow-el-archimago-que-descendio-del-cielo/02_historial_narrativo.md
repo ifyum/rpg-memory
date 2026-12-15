@@ -669,3 +669,69 @@ Sobre el tejado, Shadow volvió a alzar su espada. Su energía mágica creció y
 **Shadow:** —Decidme... ¿hasta dónde llega vuestro poder?
 
 Esta vez, no había ningún indicio de que quisiera fingir ser débil.
+
+## Turno 13
+
+**Ifyum:** —¡Hasta el mismo que el tuyo! ¡Ja, ja, ja!
+
+La espada de hueso de dragón volvió a encontrarse con la hoja negra. Esta vez, Ifyum dejó de contener la fuerza de sus golpes. Una sucesión de destellos mágicos envolvió a ambos combatientes y el tejado comenzó a desmoronarse bajo sus pies.
+
+Shadow saltó entre los fragmentos de tejas. Apenas había recuperado el equilibrio cuando otro impacto lo obligó a retroceder hasta el edificio contiguo.
+
+*¡Este tipo va completamente en serio!*
+
+Cid abandonó cualquier pretensión de dominar el enfrentamiento con facilidad. Concentró su magia y su espada de slime volvió a brillar. Sus movimientos se hicieron más rápidos y precisos, pero los golpes del archimago continuaban imponiéndose.
+
+Un nuevo choque hizo temblar las fachadas cercanas. Los cristales de los escaparates se hicieron añicos y una chimenea se desplomó en la avenida, ya parcialmente evacuada.
+
+**Shadow:** —¿Igual al mío? Vuestras palabras empiezan a parecerme una provocación.
+
+Por debajo de la capucha, Cid sonreía. Había encontrado a alguien capaz de obligarlo a reconsiderar sus propias capacidades, algo que no esperaba experimentar en una mañana de clases.
+
+Volvieron a enfrentarse. Entre destellos negros y blancos, la hoja de Ifyum desgarró una parte de la vestimenta de Shadow. Una pequeña herida quedó visible en su brazo antes de que el slime volviera a cubrirlo.
+
+Cid miró brevemente el corte.
+
+*Vaya. Eso sí que es nuevo.*
+
+---
+
+### La respuesta de Midgar
+
+**Caballero:** —¡Retirad a los ciudadanos! ¡Los edificios no resistirán mucho más!
+
+Iris recibió las noticias mientras Alexia llegaba a reunirse con ella.
+
+**Alexia:** —Hermana, ¿qué ha ocurrido?
+
+**Iris:** —Ahora hay otro hombre enfrentándose al extranjero. No sabemos quién es.
+
+La princesa mayor se levantó, todavía dolorida por el golpe que había recibido.
+
+**Alexia:** —¿Y piensas regresar después de lo que te ha hecho?
+
+**Iris:** —¡Mira la ciudad, Alexia! No puedo quedarme aquí mientras esto sucede.
+
+Alexia contempló las columnas de polvo que se elevaban por encima de los edificios. No insistió en la discusión, pero su expresión se volvió seria.
+
+Iris ordenó a los caballeros ampliar la evacuación y asistir a quienes habían resultado afectados por los derrumbes. No tenía todavía una forma de detener a los combatientes.
+
+---
+
+### El duelo
+
+El siguiente intercambio terminó con Shadow retrocediendo entre una nube de polvo. Su espada permanecía intacta, aunque la vestimenta negra llevaba las señales del enfrentamiento.
+
+La diferencia entre los dos era real. Cid seguía siendo un adversario excepcional, pero Ifyum no estaba obligado a recurrir todavía a sus disciplinas mágicas más poderosas.
+
+Shadow alzó lentamente su espada.
+
+Una intensa luminosidad violácea comenzó a concentrarse alrededor de la hoja. Ya no estaba utilizando únicamente la magia que reforzaba sus movimientos.
+
+**Shadow:** —Entonces permitidme mostraros algo que he perfeccionado durante muchos años.
+
+Cid había dejado de considerar el encuentro una simple representación. Deseaba comprobar si aquel desconocido podría enfrentarse también a la técnica que constituía la culminación de su búsqueda de poder.
+
+La energía a su alrededor siguió aumentando.
+
+**Shadow:** —Espero que vuestra confianza no sea una mera ilusión.
