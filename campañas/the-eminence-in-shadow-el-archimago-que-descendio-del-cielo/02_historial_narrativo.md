@@ -1726,3 +1726,71 @@ Fenrir se levantó y formó una pequeña esfera de maná sobre su palma.
 **Fenrir:** —En fin, mi señor. Vos tenéis vuestro proyecto y yo el mío. ¿Continuamos con la lección? Anoche estuve practicando la compresión y creo que he conseguido mejorar.
 
 La esfera era notablemente más pequeña que la del día anterior, aunque su luminosidad se mantenía estable.
+
+## Turno 30
+
+### Día 10 — Una invitación del palacio
+
+Durante la semana siguiente, Ifyum continuó impartiendo clases de magia a sus tres discípulos. Las mañanas quedaron reservadas para su formación, mientras que el resto del día cada uno atendía sus responsabilidades.
+
+Fenrir progresaba con mayor rapidez en la compresión del maná gracias a sus siglos de experiencia. Zenon aprendía a contener su tendencia a emplear más energía de la necesaria, y Lutheran destacaba por su comprensión teórica y la precisión de sus observaciones. Ninguno estaba todavía preparado para ejecutar el rejuvenecimiento por sí mismo.
+
+Mientras tanto, Fenrir continuaba negociando con los responsables de su facción. Algunos estaban dispuestos a escuchar sus propuestas, pero otros seguían considerando las Perlas de Diablos indispensables. La Mesa Redonda no había desaparecido por el cambio de lealtad de uno de sus integrantes.
+
+La reputación de Lucien de Aurelmont comenzó a extenderse entre la aristocracia. La recuperación de Lutheran era difícil de ignorar, especialmente entre quienes lo conocían desde hacía años.
+
+También llegaron rumores a la compañía Mitsugoshi. Gamma informó a Alpha de la aparición de un sanador extranjero con capacidades inusuales. Por el momento, Shadow Garden no tenía pruebas de que estuviera relacionado con Light.
+
+Aquella mañana, Zenon llegó a la instalación con una carta.
+
+**Zenon:** —Mi señor, la princesa Iris ha solicitado conocer al hombre responsable de la recuperación de Lutheran.
+
+Ifyum dejó a un lado sus anotaciones.
+
+**Ifyum:** —Vaya, eso ha sido más rápido de lo que esperaba.
+
+**Zenon:** —La Corona continúa investigando los acontecimientos de vuestra llegada. Hay caballeros que todavía se recuperan de sus heridas y la princesa desea evaluar las capacidades de un sanador tan extraordinario.
+
+Fenrir soltó una carcajada.
+
+**Fenrir:** —¡De todas las mujeres de vuestra lista, precisamente la primera a la que golpeasteis!
+
+**Lutheran:** —Fenrir, no ayudas.
+
+### Palacio real de Midgar — Por la tarde
+
+Ifyum acudió acompañado de Lutheran, vestido como Lucien de Aurelmont. Su armadura y sus armas dracónicas permanecieron guardadas en el almacenamiento dimensional.
+
+Los condujeron hasta un salón reservado para las audiencias. Allí se encontraba Iris Midgar, vestida con su uniforme de caballera, junto a dos oficiales de la Orden.
+
+**Lutheran:** —Alteza, permitidme presentaros a lord Lucien de Aurelmont.
+
+Iris examinó primero al rejuvenecido profesor.
+
+**Iris:** —Señor Barnett... Debo reconocer que los informes no le hacían justicia.
+
+**Lutheran:** —Todo se lo debo a los conocimientos mágicos de lord Aurelmont.
+
+Ifyum inclinó ligeramente la cabeza.
+
+**Ifyum:** —Es un placer, alteza.
+
+La princesa dirigió hacia él sus ojos rojos. Durante un instante permaneció en silencio, estudiando sus facciones.
+
+Había algo familiar en aquel hombre. Su vestimenta era completamente distinta de la del extranjero que había causado estragos en la capital, pero Iris no era una mujer que olvidase fácilmente una derrota.
+
+**Iris:** —Decidme, lord Aurelmont, ¿cuánto tiempo lleváis en Midgar?
+
+Lutheran mantuvo una expresión serena.
+
+**Iris:** —Me han informado de que podéis realizar tratamientos que nuestros mejores sanadores consideran imposibles. Me interesa saber hasta dónde llegan vuestras capacidades.
+
+La princesa señaló los informes médicos que descansaban sobre la mesa.
+
+**Iris:** —Tenemos varios caballeros heridos. Si podéis ayudarlos, me gustaría contar con vuestra colaboración.
+
+Luego volvió a observarlo, ligeramente intrigada.
+
+**Iris:** —Por cierto... ¿nos habíamos visto antes?
+
+La primera mujer de aquella lista acababa de presentarse ante Ifyum en circunstancias muy diferentes a las de su anterior encuentro. Esta vez, ninguno de los dos había desenvainado una espada.
