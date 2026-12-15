@@ -785,3 +785,25 @@ Escrituras verificadas por comparación exacta:
 - 03_estado_continuidad.md: 6f57da07f7ac99f03443f03a388096d3a03c34d2 → 99394d14537ae6f92cd48d6003885e13ec877a5f; commit 5faa94834c5e5ba8d1a53c072ae65ba372c86d59; exacta true.
 - 04_modificaciones.md: e0202080bc852212649ef478bd63c2b3fe87e88f → c94a0385b0db738b2e64780475d55e41a7163bb5; commit d6b7ff996a583eec32a511fe8b63cb5b627b0459; exacta true.
 Persistencia: VERIFICADA.
+
+## Turno 32 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 10, tarde, enfermería de la Orden de Caballeros, conversación privada.
+Normativa enumerada dinámicamente, recuperada y visualizada en dos consultas para evitar truncación:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (última frase truncada en visualización).
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (entrada pertinente); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 17500–21500 caracteres); 02_historial_narrativo.md 4d18a3f15b18d006348770d4bd6ce19044fd25ae (últimos 2800 caracteres); 03_estado_continuidad.md 99394d14537ae6f92cd48d6003885e13ec877a5f; 04_modificaciones.md c94a0385b0db738b2e64780475d55e41a7163bb5; 05_auditoria.md 11c9b224f8ccaf0ebaaecee5cade29ab2e1a7262.
+Búsquedas web efectivamente ejecutadas: «The Eminence in Shadow Iris Midgar personality kingdom royal family first princess light novel» y «The Eminence in Shadow Midgar kingdom Oriana kingdom magic swordsmen royal family».
+Extractos recuperados realmente:
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar — primera princesa y espadachina; su cargo posterior en Orden Carmesí no se anticipa.
+- https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar — rey de Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Velgalta_Empire — imperio poderoso que valora la esgrima.
+- https://the-eminence-in-shadow.fandom.com/wiki/Other_World — reinos de Midgar, Oriana y Velgalta.
+Se consultaron extractos de resultados, no se leyó íntegramente la novela. Propuesta económica y diplomática original, sin atribuirla al canon, no se presume oferta efectiva de otros reinos ni autoridad de Iris para conceder tierras o títulos sin aprobación del rey. La declaración de Ifyum se integra, sin decidir aceptación o condiciones por él. GATE A: consultas y contraste efectuados, con limitación de visualización anotada.
+Escrituras:
+- 02_historial_narrativo.md: 4d18a3f15b18d006348770d4bd6ce19044fd25ae → 384a6438fd34b63e9c09fe47755de9d0ab1a77c5; commit 96d1658c51f382ca29004713059f9c11813fb78d; comparación exacta true.
+- 03_estado_continuidad.md: 99394d14537ae6f92cd48d6003885e13ec877a5f → e87c28ce9c95fa282d9c2a467595dcbc6f50c1de; commit 2eedb501b17629979fac50b45f2ed68680e5c21c; comparación exacta true.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
