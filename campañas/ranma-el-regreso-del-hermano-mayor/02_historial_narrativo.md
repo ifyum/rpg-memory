@@ -1996,3 +1996,85 @@ El profesor de educación física tardó unos segundos en recuperar el hilo de l
 Ifyum volvió junto a él, mientras Kunō seguía contemplando su bokutō como si acabara de descubrir que había tenido un tesoro entre las manos durante toda su vida.
 
 **Profesor:** —Bien. Respecto a esas dos sesiones semanales, me gustaría conocer sus condiciones.
+
+### Un rival bajo el mismo techo
+
+*Lunes, 21 de septiembre de 1987. 17:45.*
+
+Ifyum y el profesor concluyeron los preparativos de la colaboración. La escuela tramitaría la autorización de un programa piloto de cuatro semanas, con dos clases semanales y una remuneración por sesión. Los horarios quedaron organizados para no interferir con las clases nocturnas del dojo Tendō.
+
+Al salir del edificio, Ifyum encontró a Ranma, Akane, Nabiki y Ryōga esperándolo.
+
+**Ranma:** —¿Entonces vas a enseñar aquí?
+
+**Ifyum:** —Si la dirección aprueba el programa, comenzaremos la próxima semana.
+
+**Nabiki:** —Después de lo de la nube, dudo que les falten voluntarios.
+
+**Ryōga:** —¡Ranma! Ahora que has terminado las clases, podemos resolver nuestro asunto.
+
+**Ifyum:** —Primero volvamos al dojo.
+
+**Ranma:** —¡Perfecto! Así no tendrás que buscar dónde vamos a encontrarnos.
+
+Ryōga apretó los dientes, pero decidió seguir al grupo.
+
+***
+
+*18:30. Residencia Tendō.*
+
+Kasumi recibió a todos desde el pasillo.
+
+**Kasumi:** —Bienvenidos. Ifyum-san, ¿cómo le fue en el instituto?
+
+**Ifyum:** —Bastante bien. Están interesados en abrir un club de artes marciales.
+
+**Akane:** —¡Kasumi, tendrías que haberlo visto! ¡Cortó una nube con la espada de Kunō!
+
+Sōun dejó su taza sobre la mesa. Genma se atragantó con una galleta de arroz.
+
+**Genma:** —¡¿Una nube?!
+
+**Nabiki:** —Sí, señor Saotome. Una de las que están en el cielo. Por si pensaba atribuirse también el mérito.
+
+Genma se aclaró la garganta y decidió concentrarse en su té.
+
+Kasumi miró a su prometido con una mezcla de asombro y diversión.
+
+**Kasumi:** —Espero que no pretenda utilizar esa técnica cada vez que tenga ropa tendida y amenace con llover.
+
+**Ifyum:** —Depende de lo que me pidas.
+
+Kasumi soltó una risa suave.
+
+Desde el jardín llegó un grito.
+
+**Ryōga:** —¡RANMA SAOTOME!
+
+**Ranma:** —¡Ya voy, pesado!
+
+Ambos aparecieron en el dojo. Ryōga dejó su mochila junto a la pared y miró fijamente a su rival.
+
+**Ryōga:** —Llevo meses buscándote. ¡No pienso esperar otro día!
+
+**Ranma:** —¡Pues deja de hablar y explícame por qué estás tan enfadado! ¡Si todo empezó por unos panes del comedor!
+
+Ryōga tembló de indignación.
+
+**Ryōga:** —¡No sabes lo que he tenido que soportar por tu culpa!
+
+Por un instante, su mirada se desvió hacia el estanque del jardín. Ranma no reparó en aquel gesto.
+
+Sōun salió al corredor al escuchar las voces.
+
+**Sōun:** —Ifyum, parece que nuestros jóvenes invitados tienen una cuenta pendiente.
+
+Kasumi, desde la cocina, alzó la voz con su tranquilidad habitual.
+
+**Kasumi:** —Por favor, procuren no romper las puertas. La cena estará lista pronto.
+
+Ranma se colocó frente a Ryōga.
+
+**Ranma:** —Bueno, ¿qué te parece, hermano? ¿Podemos resolver esto aquí?
+
+Ryōga también volvió la mirada hacia Ifyum. A pesar de toda su impaciencia, no había olvidado que aquel hombre lo había recibido, alimentado y comenzado a enseñar.
