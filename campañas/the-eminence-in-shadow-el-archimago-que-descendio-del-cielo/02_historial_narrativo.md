@@ -1463,3 +1463,33 @@ Alpha permaneció pensativa. Aquella respuesta no aclaraba las intenciones del d
 *¡Qué bien ha sonado eso!*, pensó Cid.
 
 Todavía ninguno de los tres sabía que, bajo las calles de Midgar, dos antiguos enemigos de Shadow Garden acababan de encontrar una nueva razón para abandonar el Culto. Y un tercero solicitaba seguirlos.
+
+## Turno 25
+
+Ifyum observó el rostro envejecido de Fenrir durante unos segundos.
+
+**Ifyum:** —Por cierto, Fenrir, ¿por qué ocultas tu apariencia real? ¿Quieres que te rejuvenezca? Porque te ves horrible.
+
+Lutheran se llevó una mano a la boca para disimular una sonrisa. Zenon prefirió guardar silencio.
+
+Fenrir miró a Ifyum y soltó una carcajada.
+
+**Fenrir:** —¡Qué poca consideración con los ancianos, mi señor!
+
+El espadachín contempló sus manos arrugadas.
+
+**Fenrir:** —Me resulta conveniente que los demás desconozcan mi verdadera identidad. La apariencia juvenil también me permite pasar inadvertido. Pero nunca he considerado que parecer joven sea lo mismo que serlo.
+
+Miró a Lutheran, cuyo cuerpo había recuperado realmente la juventud.
+
+**Fenrir:** —Las perlas me han permitido sobrevivir durante siglos. Sin embargo, recuperar mi condición física de antaño sería algo completamente distinto.
+
+Su expresión se volvió más animada.
+
+**Fenrir:** —Si podéis devolverme el cuerpo que tenía a los veinticinco años sin privarme de mis conocimientos y experiencia, aceptaré encantado. Imaginad lo que podría conseguir con otros mil años de entrenamiento.
+
+**Lutheran:** —Aunque primero tendrás que aprender a controlar tu maná como nos ha explicado nuestro señor.
+
+**Fenrir:** —¡Precisamente por eso pienso aprender!
+
+El antiguo espadachín permaneció frente a Ifyum, dispuesto a recibir el mismo hechizo que había transformado a Lutheran.
