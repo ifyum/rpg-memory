@@ -445,3 +445,21 @@ Tomó nuevamente sus palillos.
 Poco a poco, la conversación recuperó un tono más tranquilo. Saki miró el almuerzo de Rubén con curiosidad.
 
 **Saki:** —Por cierto... ¿es muy diferente estudiar en Chile?
+
+<!-- Turno 15 -->
+
+**Rubén:** —Sí, bastante. Sé mi novia.
+
+Saki se ruborizó y dejó de comer durante unos segundos.
+
+**Saki:** —Barrera-kun... me alegra que quieras hablar conmigo, de verdad.
+
+Juntó las manos sobre su escritorio, sin saber muy bien cómo continuar.
+
+**Saki:** —Pero todavía no estoy preparada para tener novio. ¿Podemos seguir hablando como compañeros?
+
+El timbre anunció el final del descanso. Saki guardó apresuradamente su almuerzo y sacó los materiales de la siguiente asignatura.
+
+**Saki:** —Gracias por acompañarme hoy.
+
+El profesor entró en el aula y las conversaciones fueron apagándose.
