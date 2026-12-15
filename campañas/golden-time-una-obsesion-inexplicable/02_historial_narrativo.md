@@ -1060,3 +1060,49 @@ Por primera vez durante la cena, ambos padres se rieron. Kōko hizo un mohín y 
 **Padre de Kōko:** —En cuanto a usted, Rubén, ¿su intención es establecerse definitivamente en Japón? ¿O contempla regresar algún día a Chile con su familia?
 
 La pregunta tenía ahora un carácter más práctico. Si aquel hombre realmente pensaba formar una familia con su hija, su futuro profesional y su lugar de residencia también eran importantes.
+
+**Ifyum:** —Me quiero quedar. Sinceramente, no siento demasiado apego por mi familia. En parte, por eso vine a Japón.
+
+La madre de Kōko lo observó con una expresión más comprensiva, sin insistir en los motivos personales de su decisión.
+
+**Ifyum:** —Por otro lado, sé llevar una casa. Puedo enseñarle.
+
+**Kōko:** —¡Exactamente! Podemos cocinar juntos. Él me enseña y yo practico.
+
+**Padre de Kōko:** —Espero que tenga paciencia. Nuestra hija es bastante impaciente cuando las cosas no salen como ella quiere.
+
+**Kōko:** —¡Papá!
+
+Su madre sonrió.
+
+**Madre de Kōko:** —¿Y cuándo piensas practicar?
+
+**Kōko:** —Cuando salga de clases. Como ya tengo la llave de su apartamento, puedo ir antes de que termine de trabajar.
+
+El padre levantó la vista del plato.
+
+**Padre de Kōko:** —¿Tienes una llave?
+
+Kōko comprendió demasiado tarde lo que acababa de revelar.
+
+**Kōko:** —Bueno... sí. Me la regaló el miércoles.
+
+Su madre intercambió una mirada con su marido.
+
+**Madre de Kōko:** —Con razón has estado yendo allí todas las tardes.
+
+**Kōko:** —¡Pero sigo asistiendo a clases y regreso a casa!
+
+El padre suspiró y dejó los palillos sobre su plato.
+
+**Padre de Kōko:** —Kōko, no estamos intentando impedir que tengas novio. Pero nos gustaría saber dónde estás cuando pasas tanto tiempo fuera.
+
+Luego se dirigió a Rubén.
+
+**Padre de Kōko:** —Aprecio que quiera enseñarle a ser independiente. Y me tranquiliza saber que pretende quedarse en Japón. Espero que podamos ir conociéndonos sin necesidad de convertir cada encuentro en un interrogatorio.
+
+La madre aprovechó para servir un poco más de comida. Kōko recuperó la sonrisa y comenzó a contarles, con evidente entusiasmo, cómo había descubierto la colección de figuras de su novio.
+
+La conversación se volvió más distendida, hasta que su padre hizo una propuesta.
+
+**Padre de Kōko:** —En otra ocasión podríamos visitarlo nosotros. Me gustaría conocer el lugar donde mi hija está pasando buena parte de su tiempo.
