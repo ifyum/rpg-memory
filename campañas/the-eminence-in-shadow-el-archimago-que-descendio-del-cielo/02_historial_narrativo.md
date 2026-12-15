@@ -797,3 +797,97 @@ Por primera vez, Cid tuvo que admitir para sí mismo que la situación excedía 
 *¿Quién demonios es este hombre?*
 
 Su curiosidad, sin embargo, no había desaparecido.
+
+## Turno 15
+
+Ifyum contempló a Shadow entre los escombros. A pesar de la sangre que le manchaba el rostro, seguía sonriendo.
+
+**Ifyum:** —Esto es divertido, ¿no?
+
+Shadow bajó ligeramente la espada. Su vestimenta de slime comenzaba a recuperar su apariencia habitual.
+
+**Ifyum:** —Pero si seguimos peleando, destruiremos toda la ciudad. ¿Por qué no lo dejamos por hoy? Ha sido una buena función, ¿no?
+
+*¡¿Una buena función?!*
+
+Cid sintió que aquel desconocido acababa de comprender perfectamente el sentido de su aparición.
+
+**Shadow:** —No todas las batallas necesitan concluir con la muerte de uno de sus participantes.
+
+Ifyum sonrió todavía más.
+
+**Ifyum:** —Pero si tú vas a ser Shadow, entonces yo seré... Light.
+
+Un destello blanco envolvió al archimago. Cuando la luz se extinguió, había desaparecido junto con su equipamiento.
+
+Shadow permaneció inmóvil.
+
+*¡¿Light?! ¡¿La contraparte de Shadow?!*
+
+Miró el lugar vacío donde había estado su adversario.
+
+*¡Maldición! ¡Hasta su despedida ha sido espectacular!*
+
+Cid dejó escapar una pequeña risa. Por primera vez había encontrado a alguien capaz de resistir su técnica más preciada y devolvérsela. Aquello le daba una nueva razón para seguir perfeccionando sus habilidades.
+
+**Shadow:** —Hasta nuestro próximo encuentro, Light.
+
+La figura negra se retiró antes de que los caballeros alcanzaran el lugar.
+
+---
+
+### Las consecuencias en Midgar
+
+Cuando Iris llegó al distrito comercial acompañada de Alexia y varios caballeros, encontró calles cubiertas de escombros y comerciantes que aguardaban noticias sobre sus propiedades. Los equipos de auxilio seguían trabajando.
+
+**Iris:** —¿Dónde están?
+
+**Caballero:** —Los dos han desaparecido, alteza.
+
+La princesa apretó los puños.
+
+**Alexia:** —Dos personas han hecho todo esto...
+
+Contempló los edificios dañados. Hasta esa mañana, la superioridad de Iris había sido una certeza para buena parte del reino.
+
+**Iris:** —Quiero los testimonios de todos los que presenciaron el enfrentamiento. Mi padre deberá conocer lo ocurrido.
+
+En el palacio, los funcionarios del rey Klaus Midgar recibieron nuevos informes. La aparición del extranjero ya no era solamente un incidente académico: la corona tenía que afrontar las consecuencias de una demostración de poder que sus caballeros no habían conseguido detener.
+
+---
+
+### Shadow Garden
+
+La agente que había observado el duelo consiguió entregar su informe a un enlace de la organización.
+
+**Agente:** —Lord Shadow se enfrentó personalmente al desconocido. Ambos utilizaron una magia de una magnitud extraordinaria. El extranjero sobrevivió.
+
+**Enlace:** —¿Y Lord Shadow?
+
+**Agente:** —Estaba vivo y en pie cuando perdí contacto visual.
+
+El enlace preparó una comunicación destinada a Alpha. No podían determinar todavía si el extranjero pertenecía al Culto de Diablos o si se trataba de una fuerza completamente independiente.
+
+---
+
+### Academia de Espadachines Mágicos
+
+Más tarde, Cid regresó a su residencia estudiantil con su aspecto habitual. Tenía intención de atender sus heridas en privado y reflexionar sobre el combate.
+
+Sin embargo, alguien lo esperaba.
+
+**Claire:** —¡Cid!
+
+Su hermana mayor se acercó con expresión severa.
+
+**Claire:** —Llevo un buen rato buscándote. ¿Dónde te habías metido con todo lo que está pasando?
+
+**Cid:** —Eh... estaba intentando encontrar un lugar tranquilo, hermana.
+
+**Claire:** —¡Pues avísame la próxima vez!
+
+Cid adoptó inmediatamente la expresión resignada de un hermano menor acostumbrado a las reprimendas.
+
+*De eminencia en las sombras a estudiante reprendido. Qué cambio de escena.*
+
+Mientras tanto, Ifyum ya no se encontraba en el distrito comercial. Nadie entre los caballeros había conseguido establecer su destino.
