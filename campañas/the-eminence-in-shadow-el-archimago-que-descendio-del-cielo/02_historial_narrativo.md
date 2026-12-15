@@ -2250,3 +2250,39 @@ Iris se acercó al escritorio.
 Klaus abrió el primero de los documentos.
 
 **Klaus:** —Empecemos por el dominio territorial. Podemos ofreceros una propiedad ya administrada y productiva, o un territorio con mayor margen para desarrollar vuestras propias iniciativas. ¿Qué clase de tierras os interesan, lord Aurelmont?
+
+## Turno 41
+
+**Ifyum:** —Unas tierras en las montañas.
+
+Klaus alzó la mirada del documento.
+
+**Klaus:** —¿En las montañas? La mayoría de los nobles prefieren tierras de cultivo o propiedades próximas a las grandes rutas comerciales.
+
+**Ifyum:** —Tengo mis preferencias.
+
+El rey hizo traer un mapa de los dominios de la Corona y lo extendió sobre el escritorio. Tras examinarlo, señaló una región montañosa del interior occidental de Midgar.
+
+**Klaus:** —Existe un dominio que podría interesaros. Valdrec. Comprende varios valles, extensos bosques, tierras de pastoreo y una antigua fortaleza señorial. Pertenece actualmente a la Corona y cuenta con tres aldeas.
+
+Iris se inclinó sobre el mapa.
+
+**Iris:** —Recuerdo ese lugar. Sus caminos se vuelven difíciles durante el invierno.
+
+**Klaus:** —Precisamente. Sus rentas son modestas en comparación con las de otros dominios, aunque posee agua abundante y terrenos todavía sin explotar. Si deseáis desarrollar vuestra propia propiedad, tendríais espacio suficiente.
+
+El rey dejó el mapa a disposición de Ifyum.
+
+**Klaus:** —Podría incluir el dominio completo en la propuesta de investidura condal. Los habitantes quedarían bajo vuestra administración, con las obligaciones correspondientes hacia la Corona. Naturalmente, seguiríamos incluyendo una residencia en la capital.
+
+Iris dirigió una mirada a Lucien.
+
+**Iris:** —Eso espero. No pretenderéis que abandone mis responsabilidades en la Orden para instalarme permanentemente en una fortaleza en las montañas.
+
+Klaus esbozó una leve sonrisa.
+
+**Klaus:** —No veo motivo para que debáis limitaros a una única residencia.
+
+El monarca volvió a señalar el mapa.
+
+**Klaus:** —Podéis visitar Valdrec antes de decidir. Si os satisface, incorporaremos sus límites y rentas al documento definitivo.
