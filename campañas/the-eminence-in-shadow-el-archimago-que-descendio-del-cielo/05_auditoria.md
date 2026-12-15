@@ -117,3 +117,28 @@ Escrituras verificadas:
 - 03_estado_continuidad.md: anterior 96116adc1e318450a83da788bf9dc84291db9b8b; nuevo 443c84f45a3ea6327650f23002c86f884cb5a338; commit d9b37c0646ad2f4105e3c343384c0b9c2c915f11.
 - 04_modificaciones.md: anterior b9ed333f0597907cd97c0d400bcb928e032868e0; nuevo b858d0d5bb59445fd46fad87a18205b9dd885f96; commit aaa3276efc72856c34ebf423729406231803ac11.
 Persistencia de rectificación VERIFICADA; versión previa conservada en historial de commits.
+
+## Turno 4 — 2026-12-14
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana, Academia de Espadachines Mágicos de Midgar.
+
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 6bead2f478322562d8029e701b14a50977850a5f; 03_estado_continuidad.md 443c84f45a3ea6327650f23002c86f884cb5a338; 04_modificaciones.md b858d0d5bb59445fd46fad87a18205b9dd885f96; 05_auditoria.md 704872837fc19d3864f8fc21f4380e038a522ef0.
+
+Búsquedas web realizadas:
+- The Eminence in Shadow episode 8 9 Iris Midgar knights academy incident response Zenon Griffey episode 4 official anime
+- site:shadow-garden.jp/1st/story/ 陰の実力者 学園 アイリス 騎士団
+Resultados recuperados: https://shadow-garden.jp/1st/story/ (sinopsis oficial: respuesta de Iris y caballeros a amenazas); https://the-eminence-in-shadow.fandom.com/wiki/Episode_8 y https://the-eminence-in-shadow.fandom.com/wiki/Episode_9 (intervención de caballeros, Iris, restricciones institucionales); https://the-eminence-in-shadow.fandom.com/wiki/Episode_4 (Zenon e Iris investigan); https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom (creación posterior de Orden Carmesí). Se utilizan como precedentes, no se trasladan acontecimientos posteriores. Las reacciones concretas, movilización y llegada de Zenon son originales. La armadura resiste conforme a capacidades establecidas. No se ha verificado la novela ligera íntegra.
+GATE A: consultas efectuadas; contraste de continuidad y cronología.
+
+Escrituras verificadas mediante relectura exacta:
+- 02_historial_narrativo.md: anterior 6bead2f478322562d8029e701b14a50977850a5f; nuevo 6acc6b606ad9f455cd317c7244db84d3b791c09c; commit 5476e355b555effc2d4190fbf014e53f12f0c2e0.
+- 03_estado_continuidad.md: anterior 443c84f45a3ea6327650f23002c86f884cb5a338; nuevo 034021aa37c5960adee4f71c8318a8e58db0ea9b; commit 4c3a692b3ceae6a25f45e46c9a8eab0b41afe64b.
+- 04_modificaciones.md: anterior b858d0d5bb59445fd46fad87a18205b9dd885f96; nuevo d0ad97febed7a57feb84ef2812b29b63919fe76a; commit 89655d44ba4c6bcfecb0f406576a4e2dbe749798.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
