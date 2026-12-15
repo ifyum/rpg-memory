@@ -525,3 +525,23 @@ Se despidió con una pequeña inclinación y salió del aula.
 En el pasillo, los estudiantes se dispersaban hacia los clubes y la salida del instituto. Rubén recibió entonces un mensaje de su madre.
 
 **María Angélica (mensaje):** —¿Ya terminaste las clases? Avísame si tienes algún plan para esta tarde.
+
+<!-- Turno 19 -->
+
+Rubén guardó el teléfono sin responder al mensaje de su madre y alcanzó a Saki cerca de la salida del instituto.
+
+**Rubén:** —Te acompaño hasta tu casa.
+
+Saki se detuvo, sorprendida.
+
+**Saki:** —¿Hasta mi casa?
+
+Miró hacia la calle y después a Rubén. Apretó la correa de su bolso, indecisa.
+
+**Saki:** —Ah... no hace falta, de verdad. Gracias.
+
+Se inclinó ligeramente y se despidió.
+
+**Saki:** —Hasta mañana.
+
+Un grupo de estudiantes salió del instituto mientras Saki se alejaba hacia la estación.
