@@ -890,3 +890,39 @@ Kōko levantó la mirada.
 
 ## Corrección canónica del turno 014 — sin avance temporal
 La cena del jueves no fue un curry preparado competentemente desde cero por Kōko. Se establece que compró curry preparado y arroz listo para calentar, y se limitó a calentarlos y servirlos, con dificultades menores. Su falta de experiencia culinaria se mantiene; cualquier aprendizaje futuro será gradual. El resto de la escena permanece vigente, incluida la pregunta sobre alergias y la conversación acerca de la llave.
+
+Rubén probó una cucharada de curry. Después de cuatro años viviendo en Japón, conocía bastante bien aquel sabor.
+
+**Ifyum:** —Te amo, pero estoy seguro de que esto es comida instantánea.
+
+Kōko abrió la boca, dispuesta a defender sus habilidades culinarias.
+
+**Kōko:** —¡Bueno, yo he tenido que calentar el...!
+
+Se interrumpió. Dejó la cuchara sobre la mesa y se inclinó hacia él.
+
+**Kōko:** —Espera. ¿Qué acabas de decir?
+
+**Ifyum:** —Que es comida instantánea.
+
+**Kōko:** —¡No, antes de eso!
+
+Sus mejillas adquirieron un tono rojizo. La indignación por haber sido descubierta había desaparecido por completo.
+
+**Kōko:** —Has dicho que me amas.
+
+Se levantó de su silla, rodeó la mesa y lo abrazó. Estaba tan emocionada que casi hizo caer su propia silla al levantarse.
+
+**Kōko:** —¡Yo también te amo!
+
+Le dio un beso y regresó a su asiento, aunque no pudo dejar de sonreír.
+
+**Kōko:** —Está bien, lo confieso. Compré el curry y el arroz ya preparados. Intenté buscar una receta, pero no tenía ni idea de por dónde empezar.
+
+Miró su plato con cierta frustración.
+
+**Kōko:** —¡Pero aprenderé! Algún día te prepararé una cena de verdad y no podrás acusarme de hacer trampas.
+
+Volvió a coger la cuchara, pero apenas transcurrieron unos segundos antes de que mirara otra vez a Rubén.
+
+**Kōko:** —Aunque ahora mismo me importa muchísimo menos el curry. ¿Sabes que es la primera vez que me dices que me amas?
