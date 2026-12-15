@@ -1850,3 +1850,87 @@ Los murmullos cesaron.
 **Profesor:** —Saotome-san, adelante. El espacio es suyo.
 
 Ranma cruzó los brazos con una sonrisa de confianza. Ryōga, a su lado, observó atentamente al hombre que había aceptado enseñarle aquella extraña energía.
+
+### El cielo de Furinkan
+
+*Lunes, 21 de septiembre de 1987. 16:30. Instituto Furinkan.*
+
+Ifyum dejó el cartel del dojo a la vista de los estudiantes y se adelantó al centro del patio.
+
+**Ifyum:** —Las artes marciales no consisten únicamente en aprender a golpear. Son una disciplina que permite conocer y desarrollar las capacidades de nuestro cuerpo. Y algunas de esas capacidades van mucho más allá de lo que imaginan.
+
+Una luminosidad azul comenzó a envolver sus manos.
+
+**Ifyum:** —¡Hadōken!
+
+Una esfera de energía salió disparada hacia el cielo. Ascendió por encima de los edificios del instituto y terminó disolviéndose en una intensa llamarada azul, lejos de los presentes.
+
+Durante unos segundos nadie dijo nada.
+
+**Estudiante:** —¡¿Eso era de verdad?!
+
+**Ranma:** —¡Eso es lo que quiero aprender!
+
+Ryōga contempló el cielo, completamente absorto.
+
+**Ryōga:** —Conque eso era el ki...
+
+El profesor de educación física se quitó las gafas, las limpió y volvió a ponérselas.
+
+Ifyum dirigió entonces su atención al capitán del club de kendō.
+
+**Ifyum:** —Tú debes de ser Kunō. ¿Me ayudarías con la demostración?
+
+**Kunō:** —¡Ante ti se encuentra Tatewaki Kunō, el Trueno Azul de Furinkan! Aceptaré tu solicitud.
+
+**Ifyum:** —Utiliza tu espada de práctica e intenta alcanzarme. Yo solo esquivaré.
+
+El profesor autorizó una exhibición controlada y despejó el espacio. Kunō tomó su bokutō y se colocó frente a Ifyum.
+
+**Kunō:** —¡No lamentes haber solicitado la colaboración de un espadachín de mi categoría!
+
+Kunō inició la exhibición. Su espada de madera cruzó el aire repetidamente, pero Ifyum esquivó cada intento con una facilidad desconcertante. Ni siquiera los cien kilogramos de pesas que todavía llevaba parecían afectar sus movimientos.
+
+Ranma comenzó a reírse.
+
+**Ranma:** —¡Vamos, Kunō! ¡Por lo menos intenta rozarlo!
+
+**Kunō:** —¡Silencio, Saotome!
+
+Después de varios intercambios, Ifyum dio por concluida la exhibición sin devolver un solo golpe. Kunō respiraba agitadamente, mientras su oponente permanecía tranquilo.
+
+**Ifyum:** —El kendō y las disciplinas de combate sin armas pueden complementarse. Ambas requieren equilibrio, coordinación, control del peso corporal y conciencia del movimiento. Aunque la función de la cadera y los pies no es idéntica en todas las escuelas, comparten fundamentos.
+
+Miró a los miembros del club.
+
+**Ifyum:** —Ustedes seguramente conocen el principio del ki-ken-tai-itchi: la unidad del espíritu, la espada y el cuerpo. No pretendo reemplazar su disciplina, sino ofrecerles una formación complementaria.
+
+Uno de los integrantes del club asintió.
+
+**Estudiante:** —Eso nos lo enseñan en kendō.
+
+**Ifyum:** —Precisamente. No necesitan abandonar lo que ya saben para aprender algo nuevo.
+
+Kunō recuperó la compostura y levantó orgullosamente la cabeza.
+
+**Kunō:** —¡Admito que posees una agilidad fuera de lo común! Sin embargo, el camino de la espada sigue siendo incomparable.
+
+**Akane:** —¿Le cuesta tanto reconocer que no pudo tocarlo?
+
+**Nabiki:** —Muchísimo, por lo visto.
+
+La demostración terminó entre aplausos y preguntas. Varios estudiantes se acercaron al profesor para manifestar su interés en una actividad complementaria de artes marciales.
+
+***
+
+*17:10.*
+
+El profesor se reunió con Ifyum junto a la entrada del edificio administrativo.
+
+**Profesor:** —Saotome-san, creo que tenemos suficientes interesados para iniciar un grupo piloto. Propondría dos sesiones semanales después de las clases, con supervisión de un docente. La escuela proporcionaría el espacio y podríamos discutir su remuneración como instructor invitado.
+
+Sacó una libreta.
+
+**Profesor:** —También podemos informar a las familias sobre su dojo, por si desean continuar allí fuera del horario escolar. ¿Qué condiciones tendría usted para colaborar con nosotros?
+
+A poca distancia, Ranma y Ryōga seguían discutiendo sobre quién conseguiría dominar primero el Hadōken. Kunō, en cambio, observaba sus propias manos con una expresión inusualmente reflexiva.
