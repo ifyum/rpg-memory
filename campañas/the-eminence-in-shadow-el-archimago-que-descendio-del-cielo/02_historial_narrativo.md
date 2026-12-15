@@ -2286,3 +2286,43 @@ Klaus esbozó una leve sonrisa.
 El monarca volvió a señalar el mapa.
 
 **Klaus:** —Podéis visitar Valdrec antes de decidir. Si os satisface, incorporaremos sus límites y rentas al documento definitivo.
+
+## Turno 42
+
+Ifyum apenas dedicó unos segundos a examinar el mapa antes de encogerse de hombros.
+
+**Ifyum:** —No, tranquilo, majestad. Dadme las montañas como tal. No os preocupéis por eso; yo mismo me encargaré de explotarlas.
+
+Klaus observó al extranjero con cierto interés. Había esperado que un hombre que exigía tierras y títulos quisiera recibir un dominio que produjera beneficios desde el primer día.
+
+**Klaus:** —En ese caso, podemos delimitar la concesión al macizo de Valdrec, incluyendo sus bosques, aguas y terrenos montañosos. Las aldeas de los valles podrán permanecer bajo administración de la Corona.
+
+El monarca llamó al secretario.
+
+**Klaus:** —Incluid en la propuesta los derechos de aprovechamiento forestal y minero, así como la facultad de construir y establecer nuevos asentamientos dentro del territorio concedido. Las actividades estarán sujetas a las obligaciones tributarias del reino.
+
+Iris examinó nuevamente el mapa.
+
+**Iris:** —Supongo que tenéis intención de establecer allí vuestro centro de investigaciones.
+
+**Ifyum:** —Entre otras cosas. Tengo algunos proyectos en mente.
+
+La princesa no insistió. Klaus, por su parte, dio por resuelta la elección del territorio y pasó a los demás documentos.
+
+**Klaus:** —Bien. Mantendremos la residencia en la capital y una asignación anual por vuestros servicios. No tendréis que abandonar vuestras investigaciones ni residir permanentemente en el palacio.
+
+El rey juntó las manos sobre el escritorio.
+
+**Klaus:** —En cuanto al compromiso, propongo anunciarlo públicamente el mismo día de vuestra investidura. La boda podrá celebrarse más adelante, cuando se hayan completado los preparativos.
+
+Iris miró a su padre y después a Ifyum.
+
+**Iris:** —Antes de que se anuncie, me gustaría hablar con lord Aurelmont a solas. Hay asuntos que considero oportuno discutir directamente con él.
+
+Klaus asintió.
+
+**Klaus:** —Por supuesto. Mientras tanto, haré preparar la delimitación del dominio y las condiciones económicas por escrito.
+
+La princesa se volvió hacia Ifyum.
+
+**Iris:** —¿Me acompañáis a los jardines?
