@@ -736,3 +736,27 @@ Escrituras verificadas:
 - 03_estado_continuidad.md: a409a198c45b83240b09babe56b89ad8e3d73315 → 8963b3ee1f0debe482fd243d33f13ee602281422; commit aeb2669946fd89b7bad28a4bdf7b6c0e9e79fd21; exacta true.
 - 04_modificaciones.md: no aplica.
 Persistencia VERIFICADA.
+
+## Turno 30 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 10, tarde, palacio real de Midgar. Salto de una semana solicitado.
+Normativa enumerada y recuperada en el turno; se realizaron consultas adicionales para visualizar los textos:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (final de última sección truncado en visualización; mismo contenido que recuperaciones anteriores).
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 17500–21500 caracteres); 02_historial_narrativo.md 4c0eea9ca10d9e44658b726e3ba7b1348807100e (últimos 3500 caracteres); 03_estado_continuidad.md 8963b3ee1f0debe482fd243d33f13ee602281422; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 6d5651b6e4e6068df45389cf2758c4a7df5332aa.
+Búsquedas web efectivamente ejecutadas: «The Eminence in Shadow Iris Midgar age princess volume 1 Zenon Griffey knight» y «The Eminence in Shadow Annerose Beatrix arrival Midgar Bushin festival volume 2 chronology».
+Resultados examinados (extractos de búsqueda, no lectura íntegra):
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar — primera princesa, uniforme y reputación marcial. La cifra superior a 20 se atribuye en la propia ficha al videojuego, no al canon estricto de novela ligera; no se fija edad exacta en la escena.
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Chronology — trayectoria y responsabilidades de caballera.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — instructor y espadachín de la Orden.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Chronology — la Orden Carmesí se funda después de acontecimientos posteriores; no se introduce aún.
+- https://the-eminence-in-shadow.fandom.com/wiki/Annerose_Nichtsehen/Chronology y https://the-eminence-in-shadow.fandom.com/wiki/Beatrix/Chronology — llegada a capital en arco posterior del Festival Bushin, no se fuerza su presencia temprana.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_2 — confirma arcos y debut de Beatrix.
+GATE A: consultas y contraste de continuidad ejecutados, con limitaciones de visualización y fuentes señaladas. La audiencia, progreso de discípulos, rumores, informe de Gamma y reacción de Iris son desarrollos originales. Se conserva incertidumbre sobre el reconocimiento de Lucien y no se inicia romance ni se garantiza atracción. No se modifican hechos anteriores ni se fuerza llegada de otros personajes. 
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: 4c0eea9ca10d9e44658b726e3ba7b1348807100e → 75b9ce3bfc64ebb0a84c7a29519ca87b858e0156; commit c02d8d919dfe5822555315961b8b1907dd21312d; exacta true.
+- 03_estado_continuidad.md: 8963b3ee1f0debe482fd243d33f13ee602281422 → 6f57da07f7ac99f03443f03a388096d3a03c34d2; commit 469a54a563b828e0a9f2c76ff0824eb3fa6cc5fe; exacta true.
+- 04_modificaciones.md: 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f → e0202080bc852212649ef478bd63c2b3fe87e88f; commit d1ae1b3a3f6a7debf5dc9e47003863802c48e0d1; exacta true. Preferencia de ritmo registrada.
+Persistencia: VERIFICADA.
