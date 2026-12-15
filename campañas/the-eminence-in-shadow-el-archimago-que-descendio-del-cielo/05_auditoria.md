@@ -626,3 +626,22 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 158663b82aacfe135938aaaea85bd77321492de3; nuevo 340125033b2703a6f61dd39dd1c0b516ffc13f51; commit dc82df317a5e73eb4195b841f042e30f3abbcd58.
 - 04_modificaciones.md: no aplica, principios de magia expuestos dentro de la historia.
 Persistencia: VERIFICADA.
+
+## Turno 25 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, noche, instalación local del Culto en Midgar.
+Normativa recuperada tras enumerar fuentes/, con visualización de encabezados y contraste con los textos ya visibles de las mismas versiones:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+También se leyó DIRECCIÓN-GENERAL-DEL-PROYECTO.txt del proyecto, que establece GitHub como memoria operativa.
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 3800–8500 caracteres); 02_historial_narrativo.md 036556345b9afc82ffb03ed8b49f5c86d880cdd7 (últimos 3500 caracteres); 03_estado_continuidad.md 340125033b2703a6f61dd39dd1c0b516ffc13f51; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 84986d868cefe5b2c1139c78a2d90ed707da9225.
+Búsqueda web ejecutada antes de redactar: The Eminence in Shadow Fenrir youthful appearance actual old appearance light novel Fenrir personality.
+Resultado utilizado: https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — Fenrir; extracto confirma apariencia juvenil de cabello plateado, afición al combate contra adversarios fuertes, debut en volumen 5. Resultado complementario https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Relationships — Fenrir - Relationships; extracto menciona revelación de apariencia real y sorpresa al ser reconocido por su antiguo sobrenombre. No se consultó el volumen íntegro ni se atribuye al canon un motivo específico del disfraz. Motivación de pasar inadvertido, humor y aceptación del rejuvenecimiento a 25 años son desarrollos originales. No se ejecuta rejuvenecimiento sin nueva intervención del jugador.
+GATE A: recuperación y búsqueda realizadas; visualización selectiva de normativa sin cambios y extractos de resultados web, sin afirmar lectura completa de novela.
+Escrituras verificadas mediante relectura exacta:
+- 02_historial_narrativo.md: anterior 036556345b9afc82ffb03ed8b49f5c86d880cdd7; nuevo 221975b7f585d56fef831e32a127d8dec788a9b2; commit d82fa53b34c02592bfd33d9a09789d839e9c8687.
+- 03_estado_continuidad.md: anterior 340125033b2703a6f61dd39dd1c0b516ffc13f51; nuevo 0dd7c0d6f90e610ef1e181e696c4b2b7e3903371; commit 7fce2675c9bdf98954f6a531a14ffb0d68231ac3.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
