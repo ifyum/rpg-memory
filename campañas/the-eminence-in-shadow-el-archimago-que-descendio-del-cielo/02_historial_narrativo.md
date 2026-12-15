@@ -249,3 +249,49 @@ Zenon mantuvo la mirada fija en Ifyum. La humillación pública de un caballero 
 La energía mágica iluminó su espada.
 
 **Zenon:** —Veamos si su confianza está justificada.
+
+## Turno 5
+
+Ifyum contempló la espada de Zenon durante unos instantes. Después, sin concederle mayor importancia, guardó su propia espada en la vaina.
+
+**Ifyum:** —No valéis la pena.
+
+Se dio media vuelta y comenzó a caminar tranquilamente hacia la salida de la academia, en dirección a la ciudad.
+
+Zenon permaneció inmóvil durante un instante.
+
+**Zenon:** —¿Disculpe?
+
+El desconocido continuó andando.
+
+La expresión del instructor se endureció. No estaba acostumbrado a que alguien despreciara sus habilidades de semejante manera, mucho menos delante de sus propios colegas.
+
+**Zenon:** —¡No he autorizado su retirada!
+
+La magia envolvió su espada. En un destello, el caballero descargó un golpe contra la armadura dracónica.
+
+Un sonido seco resonó por el patio. La energía de la hoja se dispersó sobre la superficie ósea sin penetrarla.
+
+Ifyum no interrumpió su marcha.
+
+Zenon contempló su espada. No había sido un golpe de advertencia. Había utilizado una fuerza considerable, y aquel hombre ni siquiera se había molestado en defenderse.
+
+**Profesor:** —Lord Griffey...
+
+**Zenon:** —Ya lo he visto.
+
+Su orgullo estaba herido, pero su interés por aquella armadura acababa de aumentar considerablemente.
+
+Mientras Ifyum atravesaba la entrada de la academia, los empleados y estudiantes que se encontraban allí se apartaron. El archimago salió a una avenida de la capital, entre edificios de piedra, escaparates y carruajes. El tránsito comenzó a detenerse a su alrededor cuando los curiosos reconocieron al hombre de la armadura que habían visto aparecer entre las luces del cielo.
+
+Zenon salió detrás de él, todavía con la espada en la mano.
+
+**Zenon:** —¡No crea que puede abandonar este asunto simplemente porque su armadura sea resistente!
+
+A cierta distancia se escuchó el alboroto de los caballeros del reino que acudían a la academia. Algunos ciudadanos comenzaron a retirarse al comprender que no estaban presenciando un desfile.
+
+En el interior de la institución, entretanto, un funcionario completaba un informe para la Orden de Caballeros de Midgar: un instructor herido, un desconocido que se identificaba como Ifyum, una manifestación mágica inexplicable y la incapacidad de dos espadachines para dañar su armadura.
+
+La noticia ya no podía quedar reducida a los rumores de los estudiantes.
+
+Ifyum había alcanzado la ciudad. Zenon seguía tras él, y las autoridades comenzaban a hacerse presentes.
