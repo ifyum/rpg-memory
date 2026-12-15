@@ -99,3 +99,33 @@ Desde la puerta, Kenta llamó a su compañero de recorrido.
 Saki se apartó para dejarles pasar y volvió a consultar el plano.
 
 **Saki:** —Creo que está en el segundo piso, Barrera-kun.
+
+<!-- Turno 3 -->
+
+Rubén arqueó una ceja, divertido por el cambio de tema.
+
+**Rubén:** —¿En serio? ¿Te pregunto eso y tu interés es ir a la biblioteca? Creí que era guapo.
+
+**Saki:** —¡N-No! No quise decir eso...
+
+**Rubén:** —¿Será que aquí en Japón soy feo? ¿Soy demasiado masculino?
+
+Saki levantó la mirada por un instante y volvió a bajarla, desconcertada.
+
+**Saki:** —No creo que seas feo... Es que acabamos de conocernos y nunca sé qué responder cuando me preguntan esas cosas.
+
+Apretó ligeramente el plano entre sus dedos.
+
+**Saki:** —Además, si llegamos tarde, tendré que explicárselo al profesor.
+
+Rubén recogió su hoja y ambos salieron al pasillo. Al llegar a las escaleras, descubrieron que Aoi Fujimoto y su compañera discutían frente a un cartel de orientación.
+
+**Aoi:** —¡Yoshida! ¿La biblioteca está por aquí? Mi plano parece estar desactualizado.
+
+Saki examinó el cartel y después su propia hoja.
+
+**Saki:** —Ah... parece que la trasladaron al edificio contiguo.
+
+**Aoi:** —¡Tienes razón! Menos mal que te encontramos. ¿Vamos juntos hasta allí?
+
+Saki asintió discretamente y miró a Rubén, esperando saber si también le parecía bien.
