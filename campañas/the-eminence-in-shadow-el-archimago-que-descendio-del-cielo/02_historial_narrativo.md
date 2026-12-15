@@ -2868,3 +2868,41 @@ Zenon miró a Ifyum.
 **Zenon:** —Por mi parte, continuaré cumpliendo mis obligaciones en la academia. En cuanto a la princesa, dejaré que sea la familia real quien resuelva sus diferencias.
 
 Desde las ventanas del castillo llegaba el ruido distante de los carruajes que atravesaban Valdrec. La cuestión matrimonial de Zenon seguía en manos de la Corona; el problema con sus antiguos superiores, en cambio, comenzaba a adquirir una importancia propia.
+
+## Turno 55
+
+### Día 30 — Castillo de Valdrec
+
+Ifyum permaneció sentado frente a sus discípulos, sin mostrar especial preocupación por las exigencias del Culto.
+
+**Ifyum:** —Que sigan financiando las investigaciones. Lo que cambia no es la cantidad de financiación, sino aquello a lo que vamos a destinarla.
+
+Lutheran levantó la mirada de sus documentos.
+
+**Ifyum:** —En lugar de invertir recursos en desarrollar algo sumamente difícil de conseguir e inaccesible para la mayoría, entrenaremos magos capaces de utilizar técnicas avanzadas por sí mismos.
+
+**Lutheran:** —Una transformación completa de nuestros objetivos de investigación. Hasta ahora, el Culto ha dedicado siglos a intentar reproducir las propiedades de Diablos.
+
+**Ifyum:** —Exactamente. Aunque tampoco enseñaremos nuestros conocimientos indiscriminadamente. Así como el Culto reservaba la vida eterna para unos pocos, nosotros haremos lo mismo. No queremos que todo el mundo viva eternamente. La sobrepoblación terminaría siendo un problema.
+
+Fenrir sonrió. Había dedicado siglos de su existencia a perseguir precisamente aquello que su nuevo maestro dominaba.
+
+**Ifyum:** —Entrenaremos magos avanzados, pero los secretos de la vida eterna permanecerán dentro de nuestro círculo. Por ahora, exclusivamente para vosotros. Seréis los cuatro líderes de Light Garden, bajo mi autoridad. Espero bastante de vosotros.
+
+Zenon inclinó respetuosamente la cabeza.
+
+**Zenon:** —No os decepcionaré, maestro.
+
+**Fenrir:** —He ocupado el quinto asiento de los Rounds durante siglos. Sin embargo, jamás había tenido acceso a conocimientos semejantes a los vuestros. No tengo intención de regresar a mis antiguas limitaciones.
+
+**Ifyum:** —En cuanto a los demás, si desean enfrentarse a nosotros, solamente encontrarán la derrota o la muerte.
+
+Lutheran tomó su pluma.
+
+**Lutheran:** —Reorientaré nuestras investigaciones hacia el desarrollo de la magia avanzada. Los conocimientos sobre rejuvenecimiento e inmortalidad permanecerán reservados a la dirección.
+
+**Fenrir:** —Los demás Rounds no abandonarán fácilmente sus ambiciones. Algunos llevan siglos dependiendo de las gotas de Diablos.
+
+**Lutheran:** —Y nosotros todavía no dominamos las técnicas de nuestro maestro. Esa será nuestra prioridad.
+
+Los tres comprendían que Ifyum no pretendía simplemente sustituir a los dirigentes del Culto. Estaba estableciendo una organización con una doctrina mágica propia, independiente del poder de Diablos.
