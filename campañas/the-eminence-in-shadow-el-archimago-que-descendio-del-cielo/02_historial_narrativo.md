@@ -1930,3 +1930,51 @@ Klaus dejó el informe sobre la mesa.
 **Klaus:** —Invitadlo a una audiencia privada. Quiero escuchar sus condiciones personalmente antes de determinar qué estamos dispuestos a concederle.
 
 Antes de que terminara la jornada, Lutheran recibió una invitación de la Casa Real dirigida a lord Lucien de Aurelmont para la mañana siguiente.
+
+## Turno 34
+
+### Día 11 — Una cena con la familia real
+
+La audiencia prevista para aquella mañana se trasladó a una cena privada en el palacio. Ifyum dedicó las primeras horas del día a continuar la formación de sus discípulos y, al anochecer, acudió vestido como Lucien de Aurelmont.
+
+Klaus lo recibió en un comedor más reservado que los grandes salones de la corte. Iris estaba presente, pues había sido ella quien había recomendado al sanador.
+
+**Klaus:** —Bienvenido, lord Aurelmont. Mi hija me ha hablado extensamente de vuestras capacidades. Los médicos de la Orden también han confirmado sus palabras.
+
+**Ifyum:** —Me alegra saberlo, majestad.
+
+Una vez servida la cena, el rey abordó el motivo de la invitación.
+
+**Klaus:** —Según tengo entendido, os interesa estableceros en un reino que pueda ofreceros una posición acorde con vuestro talento. ¿Habéis pensado en alguna alianza matrimonial en particular?
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Bueno, dependerá de qué reino me ofrezca el compromiso más atractivo.
+
+Iris dejó su copa sobre la mesa y miró de reojo a su padre. Klaus, en cambio, mantuvo una expresión tranquila.
+
+**Klaus:** —Así que no buscáis simplemente una esposa. También valoráis la posición de la familia con la que os casaríais.
+
+**Ifyum:** —Naturalmente. Si voy a establecerme en algún lugar, me interesa que valga la pena.
+
+El rey meditó la respuesta antes de continuar.
+
+**Klaus:** —Podríamos negociar vuestro reconocimiento como conde de Midgar, una residencia en la capital, un dominio territorial y una asignación de la Corona. En cuanto al matrimonio, varias casas aristocráticas encontrarían ventajoso un enlace con vos.
+
+**Iris:** —Padre, me parece que lord Aurelmont aspira a algo más que una posición entre los nobles ordinarios.
+
+**Klaus:** —Eso mismo estoy intentando averiguar.
+
+El rey dirigió nuevamente su atención hacia Ifyum.
+
+**Klaus:** —Si vuestra ambición es emparentar con mi propia dinastía, las condiciones serían muy distintas. Mi hija Iris todavía no tiene un compromiso anunciado. Un matrimonio suyo afectaría directamente a la sucesión y a los intereses de Midgar.
+
+Iris miró a su padre con visible sorpresa.
+
+**Iris:** —¿Estamos discutiendo mi matrimonio?
+
+**Klaus:** —Estamos examinando una posibilidad política, Iris. Todavía no he acordado nada.
+
+La princesa volvió la mirada hacia el sanador, ahora mucho más interesada en escuchar sus verdaderas pretensiones.
+
+**Klaus:** —Antes de entrar en semejante negociación, lord Aurelmont, quisiera saber si una alianza con la familia real es realmente lo que buscáis, o si preferiríais conservar mayor independencia mediante un matrimonio con otra casa noble.
