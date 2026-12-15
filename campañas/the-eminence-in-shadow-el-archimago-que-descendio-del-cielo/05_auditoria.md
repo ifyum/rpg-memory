@@ -760,3 +760,28 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: 8963b3ee1f0debe482fd243d33f13ee602281422 → 6f57da07f7ac99f03443f03a388096d3a03c34d2; commit 469a54a563b828e0a9f2c76ff0824eb3fa6cc5fe; exacta true.
 - 04_modificaciones.md: 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f → e0202080bc852212649ef478bd63c2b3fe87e88f; commit d1ae1b3a3f6a7debf5dc9e47003863802c48e0d1; exacta true. Preferencia de ritmo registrada.
 Persistencia: VERIFICADA.
+
+## Turno 31 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 10, tarde, palacio y enfermería de la Orden de Caballeros de Midgar.
+Normativa enumerada y recuperada con lecturas adicionales de los textos:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72 (última frase truncada en el contenido mostrado).
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (entrada pertinente); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (3800–8200 caracteres); 02_historial_narrativo.md 75b9ce3bfc64ebb0a84c7a29519ca87b858e0156 (últimos 3000 caracteres); 03_estado_continuidad.md 6f57da07f7ac99f03443f03a388096d3a03c34d2; 04_modificaciones.md e0202080bc852212649ef478bd63c2b3fe87e88f; 05_auditoria.md 37fbf2a8e067d0bd09c096f4ea10c93de4b64ffd.
+Búsquedas web ejecutadas: «The Eminence in Shadow Fenrir fifth seat faction leader thirteen nightblades assassin Fenrir light novel»; «The Eminence in Shadow Iris Midgar knights princess volume 1»; «Skyrim restoration healing hands golden light spell heals target».
+Extractos efectivamente devueltos y examinados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — quinto asiento, jefe de facción principal de Midgar, pasión por combate.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology — antiguo asesino temido llamado Demonio de Midgar, autoridad en el Culto.
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Chronology — reputación y responsabilidades como caballera.
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar — uniforme de la Orden previo a Orden Carmesí.
+- https://wiki.eso-ui.com/index.php/Skyrim%3AHealing_Hands — hechizo de restauración, corriente de luz que cura al objetivo de forma sostenida.
+- https://elderscrolls.fandom.com/wiki/Healing_Hands_%28Skyrim%29 — confirma que Manos curativas es hechizo de restauración dirigido a otros.
+Se consultaron extractos indexados, no páginas completas ni novela íntegra. Corrección de Fenrir respeta tanto pasado de asesino como rango canónico; división de tareas administrativas es adaptación original a organización del protagonista. Curación dorada individual es adaptación estética solicitada de Skyrim, no afirmación de que el hechizo exista en canon de Midgar. Enfermería, recuperación, gratitud y propuesta de Iris originales. Identidad civil exclusivamente sanador; no se revela habilidad marcial ni se establece romance. 
+GATE A: consultas y contraste efectuados, con límite de visualización anotado.
+Escrituras verificadas por comparación exacta:
+- 02_historial_narrativo.md: 75b9ce3bfc64ebb0a84c7a29519ca87b858e0156 → 4d18a3f15b18d006348770d4bd6ce19044fd25ae; commit 9e28c13a0735ab9a1b1544bb3559dba277e8608d; exacta true.
+- 03_estado_continuidad.md: 6f57da07f7ac99f03443f03a388096d3a03c34d2 → 99394d14537ae6f92cd48d6003885e13ec877a5f; commit 5faa94834c5e5ba8d1a53c072ae65ba372c86d59; exacta true.
+- 04_modificaciones.md: e0202080bc852212649ef478bd63c2b3fe87e88f → c94a0385b0db738b2e64780475d55e41a7163bb5; commit d6b7ff996a583eec32a511fe8b63cb5b627b0459; exacta true.
+Persistencia: VERIFICADA.
