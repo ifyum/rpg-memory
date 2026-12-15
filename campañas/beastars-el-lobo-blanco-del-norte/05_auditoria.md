@@ -1054,3 +1054,19 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior c91e69195eca52613f666bbb598ff65a56fb168a; blob daf849b3da9c09578f302d6425ae3eafe1ed97f4; commit fe1b974adf212ab4a8715080ee5a3df8ee2f18e2; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 7908349ea1ce42b2063b6e7fc6b2e598ac555a3b; blob e8ae4ededc97dfeec1a368ad9d4fff0e9d9dfe0e; commit fe4ba37f94176b9340ddb7e695aa18c09f36d80d; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 78 — 2026-12-15
+Campaña BEASTARS — El lobo blanco del norte. Principios de enero, Cherryton.
+Normativa enumerada y recuperada en main, versiones coincidentes; extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (11,49,50,52,91,93,94); 02_historial_narrativo.md daf849b3da9c09578f302d6425ae3eafe1ed97f4 (77); 03_estado_continuidad.md e8ae4ededc97dfeec1a368ad9d4fff0e9d9dfe0e (75–77); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 92e28cd2456124e8b947f6d9b5c3b481ce2dfeaa.
+Búsqueda web efectivamente ejecutada: «Beastars final season Legoshi leaves Cherryton drama club Juno Louis after Riz arrest Netflix». Resultados visibles: Netflix Tudum, BEASTARS Final Season Part 2 Anime Release Date, Trailer, News, https://www.netflix.com/tudum/articles/beastars-final-season-release-date-news?inapp=trueOs (Legoshi abandona escuela tras enfrentamiento con Riz); Netflix Originals Watch, BEASTARS Final Season, https://netflix.originals.watch/media/1104/beastars/season/3 (anuncio de nueva política de segregación); Lesley's Anime and Manga Corner, Anime Spotlight: BEASTARS Final Season (Part 2), https://lesleysanimeandmangacorner.com/2026/03/11/anime-spotlight-beastars-final-season-part-2/ (club sigue desarrollando obra interespecies). Se consultaron extractos, no páginas completas.
+Coherencia: salto breve y reunión original; política de segregación introducida como discusión, no como implementación con fecha canónica verificada. Juno conserva iniciativa y relación modificada. No se atribuyen nuevas decisiones políticas al protagonista. No hay cambios en 01 o 04. Recuperación y búsqueda efectivas; inspección normativa limitada a extractos de versiones sin cambios.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior daf849b3da9c09578f302d6425ae3eafe1ed97f4; blob aa2859a9fc9e6d0b97e3b84d221eee5154fff637; commit 0232ffb7e90b100cff370fa1fd5c9cda9d9ce4ae; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior e8ae4ededc97dfeec1a368ad9d4fff0e9d9dfe0e; blob a6ca367a92a472f39c46d52be88f51982f2f028a; commit 907246cd8b57ba5b0a4b27ccffd5ed7ed2872073; relectura VERIFICADA.
+Persistencia: VERIFICADA.
