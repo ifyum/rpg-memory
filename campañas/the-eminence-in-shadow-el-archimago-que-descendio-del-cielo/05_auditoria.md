@@ -551,3 +551,30 @@ Escrituras verificadas mediante relectura exacta:
 - 03_estado_continuidad.md: anterior e6b3644cf9d43e6834b1237eb2a05a2799f0884c; nuevo d2e8f393087dc45e1d32c009aeef1d2e97152df4; commit 938b59fad2959b6a3ce2f948e5380556b77e05f5.
 - 04_modificaciones.md: no aplica.
 Persistencia de narración y estado: VERIFICADA. Sin incidencias de escritura.
+
+## Recuperación del turno 21 — 2026-12-14
+El turno 21 fue entregado en conversación y declarado pendiente de guardado y auditoría. Se recuperó su narración íntegra (sin nota administrativa) y se anexó junto al turno 22, sin duplicación. No se dispone de evidencia verificable de búsqueda web del turno 21 en el registro de ejecución; no se certifica retrospectivamente GATE A. La recuperación se verifica por el commit de historial indicado en el turno 22.
+
+## Turno 22 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, anochecer, instalación local del Culto en Midgar.
+Normativas enumeradas y recuperadas por conector:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto visible caracteres 3900–8500, poderes y equipo); 02_historial_narrativo.md fccbae0679ab1c3f3944c09c8c9d27ef2ae60fda (últimos 3000 caracteres); 03_estado_continuidad.md d2e8f393087dc45e1d32c009aeef1d2e97152df4; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md eb2536d36294e58431ea6b6cb9f746d5d9d426b5. Contenidos recuperados con visualización selectiva, normativas sin cambio respecto de versiones previas. Turno 21 recuperado del mensaje entregado.
+Búsquedas web ejecutadas en el turno 22:
+- The Eminence in Shadow Fenrir fifth seat swordsmanship light novel volume 5 Fenrir personality
+- site:yenpress.com The Eminence in Shadow Vol. 5 light novel Fenrir
+Fuentes efectivamente devueltas y utilizadas:
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — Fenrir; quinto asiento, espada Bloodfang, aspecto juvenil alterado mágicamente y forma real anciana, afición por adversarios fuertes. La búsqueda devolvió extracto, pero el intento posterior de localizar Bloodfang en la página abierta falló por inaccesibilidad.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology — cronología y reputación marcial, consumo anual de perlas.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_5 — debut de Fenrir en volumen 5.
+- https://yenpress.com/titles/9781975375263-the-eminence-in-shadow-vol-5-light-novel — ficha editorial oficial, no confirma detalles de la técnica de Fenrir.
+No se leyó íntegramente la novela. Duelo, impactos, daños menores y diálogos son originales. Se conserva superioridad de Ifyum y capacidad de Fenrir, sin decidir contraataque del jugador. GATE A: recuperación y búsqueda ejecutadas con limitaciones de apertura y visualización indicadas.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior fccbae0679ab1c3f3944c09c8c9d27ef2ae60fda; nuevo 589fe63e8c0298cd8f19c5a2d4c50c5416f20dc3; commit 8e060b55edcd8850d961b04eb8eae6e9b17df4fd. Incluye turnos 21 y 22.
+- 03_estado_continuidad.md: anterior d2e8f393087dc45e1d32c009aeef1d2e97152df4; nuevo 9ca6127ddb84188dbe5e4548004f8b7d0506fb0d; commit 6d787333da1d6f72d6e2617631f1700adcb4e2d8.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Recuperado turno pendiente sin duplicar.
