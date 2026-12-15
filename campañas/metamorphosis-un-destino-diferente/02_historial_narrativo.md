@@ -255,3 +255,29 @@ Saki meditó unos segundos.
 **Saki:** —Entonces... ¿puedo pensarlo hasta el viernes?
 
 Todavía no estaba convencida de poder asumir semejante responsabilidad, pero tampoco descartó la posibilidad.
+
+<!-- Turno 8 -->
+
+Rubén suspiró con exageración.
+
+**Rubén:** —Qué mala eres, Saki. ¿Me dejarás todo el trabajo? Creí que me amabas.
+
+Saki abrió los ojos, sobresaltada.
+
+**Saki:** —¡P-Pero si nos conocimos esta mañana!
+
+Kenta soltó una carcajada y Aoi se cubrió la boca, divertida.
+
+**Kenta:** —¡Barrera, todavía ni siquiera te han elegido y ya te quejas del trabajo!
+
+Saki miró a sus compañeros y, al comprender que estaban bromeando, relajó un poco los hombros.
+
+**Saki:** —No he dicho que no vaya a hacerlo... Solo quiero pensarlo.
+
+**Tanaka:** —Bien, entonces dejaremos el asunto para el viernes. Pueden retirarse.
+
+Mientras los estudiantes recogían sus pertenencias, Aoi le preguntó a Saki por dónde regresaba a casa. Descubrieron que compartían parte del camino hasta la estación y decidieron salir juntas.
+
+Kenta se acercó a Rubén con el folleto del club de baloncesto en la mano.
+
+**Kenta:** —Oye, Barrera, ¿vas directamente a casa? Voy a echar un vistazo al gimnasio antes de marcharme.
