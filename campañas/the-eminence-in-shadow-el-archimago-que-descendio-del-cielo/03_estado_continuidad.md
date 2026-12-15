@@ -1,11 +1,9 @@
-# Estado de continuidad — turno 11
-- Día 1, media mañana avanzada, aproximadamente media hora después del turno 10; tejado comercial de Midgar. Primer año académico de Cid, antes de su relación fingida con Alexia.
-- Ifyum: continúa sentado, casco puesto, espada envainada; ninguna acción ofensiva nueva ni respuesta inventada. Equipo, capacidades, salud, patrimonio y afiliación sin cambios. Nombre y Chile declarados; linaje, inmortalidad, origen interdimensional y potencial no revelados.
-- Cid: tras observar, adopta identidad Shadow mediante vestimenta y espada de slime; se presenta directamente ante Ifyum en tejado, sin revelar identidad civil ni atacar. Le pregunta por intención de su aparición/aburrimiento; motivación de interpretar a una eminencia en sombras, no actuar como protector oficial. Conoce fenómeno observado y rumores, no secretos del protagonista.
-- Iris: retirada y consciente, bajo atención o acompañamiento de caballeros; orden anterior de no atacar individualmente sigue vigente. No se establece diagnóstico nuevo.
-- Alexia: informada por mensajero de heridas de Iris y Zenon; sale de academia para reunirse con Iris. Compromiso matrimonial con Zenon no alterado formalmente; relación fingida con Cid aún no iniciada.
-- Rose Oriana: ayuda a representantes estudiantiles a organizar seguridad y retorno de alumnos; no se presupone que ya ocupe presidencia del consejo en este momento exacto de la novela ligera.
-- Zenon: recibe atención y comunica información observada a un enlace original del Culto, que aún debe transmitirla. No conoce relación del extranjero con Shadow Garden; no conoce alcance real de poderes. Culto: enlace conoce informe, mandos superiores aún sin recepción confirmada.
-- Palacio: informe recibido, audiencia urgente en preparación; decisión del rey no establecida. Caballeros mantienen vigilancia. Skel y Po en academia en último estado confirmado. Claire, Alpha, Beta, Gamma y demás Shadow Garden sin localización o conocimiento nuevo confirmado; mantienen tareas independientes. Orden Carmesí no creada.
-- Próxima intervención: Shadow se dirige a Ifyum en tejado; no se fija respuesta del jugador.
-- Originales: diálogos, traslado de Alexia, participación de Rose, enlace de Culto, llegada de Shadow y lapso temporal; inferencias de canon y divergencia establecida. No dados ni estadísticas.
+# Estado de continuidad — turno 12
+- Día 1, media mañana avanzada, tejado comercial de Midgar; primer año de Cid, previo a relación fingida con Alexia.
+- Ifyum: se levantó, dijo «¡Ja, ja, ja! ¡Al fin apareces, Shadow!», desenvainó espada dracónica y atacó. Intercambio fantástico de espadas con Shadow; superioridad física y marcial establecida se mantiene. No se añade hechizo, transformación ni lesión. Casco y armadura puestos; equipo, capacidades, patrimonio, afiliación y secretos sin cambios.
+- Cid/Shadow: sorprendido de que Ifyum conozca su alias antes de presentarse, interpreta desafío como oportunidad dramática; intercepta y responde con espada de slime y refuerzo mágico. Retrocede ante fuerza superior, su arma se deforma y recupera forma; no resulta herido ni derrotado todavía. No utiliza Atomic. No revela identidad civil; desconoce cómo Ifyum conoce alias y su origen, linaje, inmortalidad y potencial completo.
+- Caballeros: observan aparición de segundo combatiente, un oficial dispone avisar a Iris; recepción no confirmada. No conocen identidad de Shadow ni afiliación.
+- Shadow Garden: una agente original en distrito reconoce a su líder; transmisión a superiores aún no confirmada. Alpha, Beta, Gamma y otras Sombras sin ubicación nueva establecida.
+- Iris, Alexia, Rose, Zenon, Culto, palacio y demás personajes: continúan circunstancias del turno 11; no hay novedades confirmadas en esta escena.
+- Próximo punto: combate abierto; Shadow aumenta energía y pregunta por alcance del poder. No se decide siguiente acción del protagonista.
+- Elementos originales: diálogo, duelo y testigo de Shadow Garden; se conservan habilidades y motivaciones canónicas de Cid, superioridad de Ifyum conforme al prompt. Sin dados ni estadísticas.
