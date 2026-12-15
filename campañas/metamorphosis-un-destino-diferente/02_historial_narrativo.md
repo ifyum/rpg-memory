@@ -565,3 +565,23 @@ El empleado reparó en su nerviosismo.
 **Empleado:** —¿Necesitas ayuda?
 
 Saki asintió discretamente. Permaneció en la estación esperando a su madre, sin continuar hacia su domicilio.
+
+<!-- Turno 21: versión sustitutiva del turno 20, autorizada por el jugador. -->
+
+Rubén caminó junto a Saki por la calle que conducía a la estación, sin intentar ocultar su presencia.
+
+Al llegar, ambos subieron al tren. Saki permaneció bastante callada, mirando por la ventana mientras el paisaje urbano desfilaba ante ella.
+
+**Saki:** —Barrera-kun... ¿tú también vuelves por aquí?
+
+Al bajar del tren, caminaron por la avenida frente a la estación. Los comercios estaban abiertos y varios estudiantes regresaban a sus casas.
+
+Saki se acomodó las gafas y señaló la calle por la que debía continuar.
+
+**Saki:** —Bueno... yo sigo por aquí.
+
+Vaciló un instante antes de despedirse.
+
+**Saki:** —Hasta mañana, Barrera-kun.
+
+Mientras tanto, el mensaje de la madre de Rubén continuaba sin respuesta.
