@@ -2054,3 +2054,37 @@ Misa levantó su vaso y sonrió.
 Y, antes de beber, añadió con una expresión traviesa:
 
 **Misa:** —¡Aunque primero quiero que me pidas matrimonio como es debido! Quiero poder recordar ese día durante toda mi vida.
+
+*Martes, 1 de junio de 2004. 20:40. Restaurante en Tokio.*
+
+**Ifyum:** —Lo haré, pero a su debido tiempo. Tus representantes y tus admiradores se volverían locos si ya nos comprometiéramos, jajaja.
+
+Misa soltó una carcajada.
+
+**Misa:** —¡Sachiko seguramente se desmayaría! Todavía está acostumbrándose a que tenga novio.
+
+***Pensamientos de Ifyum:*** *«Ni siquiera necesito amarla de verdad. Qué fácil es complacerla solo con palabras. Pero no voy a perder a semejante belleza. Fingiré estar enamorado y ya».*
+
+Misa, ajena a aquellos pensamientos, entrelazó sus dedos con los de él.
+
+**Misa:** —Está bien. Puedo esperar. Pero cuando llegue el momento, quiero que todo el mundo sepa que voy a casarme contigo.
+
+***Pensamientos de Misa:*** *«¡Algún día seré su esposa! Me pregunto cómo sonará mi nombre junto al suyo. Hasta hace unas horas ni siquiera sabía si llegaría a quererme algún día».*
+
+La cena transcurrió entre conversaciones y risas. Misa terminó pidiendo un postre para compartir.
+
+---
+
+*22:10. Residencia de Ifyum.*
+
+Antes de acostarse, Misa abrió su diario personal y escribió la fecha.
+
+«Hoy Ifyum me dijo que me ama. También me dijo que quiere tener hijos conmigo».
+
+Dibujó un pequeño corazón junto a la última frase y permaneció contemplando aquellas palabras. Para ella, lo sucedido durante la cena tenía una importancia que Ifyum no compartía. Ambos habían regresado a la misma casa, pero con interpretaciones muy distintas de su futuro.
+
+Guardó el diario y volvió a buscarlo.
+
+**Misa:** —Buenas noches, amor.
+
+Esta vez lo dijo en español, orgullosa de recordar lo que había practicado.
