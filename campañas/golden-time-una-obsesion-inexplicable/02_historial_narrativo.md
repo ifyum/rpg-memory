@@ -1106,3 +1106,45 @@ La madre aprovechó para servir un poco más de comida. Kōko recuperó la sonri
 La conversación se volvió más distendida, hasta que su padre hizo una propuesta.
 
 **Padre de Kōko:** —En otra ocasión podríamos visitarlo nosotros. Me gustaría conocer el lugar donde mi hija está pasando buena parte de su tiempo.
+
+Rubén sonrió ligeramente.
+
+**Ifyum:** —Dígame, si yo tuviera veinte años, ¿también me habría invitado a cenar?
+
+El padre de Kōko soltó una carcajada breve.
+
+**Padre de Kōko:** —Probablemente no con tanta urgencia, se lo concedo.
+
+**Kōko:** —¡Lo sabía!
+
+**Padre de Kōko:** —Aunque, conociéndote, tampoco me sorprendería tener que organizar una cena semejante.
+
+Su madre disimuló una sonrisa detrás de su vaso.
+
+**Madre de Kōko:** —No te hagas la inocente, Kōko. Hasta hace una semana tenías organizada una boda con Mitsuo sin que él hubiera aceptado casarse contigo.
+
+**Kōko:** —¡Eso ya es historia!
+
+El padre volvió a mirar a Rubén.
+
+**Padre de Kōko:** —Tiene razón. Su edad ha influido en nuestra reacción. Pero ya hemos hablado suficiente del asunto por esta noche. No quiero que se le enfríe la cena.
+
+Kōko sonrió satisfecha y volvió a comer.
+
+Durante el resto de la velada, la conversación giró hacia Chile, las diferencias culturales y el trabajo de Rubén. Su padre se interesó por las aplicaciones informáticas en el ámbito hospitalario, mientras que su madre escuchó divertida a Kōko describir su desastroso intento de preparar una cena.
+
+---
+
+*21:10. Entrada de la residencia Kaga.*
+
+**Padre de Kōko:** —Gracias por venir, Rubén. Que tenga una buena noche.
+
+**Madre de Kōko:** —Ha sido un placer conocerlo.
+
+Kōko acompañó a su novio hasta la entrada. Allí lo abrazó, procurando hablar lo suficientemente bajo para que sus padres no la escucharan.
+
+**Kōko:** —¡Lo conseguimos! Y, por cierto, todavía estoy pensando en eso que dijiste de casarte conmigo.
+
+Le dio un beso y sonrió.
+
+**Kōko:** —Mañana es sábado. Quiero tener una cita contigo, pero esta vez sin interrogatorios, sin curry instantáneo y sin que tengas que trabajar. ¿Vamos a algún sitio juntos?
