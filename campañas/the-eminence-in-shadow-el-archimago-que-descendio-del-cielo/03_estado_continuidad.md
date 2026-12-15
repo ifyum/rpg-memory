@@ -1,11 +1,10 @@
-# Estado de continuidad — turno 3 rectificado
-
+# Estado de continuidad — turno 4
 - Día 1, media mañana, patio central de la Academia de Espadachines Mágicos de Midgar; antes de la relación fingida de Cid con Alexia.
-- Ifyum: forma humana, casco puesto, capacidades y equipo intactos; nombre y Chile declarados. Insultó y lanzó un relámpago mágico contra el instructor. No se fija la intensidad exacta ni la gravedad definitiva. Sin afiliación, título, propiedades locales ni compromisos. Inmortalidad, linaje, origen interdimensional y magnitud del poder siguen desconocidos.
-- Instructor: intentó defenderse con energía mágica, cayó incapacitado; recibe atención, gravedad no establecida.
-- Segundo profesor: desenvainó, exigió cese de magia y entrega de armas, declaró arresto; no se ha materializado custodia ni obediencia. Otros profesores responden y suena alarma. Autoridades de Midgar aún no presentes; intervención pendiente.
-- Cid: dentro con Skel y Po, mantiene fachada y manifiesta interés privado por el fenómeno; no se le atribuye conocimiento de identidad ni poder real.
-- Zenon Griffey: recibe noticia del incidente en su condición de instructor de esgrima; no ha llegado al patio ni conoce la identidad o capacidades reales de Ifyum. Su interés es inferencia original coherente con sus motivaciones.
-- Iris, Alexia, Shadow Garden, Siete Sombras y resto del Culto: sin recepción confirmada de información. No se adelanta la creación de la Orden Carmesí.
-- Siguiente punto: Ifyum ante la exigencia del profesor. No se decide su respuesta.
-- La versión anterior del turno 3 queda fuera de continuidad por corrección del jugador. La versión rectificada prevalece; no hay avance desde la escena rechazada.
+- Ifyum: forma humana, casco puesto, nombre y Chile declarados. Tras la declaración de arresto se ríe y desafía verbalmente a los presentes; no se le añade una nueva acción ofensiva. Armadura de hueso dracónico detiene el golpe mágico del profesor sin marca visible. Sin daños ni compromisos; equipo y capacidades intactos. Inmortalidad, linaje, origen interdimensional y potencial no revelados.
+- Instructor herido: incapacitado por rayo del turno 3; atención en curso, gravedad definitiva no establecida.
+- Segundo profesor: responde al desafío con un ataque de espada reforzada por magia; rebota contra armadura. Informa a Zenon. No ha sometido a Ifyum.
+- Zenon Griffey: llega al patio después del aviso del turno 3, se identifica, observa armadura y herido, desenfunda y manifiesta intención de intervenir; aún no se resuelve combate con Ifyum. No conoce alcance real de poderes ni procedencia interdimensional.
+- Cid: dentro con Skel y Po; oye rumores de llegada de Zenon, mantiene fachada, no observa directamente el choque.
+- Autoridades: caballeros de Midgar reciben aviso y comienzan movilización; Iris no está presente y no se afirma que haya recibido personalmente el informe. No existe aún Orden Carmesí. Alexia, Shadow Garden y Culto fuera de Zenon sin conocimiento confirmado.
+- Próxima intervención: Zenon con espada impregnada de magia frente a Ifyum; no se decide respuesta del protagonista.
+- Elementos originales: ataque del profesor, resistencia de armadura, llegada y diálogo de Zenon, recepción de aviso. Son inferencias narrativas, no hechos canónicos.
