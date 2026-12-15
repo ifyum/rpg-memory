@@ -2478,3 +2478,31 @@ Volvió a mirar a Ifyum.
 **Iris:** —Pero necesito saber algo antes de regresar ante mi padre. ¿Realmente queréis estableceros en nuestro reino y formar parte de nuestra familia, o pretendéis que vivamos bajo vuestra amenaza?
 
 Su voz era contenida, aunque seguía visiblemente enfadada. Ya no estaba discutiendo acerca de su capacidad con la espada. Estaba tratando de determinar qué clase de hombre tenía delante y qué peligro representaba para Midgar.
+
+## Rectificación del turno 47 — reacción de Iris
+
+Sustituye la escena anterior del turno 47; no constituye un turno adicional.
+
+**Ifyum:** —Id y decídselo. Destruiré este reino, con vuestro padre y sus habitantes. Será mejor que guardéis silencio.
+
+Iris se quedó inmóvil.
+
+Recordó los resplandores que habían iluminado la capital durante el combate entre Ifyum y aquel espadachín desconocido de vestimenta negra. Después habían quedado edificios destruidos y ciudadanos necesitados de auxilio.
+
+La princesa miró hacia el palacio. Allí estaban su padre, su hermana y decenas de personas que nada tenían que ver con aquella discusión.
+
+**Iris:** —Seríais capaz de hacerlo...
+
+Apretó los puños, pero no desenvainó su espada. Su indignación no había desaparecido; sencillamente, comprendía que no podía responder a aquella amenaza sin poner en peligro a quienes tenía el deber de proteger.
+
+Tras un largo silencio, volvió a mirar a Ifyum.
+
+**Iris:** —Está bien. No le hablaré a mi padre de vuestra identidad ahora.
+
+Pronunciar aquellas palabras le resultó visiblemente difícil.
+
+**Iris:** —Pero no confundáis mi silencio con que esté de acuerdo con vos.
+
+Iris apartó la mirada hacia la fuente. El paseo había perdido por completo su ligereza inicial.
+
+**Iris:** —¿Por qué habéis venido a Midgar bajo otro nombre? Si poseéis semejante poder, ¿por qué os interesan tanto un título, unas montañas y un matrimonio con la familia real?
