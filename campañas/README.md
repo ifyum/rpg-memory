@@ -48,3 +48,5 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 - [Death Note — Obsesión](death-note-obsesion/): Ifyum Hicaruz; novela psicológica narrativa sin dados, divergencia sentimental de Misa, mayo de 2004.
 - [Golden Time — Una obsesión inexplicable](golden-time-una-obsesion-inexplicable/): novela narrativa sin dados, Ifyum adulto, divergencia sentimental inmediata de Kōko Kaga.
 - [The Eminence in Shadow — El archimago que descendió del cielo](the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/): novela narrativa sin dados, llegada celestial durante el primer año de Cid en Midgar, antes de su relación fingida con Alexia.
+
+- [Metamorphosis — Un destino diferente](metamorphosis-un-destino-diferente/): novela de drama escolar no sexual, sin dados, divergencia al inicio de secundaria superior.
