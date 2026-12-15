@@ -2428,3 +2428,29 @@ Miró alrededor. Los guardias del palacio permanecían a cierta distancia, fuera
 Sus ojos rojos se clavaron en los de Ifyum.
 
 **Iris:** —¿Sois vos el hombre de la armadura de hueso?
+
+## Turno 46
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Sois bastante lenta. Descuidad, podréis dejar de ser caballera y dedicaros a tener a mis hijos. No servís para la espada.
+
+El rostro de Iris se endureció.
+
+**Iris:** —¡Así que erais vos!
+
+La princesa apretó los puños. La arrogancia de aquel hombre, sus alusiones al enfrentamiento y aquella nueva burla encajaban demasiado bien con sus recuerdos.
+
+**Iris:** —¡Tenéis el descaro de venir al palacio, negociar mi mano con mi padre y burlaros de mí después de lo que hicisteis en la capital!
+
+Uno de los guardias volvió la cabeza al escuchar su voz. Iris le indicó con un gesto que permaneciera en su puesto.
+
+**Iris:** —¿Creéis que porque me derrotasteis voy a abandonar la espada? He dedicado años de mi vida a defender este reino. No será un matrimonio lo que me haga renunciar a ello, y mucho menos una orden vuestra.
+
+Respiró profundamente. Su orgullo le exigía responder a la provocación, pero recordaba también lo sucedido cuando había intentado enfrentarse al desconocido. Esta vez se encontraba dentro del palacio, con su padre y numerosos sirvientes cerca.
+
+**Iris:** —Mi padre está negociando con un sanador extranjero. Si realmente sois el hombre que buscábamos, tiene derecho a saberlo antes de concederos un título y comprometer a la familia real.
+
+La princesa dio media vuelta, dispuesta a regresar al despacho del rey, pero se detuvo después de unos pasos.
+
+**Iris:** —¿Vais a explicarme por qué ocultasteis vuestra identidad o tendré que ser yo quien se lo comunique a mi padre?
