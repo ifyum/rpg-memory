@@ -887,3 +887,6 @@ Mientras cenaban, recibió un mensaje de su madre recordándole que la cena del 
 Kōko levantó la mirada.
 
 **Kōko:** —Mamá quiere saber si hay algo que no puedas comer. Y, por cierto, todavía no les he dicho que tengo una llave de tu apartamento. Si se enteran mañana, seguramente harán otra ronda de preguntas.
+
+## Corrección canónica del turno 014 — sin avance temporal
+La cena del jueves no fue un curry preparado competentemente desde cero por Kōko. Se establece que compró curry preparado y arroz listo para calentar, y se limitó a calentarlos y servirlos, con dificultades menores. Su falta de experiencia culinaria se mantiene; cualquier aprendizaje futuro será gradual. El resto de la escena permanece vigente, incluida la pregunta sobre alergias y la conversación acerca de la llave.
