@@ -260,4 +260,38 @@ Búsquedas web ejecutadas en esta intervención:
 - The Eminence in Shadow light novel volume 1 Glen Marco Granger Iris personal subordinates Claire academy Rose Oriana student council
 - The Eminence in Shadow light novel volume 1 chapter 2 Cid Alpha returns academy separation seven shadows
 Fuentes: https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel (sinopsis editorial abierta; motivación de Cid de representar una eminencia en las sombras y desconocimiento del alcance real de la conspiración); https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 (resumen y reparto en resultados de búsqueda; apertura directa fallida); https://the-eminence-in-shadow.fandom.com/wiki/Shadow_Garden/Chronology y https://the-eminence-in-shadow.fandom.com/wiki/Alexia_Midgar/Chronology (resultados de búsqueda, apertura fallida); https://the-eminence-in-shadow.fandom.com/wiki/Glen/Relationships (incorporación posterior de Glen y Marco a Orden Carmesí); https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights (Claire y contexto escolar); https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1 (resumen secundario). No se ha leído íntegramente el volumen; no se afirma que el resumen sea texto primario. Las propuestas de reacción a Ifyum son inferencias de la campaña, no canon.
-Escritura 04_modificaciones.md: SHA anterior d0ad97febed7a57feb84ef2812b29b63919fe76a, nuevo 1d76a1606e5dec2d4d6c4c6b5bc6644595204f, commit 0395e7456ff41c91eac411755f06a3fd574a3516, relectura exacta confirmada. Sin cambios en narración, estado ni prompt original. Esta consulta web es actual, no acredita búsquedas de turnos anteriores. 
+Escritura 04_modificaciones.md: SHA anterior d0ad97febed7a57feb84ef2812b29b63919fe76a, nuevo 1d76a1606e5dec2d4d6c4c6b5bc6644595204f, commit 0395e7456ff41c91eac411755f06a3fd574a3516, relectura exacta confirmada. Sin cambios en narración, estado ni prompt original. Esta consulta web es actual, no acredita búsquedas de turnos anteriores.
+
+## Turno 11 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana avanzada, tejado comercial de Midgar; escenas simultáneas en academia y atención de Zenon.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 6e624cecb27a88ea73347ee7abc120835ddfd20d (final pertinente); 03_estado_continuidad.md 2a0b8f36befa27fa107894545a4eef1fa2811736; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 3c2436695058bb1ff6a2b6d9efbc21c77330e697. Conector recuperó contenidos completos; se visualizaron extractos pertinentes y protocolo de auditoría íntegro.
+Búsquedas web ejecutadas en este turno:
+- The Eminence in Shadow light novel volume 1 Cid Alpha Alexia Zenon Midgar academy Shadow Garden chronology
+- The Eminence in Shadow volume 1 light novel Cid personality shadow intervention Alexia Iris Glen Marco Yen Press
+- site:shadow-garden.jp/1st/character アレクシア アルファ ローズ
+- The Eminence in Shadow light novel volume 1 chapter 3 Gamma Mitsugoshi opening Cid two months academy Alpha
+- The Eminence in Shadow Rose Oriana student council president volume 1 Alexia Midgar character official
+- Consulta visual: The Eminence in Shadow Alexia Midgar Rose Oriana official anime character shadow garden.
+Fuentes recuperadas:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial abierta, confirma motivación teatral de Cid y desconocimiento de realidad del Culto.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1 recuperado en búsqueda; apertura directa fallida.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — instructor, prometido de Alexia y agente del Culto ambicioso.
+- https://the-eminence-in-shadow.fandom.com/wiki/Alexia_Midgar — carácter sarcástico bajo fachada pública.
+- https://the-eminence-in-shadow.fandom.com/wiki/Rose_Oriana/Chronology — candidatura al consejo estudiantil y posterior presidencia; se evita atribuirle prematuramente el cargo.
+- https://the-eminence-in-shadow.fandom.com/wiki/Shadow_Garden/Chronology — actividad de organización en volumen 1; no se anticipan hechos posteriores.
+- https://shadow-garden.jp/1st/character/chara1.php — ficha oficial de Cid y Shadow en resultados.
+- https://shadow-garden.jp/1st/character/ — índice oficial de personajes abierto.
+- https://www.animatetimes.com/tag/details.php?id=11758 — ilustración promocional de Alexia recuperada en búsqueda visual.
+No se consultó el volumen íntegro; se utilizaron sinopsis editorial, resúmenes y material oficial del anime como apoyo. El encuentro de Shadow, reacción de Alexia, actividad de Rose y enlace original del Culto son divergencias narrativas, no sucesos canónicos. Se respeta espera sentada y se introduce iniciativa de personajes conforme a corrección autorizada.
+GATE A: recuperación y búsqueda efectivas; contexto contrastado.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 6e624cecb27a88ea73347ee7abc120835ddfd20d; nuevo d748195e183766518388ee561d269253f3d6dd61; commit b414476cb9c460ee4b1c5b047f6cdd8f7397f303.
+- 03_estado_continuidad.md: anterior 2a0b8f36befa27fa107894545a4eef1fa2811736; nuevo c28621e0af77c0ba9df06f7e965d1b3998bf2b80; commit 05e54d5bb6cc261c6eee7f98caa3af858b73c8d0.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Incidencia de apertura de wiki suplida por resultados y fuente editorial accesible.
