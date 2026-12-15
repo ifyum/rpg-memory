@@ -1,6 +1,6 @@
-# Estado de continuidad — turno 19
+# Estado de continuidad — turno 20
 
-- Fecha narrativa: principios de abril, segundo día, salida del instituto; año e instituto sin fijar, aula 1-B.
+- Fecha narrativa: principios de abril, segundo día, tarde, estación ferroviaria sin identificar; año e instituto sin fijar.
 - Rubén: estudiante extranjero, misma edad escolar que Saki, condición y personalidad según prompt; familia acomodada, sin coche propio, sin empleo ni empresas. Sin dados ni estadísticas. Sus padres lo acompañaron a la ceremonia; su madre pidió aviso si se queda después de clases.
 - Manuel: empresario, aplazó reunión para asistir. María Angélica: administradora, reunión por la tarde.
 - Saki Yoshida: tímida, introvertida, desea hacer amigos; madre presente en ceremonia. No conoce a Hayato. No hay amistad, romance ni atracción establecida con Rubén. Ambos se han presentado ante la clase y están asignados a una actividad de orientación por parejas; Saki propone visitar biblioteca. Ninguno conoce pensamientos privados del otro.
@@ -25,3 +25,4 @@
 - Turno 17: la versión vigente del turno 16 queda sustituida conforme a 04_modificaciones.md. Saki se sobresalta ante el beso y permanece en silencio; no conversa sobre él. Termina la jornada; Tanaka recuerda la elección del viernes y Kenta va al gimnasio. Rubén invita a Saki a salir después de clases; ella dice que pensaba volver a casa y se despide. No hay noviazgo ni aceptación del contacto.
 - Turno 18: Rubén insiste en la invitación; Saki responde con timidez que su madre la espera en casa, se despide hasta mañana y sale del aula. María Angélica envía mensaje a Rubén preguntando si terminó clases y por sus planes. No hay noviazgo ni salida acordada.
 - Turno 19: Rubén ignora el mensaje de su madre, alcanza a Saki cerca de la salida y ofrece acompañarla a su casa. Ella declina tímidamente y se despide; continúa hacia la estación. No se establece dirección de su vivienda, salida conjunta ni noviazgo. Mensaje de María Angélica sin respuesta.
+- Turno 20: Rubén sigue a Saki hasta la estación, sube al tren y continúa junto a ella tras bajar. Saki permanece reservada, llama a su madre para pedir que la recoja y espera cerca de un empleado que ofrece ayuda. No se establece el domicilio, ni una visita ni noviazgo. Mensaje de María Angélica sin respuesta.
