@@ -142,3 +142,22 @@ Escrituras verificadas mediante relectura exacta:
 - 03_estado_continuidad.md: anterior 443c84f45a3ea6327650f23002c86f884cb5a338; nuevo 034021aa37c5960adee4f71c8318a8e58db0ea9b; commit 4c3a692b3ceae6a25f45e46c9a8eab0b41afe64b.
 - 04_modificaciones.md: anterior b858d0d5bb59445fd46fad87a18205b9dd885f96; nuevo d0ad97febed7a57feb84ef2812b29b63919fe76a; commit 89655d44ba4c6bcfecb0f406576a4e2dbe749798.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 5 — 2026-12-14
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana, salida de la Academia de Espadachines Mágicos hacia avenida de Midgar.
+Normativa recuperada tras enumerar fuentes/:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 6acc6b606ad9f455cd317c7244db84d3b791c09c; 03_estado_continuidad.md 034021aa37c5960adee4f71c8318a8e58db0ea9b; 04_modificaciones.md d0ad97febed7a57feb84ef2812b29b63919fe76a; 05_auditoria.md 152611cf2edc031311facd50b03b87318ed652a5.
+Búsquedas web efectivamente ejecutadas: The Eminence in Shadow Zenon Griffey knight Midgar Iris academy episode 3 4 character official; site:shadow-garden.jp/1st/ story アイリス ゼノン 学園.
+Resultados pertinentes recuperados: https://shadow-garden.jp/1st/story/ (sinopsis oficial de temporada 1: Zenon e Iris, respuesta a amenazas posteriores); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey (caballero, instructor destacado, actitud de superioridad); https://the-eminence-in-shadow.fandom.com/wiki/Episode_3 (instructor real de esgrima y cronología escolar); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Chronology (creación posterior de Orden Carmesí). Se consultaron resultados de búsqueda, no novela ligera completa. Respuesta concreta de Zenon, salida a ciudad y movilización son inferencias originales, no sucesos canónicos. Se preserva decisión del jugador de envainar y caminar.
+GATE A: recuperación y contraste realizados.
+Escrituras verificadas por relectura:
+- 02_historial_narrativo.md: anterior 6acc6b606ad9f455cd317c7244db84d3b791c09c; nuevo fc9316e4ba6a876091416b023777fb2d97d96845; commit cb6bc4ebf05db53b4f690e986b9c53fbd2188f98.
+- 03_estado_continuidad.md: anterior 034021aa37c5960adee4f71c8318a8e58db0ea9b; nuevo 4793df759654d90dc34d4a04735543d4c4109743; commit 2c4c3b42aca67a814252312fd9c8caee4488b66c.
+- 04_modificaciones.md: no aplica.
+Persistencia de escena y estado: VERIFICADA. Sin incidencias de escritura.
