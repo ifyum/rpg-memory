@@ -12,3 +12,6 @@ Turno 1 — Sin modificaciones posteriores al prompt original.
 
 ## Turno 8 — 14/12/2026
 - Aclaración de antecedentes del protagonista (apartado 8): Genma dejó a Ifyum fuera de Japón durante su juventud para que aprendiera artes marciales. Se incorpora como circunstancia del inicio de su formación independiente, sin alterar sus posteriores estudios, carrera ni correspondencia familiar. Lugar, fecha y edad exactos no especificados.
+
+## Turno 22 — 15/12/2026
+- El jugador delega explícitamente al narrador la resolución ordinaria de condiciones, horarios, remuneración y trámites de la colaboración con Furinkan, y reafirma que no desea un rol administrativo. Resolver gestiones ordinarias fuera de escena, informar solo resultados narrativamente relevantes y avanzar la novela. No extiende autorización a inversiones importantes, cambios de residencia, compromisos familiares ni decisiones irreversibles.
