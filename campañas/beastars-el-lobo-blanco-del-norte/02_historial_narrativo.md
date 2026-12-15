@@ -5180,3 +5180,53 @@ Legoshi observó a sus compañeros durante el resto del ensayo. Ahora tenía la 
 Al otro lado del escenario, Juno extendió su mano hacia Ifyum.
 
 **Juno:** —Vamos, protagonista. Demuéstrame que recuerdas tu última réplica.
+
+Turno 75 | Capítulo VII | Día 50, viernes, 16:28–17:15 | Cherryton
+
+Ifyum tomó la mano de Juno y adoptó inmediatamente la expresión de su personaje.
+
+**Ifyum (en escena):** —Si realmente quisieras que me marchara, no seguirías esperando una respuesta.
+
+Juno sostuvo su mirada. La loba interpretó el conflicto de su personaje con una mezcla de orgullo y vulnerabilidad. Ifyum respondió a cada cambio de tono con naturalidad, sin consultar el libreto.
+
+Cuando terminaron, Sanu dejó el lápiz sobre sus anotaciones.
+
+**Sanu:** —Muy bien. Esa es la intensidad que buscaba. Conservadla para la próxima lectura.
+
+**Juno:** —¿Ves? ¡Sabía que trabajaríamos bien juntos!
+
+Bill aplaudió un par de veces desde los bastidores.
+
+**Bill:** —Estupendo, tortolitos. ¿Podemos irnos ya?
+
+Juno rio y se despidió de Ifyum después de recoger sus cosas.
+
+### 17:15 — Una conversación privada
+
+Más tarde, Ifyum encontró a Riz y habló con él a solas.
+
+**Ifyum:** —Legoshi está investigando la muerte de Tem.
+
+El oso dejó de sonreír.
+
+**Riz:** —¿Legoshi? ¿Por qué me cuentas esto?
+
+**Ifyum:** —Porque ambos somos cazadores...
+
+Riz lo miró fijamente. Había pasado varios días tratando de comprender qué motivaba al lobo blanco, y aquella respuesta no terminó de aclarárselo.
+
+**Riz:** —Después de todo lo que me dijiste sobre Tem, ¿ahora vienes a advertirme?
+
+Guardó silencio unos segundos.
+
+**Riz:** —No sé si lo haces porque te importa lo que me suceda o porque te divierte todo esto.
+
+El oso cruzó los brazos.
+
+**Riz:** —Y hay algo que sigo sin entender de ti, Hicaruz. Para ti, ser cazador parece suficiente para que tengamos algo en común.
+
+Su expresión se volvió más seria.
+
+**Riz:** —¿Qué le has contado exactamente a Legoshi?
+
+Riz aguardó la respuesta. La noticia lo había inquietado, pero las intenciones de Ifyum le resultaban casi tan desconcertantes como la propia investigación.
