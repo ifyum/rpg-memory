@@ -483,3 +483,57 @@ En el distrito comercial, Iris seguía frente a Ifyum. Los caballeros aguardaban
 **Iris:** —¿Qué pretendéis realmente? Habéis agredido a mis hombres, pero ahora os limitáis a permanecer sentado. Si buscáis una guerra contra Midgar, decidlo de una vez.
 
 No bajó la espada. Su orgullo le impedía aceptar aquella humillación, y sus responsabilidades tampoco le permitían abandonar el asunto.
+
+## Turno 10
+
+Ifyum se levantó de las tejas.
+
+Iris tensó los hombros, convencida de que finalmente había conseguido que el extranjero reaccionara.
+
+**Iris:** —¿Estáis dispuesto a...?
+
+No terminó la frase.
+
+El puñetazo de Ifyum la alcanzó en el rostro y la hizo retroceder sobre el tejado. La princesa cayó de rodillas, aturdida por el impacto. Su espada resbaló sobre las tejas.
+
+Ifyum volvió a sentarse en el mismo lugar, sin pronunciar una sola palabra.
+
+**Caballero:** —¡Alteza!
+
+Dos caballeros acudieron en auxilio de la princesa. Iris recuperó el aliento y apartó con indignación la mano de uno de ellos.
+
+**Iris:** —¡Estoy bien!
+
+Intentó ponerse de pie. Le dolía el rostro y todavía estaba mareada, pero lo que más le costaba aceptar era la facilidad con la que aquel hombre la había golpeado.
+
+Miró a Ifyum. Estaba nuevamente sentado, como si el enfrentamiento hubiera sido una interrupción insignificante.
+
+**Iris:** —¿Quién demonios sois...?
+
+El caballero que estaba junto a ella observó el estado del tejado.
+
+**Caballero:** —Alteza, os ruego que permitáis que os atiendan. Debemos informar al rey.
+
+Iris recogió su espada. Durante unos segundos pareció dispuesta a continuar, pero terminó aceptando la intervención de sus subordinados.
+
+**Iris:** —Que nadie se enfrente a él por su cuenta. Quiero saber de dónde ha salido y qué clase de magia utiliza.
+
+Descendió del edificio con los caballeros. No había renunciado a detenerlo; había comprendido que, por el momento, no tenía los medios para hacerlo.
+
+---
+
+Mientras tanto, el informe del incidente llegó al palacio real. La aparición celestial, las heridas de Zenon y la intervención de Iris convertían el asunto en una preocupación de la corona. Los funcionarios comenzaron a preparar una audiencia de urgencia con el rey.
+
+En la academia, Cid aprovechó la confusión para separarse de sus compañeros. La perspectiva de contemplar personalmente al misterioso extranjero resultaba demasiado tentadora.
+
+Poco después, desde otro edificio del distrito comercial, observó al hombre de la armadura ósea.
+
+*¿Así que ha derrotado incluso a Iris? Y ahora simplemente está sentado esperando...*
+
+Cid sonrió.
+
+*No sé qué está intentando representar, pero tiene un estilo interesante.*
+
+Todavía no había decidido presentarse ante él. Por el momento, prefirió observar.
+
+En el tejado, Ifyum continuaba sentado. Por primera vez desde su llegada, nadie intentaba interrogarlo directamente.
