@@ -507,3 +507,21 @@ Sujetó el bolso con ambas manos.
 **Saki:** —Lo siento, Barrera-kun.
 
 Hizo una pequeña inclinación de cabeza antes de despedirse.
+
+<!-- Turno 18 -->
+
+**Rubén:** —Sal conmigo, no seas así.
+
+Saki se detuvo junto a su escritorio. Apretó un poco la correa de su bolso y miró hacia la puerta.
+
+**Saki:** —Es que... mi madre me espera en casa.
+
+Vaciló unos instantes.
+
+**Saki:** —Nos vemos mañana, Barrera-kun.
+
+Se despidió con una pequeña inclinación y salió del aula.
+
+En el pasillo, los estudiantes se dispersaban hacia los clubes y la salida del instituto. Rubén recibió entonces un mensaje de su madre.
+
+**María Angélica (mensaje):** —¿Ya terminaste las clases? Avísame si tienes algún plan para esta tarde.
