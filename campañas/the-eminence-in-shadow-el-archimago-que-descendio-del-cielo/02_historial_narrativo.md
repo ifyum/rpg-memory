@@ -1153,3 +1153,75 @@ Contempló nuevamente su reflejo, sonriendo.
 Su expresión se tornó seria.
 
 **Lutheran:** —Si vuestra intención es convertir al Culto en Light Garden, puedo presentaros ante Fenrir. Pero preferiría hacerlo cuando vos lo dispongáis. No tengo intención de volver a poner mi futuro en manos de la Mesa Redonda.
+
+## Turno 20
+
+**Ifyum:** —Por cierto, ¿quién es Fenrir? Traedlo. Y sí, el hechizo puede repetirse cuantas veces queráis.
+
+Lutheran abrió los ojos con renovado interés.
+
+**Lutheran:** —Fenrir ocupa el quinto asiento de la Mesa Redonda. Es uno de los espadachines más poderosos que ha conocido este reino y lleva siglos ejerciendo su influencia sobre Midgar.
+
+**Zenon:** —No es un hombre acostumbrado a recibir órdenes.
+
+**Ifyum:** —Imagino que el objeto que mencionáis utiliza el mismo principio. Debe de contener una gran cantidad de maná para conseguirlo. O quizá nunca funcionó.
+
+El archimago se encogió de hombros.
+
+**Lutheran:** —Las perlas que reciben los miembros de la Mesa Redonda proceden del poder de Diablos. Funcionan, pero su efecto sobre el envejecimiento debe renovarse cada año. Además, su producción es extremadamente limitada. Mi enfermedad fue algo que nunca pudieron solucionar.
+
+**Ifyum:** —Pero si entrenáis y conseguís reunir la cantidad necesaria de maná, el hechizo es lo de menos.
+
+Zenon miró sus propias manos. Hasta entonces había considerado las investigaciones del Culto una vía indispensable para alcanzar un poder superior.
+
+**Zenon:** —¿Queréis decir que podríamos desarrollar nuestras propias reservas hasta alcanzar algo semejante?
+
+Lutheran lo interrumpió antes de que siguiera preguntando.
+
+**Lutheran:** —Primero cumplamos la orden de nuestro señor.
+
+Se dirigió a uno de sus asistentes y dispuso que transmitiera a Fenrir una solicitud de audiencia urgente. Hizo constar que había recuperado su juventud sin recurrir a los recursos del Culto.
+
+---
+
+### Al caer la tarde
+
+La noticia llegó a Fenrir. No concedió demasiado crédito a la explicación inicial, pero conocía perfectamente la enfermedad que había apartado a Lutheran de la Mesa Redonda. Una recuperación semejante merecía ser comprobada personalmente.
+
+Cuando llegó a la instalación, Ifyum vio entrar a una figura de apariencia sorprendentemente juvenil, con cabello plateado y una presencia mágica considerablemente superior a la de Zenon.
+
+Fenrir se detuvo frente a Lutheran.
+
+**Fenrir:** —¿Gaunt?
+
+Lutheran sonrió al escuchar su antiguo nombre.
+
+**Lutheran:** —Ha pasado mucho tiempo desde que me llamasteis así.
+
+Fenrir examinó al antiguo duodécimo asiento. Su interés aumentó al comprobar que no se trataba simplemente de un cambio de apariencia: reconocía en él el vigor de un hombre que había conocido en mejores circunstancias.
+
+**Fenrir:** —Así que has encontrado una manera de recuperar tu juventud.
+
+**Lutheran:** —No he sido yo. Ha sido mi señor.
+
+Los ojos de Fenrir se desplazaron hacia Ifyum.
+
+**Fenrir:** —¿Tu señor?
+
+El quinto asiento soltó una carcajada breve.
+
+**Fenrir:** —Qué pronto has cambiado de lealtad, Gaunt.
+
+**Lutheran:** —Él me ha ofrecido lo que la Mesa Redonda nunca pudo concederme.
+
+Fenrir contempló la armadura del archimago.
+
+**Fenrir:** —Entonces sois el hombre que ha causado tanto alboroto en la capital.
+
+No parecía intimidado. Había dedicado siglos a perfeccionar sus habilidades y la posibilidad de conocer a alguien verdaderamente poderoso despertaba su interés tanto como la promesa de prolongar su existencia.
+
+**Fenrir:** —Soy Fenrir, quinto asiento de la Mesa Redonda. Me han dicho que vuestra magia puede devolverle la juventud a un hombre sin necesidad de las perlas.
+
+Lutheran permaneció junto a Ifyum, dejando claro a quién reconocía ahora como superior.
+
+**Fenrir:** —Decidme, Light. ¿Qué pretendéis obtener de nosotros a cambio de semejante poder?
