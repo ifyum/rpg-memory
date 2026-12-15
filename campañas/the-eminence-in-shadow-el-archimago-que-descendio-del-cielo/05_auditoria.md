@@ -1128,3 +1128,20 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md 159d95c7681bc1adac523de1d107f7cf9761be62 → 34c3d9b43894ae48a24d0dae2a57c971974a6770; commit cb75601e3ba28c879ba0f1482f76c100111a5a17.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable por relectura y commit externo.
+
+## Turno 52 — 2026-12-15 (incluye recuperación de turno 51)
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Días 16–23, Valdrec y capital.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial 5275526c864524522ec531df1d780735c5c79193 (hasta turno 50); estado 34c3d9b43894ae48a24d0dae2a57c971974a6770; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría fbfc3ba1420e33d337704539d24a98b5b8c27aea. Archivos recuperados; extractos pertinentes. Turno 51 faltaba en historial y se incorpora texto entregado en chat, sin atribuirle auditoría previa.
+Búsquedas web efectivas del turno: «The Eminence in Shadow Fenrir sect resources Lutheran Barnett Zenon Griffey» y «Portland cement limestone clay clinker concrete cement water aggregate». https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos (turn935312search4, facciones y autonomía); https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights (turn935312search6, contexto de Fenrir, Zenon y Lutheran); https://www.cement.org/cement-concrete/how-cement-is-made/ (turn935312search1, caliza procesada y aglomerante con agua y áridos). Extractos consultados, no PDF ni páginas completas. Valdrec, yacimientos, ritmo mágico y Light Garden son divergencias originales; no se identifica mineral ambiguo como sustancia específica nueva. No se presumen ingresos ni adhesiones no confirmadas.
+GATE A: recuperación y búsquedas realizadas; incidencia previa de turno 51 recuperada.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md 5275526c864524522ec531df1d780735c5c79193 → c2be50c25780930f299072306bf115a51417f2fa; commit 6ea71c5f05f8b7031a7fd64b0dc7e058fdcc01f2.
+- 03_estado_continuidad.md 34c3d9b43894ae48a24d0dae2a57c971974a6770 → 5994af65002106f969daf8beff24dac53ba69350; commit 8f40671df0a541edac90b16c3b5fe6c17843d8fd.
+- 04_modificaciones.md a73191c393362ab46eb82411192b2f2114840c2e → 4a25551796fefdc424a1da4b907670476ec51410; commit cbc25a0a989eec55cecb0b358e469266f31bd004.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
