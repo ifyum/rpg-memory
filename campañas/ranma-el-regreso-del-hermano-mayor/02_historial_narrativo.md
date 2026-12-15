@@ -1315,3 +1315,114 @@ Desde el pasillo llegó la voz del muchacho.
 **Ranma:** —¡Te estoy escuchando, Kasumi!
 
 Ella sonrió, divertida.
+
+### Un anuncio difícil de ignorar
+
+*Lunes, 21 de septiembre de 1987. 05:45. Residencia Tendō.*
+
+Antes de que saliera el sol, Ifyum ya estaba preparado para entrenar. Se colocó cuatro pesas de veinticinco kilogramos, una en cada extremidad, y un cartel visible con una inscripción:
+
+**DOJO TENDŌ — PRÓXIMA REAPERTURA**
+*Artes marciales. Todos los niveles. Consultas en el dojo.*
+
+Kasumi, que había madrugado para preparar el desayuno, lo encontró junto a la entrada.
+
+**Kasumi:** —Buenos días, Ifyum-san. ¿Sale a entrenar?
+
+**Ifyum:** —Buenos días. Aprovecharé para hacer un poco de publicidad.
+
+Ella examinó el cartel y sonrió.
+
+**Kasumi:** —Qué buena idea. Tendré el desayuno preparado cuando regrese.
+
+Ifyum salió a las calles de Nerima. Los cien kilogramos adicionales no le impedían mantener un trote constante. Para sus capacidades extraordinarias, aquello era una sesión de acondicionamiento, pero para cualquiera que se cruzara con él constituía un espectáculo insólito.
+
+A medida que amanecía, los repartidores de periódicos, comerciantes y vecinos que salían a trabajar comenzaron a reparar en aquel hombre musculoso que recorría el distrito anunciando una escuela de artes marciales.
+
+Cerca de una zona comercial, un tendero que había conocido a Ifyum el día anterior lo reconoció.
+
+**Comerciante:** —¡Saotome-san! ¡Así que hablaba en serio lo del dojo!
+
+**Ifyum:** —Por supuesto. Pronto abriremos las inscripciones.
+
+Un hombre que paseaba a su perro se quedó mirando las pesas.
+
+**Vecino:** —¿Cuánto pesa todo eso?
+
+**Ifyum:** —Cien kilos.
+
+El vecino miró al comerciante.
+
+**Vecino:** —¿Ha dicho cien?
+
+Ifyum continuó su recorrido. Cuando volvió a pasar por aquella calle, el tendero ya estaba contándole la historia al dueño del establecimiento contiguo.
+
+***
+
+*07:30. Instituto Furinkan, inmediaciones.*
+
+Ranma y Akane caminaban hacia el instituto cuando divisaron a Ifyum trotando en dirección contraria.
+
+**Ranma:** —¡Eh, hermano!
+
+Ifyum levantó una mano a modo de saludo sin interrumpir su entrenamiento.
+
+Akane leyó el cartel.
+
+**Akane:** —¡Está anunciando nuestro dojo!
+
+**Ranma:** —Y entrenando al mismo tiempo. Típico de él.
+
+Un compañero de clase, que había escuchado la conversación, se acercó intrigado.
+
+**Estudiante:** —¿Ese hombre es tu hermano, Saotome?
+
+Ranma sonrió orgullosamente.
+
+**Ranma:** —Sí. Y es el nuevo encargado del dojo Tendō.
+
+**Akane:** —¡Mi padre sigue siendo maestro del dojo!
+
+**Ranma:** —¡No he dicho lo contrario!
+
+La discusión acompañó a ambos hasta la entrada del instituto. Entretanto, otros estudiantes habían oído hablar de la reapertura y comenzaron a hacer preguntas.
+
+***
+
+*08:50. Residencia Tendō.*
+
+Tras completar un amplio recorrido por Nerima, Ifyum regresó al dojo. Kasumi estaba tendiendo ropa en el jardín cuando lo vio llegar.
+
+**Kasumi:** —Bienvenido a casa. Le he reservado el desayuno.
+
+Sōun salió a recibirlo, visiblemente entusiasmado.
+
+**Sōun:** —¡Ifyum! ¡Dos personas han venido a preguntar por las clases esta mañana! ¡Una de ellas dijo que había visto a un hombre anunciando el dojo por la calle!
+
+**Ifyum:** —Entonces está funcionando.
+
+**Sōun:** —¡Por fin volveremos a tener discípulos!
+
+Nabiki, que antes de salir hacia el instituto había dejado una libreta junto al teléfono, había anotado los datos de la primera persona interesada. Sōun había registrado la segunda consulta.
+
+Kasumi observó las pesas mientras Ifyum se las quitaba.
+
+**Kasumi:** —¿Son realmente tan pesadas como parecen?
+
+Al intentar mover una de ellas con ambas manos, apenas consiguió separarla del suelo.
+
+**Kasumi:** —¡Oh!
+
+Miró las otras tres y después a su prometido.
+
+**Kasumi:** —Ahora comprendo por qué Ranma estaba tan impresionado ayer.
+
+***
+
+Mientras tanto, a varias calles del instituto Furinkan, un muchacho con una mochila de viaje y un paraguas preguntaba por una dirección. Una anciana le indicó que el instituto se encontraba a poca distancia.
+
+**Muchacho:** —¡Por fin! ¡Ranma Saotome, esta vez no escaparás!
+
+Se despidió de la mujer y echó a andar con paso decidido.
+
+En la dirección equivocada.
