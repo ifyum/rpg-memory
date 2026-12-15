@@ -2506,3 +2506,41 @@ Pronunciar aquellas palabras le resultó visiblemente difícil.
 Iris apartó la mirada hacia la fuente. El paseo había perdido por completo su ligereza inicial.
 
 **Iris:** —¿Por qué habéis venido a Midgar bajo otro nombre? Si poseéis semejante poder, ¿por qué os interesan tanto un título, unas montañas y un matrimonio con la familia real?
+
+## Turno 48
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Odio los interrogatorios. Sed una linda prometida y preparad la boda. Simplemente tengo planes.
+
+Iris lo miró con evidente disgusto.
+
+**Iris:** —Planes que no estáis dispuesto a explicar.
+
+La princesa apartó la vista. No olvidaba la amenaza que acababa de escuchar, pero tampoco tenía intención de continuar aquella discusión en los jardines.
+
+**Iris:** —Regresemos. Mi padre estará esperando.
+
+El camino de vuelta transcurrió en silencio. Al entrar en el despacho, Klaus levantó la mirada de los documentos.
+
+**Klaus:** —¿Habéis podido hablar?
+
+**Iris:** —Sí, padre. Aunque todavía tenemos diferencias importantes.
+
+El rey observó la expresión de su hija.
+
+**Klaus:** —Comprendo.
+
+Iris ocupó su lugar junto a la ventana. No mencionó la identidad del extranjero ni la amenaza.
+
+**Klaus:** —Lord Aurelmont, he ordenado preparar la carta de concesión del macizo de Valdrec. Los derechos de explotación y construcción que hemos discutido quedarán recogidos en ella. En cuanto a la ceremonia de investidura, mi secretario estima que podremos tenerlo todo preparado dentro de tres días.
+
+Iris permaneció seria.
+
+**Klaus:** —Antes de anunciar el compromiso, habrá que revisar las capitulaciones matrimoniales. Entre ellas figurarán las obligaciones de ambas casas y la situación de los futuros descendientes.
+
+El monarca hizo deslizar el borrador hacia Ifyum.
+
+**Klaus:** —¿Deseáis que vuestros futuros hijos pertenezcan a la casa Aurelmont, o que los hijos de esta unión lleven el apellido Midgar?
+
+Iris levantó la mirada. Aquella cuestión tenía implicaciones que iban mucho más allá de los preparativos de una boda.
