@@ -578,3 +578,24 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior d2e8f393087dc45e1d32c009aeef1d2e97152df4; nuevo 9ca6127ddb84188dbe5e4548004f8b7d0506fb0d; commit 6d787333da1d6f72d6e2617631f1700adcb4e2d8.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Recuperado turno pendiente sin duplicar.
+
+## Turno 23 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, anochecer, instalación local del Culto en Midgar.
+Normas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extractos caracteres 3800–9000 y últimos 4500); 02_historial_narrativo.md 589fe63e8c0298cd8f19c5a2d4c50c5416f20dc3 (últimos 4300 caracteres); 03_estado_continuidad.md 9ca6127ddb84188dbe5e4548004f8b7d0506fb0d; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md af1fd31c8e97774a2c53f45eb6ce90122e9407db. La enumeración inicial de la carpeta de campaña devolvió respuesta no analizable; reintento sin barra final satisfactorio. No hay 00_documento_origen.md.
+Búsqueda web ejecutada: The Eminence in Shadow Fenrir fifth seat swordsmanship personality light novel volume 5.
+Resultados recuperados y utilizados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — Fenrir; quinto asiento, Bloodfang, derrota canónica por Shadow y debut en quinto volumen.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_5 — Light Novel - Volume 5; confirma debut de Fenrir.
+Se contrastaron extractos devueltos, no lectura íntegra de novela. No se emplearon transcripciones no oficiales del texto completo. La muerte y resurrección inmediata, conciencia sostenida por magia espiritual, derrota y adhesión personal a Light Garden son originales de la campaña. Se aplica la superioridad establecida de Ifyum y su dominio de disciplinas temporales y espirituales, sin atribuir magia de resurrección al canon ni concederle automáticamente control del Culto.
+GATE A: APROBADO; recuperación y búsqueda efectivas, continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 589fe63e8c0298cd8f19c5a2d4c50c5416f20dc3; nuevo 6c93028961970731b392c1d977a0302ba099d70f; commit 7c541609a9495e8dad0a44bdd5fd94ecd561294a.
+- 03_estado_continuidad.md: anterior 9ca6127ddb84188dbe5e4548004f8b7d0506fb0d; nuevo 158663b82aacfe135938aaaea85bd77321492de3; commit 4a3cea6ba42bedb65658d6f8c21977004fa7cfa9.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
