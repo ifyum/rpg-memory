@@ -1178,3 +1178,31 @@ Dejó las bolsas en el salón y se acercó a saludarlo.
 En el teléfono de Rubén seguía pendiente el recordatorio de la llamada familiar que había prometido para aquel sábado. Entretanto, Kōko comenzó a sacar el desayuno de la bolsa.
 
 **Kōko:** —Hoy no voy a fingir que he cocinado nada. ¡Lo he comprado todo!
+
+**Ifyum:** —Amor, sabes que lo que quiero comer es a ti.
+
+Rubén la abrazó antes de que pudiera terminar de sacar el desayuno.
+
+**Ifyum:** —No sabes cuánto te amo.
+
+Kōko se rio, le rodeó la cintura con los brazos y lo miró con una sonrisa radiante.
+
+**Kōko:** —¡Y pensar que el lunes creías que estaba grabando una broma para YouTube!
+
+Le dio un beso y permaneció abrazada a él unos instantes.
+
+**Kōko:** —Yo también te amo. Pero tendrás que desayunar. ¡He elegido personalmente cada cosa que he traído!
+
+Sobre la mesa colocó unos sándwiches, fruta y dos cafés. Después sacó de su bolso una revista que había comprado de camino.
+
+**Kōko:** —Mira, todavía quedan cerezos en flor. Podríamos pasear esta tarde, hacernos nuestra primera fotografía juntos y luego volver aquí.
+
+Pasó una página y señaló una fotografía de un parque.
+
+**Kōko:** —Quiero tener una foto tuya en mi teléfono. ¡Una en la que salgamos los dos!
+
+Mientras desayunaban, el teléfono de Rubén recibió un correo de su madre desde Chile. Le recordaba que habían quedado en hablar aquel sábado y que su padre también quería saludarlo.
+
+Kōko reparó en que había abierto un mensaje en español.
+
+**Kōko:** —¿Es de tu familia? ¿Les has contado que tienes novia?
