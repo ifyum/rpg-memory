@@ -2948,3 +2948,53 @@ Los trabajos continuaron bajo la dirección de los discípulos. Los agricultores
 Durante la tarde del cuarto día llegó un carruaje procedente de la capital. Un emisario real entregó a Ifyum una carta sellada.
 
 Klaus deseaba recibirlo en palacio para continuar las conversaciones matrimoniales con Iris y conocer personalmente los avances económicos de Valdrec.
+
+## Turno 57
+
+### Día 34 — Sala de entrenamiento de Valdrec
+
+Antes de partir hacia la capital, Ifyum decidió evaluar personalmente los avances de Fenrir.
+
+El veterano concentró su maná entre las manos. La esfera de energía que produjo era considerablemente más densa y estable que durante sus primeras sesiones.
+
+**Ifyum:** —Bien. Ya podemos pasar a la segunda lección. No tiene sentido que sigas practicando exclusivamente los fundamentos.
+
+**Fenrir:** —Estaba esperando que dijerais eso, maestro.
+
+**Ifyum:** —Ahora aprenderás a aplicar ese control a la magia curativa avanzada. El rejuvenecimiento no consiste simplemente en sanar una herida. Debes comprender cómo restaurar el organismo a un estado anterior sin alterar aquello que deseas conservar.
+
+Ifyum realizó una demostración mágica sobre una planta marchita. Ante los ojos de Fenrir, recuperó su vigor y sus hojas volvieron a adquirir un color verde intenso.
+
+El antiguo asesino observó atentamente el flujo de energía y comenzó a reproducir el ejercicio. Después de varias tentativas, consiguió restaurar parcialmente una hoja deteriorada.
+
+**Fenrir:** —Fascinante. Esto es completamente diferente de la curación que conocemos.
+
+**Ifyum:** —Continúa practicando mientras estoy en la capital. Cuando regrese, evaluaré tus progresos.
+
+Fenrir sonrió con entusiasmo. Por primera vez tenía a su alcance una disciplina mágica que podía mantenerlo ocupado durante años.
+
+### Día 35 — Palacio real de Midgar
+
+Ifyum llegó al palacio bajo su identidad de Lucien de Aurelmont, conde de Valdrec.
+
+Un funcionario lo condujo hasta un salón privado donde lo esperaban Klaus e Iris.
+
+**Klaus:** —¡Conde de Valdrec! Apenas han transcurrido veinte días desde vuestra investidura y ya recibo informes de comerciantes atravesando vuestras montañas. Debo admitir que habéis superado mis expectativas.
+
+**Ifyum:** —Os dije que sabría aprovechar aquellas tierras, majestad.
+
+**Klaus:** —Y parece que no exagerabais.
+
+Iris permaneció sentada junto a su padre, observando al recién llegado.
+
+**Klaus:** —Ahora que disponéis de una residencia adecuada y vuestro dominio comienza a prosperar, considero oportuno retomar nuestra conversación sobre la alianza matrimonial.
+
+El monarca hizo colocar sobre la mesa un borrador de las capitulaciones.
+
+**Klaus:** —He discutido las condiciones con mi hija. Antes de formalizar el compromiso, debemos resolver sus responsabilidades como princesa y su posición dentro de la Orden.
+
+**Iris:** —Como ya os manifesté anteriormente, lord Aurelmont, no deseo abandonar mis obligaciones como caballera.
+
+Klaus entrelazó las manos sobre la mesa.
+
+**Klaus:** —Confío en que podamos alcanzar un acuerdo satisfactorio para nuestra casa y para la vuestra.
