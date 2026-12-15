@@ -378,3 +378,33 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior e747e9fa075bfecceaa293cfd08ae47ce01bfcaa; nuevo 9b3966cd8bf325f61e8ca3b4317ba98512906e2a; commit 86eb076ec7f185b3ccf53918ff3675b6f15effa1.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 15 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana hacia mediodía, Midgar.
+Normativa recuperada tras enumerar fuentes/:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 10700–14700 caracteres, secciones V–VI); 02_historial_narrativo.md 47f07330f7306d9aaaf018b4a37b66c478df5a14 (últimos 3200 caracteres); 03_estado_continuidad.md 9b3966cd8bf325f61e8ca3b4317ba98512906e2a; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md 225d9587c9827ea2f97689b7eeb10ab7b3e3eabe. Archivos recuperados completos mediante conector con visualización selectiva.
+Búsquedas web efectivamente ejecutadas:
+- The Eminence in Shadow light novel volume 1 Yen Press Cid Shadow Alpha seven shadows leave academy
+- The Eminence in Shadow Alpha Cid Shadow Garden volume 1 reunion academy light novel
+- The Eminence in Shadow King Midgar Klaus Iris Alexia light novel king name
+- site:shadow-garden.jp/1st/character Alpha Shadow Garden Cid
+Resultados recuperados y consultados:
+- https://yenpress.com/titles/9781975359058-the-eminence-in-shadow-vol-1-light-novel — ficha editorial abierta, líneas 91–104: Cid busca representar a una eminencia en las sombras, mantiene fachada y desconoce la realidad de su conspiración.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — resumen del volumen 1; las Siete Sombras se separan para investigar y rotan asistentes.
+- https://the-eminence-in-shadow.fandom.com/wiki/Shadow_Garden/Chronology — resumen de actividad clandestina en volumen 1.
+- https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1 — resumen secundario sobre Claire, Cid y Alpha.
+- https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar — identifica al rey como padre de Iris y Alexia.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_2 — sitúa debut canónico de Klaus en volumen 2; aquí no se escenifica aparición personal del rey.
+- https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar — carácter y responsabilidad institucional.
+- https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights — precedente de investigación tras daños sobrenaturales, posterior al punto cronológico de campaña.
+No se consultó el texto íntegro del volumen. Alias Light, retirada, daños, comunicaciones y diálogo de Claire son desarrollos originales. No se fija destino del protagonista ni se da por informada a Alpha. GATE A: recuperación y contraste web realizados.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 47f07330f7306d9aaaf018b4a37b66c478df5a14; nuevo b02e1378946d9fde298e76e3c0f7eb54ade39484; commit 836098073f49b19a576d699cdffddae3ce19731b.
+- 03_estado_continuidad.md: anterior 9b3966cd8bf325f61e8ca3b4317ba98512906e2a; nuevo ec866858dda3ba56f65bdd342048fab1b3636513; commit 6a5de15a2e389e51187f52ae68ef1cf5e0f9d710.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Sin incidencias de escritura.
