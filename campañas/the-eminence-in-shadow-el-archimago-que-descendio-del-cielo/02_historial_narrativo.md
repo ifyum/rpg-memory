@@ -2906,3 +2906,45 @@ Lutheran tomó su pluma.
 **Lutheran:** —Y nosotros todavía no dominamos las técnicas de nuestro maestro. Esa será nuestra prioridad.
 
 Los tres comprendían que Ifyum no pretendía simplemente sustituir a los dirigentes del Culto. Estaba estableciendo una organización con una doctrina mágica propia, independiente del poder de Diablos.
+
+## Turno 56
+
+### Día 30 — Castillo de Valdrec
+
+Antes de concluir la reunión, Ifyum señaló las extensiones de terreno cultivable que figuraban en el mapa del condado.
+
+**Ifyum:** —Por cierto, sembrad maíz, frijoles y calabazas en el mismo terreno. Los tres cultivos se complementan. El maíz sirve de soporte a los frijoles y las calabazas cubren el suelo, conservando la humedad y dificultando el crecimiento de las malas hierbas.
+
+Lutheran anotó las instrucciones.
+
+**Lutheran:** —Encargaré a nuestros administradores que introduzcan ese método en las tierras agrícolas del valle. Sería conveniente que el condado pudiera abastecerse por sí mismo.
+
+Ifyum volvió entonces la mirada hacia Fenrir.
+
+**Ifyum:** —Y tú, Fenrir, ya posees suficiente maná para rejuvenecerte cada veinticinco años. Quizá incluso cada cinco. Tu problema no es la cantidad de maná que posees, sino cómo lo manejas.
+
+Fenrir levantó las cejas, visiblemente interesado.
+
+**Ifyum:** —Sigue practicando. Ahora tienes veinticinco años físicamente. Tienes tiempo de sobra para aprenderlo.
+
+El antiguo espadachín contempló sus manos rejuvenecidas y soltó una carcajada.
+
+**Fenrir:** —¡Siglos persiguiendo la juventud eterna y resulta que llevaba dentro de mí la energía necesaria para conseguirla!
+
+**Ifyum:** —Precisamente.
+
+**Fenrir:** —Entonces dedicaré parte de mi entrenamiento diario a perfeccionar ese control. No pienso volver a depender de las gotas de Diablos.
+
+Zenon observó al veterano con cierta envidia.
+
+**Zenon:** —Supongo que Lutheran y yo tendremos que aumentar nuestras reservas de maná además de perfeccionar nuestro control.
+
+**Lutheran:** —Al menos ahora disponemos de un método de aprendizaje. Antes ni siquiera sabíamos si nuestras investigaciones acabarían dando resultado.
+
+### Días 31 a 34 — Valdrec
+
+Los trabajos continuaron bajo la dirección de los discípulos. Los agricultores comenzaron a preparar las parcelas del valle para introducir el cultivo asociado cuando las condiciones fueran adecuadas. Entretanto, Fenrir incorporó los ejercicios de precisión mágica a su entrenamiento habitual, mostrando progresos sin llegar todavía a dominar el rejuvenecimiento.
+
+Durante la tarde del cuarto día llegó un carruaje procedente de la capital. Un emisario real entregó a Ifyum una carta sellada.
+
+Klaus deseaba recibirlo en palacio para continuar las conversaciones matrimoniales con Iris y conocer personalmente los avances económicos de Valdrec.
