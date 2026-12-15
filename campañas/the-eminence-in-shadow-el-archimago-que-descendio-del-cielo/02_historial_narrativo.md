@@ -431,3 +431,55 @@ En otro extremo de la capital, Zenon recibía atención médica. La derrota sufr
 En el tejado, Iris volvió a concentrar su energía mágica. Su expresión se había endurecido; la sorpresa inicial había dado paso a una determinación mucho más evidente.
 
 Esta vez la princesa estaba preparada para emplear una fuerza considerablemente mayor.
+
+## Turno 9
+
+Ifyum giró apenas el casco hacia la princesa.
+
+**Ifyum:** —Lárgate, mocosa. Traedme un hombre de verdad.
+
+El rostro de Iris se contrajo. No solamente acababan de despreciar sus habilidades: aquel extranjero se permitía insultarla delante de los caballeros cuya confianza había ganado durante años.
+
+**Iris:** —¡No necesito que ningún hombre luche en mi lugar!
+
+La energía rojiza que envolvía su espada aumentó de intensidad. Iris descargó su ataque con una fuerza muy superior a la anterior.
+
+El impacto estremeció el edificio. Las tejas se quebraron alrededor de Ifyum, pero la armadura de hueso de dragón resistió nuevamente.
+
+La princesa contempló el resultado. Aquel material no presentaba siquiera una fisura.
+
+**Iris:** —Imposible...
+
+Desde la calle, uno de sus subordinados gritó al ver desprenderse algunos fragmentos del tejado.
+
+**Caballero:** —¡Alteza, el edificio!
+
+Iris apretó los dientes. Si continuaba aumentando la potencia de sus ataques, podía destruir la propiedad de sus propios súbditos antes de conseguir someter al extranjero.
+
+Detestaba tener que contenerse en semejantes circunstancias.
+
+**Iris:** —¡No os confundáis! ¡No pienso dejar impunes vuestras agresiones!
+
+La princesa mantuvo la espada desenvainada. El desconocido había derrotado a Zenon y resistido sus propios ataques, pero seguía sin mostrar la menor intención de abandonar el tejado.
+
+---
+
+En la academia, las noticias de la intervención de Iris habían llegado a oídos de los estudiantes.
+
+**Skel:** —Dicen que ni siquiera la princesa ha conseguido detenerlo.
+
+**Po:** —¡Eso es absurdo! ¡Estamos hablando de Iris Midgar!
+
+Cid escuchó la conversación sin abandonar su expresión de aparente incredulidad.
+
+**Cid:** —Quizá los rumores estén exagerados.
+
+Por dentro, la posibilidad de que la espadachina más célebre del reino hubiera encontrado un adversario semejante resultaba fascinante. Cuando sus compañeros se distrajeron con otra discusión, Cid comenzó a considerar cómo podría presenciar aquel acontecimiento sin comprometer su papel de estudiante corriente.
+
+---
+
+En el distrito comercial, Iris seguía frente a Ifyum. Los caballeros aguardaban sus órdenes, y la noticia de que la princesa había sido incapaz de perforar la armadura comenzaba a extenderse entre los testigos.
+
+**Iris:** —¿Qué pretendéis realmente? Habéis agredido a mis hombres, pero ahora os limitáis a permanecer sentado. Si buscáis una guerra contra Midgar, decidlo de una vez.
+
+No bajó la espada. Su orgullo le impedía aceptar aquella humillación, y sus responsabilidades tampoco le permitían abandonar el asunto.
