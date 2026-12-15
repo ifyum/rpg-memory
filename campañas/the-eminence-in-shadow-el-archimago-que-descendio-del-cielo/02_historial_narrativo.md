@@ -891,3 +891,107 @@ Cid adoptó inmediatamente la expresión resignada de un hermano menor acostumbr
 *De eminencia en las sombras a estudiante reprendido. Qué cambio de escena.*
 
 Mientras tanto, Ifyum ya no se encontraba en el distrito comercial. Nadie entre los caballeros había conseguido establecer su destino.
+
+## Turno 16
+
+## Día 1 — Por la tarde
+
+Tras desaparecer del distrito comercial, Ifyum decidió buscar al Culto de Diablos. El combate contra Shadow había sido entretenido, pero todavía quedaba mucho por descubrir sobre aquel mundo y sus organizaciones clandestinas.
+
+Mientras la herida de su frente comenzaba a cerrarse gracias a su regeneración, el archimago extendió su percepción mágica. Recordaba la energía de Zenon y decidió utilizarla como referencia. Su búsqueda sobrenatural le permitió descubrir una instalación subterránea en la capital, donde reconoció la presencia del instructor junto a otras fuentes de magia desconocidas.
+
+Mientras Ifyum se dirigía hacia allí, Midgar comenzaba a asimilar lo sucedido.
+
+### Palacio real
+
+Ante el rey Klaus Midgar se habían reunido varios funcionarios y las dos princesas. Iris llevaba un vendaje discreto en el rostro.
+
+**Klaus:** —Quiero saber si estamos ante una amenaza extranjera o ante un conflicto entre dos individuos.
+
+**Iris:** —El primero se identificó como Ifyum y afirmó proceder de un lugar llamado Chile. No hemos encontrado referencias a esa nación.
+
+**Klaus:** —¿Y el segundo?
+
+**Iris:** —Desconocido. Luchaba con una espada negra y vestía una capa del mismo color.
+
+El rey examinó los informes de daños. Algunos nobles exigían represalias; otros temían que provocar otro enfrentamiento resultara desastroso para sus propias propiedades.
+
+**Alexia:** —Hay algo que no entiendo. El extranjero pudo seguir atacando, pero desapareció. El otro también se marchó. Ninguno intentó ocupar el palacio.
+
+**Iris:** —¡Eso no justifica lo que han hecho!
+
+**Alexia:** —No he dicho que lo justifique. Digo que quizá nosotros ni siquiera éramos su objetivo.
+
+Iris guardó silencio. La posibilidad de que toda aquella devastación hubiera sido consecuencia de un duelo entre dos desconocidos le resultaba particularmente humillante.
+
+**Klaus:** —Por ahora, nuestra prioridad serán los habitantes afectados. Quiero información fiable antes de decidir cómo proceder contra cualquiera de los dos.
+
+Fuera del palacio, las opiniones eran mucho menos diplomáticas. Los comerciantes perjudicados exigían indemnizaciones; otros ciudadanos discutían si habían presenciado una batalla entre monstruos, magos o seres divinos. Los rumores crecían con cada nueva versión.
+
+### Shadow Garden
+
+Durante la tarde, Alpha recibió el informe de la agente. Beta, que se encontraba en la capital para atender asuntos de la organización, examinó el documento junto a ella.
+
+**Beta:** —¿Está diciendo que alguien sobrevivió a la técnica de Lord Shadow?
+
+**Alpha:** —Y que aparentemente reprodujo un efecto semejante. No sabemos si era exactamente la misma magia.
+
+Beta dejó de escribir.
+
+**Beta:** —¿Cómo se encuentra Lord Shadow?
+
+**Alpha:** —La última observación lo sitúa vivo y consciente. Eso es lo único confirmado.
+
+La elfa rubia volvió a leer el informe. Si el extranjero había sido capaz de herir a Shadow, su existencia podía modificar el equilibrio de poder que Shadow Garden intentaba alterar desde hacía años.
+
+**Beta:** —¿Crees que Lord Shadow sabía que aparecería?
+
+**Alpha:** —No voy a descartar esa posibilidad, pero tampoco voy a darla por cierta. Necesitamos escuchar su versión.
+
+Beta observó sus anotaciones con creciente inquietud.
+
+**Beta:** —Nunca imaginé que alguien pudiera enfrentarse a él de esa manera.
+
+**Alpha:** —Que Gamma reciba un aviso sobre el incidente. Y que nuestras integrantes eviten enfrentarse al desconocido hasta comprender qué pretende.
+
+No se había decidido una alianza ni una enemistad. Alpha no pensaba arriesgar a sus subordinadas basándose en rumores.
+
+### Residencia de Cid
+
+Cuando Claire finalmente se marchó, Cid pudo quedarse a solas. Atendió sus heridas y se dejó caer sobre la cama.
+
+**Cid:** —Shadow y Light...
+
+Una sonrisa apareció en su rostro.
+
+Había pasado años buscando una manera de superar sus propios límites. Encontrar un adversario que pudiera resistir Atomic resultaba frustrante desde el punto de vista de su entrenamiento, pero desde el de su papel como eminencia en las sombras era una oportunidad extraordinaria.
+
+**Cid:** —Necesito mejorar mi próxima entrada. La suya ha sido demasiado buena.
+
+### Instalación del Culto de Diablos
+
+Zenon había sido trasladado en secreto a una dependencia del Culto para recibir atención lejos de los médicos de la Orden. Allí, Lutheran Barnett examinaba un informe sobre lo ocurrido.
+
+**Lutheran:** —Pretendías ascender dentro de nuestra organización y ahora ni siquiera puedes explicar cómo te derrotaron.
+
+**Zenon:** —¡No era un espadachín ordinario! ¡Su magia no se ajusta a nada de lo que conocemos!
+
+**Lutheran:** —Eso es precisamente lo que me interesa.
+
+Lutheran tenía sus propios motivos para interesarse por una fuente desconocida de poder. Pero antes de proponer nada, necesitaba descubrir qué era realmente aquel hombre. El informe también sería remitido a los responsables de la facción de Fenrir.
+
+Entonces una luz blanca iluminó la estancia.
+
+Los presentes se volvieron hacia ella. Ifyum apareció dentro de la instalación, con su armadura dracónica y el rostro descubierto.
+
+Zenon palideció.
+
+**Zenon:** —¡Es él!
+
+Lutheran observó al recién llegado. Su expresión cordial desapareció durante un instante, aunque recuperó rápidamente la compostura.
+
+**Lutheran:** —Vaya. Parece que no será necesario enviar a nadie a buscaros.
+
+Los guardias presentes permanecieron tensos. Zenon, que ya había experimentado personalmente el poder de Ifyum, no hizo ningún intento por acercarse.
+
+**Lutheran:** —Decidme, señor Ifyum. ¿Qué asuntos os traen hasta nosotros?
