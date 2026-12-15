@@ -1,10 +1,11 @@
-# Estado de continuidad — turno 10
-- Día 1, media mañana avanzada, tejado comercial de Midgar; antes de relación fingida Cid-Alexia.
-- Ifyum: se levantó, golpeó a Iris en el rostro y volvió a sentarse en silencio. Casco puesto, espada envainada, capacidades y equipo intactos, sin heridas ni compromisos. No se establece intención letal ni intensidad cuantificada; identidad, origen declarado y secretos sin cambios.
-- Iris: recibió puñetazo, cayó de rodillas, aturdida y con dolor facial; recuperó movilidad y descendió del tejado con caballeros. Gravedad definitiva no establecida, consciente. Ordenó no combatir individualmente e investigar origen y magia. No renuncia a responsabilidad; no conoce poderes reales.
-- Caballeros: auxiliaron a Iris y mantienen vigilancia sin nuevo ataque. Tejado con daños anteriores, sin colapso ni lesiones civiles confirmadas.
-- Palacio: informe recibido, funcionarios preparan audiencia urgente con rey; no se confirma decisión del monarca.
-- Cid: se separó de Skel y Po durante confusión, observa a Ifyum desde otro edificio; no ha revelado identidad ni se ha presentado. Conoce rumores y observa situación actual, no secretos. Skel y Po última ubicación academia.
-- Zenon e instructor original en atención; estado definitivo pendiente. Alexia, Shadow Garden y Culto fuera de Zenon sin recepción confirmada. Orden Carmesí todavía no creada.
-- Próximo punto: Ifyum sentado y no interrogado; Iris retirada del tejado; Cid observa; corona prepara respuesta.
-- Originales: resultado no letal del golpe, retirada temporal, llegada del informe y observación de Cid. Sin dados.
+# Estado de continuidad — turno 11
+- Día 1, media mañana avanzada, aproximadamente media hora después del turno 10; tejado comercial de Midgar. Primer año académico de Cid, antes de su relación fingida con Alexia.
+- Ifyum: continúa sentado, casco puesto, espada envainada; ninguna acción ofensiva nueva ni respuesta inventada. Equipo, capacidades, salud, patrimonio y afiliación sin cambios. Nombre y Chile declarados; linaje, inmortalidad, origen interdimensional y potencial no revelados.
+- Cid: tras observar, adopta identidad Shadow mediante vestimenta y espada de slime; se presenta directamente ante Ifyum en tejado, sin revelar identidad civil ni atacar. Le pregunta por intención de su aparición/aburrimiento; motivación de interpretar a una eminencia en sombras, no actuar como protector oficial. Conoce fenómeno observado y rumores, no secretos del protagonista.
+- Iris: retirada y consciente, bajo atención o acompañamiento de caballeros; orden anterior de no atacar individualmente sigue vigente. No se establece diagnóstico nuevo.
+- Alexia: informada por mensajero de heridas de Iris y Zenon; sale de academia para reunirse con Iris. Compromiso matrimonial con Zenon no alterado formalmente; relación fingida con Cid aún no iniciada.
+- Rose Oriana: ayuda a representantes estudiantiles a organizar seguridad y retorno de alumnos; no se presupone que ya ocupe presidencia del consejo en este momento exacto de la novela ligera.
+- Zenon: recibe atención y comunica información observada a un enlace original del Culto, que aún debe transmitirla. No conoce relación del extranjero con Shadow Garden; no conoce alcance real de poderes. Culto: enlace conoce informe, mandos superiores aún sin recepción confirmada.
+- Palacio: informe recibido, audiencia urgente en preparación; decisión del rey no establecida. Caballeros mantienen vigilancia. Skel y Po en academia en último estado confirmado. Claire, Alpha, Beta, Gamma y demás Shadow Garden sin localización o conocimiento nuevo confirmado; mantienen tareas independientes. Orden Carmesí no creada.
+- Próxima intervención: Shadow se dirige a Ifyum en tejado; no se fija respuesta del jugador.
+- Originales: diálogos, traslado de Alexia, participación de Rose, enlace de Culto, llegada de Shadow y lapso temporal; inferencias de canon y divergencia establecida. No dados ni estadísticas.
