@@ -199,3 +199,53 @@ Entretanto, el informe de la agresión comenzó a circular por la academia. Zeno
 La aparición de un hombre capaz de manifestar una magia desconocida merecía su atención.
 
 Y no exclusivamente por sus responsabilidades académicas.
+
+## Turno 4
+
+Una carcajada resonó bajo el casco de hueso de dragón.
+
+**Ifyum:** —¡Ja, ja, ja! Venid por mí, entonces, panda de maricas.
+
+El profesor apretó la mandíbula. La provocación disipó cualquier esperanza de resolver el incidente mediante una rendición voluntaria.
+
+**Profesor:** —¡Así sea!
+
+Una intensa aura mágica envolvió al espadachín. Su espada resplandeció y descendió sobre la armadura del desconocido.
+
+El choque produjo una breve llamarada de energía. La hoja rebotó contra el hueso dracónico sin dejar una marca visible.
+
+**Profesor:** —¿Qué...?
+
+El hombre miró su espada con incredulidad. Había empleado magia para reforzarla y, aun así, no había conseguido atravesar aquella protección.
+
+Desde las galerías llegó una voz autoritaria.
+
+**Zenon Griffey:** —¡Apartaos!
+
+El instructor de esgrima apareció en el patio. Contempló al profesor herido, la espada del otro instructor y, finalmente, al desconocido.
+
+**Profesor:** —¡Lord Griffey! Ese hombre ha atacado a uno de nuestros compañeros. ¡Mi espada ni siquiera ha dañado su armadura!
+
+Zenon observó las piezas de aspecto óseo con renovado interés.
+
+**Zenon:** —Ya veo. No parece un equipamiento corriente.
+
+El espadachín desenfundó su propia espada. Su expresión conservaba una seguridad muy distinta de la indignación del profesor.
+
+**Zenon:** —Soy Zenon Griffey, instructor de esta academia y caballero del reino de Midgar. Puesto que ha rechazado nuestra autoridad, me corresponde intervenir.
+
+En los edificios cercanos, los rumores se multiplicaban. Cid oyó a dos estudiantes comentar que Griffey había acudido al patio.
+
+**Skel:** —¡Con el profesor Griffey allí, seguro que todo termina pronto!
+
+**Cid:** —Sí, seguramente.
+
+Por dentro, Cid lamentó no disponer de una excusa convincente para quedarse a observar. Aquella situación tenía todos los ingredientes de una historia memorable.
+
+Fuera de la academia, el aviso de la aparición y la agresión ya estaba en manos de los caballeros de Midgar. La movilización había comenzado; la princesa Iris todavía no había llegado al lugar.
+
+Zenon mantuvo la mirada fija en Ifyum. La humillación pública de un caballero no era algo que estuviera dispuesto a aceptar, y el desconocido acababa de ofrecerle una razón para demostrar sus habilidades.
+
+La energía mágica iluminó su espada.
+
+**Zenon:** —Veamos si su confianza está justificada.
