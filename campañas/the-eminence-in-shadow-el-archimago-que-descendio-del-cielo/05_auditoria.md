@@ -1078,3 +1078,20 @@ Escrituras verificadas mediante relectura exacta y SHA:
 - 03_estado_continuidad.md 21d668413e35998accba23b7db130b669bf21d94 → 39a512cf4be56ebd43bde8621db6e5341391d906; commit 530394ebf69b614221d50167208223ea354e7bfb.
 - 04_modificaciones.md: no aplica, rectificación de escena y conocimientos establecidos.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 48 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 12 tarde, jardines y despacho real.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a (secciones 39–40); historial 3620c96661d6b4ec271d42305e4bafff1330d8e1 (rectificación 47); estado 39a512cf4be56ebd43bde8621db6e5341391d906; modificaciones a73191c393362ab46eb82411192b2f2114840c2e; auditoría 91a38ceca5116bc2a61f0e9db09222d2a0b682f4. Recuperación por conector con extractos pertinentes.
+Búsqueda efectiva: «The Eminence in Shadow Iris Midgar official character first princess knights kingdom». Resultados indexados: https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (turn542319search1), https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Chronology (turn542319search6), sobre primera princesa y reputación marcial; https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (turn542319search9), sobre paternidad y prudencia política. Extractos secundarios, no lectura de páginas completas ni PDF. La negociación, plazo provisional de investidura y pregunta dinástica son elementos originales, no reglas canónicas confirmadas. Iris mantiene silencio circunstancial, no consentimiento matrimonial. 
+GATE A: APROBADO con limitación de extractos.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md 3620c96661d6b4ec271d42305e4bafff1330d8e1 → d7ac1685956a7a03973d43e6b90ed7c095a8dd30; commit 1591d2a821c709178d649568a74c21c2005899fe.
+- 03_estado_continuidad.md 39a512cf4be56ebd43bde8621db6e5341391d906 → 635f56d5d3213ef7fdd4ae2c7688f000438e2ac4; commit 444124d3abf350470dda9f131e326f0b24a5ce96.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
