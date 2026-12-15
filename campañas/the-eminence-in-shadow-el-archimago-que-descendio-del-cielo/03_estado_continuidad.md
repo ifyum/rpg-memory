@@ -1,11 +1,9 @@
-# Estado de continuidad — turno 6
-- Día 1, media mañana, minutos después de salida de academia; zona comercial de la capital de Midgar. Primer año de Cid, antes de Alexia.
-- Ifyum: ejecutó Fire Bolt nivel diez, hechizo extranjero de fuego, contra Zenon mientras siguió caminando y observando ciudad. No se establece escala cuantitativa ni sistema RPG. Espada envainada, casco puesto, armadura y equipo intactos, sin daños, afiliación, títulos, propiedades ni compromisos. Nombre y Chile declarados; linaje, inmortalidad, origen interdimensional y verdadero potencial desconocidos.
-- Zenon: defensa mágica desbordada por Fire Bolt; vivo, consciente al principio pero incapacitado para continuar, gravedad definitiva pendiente; caballeros lo encuentran. Interés por posible valor de la magia para Culto, sin transmisión confirmada. No se presume muerte ni uso de drogas del Culto.
-- Instructor original herido: atención en academia, gravedad no establecida.
-- Orden de Caballeros: llega y encuentra a Zenon derrotado. Vigila a Ifyum. Oficial informa a Iris de aparición, agresión, derrota de Zenon y magia de fuego/eléctrica.
-- Iris: recibe informe en dependencia de Orden, decide intervenir personalmente y atender heridos. Todavía no ha alcanzado a Ifyum. Orden Carmesí aún no creada.
-- Cid, Skel, Po: en academia en último estado confirmado; no se les atribuye observación nueva. Alexia, Shadow Garden, resto del Culto sin recepción confirmada.
-- Ciudadanos: observan y se apartan; negocios afectados, rumores crecientes. No se establecen daños a terceros por el hechizo.
-- Próximo punto: Ifyum pasea por zona comercial; caballeros vigilan; Iris se dispone a intervenir. No se fija acción siguiente.
-- Originales: resultado del hechizo, informe, respuesta de Iris y descripción concreta de avenida. Entorno industrial y papel de Iris y Zenon coherentes con referencias canónicas.
+# Estado de continuidad — turno 7
+- Día 1, media mañana, tejado de un edificio comercial de la capital; primer año de Cid, antes de Alexia.
+- Ifyum: ascendió al tejado usando energía mágica y se sentó a esperar. Casco puesto, espada envainada, equipo y capacidades intactos. Sin nuevos ataques, daños ni compromisos; sin afiliación, propiedades o título. Nombre y Chile declarados; origen interdimensional, inmortalidad y linaje desconocidos.
+- Iris Midgar: llegó tras varios minutos, confirmó verbalmente que Zenon recibe atención, pidió alejar civiles y se identificó como primera princesa. Exige explicación de agresiones y que Ifyum baje. Mano en empuñadura, sin ataque ni combate todavía. Conoce nombre e informes de dos heridos y fuego/electricidad, no potencia real.
+- Zenon e instructor original: reciben atención; gravedad definitiva pendiente. Zenon incapacitado para combatir; no se afirma comunicación con Culto.
+- Caballeros: presentes, vigilancia; civiles se mantienen alejados por instrucción de Iris. Orden Carmesí no creada.
+- Cid, Skel, Po: última ubicación academia; Alexia, Shadow Garden, resto del Culto sin conocimiento confirmado.
+- Siguiente punto: Ifyum sentado ante Iris, quien acaba de exigir explicación. No se decide respuesta.
+- Reacciones, diálogo, ubicación exacta y lapso de varios minutos son originales, inferidos de responsabilidades y carácter de Iris. Sin dados.
