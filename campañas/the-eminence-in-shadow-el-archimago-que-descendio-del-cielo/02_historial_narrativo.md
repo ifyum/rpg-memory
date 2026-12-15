@@ -2176,3 +2176,77 @@ La princesa volvió su atención hacia Ifyum.
 **Iris:** —Espero que no tengáis la costumbre de reservar semejantes sorpresas para cada una de nuestras conversaciones, lord Aurelmont.
 
 Por primera vez desde la transformación, Klaus retomó los cubiertos. La cena todavía no había terminado, pero las condiciones de aquella posible alianza habían adquirido una dimensión que ninguno de los dos miembros de la familia real había previsto.
+
+## Turno 40
+
+### Día 11 — Palacio real de Midgar, noche
+
+La cena concluyó sin nuevas demostraciones mágicas. Antes de despedirse, Ifyum precisó que la forma que habían presenciado era dracónida: una transformación humanoide con rasgos de dragón, no la conversión en un dragón propiamente dicho.
+
+Klaus confirmó que recibiría a la condesa al día siguiente. Iris acompañó al invitado hasta la salida del comedor.
+
+**Iris:** —Lord Aurelmont, no confundáis el interés de mi padre en vuestro linaje con un acuerdo definitivo.
+
+**Ifyum:** —Naturalmente, alteza. Todavía tenemos condiciones que discutir.
+
+La princesa asintió y se despidió. Lutheran aguardaba en una de las galerías del palacio.
+
+Durante el regreso, Ifyum lo puso al corriente de la próxima audiencia y de la explicación que había dado acerca de la rama paterna de Aurelmont.
+
+**Lutheran:** —Me ocuparé de informar a Fenrir y a la condesa. No esperaba que vuestro primer encuentro con el rey desembocara en una posible alianza con la familia real.
+
+**Ifyum:** —Bueno, parece que Midgar tiene una oferta interesante.
+
+### Día 12 — Palacio real, despacho del rey
+
+La condesa Elara de Veyrane llegó durante la mañana. Había recibido noticias de Lutheran acerca de la audiencia y conocía ya el parentesco que Lucien había alegado.
+
+Tras los saludos protocolarios, Klaus fue directamente al asunto.
+
+**Klaus:** —Condesa, lord Aurelmont se ha presentado como descendiente de una rama extranjera emparentada con vuestra casa. ¿Podéis responder por ese parentesco?
+
+**Elara:** —Así es, majestad. El vínculo procede de una antepasada de la rama paterna de lord Lucien. Nuestra relación familiar es lejana, pero lo he recibido públicamente bajo mi protección y reconocimiento.
+
+**Klaus:** —¿Conocéis las tradiciones mágicas de los Aurelmont?
+
+**Elara:** —No en profundidad, majestad. Nuestra relación familiar no implica que compartamos todos sus conocimientos.
+
+Klaus encontró aquella respuesta razonable. El testimonio de una noble de Midgar aportaba respaldo a la identidad del extranjero, aunque no constituía por sí solo una comprobación completa de sus antecedentes.
+
+**Klaus:** —Bien. Os agradezco vuestra comparecencia. De momento, os pido discreción respecto a esta audiencia.
+
+Elara se retiró sin que el rey le revelara los detalles de la transformación dracónida.
+
+### Instalaciones de Light Garden
+
+Mientras tanto, Ifyum había continuado la formación de sus discípulos. Fenrir y Zenon seguían perfeccionando su control mágico, mientras Lutheran trabajaba en la comprensión de los fundamentos que les permitían reproducir las técnicas curativas.
+
+Al terminar las clases, Lutheran se acercó con una nueva comunicación del palacio.
+
+**Lutheran:** —La condesa ha cumplido su parte. Su majestad desea presentaros una propuesta formal esta tarde.
+
+Fenrir soltó una carcajada.
+
+**Fenrir:** —¡Vaya! El rey está negociando con nuestro señor y todavía cree que su especialidad es curar enfermos.
+
+**Ifyum:** —Y lo seguirá creyendo mientras no tenga motivos para explicarle lo contrario.
+
+### Palacio real — Por la tarde
+
+Klaus recibió nuevamente a Lucien. Esta vez, sobre su escritorio descansaban varios documentos preparados por el secretario real.
+
+Iris también estaba presente. Vestía su uniforme de caballera y permanecía junto a una de las ventanas.
+
+**Klaus:** —Lord Aurelmont, la declaración de la condesa ha sido satisfactoria. Estoy dispuesto a avanzar con nuestra propuesta.
+
+El rey señaló los documentos.
+
+**Klaus:** —La Corona contempla concederos un título condal, una residencia en la capital, un dominio con rentas propias y una asignación anual. Asimismo, estoy dispuesto a negociar vuestro compromiso con mi hija Iris. Quiero que examinemos las condiciones antes de formalizarlo.
+
+Iris se acercó al escritorio.
+
+**Iris:** —Por mi parte, quiero conservar mis responsabilidades en la Orden. Y si vamos a establecer una alianza, prefiero que discutamos abiertamente lo que esperamos el uno del otro.
+
+Klaus abrió el primero de los documentos.
+
+**Klaus:** —Empecemos por el dominio territorial. Podemos ofreceros una propiedad ya administrada y productiva, o un territorio con mayor margen para desarrollar vuestras propias iniciativas. ¿Qué clase de tierras os interesan, lord Aurelmont?
