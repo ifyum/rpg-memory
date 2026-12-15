@@ -545,3 +545,23 @@ Se inclinó ligeramente y se despidió.
 **Saki:** —Hasta mañana.
 
 Un grupo de estudiantes salió del instituto mientras Saki se alejaba hacia la estación.
+
+<!-- Turno 20 -->
+
+Rubén siguió a Saki hasta la estación y subió al tren con ella.
+
+Saki lo reconoció entre los pasajeros. Pareció querer decir algo, pero se limitó a bajar la mirada y sujetar su bolso contra el pecho. Durante el trayecto apenas habló.
+
+Al bajar del tren, Rubén continuó caminando junto a ella. Saki se detuvo cerca de un empleado de la estación y sacó su teléfono.
+
+**Saki:** —Mamá... ¿podrías venir a buscarme?
+
+Escuchó la respuesta al otro lado de la línea.
+
+**Saki:** —Sí... esperaré aquí.
+
+El empleado reparó en su nerviosismo.
+
+**Empleado:** —¿Necesitas ayuda?
+
+Saki asintió discretamente. Permaneció en la estación esperando a su madre, sin continuar hacia su domicilio.
