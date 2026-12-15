@@ -77,3 +77,25 @@ Saki levantó la mirada, sorprendida. Recogió sus hojas y se acercó al escrito
 **Saki:** —Eh... Barrera-kun... ¿empezamos por la biblioteca?
 
 Le mostró el plano, señalando una de las escaleras. A su alrededor, las demás parejas ya comenzaban a abandonar el aula.
+
+<!-- Turno 2 -->
+
+Rubén observó a su compañera antes de levantarse del asiento.
+
+**Rubén:** —Eres linda. ¿Tienes novio?
+
+Saki dejó de señalar el plano. La pregunta la tomó completamente desprevenida.
+
+**Saki:** —¿Eh? No... no tengo.
+
+Bajó la mirada hacia la hoja que sostenía. No sabía muy bien cómo interpretar aquella pregunta de alguien a quien acababa de conocer.
+
+**Saki:** —Pero... ¿podemos ir a la biblioteca primero? El profesor dijo que debemos regresar antes de las once.
+
+Desde la puerta, Kenta llamó a su compañero de recorrido.
+
+**Kenta:** —¡Vamos, que las otras parejas ya nos llevan ventaja!
+
+Saki se apartó para dejarles pasar y volvió a consultar el plano.
+
+**Saki:** —Creo que está en el segundo piso, Barrera-kun.
