@@ -1594,3 +1594,91 @@ Ranma miró hacia el edificio administrativo y después a Ryōga.
 En la oficina, el profesor se levantó de su asiento.
 
 **Profesor:** —Saotome-san, ¿estaría dispuesto a ofrecernos esa demostración esta misma tarde? Podríamos invitar a los alumnos interesados y valorar después la creación del club.
+
+### En la escuela no
+
+*Lunes, 21 de septiembre de 1987. 13:05. Instituto Furinkan.*
+
+**Ifyum:** —Por supuesto. Pero parece que ha llegado alguien a causar problemas en el patio. Déjeme ir a ver qué sucede.
+
+El profesor se acercó a la ventana. Varios estudiantes se habían congregado alrededor de Ranma y un muchacho desconocido.
+
+**Profesor:** —¡Otra vez Saotome!
+
+Ifyum salió de la oficina, seguido por el docente.
+
+En el patio, Ranma esquivaba a su antiguo compañero con una expresión de fastidio.
+
+**Ranma:** —¡Deja de hacer el ridículo, Ryōga!
+
+**Ryōga:** —¡No pienso perdonarte!
+
+Furioso, Ryōga lanzó su paraguas. Antes de que alcanzara a nadie, Ifyum apareció y lo atrapó en pleno vuelo con una mano.
+
+El patio quedó en silencio.
+
+Ryōga miró al desconocido. Ranma, por su parte, reconoció inmediatamente aquella figura musculosa, todavía cubierta de pesas y con el cartel del dojo a la espalda.
+
+**Ranma:** —¡Hermano!
+
+Ifyum examinó brevemente el paraguas. Su peso era considerablemente superior al de uno corriente.
+
+**Ifyum:** —Se acabó. Aquí no se viene a pelear.
+
+Se interpuso entre ambos sin necesidad de emplear su fuerza contra ninguno.
+
+**Ryōga:** —¡No se meta! ¡Esto es un asunto entre Ranma y yo!
+
+**Ifyum:** —Y están en una escuela llena de estudiantes. Si tienen un asunto pendiente, lo resolverán fuera de aquí.
+
+**Ranma:** —¡Pero si fue él quien empezó!
+
+**Ifyum:** —Ranma, tienes clases.
+
+El muchacho abrió la boca para protestar, pero terminó resoplando.
+
+**Ranma:** —Está bien.
+
+Ryōga miró alternativamente a los hermanos.
+
+**Ryōga:** —¿Así que tú eres su hermano mayor?
+
+**Ifyum:** —Ifyum Saotome.
+
+**Ryōga:** —¡Pues dígale que deje de escapar de nuestro duelo!
+
+**Ranma:** —¡Yo te esperé cuatro días! ¡El que no encontró el lugar fuiste tú!
+
+**Akane:** —¿Cuatro días? ¿Cómo puede alguien perderse tanto?
+
+Ryōga se ruborizó de indignación.
+
+**Ryōga:** —¡No es asunto tuyo!
+
+El profesor de educación física llegó junto a ellos y ordenó a los curiosos regresar a sus aulas. Ifyum le entregó el paraguas a Ryōga una vez que el enfrentamiento hubo cesado.
+
+**Profesor:** —Joven, si no pertenece a este instituto, deberá abandonar el recinto. Y tú, Saotome, vuelve a clase.
+
+Ryōga recogió su mochila.
+
+**Ryōga:** —Ranma, esto no ha terminado. ¡Te desafío a un duelo!
+
+**Ranma:** —¡Cuando quieras! ¡Pero procura encontrar el sitio esta vez!
+
+Akane se llevó una mano a la frente.
+
+***
+
+Mientras Ryōga salía del instituto, el profesor volvió a dirigirse a Ifyum.
+
+**Profesor:** —Le agradezco que haya intervenido. Normalmente estos incidentes terminan con alguna ventana rota.
+
+Observó las pesas y el cartel que todavía llevaba.
+
+**Profesor:** —Reservaremos el patio para su demostración a las cuatro y media. Avisaré a los profesores y a los alumnos interesados.
+
+Desde uno de los corredores, Tatewaki Kunō había observado el final del incidente.
+
+**Kunō:** —¿El hermano mayor de Saotome? Así que pretende enseñar artes marciales en Furinkan...
+
+El capitán del club de kendō permaneció pensativo unos instantes antes de dirigirse a su aula. La demostración de aquella tarde acababa de despertar también su interés.
