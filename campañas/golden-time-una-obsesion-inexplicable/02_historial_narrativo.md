@@ -974,3 +974,45 @@ El padre apareció unos instantes después, saludó cortésmente a Rubén y los 
 Se volvió hacia Rubén.
 
 **Padre de Kōko:** —Pero quisiera escuchar su versión. ¿Cómo conoció a mi hija? ¿Qué le hizo interesarse por ella?
+
+**Ifyum:** —Estaba comiendo y compartimos una mesa por casualidad. 🤷‍♂️
+
+Kōko sonrió al recordar el encuentro.
+
+**Kōko:** —La cafetería estaba llena y él tenía un asiento libre. Le pedí permiso para sentarme.
+
+**Madre de Kōko:** —¿Y después?
+
+**Kōko:** —Le pedí su número de teléfono. Al principio pensó que le estaba gastando una broma para YouTube.
+
+Su madre miró a Rubén con cierta sorpresa.
+
+**Madre de Kōko:** —¿De verdad?
+
+**Kōko:** —¡Sí! Y al día siguiente lo invité a cenar.
+
+El padre dejó escapar una breve risa.
+
+**Padre de Kōko:** —Eso sí suena a nuestra hija.
+
+La tensión disminuyó momentáneamente. La madre comenzó a servir la cena y Kōko acercó su silla a la de Rubén.
+
+**Madre de Kōko:** —Me han dicho que trabaja desde casa. Debe de ser una forma de vida bastante diferente a la nuestra. En el hospital apenas tenemos control sobre nuestros horarios.
+
+**Padre de Kōko:** —Aunque esta noche hemos conseguido estar los dos aquí.
+
+Miró a su hija, que parecía especialmente orgullosa de presentarles a su novio.
+
+**Padre de Kōko:** —Kōko, hay algo que quiero aclarar. El martes nos dijiste que regresarías después de cenar y terminaste pasando la noche fuera.
+
+**Kōko:** —Pero os avisé, papá.
+
+**Padre de Kōko:** —Y eso estuvo bien. Lo que me preocupa es que apenas conocías a este hombre.
+
+Kōko se dispuso a responder, pero su madre intervino.
+
+**Madre de Kōko:** —Deja que Rubén también pueda hablar, cariño.
+
+El padre dirigió nuevamente la mirada hacia él. Su tono seguía siendo educado, aunque había perdido la ligereza de unos instantes antes.
+
+**Padre de Kōko:** —Entiendo que fue ella quien tomó la iniciativa para conocerlo. Pero usted tiene treinta y seis años y mi hija acaba de comenzar la universidad. Quisiera saber qué espera de esta relación.
