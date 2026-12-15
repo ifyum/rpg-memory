@@ -22,3 +22,6 @@ El jugador pide representar las negociaciones matrimoniales conforme al canon y 
 
 ## 2026-12-15 — Rectificación del turno 35 y continuación en turno 36
 El jugador cuestiona la reacción excesivamente conciliadora de Iris y continúa desde el diálogo alternativo. Sustituir la reacción por una objeción firme a la falta de antecedentes y garantías de lealtad, conservando la negociación dinástica ya iniciada. Iris conserva orgullo, responsabilidades, autonomía y carácter canónico; no iniciar cortejo ni mostrar entusiasmo automático por el acuerdo político. No alterar el prompt maestro ni el compromiso de Alexia.
+
+## 2026-12-15 — Rectificación del turno 36 y continuación en turno 37
+El jugador cuestiona que Klaus garantice incondicionalmente el cargo de Iris como caballera y continúa desde el diálogo alternativo. Klaus mantiene prudencia y autoridad, antepone responsabilidades dinásticas, sin que eso implique exigir necesariamente la renuncia de Iris. Se retoma la cena antes de despedida, que queda sustituida. No alterar prompt maestro ni relaciones previas. La declaración de magia hereditaria se registra en continuidad como información aportada por el protagonista, sin definir mecanismo no especificado.
