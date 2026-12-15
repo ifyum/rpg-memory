@@ -1,9 +1,9 @@
-# Estado de continuidad — turno 7
-- Día 1, media mañana, tejado de un edificio comercial de la capital; primer año de Cid, antes de Alexia.
-- Ifyum: ascendió al tejado usando energía mágica y se sentó a esperar. Casco puesto, espada envainada, equipo y capacidades intactos. Sin nuevos ataques, daños ni compromisos; sin afiliación, propiedades o título. Nombre y Chile declarados; origen interdimensional, inmortalidad y linaje desconocidos.
-- Iris Midgar: llegó tras varios minutos, confirmó verbalmente que Zenon recibe atención, pidió alejar civiles y se identificó como primera princesa. Exige explicación de agresiones y que Ifyum baje. Mano en empuñadura, sin ataque ni combate todavía. Conoce nombre e informes de dos heridos y fuego/electricidad, no potencia real.
-- Zenon e instructor original: reciben atención; gravedad definitiva pendiente. Zenon incapacitado para combatir; no se afirma comunicación con Culto.
-- Caballeros: presentes, vigilancia; civiles se mantienen alejados por instrucción de Iris. Orden Carmesí no creada.
-- Cid, Skel, Po: última ubicación academia; Alexia, Shadow Garden, resto del Culto sin conocimiento confirmado.
-- Siguiente punto: Ifyum sentado ante Iris, quien acaba de exigir explicación. No se decide respuesta.
-- Reacciones, diálogo, ubicación exacta y lapso de varios minutos son originales, inferidos de responsabilidades y carácter de Iris. Sin dados.
+# Estado de continuidad — turno 8
+- Día 1, media mañana, tejado de edificio comercial de la capital de Midgar. Primer año de Cid, antes de relación fingida con Alexia.
+- Ifyum: permaneció sentado sin responder a Iris, conforme a instrucción expresa del jugador. Espada envainada y casco puesto; armadura de hueso dracónico resiste un golpe reforzado por magia de Iris sin marca ni penetración. Sin daño establecido ni nueva acción ofensiva. Capacidades, inventario, identidad declarada y situación patrimonial sin cambios.
+- Iris: ante silencio, decide intervenir personalmente, ordena a caballeros atender seguridad civil, salta al tejado con refuerzo mágico y golpea la armadura. Sorprendida por resistencia, no concluye invulnerabilidad. Sigue con espada desenvainada y energía concentrada, determinada a aplicar más fuerza; siguiente golpe aún no ejecutado. Conoce informes y resistencia observada, no origen ni potencial de Ifyum.
+- Tejado: varias tejas agrietadas por impacto; sin lesión civil establecida. Caballeros observan desde calle y mantienen protección civil. No hay Orden Carmesí todavía.
+- Zenon: bajo atención médica, incapacitado para volver al combate por ahora, gravedad definitiva pendiente. Instructor original sigue en atención, estado sin nueva confirmación.
+- Familia real: emisario de Orden parte hacia palacio; no se confirma recepción del informe. Cid, Skel, Po, Alexia, Shadow Garden y resto del Culto sin novedades confirmadas.
+- Próximo punto: Iris concentra magia ante Ifyum sentado. No se decide acción del protagonista.
+- Originales: reacción específica al silencio, golpe y su resultado, daño menor del tejado, emisario. Inferencias de carácter y capacidades, no hechos de canon. Sin dados.
