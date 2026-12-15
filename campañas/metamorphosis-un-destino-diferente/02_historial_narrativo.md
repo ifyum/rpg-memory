@@ -321,3 +321,33 @@ Mientras tanto, camino a la estación, Aoi y Saki conversaban sobre los clubes d
 **Aoi:** —Podemos ir a conocerlo mañana, después de almorzar.
 
 Saki aceptó. Por primera vez en mucho tiempo, tenía un plan para compartir con una compañera al día siguiente.
+
+<!-- Turno 10. Corrección de continuidad autorizada en 04_modificaciones.md: se dejan sin efecto las atribuciones sociales y aficiones no verificadas de Saki especificadas allí. -->
+
+## CAPÍTULO I — SEGUNDO DÍA
+
+La tarde anterior, Rubén terminó de jugar al baloncesto y regresó a casa. Durante la cena, sus padres le preguntaron por su primer día.
+
+**María Angélica:** —¿Qué te parecieron tus compañeros?
+
+**Rubén:** —Todavía estoy conociéndolos. Al menos encontré con quién jugar al baloncesto.
+
+A la mañana siguiente, Rubén llegó al instituto poco antes de que comenzaran las clases. Kenta lo saludó desde su asiento.
+
+**Kenta:** —¡Buenos días, Barrera!
+
+**Rubén:** —Buenos días.
+
+Saki ya estaba en el aula, leyendo en su escritorio. A su alrededor, varios compañeros conversaban entre sí. Ella levantó brevemente la mirada, pero volvió a concentrarse en su libro.
+
+El profesor Tanaka pasó lista y dio paso a las primeras clases. Durante matemáticas, Rubén resolvió los ejercicios asignados antes que la mayoría de sus compañeros.
+
+**Profesor de matemáticas:** —Barrera, ¿ya terminaste?
+
+**Rubén:** —Sí, profesor.
+
+El docente comprobó las respuestas y le entregó un ejercicio adicional, algo más complicado.
+
+Las horas transcurrieron hasta el descanso del almuerzo. Los estudiantes comenzaron a reunir sus escritorios en pequeños grupos. Kenta se acercó a unos compañeros que hablaban del club de baloncesto.
+
+Saki sacó su almuerzo y permaneció en su propio asiento. Todavía no había establecido una amistad con nadie en el instituto. De vez en cuando miraba a los grupos que conversaban, sin encontrar una forma natural de incorporarse a ellos.
