@@ -1744,3 +1744,109 @@ Al salir, Ifyum encontró al muchacho caminando hacia la calle equivocada.
 **Ryōga:** —¡Ya lo sabía!
 
 El joven dio media vuelta y se colocó a su lado. Por primera vez desde que había llegado a Nerima, tenía un destino y alguien capaz de llevarlo hasta él.
+
+### Un invitado y una demostración
+
+*Lunes, 21 de septiembre de 1987. 13:45. Residencia Tendō.*
+
+Ifyum llegó a casa acompañado de Ryōga.
+
+**Ifyum:** —Kasumi, he traído un invitado. Es un antiguo compañero de Ranma y lleva bastante tiempo viajando. ¿Queda algo de comer?
+
+**Kasumi:** —Por supuesto. Bienvenido a nuestra casa.
+
+Ryōga hizo una reverencia, algo avergonzado por su aspecto después de tantos días de viaje.
+
+**Ryōga:** —Soy Ryōga Hibiki. Disculpe las molestias.
+
+**Kasumi:** —No es ninguna molestia. Deje sus cosas aquí y venga a comer.
+
+Sōun y Genma interrumpieron su partida de shōgi al ver al recién llegado.
+
+**Sōun:** —¿Otro posible alumno?
+
+**Ifyum:** —Del grupo avanzado, si decide quedarse.
+
+Genma examinó al muchacho y su enorme mochila.
+
+**Genma:** —¡Tiene aspecto de haber recorrido medio Japón!
+
+**Ryōga:** —¡No ha sido para tanto!
+
+Ryōga evitó mencionar cuántas veces se había equivocado de ciudad.
+
+Kasumi le sirvió arroz, sopa de miso y pescado. El muchacho agradeció la comida antes de devorarla con un entusiasmo que hizo que Genma mirara su plato con cierta envidia.
+
+***
+
+*14:20. Dojo Tendō.*
+
+Después del almuerzo, Ifyum llevó a Ryōga al dojo y le explicó los fundamentos del ki, del mismo modo que había hecho con Ranma y Akane la noche anterior.
+
+Una pequeña esfera luminosa apareció sobre la palma de Ifyum.
+
+**Ryōga:** —¿Ranma también puede hacer eso?
+
+**Ifyum:** —Todavía no. Ayer apenas consiguió manifestar un poco de energía. Comenzarás con el mismo ejercicio que él.
+
+Ifyum le mostró una práctica de concentración destinada a percibir su propia energía vital sobrenatural. Ryōga se entregó al ejercicio con una seriedad sorprendente. Su considerable capacidad marcial le permitió reconocer aquella sensación, aunque todavía no consiguió producir una manifestación visible.
+
+**Ryōga:** —¡Ya veo! Es diferente de la fuerza física.
+
+**Ifyum:** —Exactamente. Sigue practicando mientras preparo las cosas para esta tarde. No necesitas competir con Ranma en cada ejercicio.
+
+**Ryōga:** —¡Pero tampoco pienso dejar que me supere!
+
+Ifyum lo dejó practicando en el dojo. Durante la siguiente hora, Ryōga alternó momentos de concentración con miradas impacientes hacia sus propias manos.
+
+***
+
+*16:00.*
+
+**Ifyum:** —Ryōga, acompáñame. Tengo que realizar una demostración de artes marciales en Furinkan. Te vendrá bien observarla.
+
+**Ryōga:** —¿En la escuela de Ranma?
+
+**Ifyum:** —Sí. Pero nada de peleas dentro del instituto.
+
+Ryōga recogió su paraguas.
+
+**Ryōga:** —De acuerdo. Por ahora.
+
+Kasumi se despidió de ambos desde la entrada.
+
+**Kasumi:** —Que les vaya muy bien.
+
+***
+
+*16:25. Instituto Furinkan.*
+
+Cuando regresaron, las clases habían terminado. El profesor de educación física había reunido a varias decenas de estudiantes en el patio, entre ellos Ranma, Akane y Nabiki. Algunos miembros del club de kendō también habían acudido.
+
+**Ranma:** —¡¿Ryōga?! ¿Qué haces con mi hermano?
+
+**Ryōga:** —¡Estoy aprendiendo una nueva disciplina!
+
+**Ranma:** —¡¿Ya empezaste a enseñarle ki a este tipo?!
+
+**Akane:** —Ranma, no seas egoísta.
+
+Nabiki observó a los dos rivales y después el cartel del dojo.
+
+**Nabiki:** —Hermana, creo que nuestro futuro cuñado acaba de encontrar una manera muy interesante de conseguir alumnos.
+
+El profesor recibió a Ifyum junto al espacio reservado para la demostración. Al reconocer a Ryōga, le recordó que podía permanecer como espectador siempre que respetara las normas del centro. El muchacho aceptó.
+
+Entre los asistentes se encontraba Tatewaki Kunō, vestido con su uniforme de kendō.
+
+**Kunō:** —Así que este es el célebre hermano mayor de Saotome. Veamos si su reputación está justificada.
+
+El profesor se volvió hacia los estudiantes.
+
+**Profesor:** —Hoy nos acompaña el señor Ifyum Saotome, representante del dojo Tendō. Estamos estudiando la posibilidad de incorporar una nueva actividad extracurricular.
+
+Los murmullos cesaron.
+
+**Profesor:** —Saotome-san, adelante. El espacio es suyo.
+
+Ranma cruzó los brazos con una sonrisa de confianza. Ryōga, a su lado, observó atentamente al hombre que había aceptado enseñarle aquella extraña energía.
