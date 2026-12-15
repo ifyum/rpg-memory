@@ -46,3 +46,6 @@ Ifyum expresó por mensaje afecto recíproco: «Yo también te quiero. Ya te ext
 
 ## Aclaración posterior al turno 014 — 08/04/2010, 18:15 (sin avance)
 Kōko tiene escasa habilidad culinaria y poca experiencia doméstica; la cena consistió en curry y arroz preparados que compró y calentó, no cocina competente desde cero. Conserva intención de aprender. Prevalece esta corrección frente a descripción anterior.
+
+## Turno 015 — 08/04/2010, aproximadamente 18:17
+Ifyum reconoció por sabor el curry instantáneo gracias a sus cuatro años en Japón; dijo espontáneamente «Te amo, pero estoy seguro de que esto es comida instantánea», se le escapó primera declaración explícita de amor. Kōko se emocionó, correspondió verbalmente, abrazó y besó a Ifyum. Admitió haber comprado curry y arroz preparados, expresó intención de aprender a cocinar. Ambos siguen cenando. Pregunta sobre alergias pendiente, cena familiar del viernes 09/04 19:30 vigente. No se infieren compromisos nuevos.
