@@ -69,3 +69,25 @@ Escrituras y relectura exacta:
 - 03_estado_continuidad.md: anterior 42cf2779f50bb33e018f5a0bb587b0dbaefdb38f; nuevo b70a1fbda8e9ffadc571bbe508e72581cc1bbce8; commit 5f9ee68a08f294e9ad9c557eff36d39b0f73b935.
 - 04_modificaciones.md: no aplica; acción narrativa, no cambio de reglas.
 Persistencia de escena y continuidad: VERIFICADO. Sin incidencias de escritura. Verificación de esta auditoría por relectura posterior.
+
+## Turno 3 — 2026-12-14
+
+Día 1, media mañana; patio central de Academia de Espadachines Mágicos de Midgar.
+Normativa enumerada y recuperada en main:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 8000a9a3401fcefe012e615364f372ed4f734dca; 03_estado_continuidad.md b70a1fbda8e9ffadc571bbe508e72581cc1bbce8; 04_modificaciones.md b9ed333f0597907cd97c0d400bcb928e032868e0; 05_auditoria.md 4062de1748d9a8c16897627edb812c8c739d2cea.
+Búsqueda web efectiva: The Eminence in Shadow official anime Midgar academy Cid ordinary student episode 3 Iris knight order.
+- https://www.youtube.com/watch?v=gD4jJt0UBfg — KADOKAWAanime, avance oficial especial episodio 3: Cid aspira a interpretar al estudiante secundario.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_3 — Episode 3: Cid estudia en capital de Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights — confirma institución académica.
+La reacción al ataque es original, no canónica. Cid conserva fachada y no presencia ataque. Se interpreta el pronombre «le» como referido al instructor y el rayo como ataque mágico no letal de gravedad todavía indeterminada; no se añade intención de matar. Se incorporan insulto y acción del jugador.
+GATE A: consultas y contraste de continuidad realizados.
+Escrituras verificadas por relectura:
+- 02_historial_narrativo.md: anterior 8000a9a3401fcefe012e615364f372ed4f734dca; nuevo d77563846156e4d6336eb6be25b896c467441fdd; commit b1f57aeccad02543252027bd6b899ef96dc3f0a3.
+- 03_estado_continuidad.md: anterior b70a1fbda8e9ffadc571bbe508e72581cc1bbce8; nuevo 96116adc1e318450a83da788bf9dc84291db9b8b; commit 513b69e67b25bc12f8ad5ac8b05783f4560e28c3.
+- 04_modificaciones.md: no aplica.
+Persistencia VERIFICADA; sin incidencias de escritura.
