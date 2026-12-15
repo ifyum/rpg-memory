@@ -1,3 +1,6 @@
 # Modificaciones autorizadas
 
 Sin modificaciones posteriores al prompt original.
+
+## Corrección autorizada — turno 10, 2026-12-15
+El jugador solicita mayor fidelidad canónica y no inventar una vida social para Saki. Kenta, Aoi, Miyu y demás secundarios originales no son canónicos. Mantenerlos como compañeros originales del entorno, sin atribuirles relaciones preexistentes con Saki ni establecer amistades, aficiones o compromisos sociales de Saki sin respaldo canónico o desarrollo narrativo suficiente. Quedan sin efecto los pasajes de turnos 4, 6, 8 y 9 en cuanto atribuyen a Saki una afición lectora específica, amistad incipiente con Aoi, almuerzo concertado, regreso conjunto y visita al club de literatura. Las conversaciones escolares ordinarias no constituyen amistad. Conservar el historial previo como registro, pero aplicar esta corrección con prioridad. Saki conserva autonomía y puede desarrollar vínculos de forma orgánica; no se predetermina su aislamiento futuro. El año y el instituto siguen sin establecerse.
