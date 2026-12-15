@@ -44,3 +44,28 @@ Cada creación o actualización se confirmó por el conector y relectura exacta:
 - 04_modificaciones.md — nuevo, sin modificaciones autorizadas; blob b9ed333f0597907cd97c0d400bcb928e032868e0; commit d0283b0620119bfb01cb53cab514927f97f15535.
 - campañas/README.md — anterior b4c509d75d99d562527af09a7f03409a9e0345b2; blob 2c234b3449366f2ad13f56b547788ef2f0d7aeea; commit f2e5892bedcc77beb28161969ef87978fbcc73f3.
 Persistencia de narración y estado: VERIFICADO. Incidencia de apertura de fuente secundaria no impide contraste con fuentes oficiales. La escritura y verificación de esta auditoría se comprueban externamente mediante el conector y su historial de commits.
+
+## Turno 2 — 2026-12-14
+
+Día 1, media mañana, patio central de la Academia de Espadachines Mágicos de Midgar. Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo.
+
+Normativa: directorio fuentes/ enumerado y recuperados los cinco textos vigentes con los siguientes SHA:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; en la carpeta de campaña, 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a, 02_historial_narrativo.md 210c9ba4b30e9d819477b6d776b28e02f344b9d9, 03_estado_continuidad.md 42cf2779f50bb33e018f5a0bb587b0dbaefdb38f, 04_modificaciones.md b9ed333f0597907cd97c0d400bcb928e032868e0, 05_auditoria.md 8da8d0a86cf24a1c76319a2b2f9f7d7e7ff057de.
+
+Búsqueda web efectiva: The Eminence in Shadow official anime episode 3 Cid academy ordinary background character Midgar Skel Po shadow garden.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_3 — Episode 3, confirma Cid en academia y amistad con Skel y Po.
+- https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights — Midgar Academy for Dark Knights, confirma conducta académica deliberadamente mediocre.
+- https://www.youtube.com/watch?v=gD4jJt0UBfg — avance especial oficial KADOKAWAanime del episodio 3 sobre el deseo de Cid de interpretar a un alumno secundario.
+No se establece fecha absoluta ni se atribuye al canon la llegada o los diálogos originales. Se respeta la indicación del jugador de que Cid se retira con sus amigos y se conserva la presentación exacta en intención. Casco integrado como parte del equipo por acción explícita del jugador.
+GATE A: consultas realizadas y continuidad contrastada.
+
+Escrituras y relectura exacta:
+- 02_historial_narrativo.md: anterior 210c9ba4b30e9d819477b6d776b28e02f344b9d9; nuevo 8000a9a3401fcefe012e615364f372ed4f734dca; commit d6348f1e404077288587bd8a9293a3d8045ad3ce.
+- 03_estado_continuidad.md: anterior 42cf2779f50bb33e018f5a0bb587b0dbaefdb38f; nuevo b70a1fbda8e9ffadc571bbe508e72581cc1bbce8; commit 5f9ee68a08f294e9ad9c557eff36d39b0f73b935.
+- 04_modificaciones.md: no aplica; acción narrativa, no cambio de reglas.
+Persistencia de escena y continuidad: VERIFICADO. Sin incidencias de escritura. Verificación de esta auditoría por relectura posterior.
