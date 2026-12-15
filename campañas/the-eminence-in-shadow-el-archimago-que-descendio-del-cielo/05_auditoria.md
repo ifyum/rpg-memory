@@ -523,3 +523,31 @@ Escrituras:
 - 03_estado_continuidad.md: anterior 2dd76bdf92b81cbaaa86f5996cd7875800615aad; nuevo e6b3644cf9d43e6834b1237eb2a05a2799f0884c; commit c5397f6413409e36f94437332fdcbdaee68c0c69; relectura exacta confirmada.
 - 04_modificaciones.md: no aplica; aclaración narrativa de magia registrada en continuidad.
 Persistencia: VERIFICADA tras reintento de lectura.
+
+## Turno 20 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, tarde hacia anochecer; instalación local del Culto de Diablos en Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado mediante conector: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto visible caracteres 14500–20500); 02_historial_narrativo.md f4e48219d9abc52bc19eca394989dcbdddeee4ef (últimos 3500 caracteres); 03_estado_continuidad.md e6b3644cf9d43e6834b1237eb2a05a2799f0884c; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md e56d2054ee5413decd736aabe1f18b37b15809de. Recuperación completa por conector con visualización selectiva; normativas con SHA coincidentes con lectura previa. Directorio de campaña enumerado: no existe 00_documento_origen.md.
+Búsqueda web efectivamente ejecutada y resultados devueltos:
+- The Eminence in Shadow Fenrir fifth seat Cult of Diablos Lutheran Barnett Beads of Diablos light novel
+- The Eminence in Shadow light novel volume 5 Fenrir swordsmanship aging beads Midgar Yen Press
+- site:the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos immortality yearly Lutheran
+Fuentes consultadas mediante resultados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir — Fenrir: quinto asiento y jefe de facción principal en Midgar, apariencia juvenil de cabello plateado, personalidad orgullosa y afición a enfrentar adversarios fuertes; mencionado en volumen 1, debut en volumen 5.
+- https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology — siglos de influencia y consumo anual de perlas.
+- https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos — Lutheran/Sir Gaunt, antiguo duodécimo asiento y jerarquía.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — enfermedad y pérdida de asiento.
+- https://the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos — origen en vitalidad de Diablos, limitaciones y fracaso ante enfermedad de Lutheran.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_12 — necesidad de renovación anual y producción limitada de las lágrimas de longevidad.
+- https://yenpress.com/titles/9781975375263-the-eminence-in-shadow-vol-5-light-novel — ficha editorial oficial del volumen 5, sin descripción detallada de Fenrir.
+La apertura directa de Fenrir devolvió error y la página de perlas está restringida por robots; se utilizaron los extractos de resultados efectivamente disponibles y fuentes concordantes, sin afirmar lectura íntegra de novela. La hipótesis de equivalencia entre perlas y hechizo es del protagonista, no confirmación canónica. Llegada anticipada, reunión, diálogos y reacción son originales causados por la orden de Ifyum. Se conservan jerarquía y personalidad de Fenrir, sin adhesión automática ni nueva demostración mágica. GATE A: recuperación y búsqueda realizadas, contraste efectuado con limitaciones anotadas.
+Escrituras verificadas mediante relectura exacta:
+- 02_historial_narrativo.md: anterior f4e48219d9abc52bc19eca394989dcbdddeee4ef; nuevo fccbae0679ab1c3f3944c09c8c9d27ef2ae60fda; commit 6dc71abbd40e7f3f0477e2d197a8ab5c6bb24f8a.
+- 03_estado_continuidad.md: anterior e6b3644cf9d43e6834b1237eb2a05a2799f0884c; nuevo d2e8f393087dc45e1d32c009aeef1d2e97152df4; commit 938b59fad2959b6a3ce2f948e5380556b77e05f5.
+- 04_modificaciones.md: no aplica.
+Persistencia de narración y estado: VERIFICADA. Sin incidencias de escritura.
