@@ -1682,3 +1682,65 @@ Desde uno de los corredores, Tatewaki Kunō había observado el final del incide
 **Kunō:** —¿El hermano mayor de Saotome? Así que pretende enseñar artes marciales en Furinkan...
 
 El capitán del club de kendō permaneció pensativo unos instantes antes de dirigirse a su aula. La demostración de aquella tarde acababa de despertar también su interés.
+
+### Un candidato inesperado
+
+**Ifyum:** —Claro, maestro. Espéreme un segundo.
+
+Ifyum se dirigió hacia la salida del instituto. Ryōga apenas había llegado a la esquina y ya estaba examinando su mapa con expresión de absoluta confusión.
+
+**Ifyum:** —¡Eh, muchacho!
+
+Ryōga se volvió, sorprendido.
+
+**Ryōga:** —¿Qué quiere ahora?
+
+**Ifyum:** —Quédate junto a mí. No vaya a ser que te pierdas de nuevo. Además, pareces fuerte. ¿No te gustaría ser alumno avanzado en el dojo Tendō?
+
+**Ryōga:** —¡No estoy perdido!
+
+Ifyum miró el mapa que sostenía al revés. Ryōga lo dobló apresuradamente y se lo guardó.
+
+**Ryōga:** —Y no he venido a buscar un maestro. ¡He venido a derrotar a Ranma!
+
+**Ifyum:** —Una cosa no impide la otra.
+
+Ryōga se quedó callado. Recordaba perfectamente la facilidad con la que aquel hombre había atrapado su pesado paraguas.
+
+**Ryōga:** —¿Ranma entrena en ese dojo?
+
+**Ifyum:** —Sí. Ayer comenzamos a trabajar en una disciplina que todavía no domina.
+
+Aquello despertó inmediatamente su interés.
+
+**Ryōga:** —¿Una disciplina nueva?
+
+**Ifyum:** —El dominio del ki. Pero no es lo único que enseñamos.
+
+Ryōga apretó los labios. La idea de que su rival estuviera aprendiendo algo desconocido para él resultaba bastante incómoda.
+
+**Ryōga:** —Está bien. Iré a ver ese dojo. ¡Pero no significa que haya renunciado a mi desafío!
+
+En ese preciso instante, su estómago rugió con tanta fuerza que ambos guardaron silencio.
+
+Ryōga se sonrojó.
+
+**Ryōga:** —Llevo un tiempo viajando...
+
+**Ifyum:** —Vamos. Primero tendrás que comer algo.
+
+***
+
+*13:25. Entrada de Furinkan.*
+
+Ifyum volvió junto al profesor para confirmar su asistencia a la demostración de las cuatro y media. Ryōga esperó fuera del recinto, tal como le habían indicado.
+
+**Profesor:** —Perfecto, Saotome-san. Nos veremos esta tarde.
+
+Al salir, Ifyum encontró al muchacho caminando hacia la calle equivocada.
+
+**Ifyum:** —Ryōga. Por aquí.
+
+**Ryōga:** —¡Ya lo sabía!
+
+El joven dio media vuelta y se colocó a su lado. Por primera vez desde que había llegado a Nerima, tenía un destino y alguien capaz de llevarlo hasta él.
