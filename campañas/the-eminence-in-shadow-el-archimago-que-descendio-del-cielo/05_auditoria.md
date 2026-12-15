@@ -912,3 +912,20 @@ Escrituras:
 - 03_estado_continuidad.md: a8ecc83cb80174ef8d57839eda65ec746fcfc670 → a9570d46cf011f5f315704efc7ae7531801128b6; commit a5e2845bb6b2a45024a1de8ae0d0980ddb983540; comparación exacta true.
 - 04_modificaciones.md: 44336870046e2eb798cf343ddcb079ffad801bde → dd82d1f890ba067c62b7e1922f42c5c3079828cd; commit 49ad8c258eb3c0127ee9586dffef36e5d820cf4d; comparación exacta true.
 Persistencia: VERIFICADA.
+
+## Turno 38 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 11, noche, comedor privado del palacio de Midgar.
+Normativa recuperada de GitHub (enumeración nueva):
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (recuperación completa, extractos de poderes y personajes mostrados); 02_historial_narrativo.md 3b1bcadfce984adfd09524fb69c899a5e00fb9d7 (último turno y búsqueda de referencias dracónicas); 03_estado_continuidad.md a9570d46cf011f5f315704efc7ae7531801128b6; 04_modificaciones.md dd82d1f890ba067c62b7e1922f42c5c3079828cd; 05_auditoria.md 73a560da416902b988bf890879711be0d726946d. Se recuperaron documentos normativos completos mediante el conector, con extractos pertinentes mostrados y truncamiento parcial de la salida conjunta; versiones coinciden con las leídas en recuperación de campaña inmediatamente anterior.
+Búsqueda efectiva: «The Eminence in Shadow Iris Midgar king Klaus Midgar dragons mist dragon magic royal family light novel». Extractos indexados de fuentes secundarias: https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (rey prudente y padre de Iris y Alexia), https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (princesa y espadachina), https://the-eminence-in-shadow.fandom.com/wiki/Mist_Dragon (dragones existen en el universo, referencias a su encuentro en distintas versiones). No se leyeron páginas completas ni se atribuye al canon el linaje extranjero o su herencia. Reacciones, guardias y orden de reserva son elementos originales plausibles; no se decide por el jugador el mecanismo de transmisión. La palabra de transcripción «eteria» no se interpreta como un poder nuevo.
+GATE A: consultas nuevas realizadas, contexto consistente; limitación de extractos explicitada. Sin dados.
+Escrituras verificadas mediante relectura y comparación exacta:
+- 02_historial_narrativo.md: 3b1bcadfce984adfd09524fb69c899a5e00fb9d7 → 3c6394dd6e3905a0a80c55dc7b7e063524f1df07; commit 1f11a279fca9ba09e52ceac080343a6543940960.
+- 03_estado_continuidad.md: a9570d46cf011f5f315704efc7ae7531801128b6 → e78767303ee120c0c703584039307e5ac5984b22; commit db12a00704693a8da255063a5f2ca88fbcef44f5.
+- 04_modificaciones.md: no aplica; acción narrativa, no modificación de reglas.
+Persistencia narrativa: VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
