@@ -223,3 +223,29 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 25c19ec412b2a13b4ef6e0298929e76089caba69; nuevo 337b8ca3d328d615455dce20229d32a4373932e7; commit 693c18d29b2ef2f691b8c97b713b85b0d1031961.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 10 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, media mañana avanzada, tejado comercial de Midgar.
+Normativa enumerada y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 8a363d070c37f94eb885ee2b3f014d5da44abfd6; 03_estado_continuidad.md afc0b74eb22d4df3ab173b60442eff75cdb630f4; 04_modificaciones.md d0ad97febed7a57feb84ef2812b29b63919fe76a; 05_auditoria.md 198a03c167129c9abd9f504edc94f8b4cea25b8b. Se recuperaron archivos completos mediante conector, con extractos de contexto narrativo en salida.
+Búsquedas web ejecutadas:
+- The Eminence in Shadow Iris Midgar episode 20 Beatrix Shadow pride knight princess episode 5
+- site:shadow-garden.jp/1st/ アイリス ミドガル 20
+Fuentes recuperadas en resultados:
+- https://shadow-garden.jp/1st/story/ — STORY, sitio oficial del anime; cronología de ingreso de Cid y episodios 19–20.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_20 — Episode 20; orgullo de Iris, insistencia y movilización de caballeros ante amenaza.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_5 — Episode 5; investigación de Iris y preocupación institucional ante organizaciones desconocidas.
+- https://the-eminence-in-shadow.fandom.com/wiki/Episode_19 — Episode 19; reputación y formación de Iris.
+- https://shadow-garden.jp/1st/character/chara1.php — ficha oficial de Cid, doble identidad y afición a representar su papel.
+Se usan precedentes de conducta, no se adelantan hechos de episodios posteriores. La retirada temporal de Iris tras el golpe, el informe al palacio y la observación de Cid son inferencias originales; no se afirma que sucedan en canon. Golpe no letal, sin intensidad cuantificada, silencio y retorno a posición sentada conforme a acción del jugador.
+GATE A: consultas ejecutadas y continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 8a363d070c37f94eb885ee2b3f014d5da44abfd6; nuevo 6e624cecb27a88ea73347ee7abc120835ddfd20d; commit 5b0bf54c867f68b014af3e898100b5e28ca7a723.
+- 03_estado_continuidad.md: anterior afc0b74eb22d4df3ab173b60442eff75cdb630f4; nuevo 2a0b8f36befa27fa107894545a4eef1fa2811736; commit f55356492a3d66ef62dc650ca1047ca99cfc1c65.
+- 04_modificaciones.md: no aplica.
+Incidencia anterior: turno 9 existe en historial y estado, con escrituras confirmadas en su turno, pero no se añadió su entrada de auditoría. Se constata la ausencia; no se inventa una verificación web retroactiva. Persistencia del turno 10: VERIFICADA.
