@@ -1,4 +1,4 @@
-# Estado de continuidad — turno 13
+# Estado de continuidad — turno 14
 
 - Fecha narrativa: principios de abril, segundo día de educación secundaria superior, descanso del almuerzo; año e instituto sin fijar, aula 1-B.
 - Rubén: estudiante extranjero, misma edad escolar que Saki, condición y personalidad según prompt; familia acomodada, sin coche propio, sin empleo ni empresas. Sin dados ni estadísticas. Sus padres lo acompañaron a la ceremonia; su madre pidió aviso si se queda después de clases.
@@ -19,3 +19,4 @@
 - Turno 11: durante el almuerzo del segundo día Rubén se acerca a Saki y le pregunta si quiere salir con él. Ella se sorprende, pregunta si es una cita, recuerda las bromas del día anterior y prefiere conocerlo antes de responder. Ofrece compartir el almuerzo; aún no hay relación romántica ni respuesta afirmativa a la cita.
 - Turno 12: Rubén pregunta si Saki lo rechazará; ella aclara que no pretendía decir eso, expresa incertidumbre sobre la seriedad de la invitación y vuelve a ofrecerle asiento para almorzar. No acepta una cita ni establece una relación. Continúa el almuerzo del segundo día.
 - Turno 13: Rubén declara que quiere ser novio de Saki y propone cambios de apariencia, llamándola rarita e invisible. Saki expresa que ya había considerado cambios por iniciativa propia, se siente herida por el calificativo y pregunta si Rubén realmente la considera rara. No acepta noviazgo ni cambios impuestos. Se conserva su inseguridad y autonomía. Continúa el almuerzo del segundo día.
+- Turno 14: Rubén aclara que no considera rara a Saki, que le gusta tal como es y que no necesita cambiar por él. Saki pregunta por las gafas, expresa deseo propio de hablar más con otros, agradece la compañía durante el almuerzo y pregunta por estudiar en Chile. No hay aceptación de noviazgo ni cambios de apariencia decididos.
