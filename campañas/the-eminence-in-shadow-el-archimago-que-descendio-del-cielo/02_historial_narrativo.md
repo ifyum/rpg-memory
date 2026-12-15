@@ -2832,3 +2832,39 @@ Lutheran dejó de escribir.
 **Zenon:** —Así es. Por eso he querido informaros personalmente. No sabemos todavía qué decidirán hacer.
 
 En el exterior del castillo, los trabajadores continuaban sus labores. Valdrec prosperaba, pero los acontecimientos de la capital empezaban a seguir un rumbo propio.
+
+## Turno 54
+
+### Día 30 — Castillo de Valdrec
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Interesante. Pero, que yo sepa, no puede romper un compromiso real por su cuenta.
+
+**Zenon:** —En efecto, maestro. Su relación con ese estudiante no anula nuestro compromiso. La princesa pretende retrasar el matrimonio y conseguir que su padre reconsidere el acuerdo.
+
+Fenrir apoyó la espalda contra el sillón.
+
+**Fenrir:** —Una pequeña rebelión contra las obligaciones de su nacimiento. Nada particularmente novedoso entre la nobleza.
+
+**Lutheran:** —Mientras la Corona no modifique el acuerdo, vuestra posición sigue siendo la misma, Zenon.
+
+**Zenon:** —Lo sé. No tengo intención de disputar el afecto de la princesa con un estudiante.
+
+El instructor dejó escapar un suspiro.
+
+**Zenon:** —Lo que sí merece nuestra atención es la insistencia de quienes financiaban las investigaciones anteriores. He recibido una convocatoria para presentar un informe sobre su suspensión.
+
+Fenrir perdió la sonrisa.
+
+**Fenrir:** —Yo también he recibido preguntas. Parece que nuestra ausencia de sus asuntos comienza a resultarles incómoda.
+
+Lutheran cerró el registro de las obras.
+
+**Lutheran:** —Hasta ahora, nuestra nueva organización ha podido desarrollarse sin que el resto del Culto conozca su verdadero alcance. Pero nuestros cambios de actividad empiezan a despertar interés.
+
+Zenon miró a Ifyum.
+
+**Zenon:** —Por mi parte, continuaré cumpliendo mis obligaciones en la academia. En cuanto a la princesa, dejaré que sea la familia real quien resuelva sus diferencias.
+
+Desde las ventanas del castillo llegaba el ruido distante de los carruajes que atravesaban Valdrec. La cuestión matrimonial de Zenon seguía en manos de la Corona; el problema con sus antiguos superiores, en cambio, comenzaba a adquirir una importancia propia.
