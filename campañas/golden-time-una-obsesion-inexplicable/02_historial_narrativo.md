@@ -926,3 +926,51 @@ Miró su plato con cierta frustración.
 Volvió a coger la cuchara, pero apenas transcurrieron unos segundos antes de que mirara otra vez a Rubén.
 
 **Kōko:** —Aunque ahora mismo me importa muchísimo menos el curry. ¿Sabes que es la primera vez que me dices que me amas?
+
+**Ifyum:** —Y tú también. ¿Cuánto llevamos, dos días? Ja, ja. Sinceramente, soy feliz de haber encontrado a alguien tan intensa como yo...
+
+Rubén se inclinó hacia ella y la besó apasionadamente. Kōko le correspondió, dejando la conversación sobre el curry completamente olvidada.
+
+**Kōko:** —¡Dos días de novios y cuatro desde que nos conocimos! No creas que voy a olvidarme de nuestras fechas.
+
+Se rio y apoyó la frente contra la suya.
+
+**Kōko:** —Siempre me han dicho que soy demasiado intensa. Mitsuo se quejaba constantemente de eso. Y ahora resulta que mi novio me dice que precisamente eso le gusta de mí.
+
+Volvieron a sus platos, aunque para entonces el curry se había enfriado.
+
+**Kōko:** —¡Nuestra primera declaración de amor frente a dos platos de comida instantánea! Esto no estaba en ninguno de mis planes románticos.
+
+Pasaron el resto de la tarde juntos. Kōko se interesó por las figuras de la vitrina y acabaron viendo un programa de televisión antes de que ella regresara a casa.
+
+---
+
+*Viernes, 9 de abril de 2010. 19:25. Residencia de la familia Kaga.*
+
+Después de terminar su jornada laboral, Rubén se reunió con Kōko y ambos se dirigieron a la residencia familiar.
+
+Durante el trayecto, ella se mostró considerablemente más nerviosa que en sus encuentros anteriores.
+
+**Kōko:** —Papá puede ser bastante directo. Y mamá se dará cuenta enseguida si intento ocultarle algo. Pero no quiero que tengas que fingir ser alguien diferente para agradarles.
+
+Al llegar, Kōko abrió la puerta y anunció su presencia.
+
+**Kōko:** —¡Mamá, papá! ¡Ya estamos aquí!
+
+Su madre salió a recibirlos. Miró a su hija y después al hombre que la acompañaba. La diferencia de edad era evidente.
+
+**Madre de Kōko:** —Buenas noches. Bienvenido a nuestra casa. Kōko nos ha hablado mucho de usted.
+
+**Ifyum:** —Buenas noches. Muchas gracias por invitarme.
+
+El padre apareció unos instantes después, saludó cortésmente a Rubén y los condujo al comedor.
+
+**Padre de Kōko:** —Me alegra que haya aceptado venir. Mi hija parece haber tomado una decisión importante en muy poco tiempo.
+
+**Kōko:** —Papá...
+
+**Padre de Kōko:** —Déjame terminar, Kōko. No estoy diciendo que haya tomado una decisión equivocada.
+
+Se volvió hacia Rubén.
+
+**Padre de Kōko:** —Pero quisiera escuchar su versión. ¿Cómo conoció a mi hija? ¿Qué le hizo interesarse por ella?
