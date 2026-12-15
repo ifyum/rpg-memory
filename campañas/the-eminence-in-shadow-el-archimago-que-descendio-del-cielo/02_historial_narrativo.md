@@ -1878,3 +1878,51 @@ No había hostilidad en su voz. Iris estaba acostumbrada a tratar con aristócra
 La princesa sonrió ligeramente.
 
 **Iris:** —Decidme, lord Aurelmont. ¿Qué tendría que ofreceros Midgar para que decidierais quedaros?
+
+## Turno 33
+
+Ifyum enumeró sus condiciones con la misma tranquilidad con la que había hablado de su oficio.
+
+**Ifyum:** —Dinero, tierras, títulos, mujeres... ¿Creéis que vuestros enemigos no me ofrecerían eso y más?
+
+Iris alzó una ceja, particularmente sorprendida por lo último.
+
+**Iris:** —Veo que no sois un hombre de ambiciones modestas.
+
+**Ifyum:** —Imaginad un reino que pudiera ir a la guerra sin tener que preocuparse por esperar la recuperación de sus heridos. Si pudieran sanar inmediatamente, ¿durante cuánto tiempo podrían combatir?
+
+La princesa dejó de sonreír. Volvió la mirada hacia la enfermería, donde los caballeros que acababan de recuperar la salud conversaban animadamente con los médicos.
+
+**Iris:** —Comprendo perfectamente lo que representaría vuestro don para Midgar. Y también lo que significaría que otro reino dispusiera de él.
+
+Cruzó los brazos.
+
+**Iris:** —En cuanto a vuestra primera petición, puedo defender ante mi padre la concesión de tierras, una fortuna y un título adecuado. Respecto a las mujeres, puedo facilitar vuestra entrada en los círculos de la nobleza. Lo que suceda entre vos y las damas que conozcáis dependerá de ambos.
+
+Lo miró con una expresión ligeramente desafiante.
+
+**Iris:** —Aunque me sorprende que un hombre capaz de devolver la juventud necesite la ayuda de la Corona para encontrar esposa.
+
+La princesa se permitió una breve sonrisa antes de recuperar la seriedad.
+
+**Iris:** —Hablaré con mi padre esta misma tarde. Prefiero que escuchéis una propuesta directamente del rey antes de continuar vuestro viaje.
+
+### Palacio real — Al anochecer
+
+Iris presentó a Klaus el informe de los médicos y le explicó las pretensiones del sanador extranjero.
+
+**Klaus:** —¿Tierras y un título? ¿Y qué sabemos de su familia?
+
+**Iris:** —La condesa de Veyrane respalda su parentesco y Lutheran Barnett responde por sus capacidades. Yo misma he presenciado sus tratamientos.
+
+El rey examinó el documento con atención.
+
+**Klaus:** —Eso justifica recibirlo. No significa que debamos entregarle un territorio sin conocer primero sus intenciones.
+
+**Iris:** —Lo comprendo, padre. Pero tampoco podemos tratarlo como a un sanador corriente.
+
+Klaus dejó los informes sobre la mesa.
+
+**Klaus:** —Invitadlo a una audiencia privada. Quiero escuchar sus condiciones personalmente.
+
+Antes de que terminara la jornada, Lutheran recibió una invitación de la Casa Real dirigida a lord Lucien de Aurelmont para la mañana siguiente.
