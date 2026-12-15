@@ -1097,3 +1097,59 @@ Lutheran volvió a levantarse, todavía maravillado por su nuevo cuerpo.
 **Lutheran:** —Si me lo permitís, señor Light, puedo concertar un encuentro con Fenrir. Pero antes debo preguntaros algo. ¿Este rejuvenecimiento es permanente? ¿O volveré a envejecer como cualquier otro hombre?
 
 La demostración había resuelto su problema inmediato. La posibilidad de alcanzar una juventud verdaderamente eterna, sin depender de las Perlas de Diablos, era algo que no estaba dispuesto a pasar por alto.
+
+## Turno 19
+
+**Ifyum:** —Es permanente. Ahora tenéis veinticinco años. Empezáis a contar desde hoy. Dentro de un año tendréis veintiséis, y así sucesivamente.
+
+Lutheran se llevó una mano al rostro. Aquello significaba que no dependía de un encantamiento que pudiera desvanecerse ni necesitaba consumir otra Perla de Diablos para conservar el resultado.
+
+**Lutheran:** —¿Habéis revertido mi envejecimiento sin alterar mis recuerdos?
+
+**Ifyum:** —Exactamente. Existen dos maneras de hacerlo. La primera consiste en acelerar la regeneración del organismo. Con mi magia puedo introducir una enorme cantidad de energía vital en el núcleo de las células y hacer que los tejidos desgastados sean reemplazados por otros nuevos en cuestión de segundos.
+
+Zenon frunció el ceño.
+
+**Zenon:** —¿Células?
+
+**Ifyum:** —Las unidades diminutas que componen vuestro cuerpo. La segunda alternativa es el rebobinado temporal. Leo la huella espiritual del individuo, que conserva el molde de su condición física anterior, y hago que su cuerpo vuelva a ajustarse a ese molde.
+
+Lutheran escuchaba con una atención absoluta. Su experiencia con los artefactos mágicos le permitía comprender parte de la explicación, aunque aquellos conceptos biológicos le resultaban desconocidos.
+
+**Ifyum:** —En resumen, he utilizado una gran cantidad de mi maná para rejuvenecer vuestras células.
+
+El antiguo caballero permaneció pensativo durante unos segundos.
+
+**Lutheran:** —Entonces no habéis detenido el paso del tiempo. Me habéis devuelto los años perdidos. Y, si volviera a envejecer, ¿podría repetirse el procedimiento?
+
+Zenon miró al hombre rejuvenecido y después a Ifyum.
+
+**Zenon:** —Toda nuestra jerarquía gira en torno al acceso a las perlas. Conseguir un asiento en la Mesa Redonda significa obtener privilegios que ningún otro miembro posee...
+
+**Lutheran:** —Privilegios que pierden buena parte de su valor si existe otra forma de obtener juventud.
+
+Zenon guardó silencio. Había perseguido durante años la posibilidad de convertirse en uno de los doce caballeros. La demostración no había eliminado su ambición, pero sí había puesto en duda el camino que había elegido para satisfacerla.
+
+**Zenon:** —Señor Light, antes dijisteis que nos enseñaríais a ser más fuertes. ¿También podríais enseñarnos esa magia?
+
+Lutheran se volvió hacia él, divertido por el cambio de actitud de su antiguo protegido.
+
+**Lutheran:** —Hace apenas unos minutos considerabas una locura abandonar el Culto.
+
+**Zenon:** —¡No he dicho que vaya a abandonarlo!
+
+El instructor apartó la mirada.
+
+**Zenon:** —Pero tampoco soy tan necio como para ignorar lo que acabo de presenciar.
+
+Lutheran volvió a dirigirse a Ifyum.
+
+**Lutheran:** —Debemos considerar otro asunto, mi señor. Mi desaparición como anciano y mi regreso con este aspecto despertarán preguntas en la academia. Incluso mi hija adoptiva, Sherry, tendrá dificultades para reconocerme.
+
+Contempló nuevamente su reflejo, sonriendo.
+
+**Lutheran:** —Aunque debo admitir que es un problema que estoy encantado de tener.
+
+Su expresión se tornó seria.
+
+**Lutheran:** —Si vuestra intención es convertir al Culto en Light Garden, puedo presentaros ante Fenrir. Pero preferiría hacerlo cuando vos lo dispongáis. No tengo intención de volver a poner mi futuro en manos de la Mesa Redonda.
