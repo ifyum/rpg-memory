@@ -847,3 +847,19 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md: 645bec5666ecd05902f088d385d12387344a490c → 995c0ce63690fac8951cab5566e03168d5c9bc6c; commit a4e5897a8e20fa430520fa94766e14cb75761033; relectura exacta true.
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md: c94a0385b0db738b2e64780475d55e41a7163bb5 → f8f1d9ea26b7e2fbf9043fe8708df8dbee75dfc3; commit d38779b49bc4afc5f5b75e6f04ae1df704447647; relectura exacta true.
 Persistencia: VERIFICADA.
+
+## Turno 34 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 11, noche, comedor privado del palacio.
+Normas enumeradas y recuperadas en esta ejecución; visualización selectiva de encabezados, textos completos previamente disponibles en conversación con SHA coincidentes:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (últimos 600 caracteres); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (17500–21200 caracteres); historial 39aa366aa2277ffb0e780e847fa1dd048bf1f637 (últimos 3300 caracteres); estado 995c0ce63690fac8951cab5566e03168d5c9bc6c; modificaciones f8f1d9ea26b7e2fbf9043fe8708df8dbee75dfc3; auditoría a8722b5a3c43b4453270efea49403a8d20e81801.
+Búsqueda web ejecutada: «The Eminence in Shadow Klaus Midgar Iris Alexia political arranged marriage Zenon light novel volume 1». Extractos realmente devueltos: https://the-eminence-in-shadow.fandom.com/wiki/Klaus_Midgar (Klaus Midgar, rey y padre de Iris y Alexia, capacidad política); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (Iris, hija de Klaus, caballera); https://the-eminence-in-shadow.fandom.com/wiki/Alexia_Midgar/Chronology (compromiso concertado con Zenon); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Relationships (rechazo de Alexia a su futuro impuesto); https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 (debut de familia y Zenon). Solo extractos secundarios, no lectura completa ni norma sucesoria o matrimonial concreta confirmada. Ausencia de compromiso anunciado de Iris se mantiene como antecedente de campaña, no prueba exhaustiva. Cena, traslado de audiencia, propuesta condal y posibilidad dinástica son originales, no concesiones. No se introduce a Alexia como candidata ni se establece compromiso. GATE A: recuperación y búsqueda efectiva, contraste con continuidad, visualización selectiva indicada.
+Escrituras:
+- 02_historial_narrativo.md: 39aa366aa2277ffb0e780e847fa1dd048bf1f637 → 4b858f30043b8b8475e76ef8d2ccab2f23791ddd; commit b60010d137288b88d987e903063da40c629a6253; relectura exacta true.
+- 03_estado_continuidad.md: 995c0ce63690fac8951cab5566e03168d5c9bc6c → 2806d3c4867c8a7c23428c8c321ad7a41a7510f5; commit 980b7aa81ec32339024418e11b959c2b4f935017; relectura exacta true.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
