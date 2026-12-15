@@ -157,3 +157,29 @@ Saki permaneció al lado de ellas, escuchando en silencio. Aoi reparó en el pla
 **Miyu:** —Entonces quizás conozcas alguna novela interesante. Últimamente no encuentro nada que me guste.
 
 Mientras cruzaban hacia el edificio contiguo, Saki comenzó a hablarles, todavía con cierta timidez, sobre los libros que había leído durante las vacaciones.
+
+<!-- Turno 5 -->
+
+Rubén intervino antes de que las chicas continuaran hablando de libros.
+
+**Rubén:** —Me falló el japonés. Me refiero a Saki. ¿Saben cómo le gustan los chicos a ella?
+
+**Aoi:** —¿A Yoshida? La conocimos hoy, igual que tú.
+
+Miyu negó con la cabeza.
+
+**Miyu:** —No tengo idea.
+
+Saki se quedó unos segundos en silencio al escuchar su nombre.
+
+**Saki:** —Yo... tampoco lo sé. Nunca he pensado mucho en eso.
+
+Aoi miró a Saki y luego a Rubén.
+
+**Aoi:** —Bueno, ya tendremos tiempo para conocernos durante el curso.
+
+Al llegar al edificio contiguo, Miyu encontró por fin el letrero de la biblioteca. Dentro, una profesora organizaba los formularios de préstamo y varios alumnos esperaban instrucciones.
+
+**Saki:** —Ahí está. Tenemos que anotar el nombre de la profesora encargada, ¿verdad?
+
+Consultó la hoja de actividades y se acercó al mostrador.
