@@ -7,3 +7,6 @@ El jugador solicita mayor fidelidad canónica y no inventar una vida social para
 
 ## Reiteración de fidelidad canónica — 2026-12-15, después del turno 16 (sin avance narrativo)
 El jugador exige respetar la personalidad de Saki según la sección 7 del prompt maestro. Evitar atribuirle rasgos, experiencias o evolución psicológica sin respaldo. Sus intervenciones deben reflejar su timidez, inseguridad, escasa experiencia social y dificultad de expresión, con lenguaje corporal y diálogos acordes. Distinguir las características verificadas de las reacciones originales a Rubén, sin presentar estas últimas como hechos canónicos. Se mantienen la autonomía de los personajes, la adaptación no sexual y las demás reglas vigentes. No se reescribe el turno 16 ni se avanza la cronología en esta consulta administrativa.
+
+## Corrección de escena — turno 17, 2026-12-15
+Por petición expresa del jugador, se sustituye la reacción verbal posterior al beso del turno 16 por una reacción silenciosa y de sobresalto; no inicia conversación sobre el beso. El turno 17 contiene la versión vigente y la continuación hasta la salida del instituto. El silencio no establece consentimiento ni atracción. El jugador invita a Saki a salir después de clase; su respuesta es una escena original, no un hecho canónico. Se conserva el registro anterior como versión reemplazada.
