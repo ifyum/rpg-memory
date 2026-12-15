@@ -599,3 +599,30 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 9ca6127ddb84188dbe5e4548004f8b7d0506fb0d; nuevo 158663b82aacfe135938aaaea85bd77321492de3; commit 4a3cea6ba42bedb65658d6f8c21977004fa7cfa9.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Turno 24 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, noche, instalación local del Culto, academia y Shadow Garden.
+Normas enumeradas y recuperadas por conector, mismas versiones que las leídas en turno anterior; visualización selectiva en este turno:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea (completo); 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 3800–8500 caracteres); 02_historial_narrativo.md 6c93028961970731b392c1d977a0302ba099d70f (últimos 3500 caracteres); 03_estado_continuidad.md 158663b82aacfe135938aaaea85bd77321492de3; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md a35ba4b91a13b53fc678cbf204f3cd4ddbc4c097.
+Búsquedas efectivamente ejecutadas:
+- The Eminence in Shadow Eye of Avarice Lutheran Barnett magic absorption possession Cid control magic light novel
+- The Eminence in Shadow Fenrir Lutheran Barnett Cult of Diablos light novel characters
+Fuentes recuperadas, con hechos respaldados por extractos:
+- https://the-eminence-in-shadow.fandom.com/wiki/Eye_of_Avarice — Eye of Avarice: artefacto descubierto por Lutheran, investigación de cura con Lukreia y Sherry, absorción mágica. Apertura directa devolvió error de acceso.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett/Chronology — Lutheran Barnett - Chronology: artefacto guardado en base de Zenon, confiscación posterior al secuestro de Alexia; no se adelantan dichos sucesos.
+- https://the-eminence-in-shadow.fandom.com/wiki/Artifacts — Artifacts: origen antiguo y capacidad de absorber magia.
+- https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 — Light Novel - Volume 1: refinamiento de control mágico de Cid.
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — Lutheran Barnett: enfermedad y perfeccionamiento marcial.
+- https://the-eminence-in-shadow.fandom.com/wiki/Sherry_Barnett — Sherry Barnett: hija adoptiva de Lutheran, investigadora.
+- https://shadow-garden.jp/1st/story/ — sitio oficial del anime, abierto efectivamente, episodio 9 confirma dispositivo de Sherry que neutraliza Ojo; episodio 7 confirma control mágico mediante artefacto en suceso posterior. No se trasladan esos acontecimientos al presente.
+No se leyó el volumen íntegro. Explicación de Ifyum sobre tolerancia, compresión, rejuvenecimiento y entrenamiento es teoría mágica original del jugador. La corrección de Lutheran distingue desarrollo de investigación de creación del artefacto antiguo. Solicitud de Zenon, oferta de artefacto, preocupación de Sherry y reunión de Shadow son desarrollos originales. No se impone aceptación de Zenon ni transferencia material. GATE A: consultas de GitHub y web realizadas, con visualización selectiva y limitación de acceso anotadas.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 6c93028961970731b392c1d977a0302ba099d70f; nuevo 036556345b9afc82ffb03ed8b49f5c86d880cdd7; commit 9c9e17cfc29a254ecf15e3da377e963d3870af02.
+- 03_estado_continuidad.md: anterior 158663b82aacfe135938aaaea85bd77321492de3; nuevo 340125033b2703a6f61dd39dd1c0b516ffc13f51; commit dc82df317a5e73eb4195b841f042e30f3abbcd58.
+- 04_modificaciones.md: no aplica, principios de magia expuestos dentro de la historia.
+Persistencia: VERIFICADA.
