@@ -977,3 +977,18 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 705b5043a68e01af9b06bb1211614774040c2ed7; blob 2acad2bb5b8d7fdbe2c4f4f12f528527383ba3bb; commit 2c0b8edcc5856dd16416f7f000f1a86b27f7b02e; relectura VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior f9bd2dc5c90e67ed89e3d29e7f0fd02b5a418a9c; blob 87bfe64026c8bfb86629123e48fa9fc175723d01; commit 147147f32f8fc2f3b9a97c6c47f79e3901afee6a; relectura VERIFICADA.
 01 y 04 sin cambios. Persistencia: VERIFICADA.
+
+## Turno 73 — 2026-12-15
+Campaña BEASTARS — El lobo blanco del norte. Día 50, 16:23, auditorio.
+Normativa enumerada y recuperada en main, versiones coincidentes; extractos iniciales visibles:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto recuperado: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md dc7692943e037d3bc874a29a874d174aca360900 (31,49,55,91); 02_historial_narrativo.md 2acad2bb5b8d7fdbe2c4f4f12f528527383ba3bb (72); 03_estado_continuidad.md 87bfe64026c8bfb86629123e48fa9fc175723d01 (56,57,59,72); 04_modificaciones.md 0290fefc986008e2893382361d4729a3d9e2a55b; 05_auditoria.md 7d15265d5394a59eedd453f1425550bc43172f57.
+Búsqueda web efectiva previa: «Beastars Legoshi Rokume investigation Tem killer season 2 episode 14 15 character». Resultados visibles: https://beastars.fandom.com/es/wiki/Episodio_14 (Rokume solicita ayuda para resolver asesinato de Tem); https://beastars.fandom.com/es/wiki/Episodio_15 (Legoshi concentra investigación en miembros del club de teatro); https://beastars.fandom.com/wiki/Episode_15 (Legoshi carece aún de pruebas); https://www.tvguide.com/tvshows/beastars/episodes-season-2/1030192142/ (temporada 2, encargo de Rokume). Extractos de búsqueda consultados, no páginas completas. Revelación parcial y reconocimiento olfativo son elementos de campaña, no se presentan como canon ni prueba objetiva. Se integra susurro, no se revela identidad a Legoshi ni se introduce conocimiento colectivo. GATE A: recuperaciones y búsqueda efectuadas; inspección de normativa en este turno limitada a extractos de versiones coincidentes.
+Escrituras:
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 2acad2bb5b8d7fdbe2c4f4f12f528527383ba3bb; blob 08a9168ac0cb658124df700a478b1702590f0a32; commit b25b536c9fe372ccdce67a485ec5d83342c82576; relectura VERIFICADA.
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 87bfe64026c8bfb86629123e48fa9fc175723d01; blob a0e69242fa14d1d35f4672ed5ea8d83e45d86fa0; commit 354f18e3f1018e0ff1e3b8285c421dc04af7e457; relectura VERIFICADA.
+01 y 04 sin cambios. Persistencia: VERIFICADA.
