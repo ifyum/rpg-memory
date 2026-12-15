@@ -182,3 +182,24 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 4793df759654d90dc34d4a04735543d4c4109743; nuevo a76a4477283df5e28b27e450ef3508f94110fdf2; commit d4f92b3a5bd8e6249ddc98c83d593ffb99335266.
 - 04_modificaciones.md: no aplica.
 Persistencia de escena y estado: VERIFICADA. Sin incidencias de escritura.
+
+## Turno 7 — 2026-12-14
+
+Día 1, media mañana; tejado de edificio comercial, Midgar.
+Normativa enumerada y recuperada en fuentes/:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 3abaea599164616bb677a9cb15d761d654649223; 03_estado_continuidad.md a76a4477283df5e28b27e450ef3508f94110fdf2; 04_modificaciones.md d0ad97febed7a57feb84ef2812b29b63919fe76a; 05_auditoria.md a32fd32c61b9ed0e66870dd161cdef3f201d7d0f.
+Búsquedas ejecutadas:
+- The Eminence in Shadow Iris Midgar official character first princess knight order episode 4 9 academy anime shadow garden
+- site:shadow-garden.jp/1st/ アイリス ミドガル キャラクター
+Resultados: https://shadow-garden.jp/1st/story/ (sinopsis oficial); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (apariencia y uniforme); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar/Chronology (reputación e intervención; apertura directa fallida); https://the-eminence-in-shadow.fandom.com/wiki/Episode_4 (Iris investiga); https://the-eminence-in-shadow.fandom.com/wiki/Episode_8 y https://the-eminence-in-shadow.fandom.com/wiki/Episode_9 (precedentes de intervención y limitaciones de jurisdicción y magia); https://www.crunchyroll.com/es/games/eminenceinshadow (referencia oficial complementaria, apertura con contenido limitado). No se afirma lectura íntegra de novela ligera. Reacción concreta de Iris y espera son originales; ascenso mágico es interpretación de acción del jugador. No se adelanta Orden Carmesí.
+GATE A: lectura y búsqueda efectuadas; continuidad contrastada.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 3abaea599164616bb677a9cb15d761d654649223; nuevo f7e9b76bcf40b39b56bbce0d3ff8ee3fac7bb82c; commit 9a214866ff2d5fab1f27b8e0de62ecfe5a2dcba9.
+- 03_estado_continuidad.md: anterior a76a4477283df5e28b27e450ef3508f94110fdf2; nuevo 25c19ec412b2a13b4ef6e0298929e76089caba69; commit 5ac36560dce42ce33c5f96ecdd8582c4c513b35d.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA. Incidencia menor de apertura de fuente secundaria, información disponible en resultados de búsqueda.
