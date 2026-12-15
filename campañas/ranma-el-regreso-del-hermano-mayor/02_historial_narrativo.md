@@ -1143,3 +1143,89 @@ Cuando se cerró la puerta, Ranma se acercó a su hermano.
 Desde la cocina, Kasumi llamó a Ifyum.
 
 **Kasumi:** —Ifyum-san, ¿podría dejar la cesta aquí, por favor? Y después le enseñaré su habitación.
+
+### La primera noche en casa
+
+**Ifyum:** —Da miedo, ¿no, Ranma? Ojalá hubiera estado siempre así. El viejo no habría hecho tantas estupideces.
+
+Ranma soltó una carcajada.
+
+**Ranma:** —¡Para empezar, jamás habríamos ido a Jusenkyo!
+
+**Nabiki:** —Qué lástima. Nos habríamos perdido al panda más perezoso de Japón.
+
+Ifyum llevó la cesta a la cocina y la dejó sobre la encimera, donde Kasumi le indicó.
+
+**Kasumi:** —Muchas gracias. Venga, le enseñaré su habitación.
+
+La habitación era sencilla, con suelo de tatami, un armario empotrado, un escritorio bajo y una ventana orientada hacia el jardín. Kasumi había colocado ropa de cama limpia y la maleta de Ifyum junto al armario.
+
+**Kasumi:** —Espero que esté cómodo aquí.
+
+**Ifyum:** —Está muy bien, gracias.
+
+**Kasumi:** —Mi habitación está al final del pasillo. Si necesita algo, puede llamarme.
+
+Kasumi regresó a la cocina y dejó que Ifyum se instalara tranquilamente.
+
+***
+
+*18:45. Salón de la residencia Tendō.*
+
+La cena transcurrió con bastante más tranquilidad de la que Ranma estaba acostumbrado a disfrutar. Sin Genma al otro lado de la mesa, por primera vez en semanas podía comer sin que alguien intentara apoderarse de su pescado.
+
+**Ranma:** —¡Esto sí que es vida!
+
+**Akane:** —No hables con la boca llena.
+
+**Ranma:** —¡Ahora pareces mi madre!
+
+**Akane:** —¡¿Qué has dicho?!
+
+Kasumi dejó otro cuenco de arroz delante de Ifyum.
+
+**Kasumi:** —¿Le gusta la comida?
+
+**Ifyum:** —Mucho. Después de tantos años fuera, echaba de menos una buena cena japonesa hecha en casa.
+
+Kasumi sonrió, satisfecha.
+
+Nabiki dejó los palillos sobre su plato.
+
+**Nabiki:** —Por cierto, esta tarde una vecina me preguntó si era verdad que vamos a reabrir el dojo. Tiene un hijo interesado en aprender artes marciales.
+
+**Sōun:** —¡Nuestro primer discípulo!
+
+**Nabiki:** —Todavía no, papá. Solo preguntó.
+
+**Ifyum:** —Es un buen comienzo. Le avisaremos cuando tengamos las inscripciones preparadas.
+
+Sōun se emocionó de todas formas.
+
+***
+
+*20:10. Dojo Tendō.*
+
+Después de cenar, Ranma apareció en el dojo con su ropa de entrenamiento. Había pasado buena parte de la tarde recordando el combate de aquella mañana.
+
+**Ranma:** —Oye, hermano. Antes de que llegara mamá quería preguntarte algo.
+
+Se sentó frente a Ifyum.
+
+**Ranma:** —Durante nuestro entrenamiento sentí una energía extraña. No se parecía a nada de lo que me ha enseñado el viejo. ¿Es una técnica que aprendiste en tus viajes?
+
+Akane, que había entrado para realizar su entrenamiento habitual, se detuvo al escuchar la pregunta.
+
+**Akane:** —Yo también la sentí. Hasta las puertas del dojo temblaron.
+
+Ranma sonrió, incapaz de ocultar su entusiasmo.
+
+**Ranma:** —¿Podrías enseñarme a hacer eso?
+
+***
+
+En algún lugar de Tokio, un viajero exhausto desplegaba un mapa por tercera vez aquella tarde. Llevaba varios días intentando localizar el instituto Furinkan.
+
+**Viajero:** —¡Esta vez seguro que voy en la dirección correcta!
+
+El cartel de la estación indicaba que acababa de alejarse nuevamente de Nerima.
