@@ -1016,3 +1016,47 @@ Kōko se dispuso a responder, pero su madre intervino.
 El padre dirigió nuevamente la mirada hacia él. Su tono seguía siendo educado, aunque había perdido la ligereza de unos instantes antes.
 
 **Padre de Kōko:** —Entiendo que fue ella quien tomó la iniciativa para conocerlo. Pero usted tiene treinta y seis años y mi hija acaba de comenzar la universidad. Quisiera saber qué espera de esta relación.
+
+Rubén dejó los cubiertos sobre la mesa y miró directamente al padre de Kōko.
+
+**Ifyum:** —Entiendo lo que insinúa. Que quizá me esté aprovechando de ella porque es joven. Pero quiero casarme con su hija y tener hijos. Aunque primero quiero que tengamos una casa y que ella termine sus estudios. Voy en serio con su hija.
+
+Kōko se quedó inmóvil. Miró a Rubén con una expresión de absoluta sorpresa.
+
+**Kōko:** —¿Casarnos...?
+
+Su madre observó la reacción de su hija. El padre, por su parte, se tomó unos segundos antes de responder.
+
+**Padre de Kōko:** —Bien. Me alegra escuchar que considera importantes sus estudios. Pero hace apenas cuatro días que se conocen. ¿Ya han hablado los dos de ese futuro?
+
+**Kōko:** —¡Yo quiero casarme con él!
+
+**Madre de Kōko:** —Kōko, deja que termine.
+
+**Kōko:** —¡Pero es exactamente lo que quiero! Terminar la universidad, casarme y formar una familia con él.
+
+La joven tomó la mano de Rubén debajo de la mesa. La posibilidad de que él imaginara un futuro a su lado la había emocionado visiblemente.
+
+**Padre de Kōko:** —No he dicho que me oponga. Lo que quiero es que comprendan la diferencia entre tener una intención y estar preparados para llevarla a cabo.
+
+Bebió un poco de agua.
+
+**Padre de Kōko:** —Si dentro de cuatro años sigue pensando lo mismo, esta conversación tendrá otro significado. Por ahora, me gustaría conocerlo mejor.
+
+La madre asintió.
+
+**Madre de Kōko:** —También quisiera que Kōko aprendiera a desenvolverse por sí misma. No es precisamente una muchacha acostumbrada a encargarse de una casa.
+
+**Kōko:** —¡Estoy aprendiendo a cocinar!
+
+Su padre arqueó una ceja.
+
+**Padre de Kōko:** —¿Desde cuándo?
+
+**Kōko:** —Desde ayer.
+
+Por primera vez durante la cena, ambos padres se rieron. Kōko hizo un mohín y apretó la mano de su novio.
+
+**Padre de Kōko:** —En cuanto a usted, Rubén, ¿su intención es establecerse definitivamente en Japón? ¿O contempla regresar algún día a Chile con su familia?
+
+La pregunta tenía ahora un carácter más práctico. Si aquel hombre realmente pensaba formar una familia con su hija, su futuro profesional y su lugar de residencia también eran importantes.
