@@ -1145,3 +1145,20 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md 34c3d9b43894ae48a24d0dae2a57c971974a6770 → 5994af65002106f969daf8beff24dac53ba69350; commit 8f40671df0a541edac90b16c3b5fe6c17843d8fd.
 - 04_modificaciones.md a73191c393362ab46eb82411192b2f2114840c2e → 4a25551796fefdc424a1da4b907670476ec51410; commit cbc25a0a989eec55cecb0b358e469266f31bd004.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Turno 53 — 2026-12-15
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Días 24–30, Valdrec, academia y palacio.
+Normativa recuperada tras enumeración de fuentes:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; prompt 83e26879489ce8fb4324e87755e0d13c641cf06a; historial c2be50c25780930f299072306bf115a51417f2fa (turno 52, continuidad reciente); estado 5994af65002106f969daf8beff24dac53ba69350; modificaciones 4a25551796fefdc424a1da4b907670476ec51410; auditoría 5213036d1149b16164ebdf0b022b643d0d848df4. Archivos recuperados por conector y extractos pertinentes.
+Búsquedas efectivas: «The Eminence in Shadow light novel volume 1 Cid Alexia fake relationship Zenon Griffey kidnapping chronology» y «The Eminence in Shadow official episode 3 4 Alexia Cid Zenon kidnapping synopsis». Extractos: https://the-eminence-in-shadow.fandom.com/wiki/Alexia_Midgar/Chronology (turn362695search1, relación fingida y oposición a Zenon); https://the-eminence-in-shadow.fandom.com/wiki/Light_Novel/Volume_1 (turn362695search2, arco académico); https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey (turn362695search6, papel original en secuestro); https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos/Chronology (turn362695search10); https://www.primevideo.com/-/es_419/detail/0FWGP8L50T23MID49A18AI2D9I?tr=pf (turn362695search17, sinopsis de apuesta y noviazgo). Se consultaron extractos, no texto completo de novela ni PDF. Canon adaptado: empieza relación fingida; no se ejecuta secuestro original ni se fuerza traición de Zenon porque su lealtad y suspensión de investigaciones son divergencias. Días 24–30 son calendario propio, no fechas oficiales de la obra. Presión de superiores y obras son originales. Investidura confirmada día 15; compromiso matrimonial no formalizado según turnos 50–52.
+GATE A: recuperación y búsqueda realizadas con limitaciones indicadas.
+Escrituras verificadas por relectura exacta y SHA:
+- 02_historial_narrativo.md c2be50c25780930f299072306bf115a51417f2fa → 7e6d34d6824cf3a031a1f3d2d2972d05c31e0aad; commit 8ed23a695f0985ba22bb0859c6f111986dbf4ce4.
+- 03_estado_continuidad.md 5994af65002106f969daf8beff24dac53ba69350 → cc3c6614328e8f5eb631d2ce46e492462e45fa90; commit 63e87a5ab47515ddfe22993f4a135be67b670dfd.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
