@@ -665,3 +665,30 @@ Escrituras verificadas por relectura exacta:
 - 03_estado_continuidad.md: anterior 0dd7c0d6f90e610ef1e181e696c4b2b7e3903371; nuevo 93f6edd3d26d5115fc455526799cdc3df1adcf9f; commit 4ab5a270d9d2b4698863baae524c28407ea7d387.
 - 04_modificaciones.md: no aplica.
 Persistencia: VERIFICADA.
+
+## Turno 27 — 2026-12-14
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 1, noche avanzada, instalación local y residencia Barnett.
+Normas enumeradas y recuperadas por conector; visualización selectiva de encabezados, mismas versiones consultadas anteriormente:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto: campañas/README.md 2c234b3449366f2ad13f56b547788ef2f0d7aeea; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a (extracto 17500–21000); 02_historial_narrativo.md 09101b1282cc4166d99fc831843700f88d865fa7 (últimos 2400 caracteres); 03_estado_continuidad.md 93f6edd3d26d5115fc455526799cdc3df1adcf9f; 04_modificaciones.md 1d76a1606e5dec2d4d6c4c6c6b5bc6644595204f; 05_auditoria.md ebb4a17a808815f972d5d2c833ecc4e511f0538e.
+Búsquedas web efectivamente ejecutadas:
+- The Eminence in Shadow Lutheran Barnett Zenon Griffey noble family Sherry adoptive father Midgar light novel
+- The Eminence in Shadow Midgar nobles academy foreign noble Rose Oriana
+Resultados consultados mediante extractos recuperados:
+- https://the-eminence-in-shadow.fandom.com/wiki/Lutheran_Barnett — Lutheran Barnett: subdirector de academia y padre adoptivo de Sherry.
+- https://the-eminence-in-shadow.fandom.com/wiki/Sherry_Barnett — Sherry Barnett: investigadora, hija adoptiva, desconoce afiliación de su padre al Culto en canon.
+- https://the-eminence-in-shadow.fandom.com/wiki/Sherry_Barnett/Chronology — relación familiar y trato posterior con princesas.
+- https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey — Zenon Griffey: espadachín reconocido de Orden de Caballeros de Midgar.
+- https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Academy_for_Dark_Knights — academia recibe estudiantes extranjeros y nobles.
+- https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom — presencia e influencia clandestina del Culto.
+No se leyó íntegramente la novela ni se verificó un procedimiento canónico de reconocimiento de nobleza extranjera o títulos concretos de Zenon/Lutheran. Se mantiene la propuesta política como investigación pendiente. La aceptación de Zenon es interpretación directa de la frase del jugador. El regreso de Lutheran, explicación a Sherry, reacción familiar y propuestas son originales. Se conserva memoria del incidente público y no se afirma alteración efectiva de documentos ni reconocimiento legal automático.
+GATE A: recuperación y búsqueda efectuadas, con visualización selectiva y límites de fuentes indicados.
+Escrituras verificadas por relectura exacta:
+- 02_historial_narrativo.md: anterior 09101b1282cc4166d99fc831843700f88d865fa7; nuevo 0830fc8fe3eb37cba0fe692c4da7a35b1747ab44; commit 8b08300f229d801a0de862d192b321bd657a19a7.
+- 03_estado_continuidad.md: anterior 93f6edd3d26d5115fc455526799cdc3df1adcf9f; nuevo 1748919e586e2789ff580bc30b049aee78c90399; commit 20ed174c7d397470539cccfd6dab6127a614c5f9.
+- 04_modificaciones.md: no aplica.
+Persistencia: VERIFICADA.
