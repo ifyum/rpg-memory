@@ -719,3 +719,39 @@ GATE A: APROBADO. Se investiga información pertinente antes de comunicar visió
 - 04_modificaciones.md: no aplica, acción narrativa compatible con prompt y modificaciones vigentes. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 19 — Las consecuencias de una visión
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 2–4/08/1349, Bayam, Backlund, Trier y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; campaña confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt recuperado, ritmo, mundo autónomo, saltos y registro revisados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 225247782f4a5d5048d898ef937d41a5c40e7630; historial recuperado, turno 18 revisado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 026d5a31a5e3670f825492c3ece4d34bbba78a31; continuidad vigente revisada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 404f5831a8a157cbb3e07e7caa249be7924029da; modificaciones autorizadas revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 98bdd74329982a0601824d9c40738052d7ed6582; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Bayam Rorsted colony port Bayam Loen 1349
+- site:lordofmysteries.wiki.gg/wiki/Intis_Republic Trier Intis republic capital church Eternal Blazing Sun steam 1349
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown August 1349 Klein Tingen timeline
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Bayam (Bayam colonia de Loen en época pertinente); https://lordofmysteries.wiki.gg/wiki/Trier (capital de Intis y contexto artístico); https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown y https://lordofmysteries.wiki.gg/wiki/Timeline (Klein en Tingen y trayectoria del volumen en agosto). Los investigados, Mariel, Céleste, cuadro y reuniones de Iglesia de Ifyum son elementos originales; no hechos canónicos literales. 
+
+### Coherencia
+GATE A: APROBADO. Se corrige ritmo, resuelve consecuencias autónomas sin otra intervención divina, muestra avance de comunidad y caso pendiente. Mariel no conoce nombre ni se convierte; Elias confirma por decisión propia su fe, Gideon aporta £1, nuevo total £6. Nueva plegaria abierta de Trier, figura y origen sin determinar; se detiene ante decisión real de Ifyum. Canon no se altera.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 225247782f4a5d5048d898ef937d41a5c40e7630; blob resultante b06a99c1ec2e339f79309354ecc9a28d6317616b; commit 2728dcd08a90a6200a3fbf04414459981cbc192e; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 026d5a31a5e3670f825492c3ece4d34bbba78a31; blob resultante e27282e48a3b34aecd2d1ab531562fe149e3b098; commit 780354707806207da853826176836ed5b28c39b2; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 404f5831a8a157cbb3e07e7caa249be7924029da; blob resultante 18185a14ed810fbbc0509af3ef84f3f1b80d4006; commit 49725c9a704d6a7a49f34bdb29e58bac23672694; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
