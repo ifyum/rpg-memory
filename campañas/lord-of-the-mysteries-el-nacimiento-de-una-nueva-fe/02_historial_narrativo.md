@@ -1047,3 +1047,75 @@ El reloj seguía en posesión de Gideon y bajo la restricción temporal que Ifyu
 La deidad conservaba sus reservas prácticamente completas y disponía ahora de información suficiente para decidir qué hacer con el reloj y con la solicitud del anticuario.
 
 Gideon todavía aguardaba su respuesta.
+
+---
+
+### La advertencia divina
+
+*18 de julio de 1349, por la noche.*
+
+Ifyum respondió finalmente a la plegaria del anticuario.
+
+**Ifyum:** —Gideon, lo que tienes en tu poder es un artefacto sobrenatural. Contiene la característica de un Beyonder de Secuencia 4. No es algo que debas vender a un desconocido.
+
+El anticuario se estremeció al escuchar aquella voz.
+
+**Ifyum:** —El hombre que te ofreció cien libras trabaja para otro individuo llamado Silas Morrow. Busca el poder que contiene el reloj. Si no consigue comprarlo, podría intentar obtenerlo por otros medios. Acude a la policía y haz que sus especialistas recojan el objeto. No lo entregues a esos hombres.
+
+**Gideon:** —¡Pero las autoridades podrían acusarme de lo que le ocurrió al muchacho!
+
+**Ifyum:** —Es mejor que respondas por tus errores ante las autoridades a que pongas tu vida en manos de alguien que solo quiere apoderarse del reloj.
+
+Gideon permaneció unos segundos en silencio. Después tomó su abrigo y salió de su establecimiento.
+
+---
+
+### Una negociación diferente
+
+*19 de julio de 1349, Backlund.*
+
+La denuncia de Gideon llegó a los especialistas de la Iglesia de la Diosa de la Noche Eterna: los Nighthawks, una división de Beyonders encargada de investigar acontecimientos sobrenaturales.
+
+Al conocer el relato de Thomas y examinar la pieza, confirmaron que el reloj poseía una influencia extraordinariamente peligrosa. Solicitaron la intervención de un responsable de mayor rango y el artefacto quedó bajo custodia de la Iglesia.
+
+Pero Harrow desconocía aquel acontecimiento.
+
+Tal como había anunciado, regresó a la tienda.
+
+**Harrow:** —Espero que haya reconsiderado mi oferta.
+
+**Gideon:** —Ya no tengo el reloj. Lo he entregado a las autoridades.
+
+El semblante del visitante cambió de inmediato.
+
+**Harrow:** —¿Qué ha hecho?
+
+**Gideon:** —Era peligroso. No deseaba conservarlo.
+
+Harrow lo agarró violentamente del cuello de la camisa y lo empujó contra el mostrador.
+
+**Harrow:** —No tiene ni idea de lo que acaba de hacerme perder, imbécil. ¿A quién se lo entregó?
+
+Gideon palideció. La cortesía del día anterior había desaparecido por completo.
+
+Antes de que pudiera responder, varias voces resonaron en el establecimiento. Los agentes que todavía investigaban la denuncia intervinieron y el enfrentamiento terminó con Harrow detenido.
+
+En el curso de los acontecimientos, Gideon comprendió que la amenaza de Ifyum no había sido una exageración.
+
+---
+
+### Consecuencias
+
+La Iglesia abrió una investigación sobre el origen del artefacto, la desaparición temporal de Thomas y las personas interesadas en adquirirlo. El anticuario tendría que prestar declaración sobre su participación en el incidente.
+
+Silas Morrow, por su parte, descubriría que su intermediario no había regresado. La característica que necesitaba se encontraba ahora en manos de una Iglesia ortodoxa.
+
+No había recibido ninguna advertencia de Ifyum.
+
+Aquella noche, Gideon volvió a dirigir una plegaria al dios que lo había aconsejado.
+
+**Gideon:** —Gracias, señor Ifyum. Si hubiese conservado ese reloj, no sé qué me habría hecho ese hombre.
+
+En el Santuario de la Transformación, Ifyum recibió sus palabras. El reloj había sido retirado de la circulación y el anticuario seguía con vida.
+
+Sin embargo, la ambición de Silas Morrow no había desaparecido con el arresto de su intermediario.
