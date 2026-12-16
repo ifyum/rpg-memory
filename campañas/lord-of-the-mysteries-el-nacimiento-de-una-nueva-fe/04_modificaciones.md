@@ -21,3 +21,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 14
 - Ifyum solicita a Gideon expresamente que, a cambio de la ayuda recibida, difunda su nombre y comience a realizar donaciones para fundar su iglesia. Es un compromiso particular aceptado por Gideon, no cuota o condición universal de acceso a ayuda, ni doctrina general obligatoria. Se permite registrar económicamente las donaciones voluntarias efectivamente entregadas; conservar separadas del poder divino. No se fija cuantía ni frecuencia por orden divina.
+
+
+## 16/12/2026 — Turno 15
+- Corrección de diálogo y continuidad del turno 14 autorizada por jugador: Ifyum no dice a Gideon el nombre del acompañante ni identifica por nombre a los Nighthawks; menciona únicamente que acudirán las autoridades. Se registra la acción como hacer sonar su alerta, sin explicación añadida de mecanismo. Los Nighthawks son división de la Iglesia de la Diosa de la Noche Eterna que opera clandestinamente, con cobertura policial o de seguridad; no revelar su identidad o existencia a civiles sin justificación. No cambiar conocimiento del narrador, de agentes o de personajes ya informados por fuentes legítimas. Se corrige el historial a solicitud expresa; auditoría anterior preservada y rectificación documentada.
