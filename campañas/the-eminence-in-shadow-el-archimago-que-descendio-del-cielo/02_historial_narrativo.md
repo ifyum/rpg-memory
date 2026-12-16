@@ -3874,3 +3874,43 @@ La princesa hizo una breve pausa.
 **Iris:** —Quiero conocer también esa parte de vuestro trabajo. No solamente aprender a manejar mejor mi espada. Enseñadme qué habéis descubierto sobre la magia de este mundo y qué os queda por descubrir.
 
 Por primera vez desde que había entrado en la base, Iris contempló las instalaciones con el interés de alguien que podía llegar a trabajar allí, no únicamente con la cautela de una visitante.
+
+## Turno 96
+
+### Día 40 — Light Garden, recinto de entrenamiento
+
+**Ifyum:** —Bueno, hay algo curioso. ¿Sabéis que los mundos pueden chocar entre sí y dar lugar a uno completamente distinto?
+
+Iris arqueó una ceja. Fenrir interrumpió momentáneamente su entrenamiento.
+
+Ifyum extendió la mano y proyectó varias esferas luminosas que flotaron ante ellos, cada una de un color diferente.
+
+**Ifyum:** —Existen mundos paralelos. Este mundo ocupa un plano de existencia, mientras que otros ocupan planos diferentes. Pensad en lo que se dice cuando alguien muere y va al cielo. Imaginad que, de repente, el cielo y la tierra comenzaran a ocupar el mismo espacio.
+
+Dos de las esferas se aproximaron lentamente hasta superponerse. En la zona de contacto, sus colores comenzaron a mezclarse.
+
+**Iris:** —¿Estáis diciendo que podrían llegar a comunicarse?
+
+**Ifyum:** —Exactamente. Existen innumerables mundos que se desplazan alrededor de un punto común cuya naturaleza todavía desconocemos. Cuando dos de ellos entran en contacto, pueden aparecer brechas que permiten el intercambio de materia, seres vivos e incluso energía mágica. Aunque después se separen, la influencia que ejercieron el uno sobre el otro puede perdurar.
+
+Ifyum señaló una esfera que inicialmente carecía de luz y que, tras entrar en contacto con otra, comenzó a brillar.
+
+**Ifyum:** —Según las investigaciones realizadas sobre vuestro mundo, hace aproximadamente diez millones de años no existía aquí la magia. Una colisión dimensional habría introducido una enorme cantidad de maná y transformado el entorno. Incluso algunas de las criaturas que habitan estas tierras podrían tener su origen en otros mundos.
+
+Fenrir contempló la proyección con renovado interés.
+
+**Fenrir:** —El Culto lleva mucho tiempo interesado en la existencia de esos reinos. Pero jamás ha llegado a comprender todos sus misterios.
+
+**Iris:** —Entonces, ¿es posible que esas colisiones vuelvan a producirse?
+
+**Ifyum:** —Sí. No sabemos cuántos mundos existen, ni cuándo podrían coincidir. Precisamente por eso resulta tan interesante investigar este fenómeno.
+
+Las esferas continuaron girando. Iris permaneció observándolas en silencio, hasta que una asociación inesperada le hizo levantar la vista.
+
+**Iris:** —El día que aparecisteis en la Academia, descendisteis del cielo en aquella columna de luz. Nunca llegamos a comprender cómo habíais llegado hasta allí.
+
+Fenrir dirigió también su atención hacia el archimago.
+
+**Iris:** —Decidme, Ifyum... ¿tenía vuestra aparición alguna relación con esos otros mundos?
+
+La pregunta quedó suspendida en el recinto. Hasta aquel momento, la princesa había conocido numerosas facetas del poder de su prometido, pero aquella explicación abría una posibilidad completamente nueva acerca de su procedencia.
