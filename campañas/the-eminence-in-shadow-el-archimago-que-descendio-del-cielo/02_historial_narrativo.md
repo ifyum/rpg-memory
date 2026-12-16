@@ -3576,3 +3576,35 @@ Depositó su copa sobre la mesa.
 **Iris:** —¿Cómo imagináis nuestra vida después de la boda? No me refiero a las ceremonias ni a las apariencias ante la corte. Quiero saber dónde pensáis vivir y qué esperáis realmente de mí.
 
 Su expresión era seria. Por primera vez aquella tarde, no estaba respondiendo a una provocación, sino poniendo sobre la mesa una cuestión que ambos tendrían que afrontar.
+
+## Turno 88
+
+### Día 40 — Castillo de Valdrec, comedor
+
+Ifyum ladeó la cabeza y esbozó una sonrisa condescendiente, recordando aquel primer encuentro en los tejados de Midgar.
+
+**Ifyum:** —¿Ya habéis dejado de odiarme? Vamos, ¿cuándo dejaréis de odiarme? Yo seré vuestro hombre, ¿lo olvidáis?
+
+Iris reconoció inmediatamente aquella expresión. Era la misma suficiencia con la que el extranjero había despreciado sus habilidades y, semanas después, se había burlado de ella en los jardines del palacio.
+
+**Iris:** —Precisamente. Es muy difícil olvidarlo cuando os empeñáis en recordármelo.
+
+La princesa apoyó las manos sobre la mesa, sosteniéndole la mirada.
+
+**Iris:** —Habéis curado a mis hombres y estáis haciendo prosperar estas tierras. No voy a negar lo que he visto con mis propios ojos. Pero tampoco he olvidado lo que dijisteis sobre mi padre y Midgar.
+
+Su tono se volvió más firme.
+
+**Iris:** —Si de verdad deseáis ser mi esposo, me gustaría poder confiar en que mi familia está a salvo con vos, incluso cuando no estemos de acuerdo.
+
+Iris hizo una pausa.
+
+**Iris:** —Podéis continuar burlándoos de mi esgrima si tanto os divierte. Eso puedo soportarlo. Lo otro es muy distinto.
+
+Se reclinó en el asiento, todavía seria.
+
+**Iris:** —Decidme, ¿vuestra intención es construir una familia conmigo o simplemente asegurar vuestra posición en el reino?
+
+### Mientras tanto — Castillo de Valdrec
+
+Alexia salió con la escolta acordada para visitar los comercios del condado. Había oído hablar de los nuevos talleres durante el recorrido del día anterior y quería conocer lo que ofrecían, sin tener que escuchar otra conversación sobre obligaciones nobiliarias.
