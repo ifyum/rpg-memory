@@ -3712,3 +3712,83 @@ Se levantó de la mesa y se acercó a la ventana.
 Volvió a mirarlo.
 
 **Iris:** —Y ahora, antes de que inventéis otra interpretación de mis palabras, ¿vais a mostrarme esos planes vuestros o tendremos que pasar toda la tarde hablando de vuestro harén?
+
+## Turno 93
+
+### Día 40 — Interior del macizo de Valdrec
+
+**Ifyum:** —Bien. Venid conmigo. Hay una parte de Valdrec que todavía no habéis visto.
+
+Iris lo acompañó fuera del comedor. Poco después, mediante la magia de Ifyum, ambos se encontraban en las dependencias ocultas del macizo.
+
+La princesa se detuvo. Ante ella se extendían galerías excavadas en la montaña, salas de investigación y espacios de entrenamiento. Aquello no era una simple estancia privada del castillo, sino una instalación organizada que había permanecido completamente fuera de su visita oficial.
+
+**Iris:** —¿Todo esto estaba bajo la montaña?
+
+**Ifyum:** —Bienvenida a Light Garden.
+
+Iris volvió la cabeza hacia él.
+
+**Ifyum:** —¿Recordáis al espadachín de negro con el que me enfrenté en Midgar? Su nombre es Shadow. Él dirige una organización llamada Shadow Garden. Yo decidí fundar la mía y adoptar el nombre de Light.
+
+La princesa recordó el enfrentamiento que había estremecido la capital.
+
+**Iris:** —Entonces ambos dirigís organizaciones clandestinas...
+
+**Ifyum:** —Exactamente. Y esa compañía que me ha enviado una carta esta mañana, Mitsugoshi, pertenece a Shadow Garden. Su presidenta, conocida públicamente como Luna, es Gamma, una de las Siete Sombras. Ellos todavía no saben que el conde de Valdrec y Light son la misma persona. Yo, en cambio, conozco su relación con la compañía.
+
+Iris guardó silencio. La revelación comercial era sorprendente, pero lo que más le preocupaba era descubrir cuántos asuntos importantes para Midgar habían escapado a su conocimiento.
+
+### El recinto de entrenamiento
+
+Ifyum condujo a Iris hasta una sala donde un espadachín de cabello plateado practicaba la manipulación de su maná. Al advertir la presencia del archimago, el hombre interrumpió voluntariamente el ejercicio.
+
+**Fenrir:** —Maestro. No esperaba que trajerais compañía.
+
+**Ifyum:** —Os presento a Fenrir, uno de mis discípulos. Ocupa el quinto asiento de la Mesa Redonda del Culto de Diablos.
+
+Iris miró al hombre, desconcertada.
+
+**Iris:** —¿Fenrir? ¿El Demonio de Midgar del que hablan las historias?
+
+**Fenrir:** —Veo que mi antiguo nombre todavía no ha caído en el olvido.
+
+Su sonrisa no disipó la inquietud de la princesa.
+
+**Ifyum:** —Cuando llegué a este mundo, descubrí que el Culto buscaba prolongar la vida mediante el poder de Diablos. Lutheran Barnett me explicó parte de sus investigaciones. Lo rejuvenecí y me ofreció su lealtad. Después conocí a Fenrir.
+
+**Fenrir:** —Y yo quise comprobar personalmente las capacidades de vuestro prometido. Perdí aquel enfrentamiento. De hecho, morí y él me devolvió la vida. También me devolvió la juventud.
+
+Iris abrió los ojos.
+
+**Iris:** —¿Os devolvió la vida? ¿No habláis de curar una herida?
+
+**Fenrir:** —No, alteza. Os aseguro que no exagero.
+
+**Ifyum:** —También Zenon forma parte de Light Garden. Los tres están aprendiendo conmigo. He ordenado suspender los antiguos experimentos en las instalaciones que controlo y orientar esos recursos hacia el desarrollo de la magia y la formación marcial.
+
+El nombre de Zenon produjo una reacción inmediata.
+
+**Iris:** —¡¿Zenon?! ¿El prometido de Alexia también estaba involucrado con ese Culto?
+
+**Ifyum:** —Sí. Pero ahora me reconoce como maestro.
+
+Ifyum explicó que la nueva organización no dependía de las Perlas de Diablos para perseguir la longevidad. Con suficiente maná y un dominio extraordinario de la magia, era posible restaurar la juventud y, mediante disciplinas mágicas aún más avanzadas, devolver la vida. No todos poseían las reservas o la precisión necesarias.
+
+**Ifyum:** —Fenrir ya tiene maná suficiente para aspirar al rejuvenecimiento. Su problema sigue siendo el control. Por eso está practicando, igual que vos esta mañana. No basta con acumular poder: hay que saber emplearlo. Mi intención es formar magos y espadachines extraordinarios, aunque las disciplinas más complejas seguirán reservadas a un círculo reducido.
+
+**Fenrir:** —He dedicado siglos a perfeccionar mi espada. Jamás habría imaginado que terminaría aprendiendo los fundamentos de otra forma de magia. Pero no pienso desperdiciar esta oportunidad.
+
+Iris contempló al espadachín y luego a Ifyum. Recordó el aspecto rejuvenecido de Lutheran, al que había conocido personalmente, y aquellas demostraciones curativas en el palacio. Por primera vez, comenzaba a comprender que todas esas piezas estaban relacionadas.
+
+Sin embargo, no todo lo que acababa de descubrir era tranquilizador.
+
+**Iris:** —Así que bajo mi propio reino existía un Culto capaz de infiltrarse en nuestras instituciones... y vos habéis reunido a algunos de sus hombres bajo vuestra autoridad.
+
+Fenrir no intentó negar su pasado.
+
+La princesa se volvió hacia Ifyum.
+
+**Iris:** —Necesito que me aclaréis dos cosas. Primero, ¿qué pretendían realmente hacer los miembros del Culto con el poder de Diablos? Segundo, ¿qué peligro corría Alexia mientras estaba comprometida con Zenon?
+
+Su preocupación por su hermana había desplazado momentáneamente todo lo demás. El interés por aquella magia extraordinaria permanecía, pero ahora Iris comprendía que estaba ante una conspiración mucho más profunda de lo que había imaginado.
