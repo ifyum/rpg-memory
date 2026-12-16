@@ -370,3 +370,49 @@ GATE A: APROBADO. Descanso sin avatar, recuperación conforme al prompt sin fe c
 - 04_modificaciones.md: no aplica.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+## Turno 10 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha narrativa: 18 de julio de 1349, noche, sin avance significativo; Santuario y percepción de Backlund.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 7d817039fc8983a90dc8fa4cbb27624fa27ba386, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: aca8e263540d8e6ba0c7ba66b03a69532017837f, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 81fb130d703c3b11e105e9df6d810bb66ed0ed5d, contenido recuperado.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Door_Pathway/Abilities spatial sealing space Traveler Door pathway Secrets Sorcerer
+- site:lordofmysteries.wiki.gg/wiki/Divination_Art spiritual world past object divination Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Sealed_Artifact Beyonder characteristics artifacts formed negative effects Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Divination_Art Lord of Mysteries divination history object spiritual connection
+- site:lordofmysteries.wiki.gg/wiki/Door_Pathway/Abilities "Space Concealment" door space isolated
+- site:lordofmysteries.wiki.gg/wiki/Door_Pathway/Abilities "Sequence 5" Traveling spirit world door
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Door_Pathway/Abilities — ocultación espacial del Hechicero de los Secretos (Secuencia 4); manipulación de espacio y viaje de la vía. El efecto defectuoso concreto del reloj es original, no equiparado a la autoridad de laberintos espacio-temporales de Secuencia 1.
+- https://lordofmysteries.wiki.gg/wiki/Door_Pathway — habilidades generales espaciales y de ocultación.
+- https://lordofmysteries.wiki.gg/wiki/Beyonder_Characteristics — características tras muerte y posibilidad de fusión con objetos, habilidades y efectos adversos.
+- https://lordofmysteries.wiki.gg/wiki/Sealed_Artifact — artefactos de Grado 1 comparables a Santos de Secuencia 3 o 4; el reloj original no recibe una clasificación oficial.
+- https://lordofmysteries.wiki.gg/wiki/Divination_Art — revelaciones vinculadas al mundo espiritual, diversos métodos y limitaciones. La investigación de Ifyum es de su autoridad original.
+- Intento adicional de búsqueda dentro de páginas Door Pathway/Abilities y Sealed Artifact falló por inaccesibilidad; información relevante recibida mediante dos búsquedas efectivas y resultados de fuentes. No se afirma lectura directa completa.
+
+### Coherencia
+GATE A: APROBADO. Se conserva pausa de escena sin incorporar nueva autoridad temporal. Reloj y actores son elementos originales compatibles con canon, con identificación y motivos obtenidos por investigación conectada al objeto/plegaria y rastros, no conocimiento automático. No se adjudica afiliación, intención de captura ni secuencia no confirmada del comprador; no se responde aún a Gideon ni se altera posesión del reloj. No se modifica canon.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 7d817039fc8983a90dc8fa4cbb27624fa27ba386, blob resultante 394461b0b06ba08ad6aa892beee85c8775cd8404, commit 3045f2a298fab6e8372e9d104a4c8e3ec2f7561c; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior aca8e263540d8e6ba0c7ba66b03a69532017837f, blob resultante 51a1933976cfd780d6445f2b7e266246d4193a13, commit dfc95ea50b18d3be2c5c0cea3bab2e025c87286c; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: lectura directa adicional no accesible; búsquedas efectivas permitieron confirmar elementos necesarios.
