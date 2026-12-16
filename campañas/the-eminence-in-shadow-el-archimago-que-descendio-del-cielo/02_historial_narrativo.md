@@ -4188,3 +4188,33 @@ Deslizó hacia Ifyum la propuesta de suministro.
 Sonrió nuevamente.
 
 **Gamma:** —¿O es que vuestra rivalidad con nuestro señor se extiende también a los negocios?
+
+## Turno 102
+
+### Día 42 — Despacho de Mitsugoshi
+
+**Ifyum:** —Qué aburrido… ¿En serio no os dijo nada? Qué descortesía…
+
+El archimago dejó escapar un suspiro de frustración. Gamma, por su parte, comenzaba a preguntarse qué clase de conversación habría mantenido aquel hombre con su señor.
+
+**Ifyum:** —¿Y cómo vais con los de Diablos? No todos se unieron a Light Garden.
+
+La elfa abrió los ojos.
+
+**Gamma:** —¿Se unieron… a vos?
+
+Por primera vez desde que había comenzado la reunión, olvidó por completo los contratos.
+
+**Gamma:** —Eso explicaría algunas cosas. Desde hace semanas hemos observado una disminución de la actividad del Culto en Midgar. Varias de las investigaciones que estábamos siguiendo se han interrumpido. Y no ha sido obra nuestra.
+
+Se quedó pensativa antes de continuar.
+
+**Gamma:** —En otras regiones, sin embargo, el Culto sigue activo. Continuamos encontrando personas afectadas por la posesión y tenemos motivos para pensar que buena parte de sus dirigentes conserva su poder.
+
+Gamma volvió a mirar al conde. Hasta entonces, Shadow Garden había considerado la posibilidad de que Light fuera un individuo extraordinariamente poderoso que actuaba por su cuenta. La existencia de Light Garden cambiaba aquella impresión.
+
+**Gamma:** —Habéis conseguido que miembros del Culto abandonen a la Mesa Redonda…
+
+Tomó su taza de té, que ya se había enfriado.
+
+**Gamma:** —Si realmente habéis conseguido que renuncien a sus experimentos, me alegraré sinceramente. Pero decidme, Light, ¿hasta qué punto habéis dividido al Culto? ¿Habéis convencido a alguno de los Rounds para que se una a vos?
