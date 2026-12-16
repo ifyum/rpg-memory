@@ -5410,3 +5410,33 @@ La loba se acercó para leer la invitación por encima de su hombro.
 **Juno:** —Espera... también admiten aspirantes que no hayan recibido una invitación personal. ¿Crees que debería presentarme contigo?
 
 Por primera vez desde el anuncio de la segregación, Juno parecía verdaderamente entusiasmada por algo ajeno a la política escolar.
+
+Turno 80 | Capítulo VIII | Enero, sábado siguiente, 10:15 | Teatro de la ciudad
+
+**Ifyum:** —Sinceramente, no lo sé. Puedes venir conmigo y preguntamos allí.
+
+**Juno:** —¡Entonces iré! Pero no pienso limitarme a acompañarte.
+
+Juno consultó las bases de la convocatoria y se inscribió aquella misma tarde. Durante los días siguientes preparó su fragmento de interpretación mientras Ifyum continuaba sus ensayos.
+
+El sábado llegaron al teatro. En el vestíbulo esperaban numerosos aspirantes de distintas especies, algunos repasando textos y otros realizando ejercicios de voz.
+
+**Juno:** —Vaya... Hay más competencia de la que imaginaba.
+
+Una recepcionista les explicó que la recomendación de Ifyum le permitía acceder directamente a una primera prueba, pero que ambos debían superar la selección. Si resultaban elegidos, necesitarían autorización familiar y compatibilidad con sus estudios.
+
+Juno recibió su número y miró a Ifyum con una sonrisa desafiante.
+
+**Juno:** —Ahora somos rivales, amor.
+
+La primera prueba de Juno consistió en interpretar una despedida. La loba aprovechó su expresividad y su presencia escénica para dar personalidad al fragmento. Los evaluadores le pidieron una segunda lectura antes de agradecerle su participación.
+
+Poco después llamaron a Ifyum. Su prueba consistió en representar a un joven aristócrata que recibe una noticia desagradable durante una celebración y debe mantener la compostura.
+
+El lobo blanco interpretó el fragmento con extraordinaria naturalidad. Cuando le solicitaron repetirlo con una intención diferente, modificó el tono y la expresión sin perder el ritmo del diálogo.
+
+La directora de casting dejó el lápiz sobre la mesa.
+
+**Directora:** —Interesante. ¿Has recibido formación fuera de Cherryton?
+
+Los demás evaluadores levantaron la vista de sus anotaciones, esperando la respuesta.
