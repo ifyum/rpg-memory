@@ -1,14 +1,14 @@
-# Estado de continuidad — turno 7
+# Estado de continuidad — turno 8
 
 ## Fecha y canon
-- 15 de julio de 1349, Quinta Época, noche, Backlund y Santuario de la Transformación. Llegada del avatar el 9 de julio; primeros días de enseñanza hasta el domingo 15.
+- 15 de julio de 1349, Quinta Época, noche, Backlund y Santuario de la Transformación. Llegada del avatar el 9 de julio; enseñanza hasta el domingo 15 y desmaterialización voluntaria esa noche.
 - Klein Moretti continúa su trayectoria independiente en Tingen. El 2 de julio se convirtió canónicamente en Vidente y se reunió el Club del Tarot por segunda vez; no conoce a Eleanor ni a Ifyum, tampoco ellos lo conocen. No se introdujo desviación en las iglesias o las organizaciones canónicas.
 
 ## Ifyum Hicaruz
-- Deidad extranjera aproximadamente Secuencia 0, fuera de las 22 vías, autoridades conocimiento, magia, transformación; Santuario de la Transformación, no Sefirah. Conciencia estable; reservas recuperadas naturalmente del 6 al 7 de julio; un avatar físico limitado activo desde el 9 de julio, alojado en casa de Beatrice, con pequeño gasto sostenido. Conciencia divina simultáneamente activa en el santuario.
+- Deidad extranjera aproximadamente Secuencia 0, fuera de las 22 vías, autoridades conocimiento, magia, transformación; Santuario de la Transformación, no Sefirah. Conciencia estable; reservas recuperadas naturalmente del 6 al 7 de julio; el avatar físico limitado estuvo activo del 9 al 15 de julio; fue desmaterializado voluntariamente. No hay avatares activos ni gasto sostenido de manifestación. Reservas se recuperan naturalmente; conciencia divina en el santuario.
 - Se presentó a Eleanor como «Ifyum, dios de la magia y la transformación», le pidió fe y prometió disponer lo necesario. Emblema aprobado por el jugador: archivo del proyecto «emblema de ifyum 007 copia copy.jpg» (Library ID libfile_231b13e2d6ec8191aa57e466496ceec9); figura caligráfica abstracta de trazos negros y plateados, resplandor rojo sobre fondo negro. Apareció gigante detrás del trono y brilló antes de devolver a Eleanor a su habitación. Eleanor lo dibujó fielmente en papel.
 - Mediante pequeñas señales y milagros guio la adquisición legítima de todos los ingredientes durante una semana, sin gasto monetario para las Whitmore. No creó características Beyonder ni se apropió de otra vía.
-- Sin nombre honorífico de tres líneas transmitido, sin doctrina formal, templo, sacerdote ni bienes eclesiásticos. Una creyente confirmada (Eleanor). Margaret conoce el nombre por Eleanor, pero no se ha convertido. Símbolo espiritual revelado; dibujo ordinario de Eleanor, no artefacto con facultades propias confirmadas.
+- Sin nombre honorífico de tres líneas transmitido, sin doctrina formal, templo, sacerdote ni bienes eclesiásticos. Dos creyentes confirmadas (Eleanor y Beatrice, esta última desde la noche del 15). Margaret conoce el nombre por Eleanor, pero no se ha convertido. Símbolo espiritual revelado; dibujo ordinario de Eleanor, no artefacto con facultades propias confirmadas.
 - Eleanor ha enviado agradecimientos durante la semana; última plegaria informa que bebió la poción y pretende aprender a encontrar a su hermano. Plegaria de rescate atendida; Thomas liberado. Eleanor agradeció nuevamente y confirmó juramento de difundir nombre y símbolo entre interesados. Conexión espiritual de Eleanor más clara.
 
 ## Personajes
@@ -59,3 +59,10 @@
 - El avatar puede permanecer tanto tiempo como sea necesario (meses o años); no se avanzan años ni se agota artificialmente a Ifyum. La manifestación limitada comparte conciencia, requiere atención y energía moderada/baja sostenida. No hay segunda manifestación ni cambio de autoridades. El avatar no es un mortal independiente.
 - La plegaria del 7 queda atendida. Beatrice agradece a Ifyum la llegada de Rubén la noche del 15, expresa confianza incipiente en la deidad; no se ha confirmado conversión formal/sincera consolidada. Una creyente confirmada (Eleanor); no hay sacerdocio, templo, doctrina, bienes eclesiásticos nuevos ni bendición permanente. El alojamiento es un acuerdo privado con Rubén.
 - No hay nueva petición pendiente; continúan independencia de los personajes, trayectoria canónica inicial de Klein y situación no resuelta del reloj. 
+
+
+## Turno 8 — El verdadero regalo
+- Misma noche del 15 de julio de 1349. El avatar Rubén se coloca frente a Beatrice, le explica la intención de su plegaria y su necesidad de compañía; entrega copias físicas traducidas de todos los libros y cuadernos de su difunto marido, conservando su conocimiento. No se han cambiado los originales ni creado características Beyonder.
+- Ifyum dice que mientras le rece a su Dios no estará sola. Una ráfaga de viento obliga a Beatrice a cerrar los ojos. Al abrirlos el avatar ha desaparecido mediante desmaterialización voluntaria; ya no está alojado en casa de Beatrice ni consume energía de mantenimiento. Los volúmenes permanecen físicamente con ella. La habitación queda sin huésped. No se establece bendición permanente, conexión con coste sostenido ni obligación de contestar cada plegaria.
+- Beatrice busca a Rubén sin hallarlo, reconoce la naturaleza sobrenatural del encuentro sin saber si era Ifyum mismo o un enviado. Agradece con fe sincera a Ifyum mediante plegaria; segunda creyente confirmada. Mantiene su negocio y puede estudiar las traducciones por sí misma. Planea contarle lo ocurrido a Eleanor; no lo ha hecho todavía. Su hijo conserva su intención de volver a visitarla.
+- Creyentes confirmadas: Eleanor Whitmore y Beatrice Hensley. Ningún sacerdote, templo, doctrina formal, nuevos bienes religiosos ni nombre honorífico transmitido. La fe no es combustible de recuperación divina. Plegarias importantes pendientes: ninguna nueva. Reloj de Gideon y actividades independientes siguen pendientes; no se modifica canon de Klein.
