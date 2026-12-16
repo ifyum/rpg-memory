@@ -534,3 +534,43 @@ GATE A: APROBADO. Se aplica purificación a ambos lugares protegidos sin modific
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 14 — La primera ofrenda
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha de ejecución: 16/12/2026. Fecha narrativa: noche del 22 y mañana del 23/07/1349, Backlund y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; campaña identificada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt recuperado; reglas de autoridad, plegarias, organización y economía aplicadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: ac3be128f26df6298e504180540aa24bbdc1c3eb; historial recuperado, tramo del turno 13 revisado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 84d32f0efef8baf11c5a41838123072a0bbb356f; continuidad vigente y acontecimientos pendientes revisados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 070c376b2205d58d3db02763c0b543c0a719d6b0; modificaciones autorizadas revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: bfadc3ef102cb52b13bd3aaddaa4100050572158; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- Lord of Mysteries Nighthawks alarm detects supernatural Beyonders Backlund alarm mystical item church Nighthawks
+- site:lordofmysteries.wiki.gg Nighthawks alarm detection bell spirituality Backlund police
+- Lord of Mysteries Backlund Nighthawks alarm supernatural incident detector alarm bell red gloves church
+- "alarm" "Nighthawks" "Backlund" Lord of Mysteries spirituality disturbance alert novel
+- "alarm" "Nighthawks" "spirituality" Lord of Mysteries alarm detection
+- Lord of Mysteries church Backlund supernatural alarm detection mystical disturbance Klein sound the alarm Nighthawks chapter 826
+- site:lordofmysteries.wiki.gg Church of Evernight Goddess Backlund Saint Samuel Cathedral official church faith Loen
+Fuentes recuperadas y pertinentes: https://lordofmysteries.wiki.gg/wiki/Nighthawks (Nighthawks: rama eclesiástica dedicada a investigar incidentes sobrenaturales); https://lordofthemysteries.fandom.com/wiki/Nighthawks (Nighthawks, jurisdicción y función); https://tales.nglyrics.net/wp-content/uploads/2022/08/Lord-Of-Mysteries-chapter-801-900.pdf#page=188 (cap. 826, posibilidad de alertar a Nighthawks en Backlund, contexto posterior al turno, no revela a personajes ni introduce acontecimientos futuros). No se pudo confirmar alarma universal específica, nombre propio ni mecanismo canónico. Señal espiritual de Ifyum es elemento original de campaña coherente con sus autoridades; no se reproduce mecanismo textual de otro capítulo.
+
+### Coherencia
+GATE A: APROBADO. Protección de Gideon, señales sobrenaturales y acceso de Nighthawks locales ya asentados; respuesta a ataque real, no falsa emergencia. Se conserva incertidumbre sobre agresor y hermana. Solicitud personal de difusión y donaciones, no doctrina universal. Gideon aporta 5 libras por iniciativa propia, se registran como fondo material, separado de reservas divinas. Tres creyentes confirmados; ningún cargo, templo ni fundación formal. Sin avatar. 
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior ac3be128f26df6298e504180540aa24bbdc1c3eb; blob resultante 33fd9c5b80124f86d42d38ad39c051ea38f0a6dd; commit 80dc6f36a4f292f58254ba0335137cdd9f65ce7b; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 84d32f0efef8baf11c5a41838123072a0bbb356f; blob resultante 1bcd5fae0c1b91354a17d2e60002ba824b233e29; commit 65b2954ca347175384916a01cbc9648aaa9d423e; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 070c376b2205d58d3db02763c0b543c0a719d6b0; blob resultante 494d34a17aa4bdc3cb03241c0f8356334b503794; commit e42146f2e374e0edac22e40e7e9f81ea2629c9ba; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna de persistencia; incertidumbre canónica sobre alarma específica registrada arriba.
