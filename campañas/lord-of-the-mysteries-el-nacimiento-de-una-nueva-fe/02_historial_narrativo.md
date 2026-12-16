@@ -843,3 +843,69 @@ Ifyum escuchó el agradecimiento mientras su avatar continuaba en la casa de los
 El acuerdo podía durar meses o incluso años, cuanto necesitara Beatrice para adquirir sus conocimientos. Mantener aquella manifestación limitada exigía una pequeña atención y un gasto sostenido, pero no impedía que su conciencia divina permaneciera activa en el santuario, escuchando otras plegarias.
 
 La mujer ignoraba por completo que acababa de agradecer al mismo ser con el que compartía la mesa todos los días.
+
+---
+
+### El verdadero regalo
+
+*15 de julio de 1349, por la noche. Backlund.*
+
+Beatrice acababa de terminar su plegaria cuando escuchó los pasos de Rubén a su espalda. El viajero se situó frente a ella, junto a la mesa sobre la que reposaba el emblema sagrado.
+
+Había traído varios volúmenes cuidadosamente encuadernados.
+
+**Ifyum:** —Usted rezó porque deseaba que no se perdiera el conocimiento de su esposo. Pero lo que realmente deseaba en su corazón, cuando rezaba, era compañía.
+
+Beatrice levantó la mirada.
+
+**Beatrice:** —¿Cómo sabe lo que pedí en mi plegaria?
+
+El avatar depositó los libros frente a ella.
+
+**Ifyum:** —Aquí le dejo todos los libros. Son copias traducidas de los escritos de su esposo en su totalidad.
+
+La mujer acercó el primero de los volúmenes. Reconoció inmediatamente una de las ilustraciones de su marido. Las anotaciones que tanto le habían costado comprender estaban ahora escritas en un idioma que podía leer; incluso aquellas páginas que nunca había conseguido descifrar se encontraban traducidas.
+
+Recorrió con los dedos las palabras impresas.
+
+**Beatrice:** —Todo este tiempo... ¿Estuvo haciendo esto para mí?
+
+Ifyum la miró serenamente.
+
+**Ifyum:** —Y recuerde que mientras le rece a su Dios, usted nunca estará sola.
+
+Beatrice abrió los labios para responder, pero una repentina ráfaga de viento atravesó la habitación. Las cortinas se agitaron violentamente y la mujer cerró los ojos por instinto.
+
+Cuando volvió a abrirlos, el viajero había desaparecido.
+
+**Beatrice:** —¿Rubén?
+
+Se levantó de la silla y miró hacia la puerta. Después recorrió el pasillo y subió a la habitación que le había prestado. No encontró a nadie.
+
+Regresó a la mesa lentamente.
+
+Los libros seguían allí.
+
+Durante varios minutos permaneció inmóvil, contemplando el lugar donde había estado su huésped. Recordó la corriente de aire de aquella primera noche, su llegada dos días después y la paciencia con que había respondido a cada una de sus preguntas.
+
+No sabía con certeza si Rubén había sido el propio dios o un enviado suyo. Pero ya no podía atribuir todo aquello a una casualidad.
+
+**Beatrice:** —Gracias, señor Ifyum.
+
+Abrazó uno de los volúmenes contra su pecho y dejó escapar una pequeña risa entre lágrimas.
+
+**Beatrice:** —Tendré que contarle esto a Eleanor.
+
+Aquella noche volvió a sentarse a la mesa. Por primera vez desde la muerte de su esposo, pudo leer sus investigaciones sin sentirse desamparada. A la mañana siguiente tendría clientes que atender y todavía mucho que aprender, pero ahora disponía de los medios para continuar por su cuenta.
+
+---
+
+### Santuario de la Transformación
+
+La conciencia de Ifyum dejó de sostener la manifestación física en Backlund. El avatar había sido desmaterializado por su propia voluntad; los libros, en cambio, permanecían en el mundo material.
+
+El gasto continuo de energía asociado al cuerpo cesó inmediatamente. Sus reservas podían recuperarse de manera natural.
+
+Desde el santuario, percibió la última plegaria de Beatrice, distinta de la primera: no contenía una petición, sino gratitud y una convicción nacida de lo que acababa de experimentar.
+
+Había conseguido conservar el trabajo de su esposo y, sin necesidad de mantener un avatar a su lado, había dejado a Beatrice algo que iba más allá del conocimiento.
