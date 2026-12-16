@@ -290,3 +290,43 @@ GATE A: APROBADO. Se integra señal del viento, manifestación humana limitada, 
 - 04_modificaciones.md: no aplica; avatar autorizado por el prompt original.
 - Persistencia: VERIFICADA, auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+## Turno 8 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Cronología narrativa: 15 de julio de 1349, noche; Backlund y Santuario de la Transformación.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 894be7e1cf441cd46978573d2268e7fea80a696c, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: cba9e2c2eac6c0258073487b26bb3ed6a60ccb18, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 66e0d354cb638259aed5679c4d901353ef877952, contenido recuperado.
+- Carpeta comprobada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Backlund port docks Backlund Loen Kingdom Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown July 15 1349 Klein Moretti Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Anchor Lord of Mysteries deity believers anchors prayers
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Backlund — Backlund, capital de Loen, posee numerosos muelles y comercios; contexto de la residencia de Beatrice.
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown y https://lordofmysteries.wiki.gg/wiki/Lord_of_Mysteries_%28Novel%29 — contexto del volumen inicial, 28 de junio a 16 de septiembre de 1349; trayectoria independiente de Klein en Tingen.
+- https://lordofmysteries.wiki.gg/wiki/Anchor — la fe de creyentes actúa como ancla y estabilización, no como combustible para recuperación divina. El avatar, personajes y traducciones son elementos originales de la campaña.
+
+### Coherencia
+GATE A: APROBADO. Escena integra diálogo sobre compañía, entrega de la totalidad de escritos traducidos y despedida con ráfaga seguida de desmaterialización. Se desactiva el avatar sin consumir mantenimiento futuro, no se promete vigilancia permanente ni se altera la naturaleza de la fe como ancla. Beatrice agradece y manifiesta fe sincera a partir de su experiencia, sin certeza de que Rubén fuera la deidad misma. No hubo salto temporal significativo ni alteración del canon. El hijo conserva su interés por ella.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 894be7e1cf441cd46978573d2268e7fea80a696c, blob resultante c67d25f2d209b7698caea837b068ae1f9a1580c5, commit 9a5dd6fcb21644197b04541910fc0042c1160a76; relectura y comparación idéntica confirmadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior cba9e2c2eac6c0258073487b26bb3ed6a60ccb18, blob resultante 2626e9bccf88c0da71389d37466d8bb906fc27b6, commit 3820df9838a9ebec7a3fb013a875e005906a0cf4; relectura y comparación idéntica confirmadas.
+- 04_modificaciones.md: no aplica; decisión narrativa particular compatible con prompt vigente.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría se comprobará externamente por relectura.
+- Incidencias: ninguna.
