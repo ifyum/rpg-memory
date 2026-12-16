@@ -1206,3 +1206,29 @@ Mientras desayunaban, el teléfono de Rubén recibió un correo de su madre desd
 Kōko reparó en que había abierto un mensaje en español.
 
 **Kōko:** —¿Es de tu familia? ¿Les has contado que tienes novia?
+
+**Ifyum:** —No quiero hablar con ellos. Solo quiero estar contigo.
+
+Kōko dejó su café sobre la mesa y se acomodó junto a él en el sofá, visiblemente complacida.
+
+**Kōko:** —¿Sabes lo feliz que me hace escucharte decir eso?
+
+Apoyó la cabeza en su hombro y entrelazó sus dedos con los de Rubén.
+
+**Kōko:** —Está bien, podemos quedarnos aquí. Aunque deberías avisarles más tarde de que estás bien. No quiero que tu madre piense que te ha pasado algo.
+
+Durante unos minutos disfrutaron de su desayuno, con la televisión encendida de fondo. Kōko miró la revista que había traído y, después, la cerró con aire decidido.
+
+**Kōko:** —¡He cambiado de planes! Nuestra primera fotografía juntos será aquí.
+
+Sacó su teléfono, se acercó mucho a él y levantó el brazo para encuadrarlos a ambos. Tras tomar la fotografía, la examinó con una expresión de absoluta satisfacción.
+
+**Kōko:** —Perfecta. Voy a ponerla de fondo de pantalla.
+
+Se la mostró orgullosamente: aparecían juntos en el sofá, todavía con el desayuno sobre la mesa.
+
+**Kōko:** —Por cierto, he traído ropa para mañana también.
+
+Hizo una pausa y sonrió, expectante.
+
+**Kōko:** —¿Puedo quedarme a dormir contigo esta noche?
