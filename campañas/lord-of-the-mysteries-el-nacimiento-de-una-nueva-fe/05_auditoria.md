@@ -90,3 +90,44 @@ El jugador decide convocar una proyección astral, velar su presencia y transmit
 - 04_modificaciones.md: no aplica, no se autorizaron cambios al prompt.
 - Persistencia: VERIFICADA; auditoría verificada externamente tras escritura.
 - Incidencias: ninguna.
+
+## Turno 3 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Cronología narrativa: 28 de junio hasta 5 de julio de 1349; Santuario de la Transformación y Backlund.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: ac0c8bdbd67ef65f53f0c25526170cfc9a01b4a1, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 7393e303bd37d66c7757ef60ddb90ad9f2249e5c, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: db8980f3b421255a2b213c1d82423698545f0a5f, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 32466f7d205e9a412eb32a510c4cd82e96d49a3a, contenido recuperado.
+- Referencia visual consultada directamente: archivo de proyecto «emblema de ifyum 007 copia copy.jpg», Library ID libfile_231b13e2d6ec8191aa57e466496ceec9; imagen examinada, trazos caligráficos negros y plateados resplandecientes en rojo sobre fondo negro.
+
+### Búsqueda web efectiva
+- Lord of Mysteries novel chapter 31 Potion 32 Spirit Vision 33 Seer cogitation danger losing control ritual magic divination
+- Lord of Mysteries volume 1 timeline July 2 1349 Klein Moretti Seer Tarot Club July 5
+- site:webnovel.com/book/lord-of-mysteries_11022733006234505 "Spirit Vision" "Klein" "Seer" chapter 32
+- site:lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities Sequence 9 Seer divination
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown — cronología: Klein se convirtió en Vidente y se celebró la segunda reunión del Club del Tarot el 2 de julio de 1349.
+- https://lordofmysteries.wiki.gg/wiki/Timeline — confirmación de la fecha de progresión de Klein.
+- https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities — el Vidente desarrolla espiritualidad, intuición y aptitud para aprender adivinación y magia ritual, no conocimiento automático de su práctica.
+- https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/data/sequence_9 — datos de Secuencia 9; la fórmula ya transmitida conserva la referencia al canon del turno anterior.
+
+### Coherencia
+Se integra diálogo del jugador, emblema especificado, retorno al lugar de oración y pequeños milagros para obtener todos los ingredientes gratuitamente en una semana. Eleanor hace progresos por iniciativa propia y se convierte en Vidente; no se otorga control de la vía del Loco a Ifyum, ni se adelanta el conocimiento de Klein. Margaret reacciona con cautela. El símbolo queda registrado, no se impone doctrina ni se convierte automáticamente a terceros. GATE A: APROBADO.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior ac0c8bdbd67ef65f53f0c25526170cfc9a01b4a1, blob nuevo 2114e56ca99bca04739f7fda53b16665ce0d07d5, commit 804bc5ec72162e54b7b89246b533d2f150261948; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 7393e303bd37d66c7757ef60ddb90ad9f2249e5c, blob nuevo 409cf5d241dbeeb46d781e318bff873b936bab1b, commit ae2558c27c606d605ae81cc9e805f588d3d309fe; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior db8980f3b421255a2b213c1d82423698545f0a5f, blob nuevo 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, commit 87dbacc9df5cb8d7c6852308bd1d2804cc91ae95; relectura idéntica sí.
+- Persistencia: verificada. Auditoría comprobada posteriormente por relectura.
+- Incidencias: ninguna.
