@@ -1594,3 +1594,37 @@ Escrituras verificadas:
 - 04_modificaciones.md: no aplica; no hay nueva modificación autorizada. 01_prompt_original.md intacto.
 
 Persistencia de narración y continuidad: VERIFICADA. La auditoría se verifica por respuesta de escritura y relectura posterior.
+
+## Turno 101 — 16/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42; despacho privado de Mitsugoshi, capital de Midgar.
+
+Normativa recuperada en este turno:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Se leyó también fuentes/.gitkeep, vacío, SHA e69de29bb2d1d6434b8b29ae775ad8c2e48c5391. Dirección general recuperada de las fuentes de proyecto.
+
+Contexto recuperado en main:
+- campañas/README.md — 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 1e29b22ad5a488db1177a408b6e8b19a5e8c6d81
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 14f29d2470b8d915f48c54e939a3b778eca32b59
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 875fe63dde6f0ef20b6de9e6a083a70b4130ae84
+Enumerados fuentes/, campañas/ y carpeta de campaña. No existe 00_documento_origen.md. Revisados prompt original, continuidad, modificaciones, escena del turno 100 y conversación de Alpha y Beta con Shadow del turno 24 (Shadow identifica al desconocido como Light y sugiere un paralelismo entre ambos), así como antecedentes de informes a Gamma, intención comercial y ofertas.
+
+Búsqueda web de este turno:
+- The Eminence in Shadow Cid Kagenou Shadow misunderstanding Seven Shadows Gamma Alpha devotion secret identity Luna Mitsugoshi. «List of The Eminence in Shadow characters», https://en.wikipedia.org/wiki/List_of_The_Eminence_in_Shadow_characters: identidad y función administrativa de Gamma; personalidad y malentendidos de Cid. «Mitsugoshi Company», https://the-eminence-in-shadow.fandom.com/wiki/Mitsugoshi_Company: dirección comercial por Gamma, subordinación a Shadow.
+- site:shadow-garden.jp 2nd story ガンマ シャドウ ミツゴシ. «STORY» del anime, https://www.shadow-garden.jp/2nd/story/: expansión comercial de Mitsugoshi y participación de Gamma. Acontecimientos de esa temporada no introducidos ni adelantados.
+La deducción y las palabras de Gamma son ficción original de campaña; no hay confirmación de que Shadow haya hablado directamente con ella sobre el conde.
+
+GATE A: APROBADO. Lecturas vigentes y búsqueda efectiva realizadas antes de narrar. Se mantiene identidad del protagonista pendiente de confirmación ante Gamma, iniciativa comercial de ella y continuidad de turnos anteriores. Sin nueva información del origen ni modificación de relaciones o compromisos.
+
+Escrituras:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 1e29b22ad5a488db1177a408b6e8b19a5e8c6d81; blob nuevo 6f8a8dc51496a9e9adcf9d877043e1e5bd3d2c8a; commit 278a06bc63f70229f70880657abea77c180f9c23; relectura comparativa exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 14f29d2470b8d915f48c54e939a3b778eca32b59; blob nuevo 207ad8a1e93bcb1e7740835113de99b82fd81771; commit 15d546f26e8858defd57d73797f72bfbfd4c20be; relectura comparativa exacta positiva.
+04_modificaciones.md: no aplica. Prompt original no modificado.
+Persistencia de escena y estado VERIFICADA. Auditoría verificable mediante la escritura y relectura posteriores.
