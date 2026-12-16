@@ -3129,3 +3129,41 @@ Por su parte, Iris hizo llegar un breve mensaje a Ifyum: la escolta y los carrua
 Al pie del mensaje había añadido personalmente una frase.
 
 *«No os odio. Procurad no interpretar mis palabras como os convenga. —Iris»*
+
+## Rectificación autorizada del turno 76
+
+Sustituye la reacción de Iris, la conversación con Alexia y el mensaje privado de la versión anterior. Se conserva la retirada de Ifyum, el compromiso público, los preparativos y la gestión de remuneración. No avanza la cronología.
+
+### Día 38 — Terraza del palacio real
+
+**Ifyum:** —Sí, sí, descuidad. No tenéis que fingir. Sé que me odiáis.
+
+Ifyum se encogió de hombros y abandonó la terraza.
+
+**Iris:** —¿Y qué esperabais de mí, después de todo lo que habéis hecho?
+
+La princesa lo vio marcharse sin intentar detenerlo. Recordaba la humillación de su derrota, los edificios dañados durante aquel enfrentamiento y, sobre todo, la amenaza contra su padre y su reino.
+
+Que aquel mismo hombre hubiese devuelto la salud a tantos veteranos no hacía desaparecer esos recuerdos.
+
+### Aposentos de Iris
+
+**Alexia:** —¿Ha ocurrido algo con vuestro prometido?
+
+**Iris:** —Nada que deba preocuparte. ¿Has terminado de preparar tu equipaje?
+
+**Alexia:** —Casi. Aunque pareces más dispuesta a emprender una inspección militar que a visitar a tu prometido.
+
+**Iris:** —Quiero conocer Valdrec y saber qué clase de hombre tendrá tanta influencia sobre nuestra familia.
+
+Alexia observó a su hermana con curiosidad, pero Iris no añadió nada más.
+
+### Al anochecer
+
+Un funcionario de la Tesorería Real comunicó al conde que su remuneración estaba autorizada y disponible antes de la partida.
+
+Poco después llegó una nota de Iris, breve y estrictamente formal.
+
+*«Los carruajes y la escolta estarán preparados después del desayuno. Agradezco vuestra labor con los veteranos. —Iris Midgar»*
+
+No había una sola palabra afectuosa en el mensaje.
