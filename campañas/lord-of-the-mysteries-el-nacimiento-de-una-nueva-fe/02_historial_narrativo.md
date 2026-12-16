@@ -253,3 +253,147 @@ Durante unos instantes permaneció en silencio. Después se inclinó ante la inm
 Todavía no había prometido abandonar su antigua fe ni consagrar su vida a una nueva religión. Sin embargo, por primera vez desde la desaparición de Thomas, tenía la certeza de que alguien había escuchado su súplica.
 
 Y esperaba la respuesta de aquel dios desconocido.
+
+---
+
+### Capítulo II — Una promesa divina
+
+*28 de junio de 1349. Santuario de la Transformación.*
+
+**Ifyum:** —Yo soy el dios Ifyum, dios de la magia y la transformación. Ten fe en mí. Yo dispondré que podáis conseguir lo que necesitéis.
+
+Eleanor levantó la cabeza.
+
+**Eleanor:** —Ifyum...
+
+Pronunció aquel nombre lentamente, como si temiera olvidarlo.
+
+Detrás del trono surgió un emblema gigantesco. Sobre un fondo de oscuridad, sus trazos negros y plateados se entrelazaban en una figura semejante a una firma arcana, rodeada por un resplandor rojo.
+
+La luz aumentó de intensidad hasta teñir los pilares del santuario.
+
+Eleanor inclinó la cabeza y cerró los ojos.
+
+**Eleanor:** —Gracias, señor Ifyum. No olvidaré vuestra ayuda.
+
+El emblema brilló por última vez.
+
+Cuando la joven volvió a abrir los ojos, estaba arrodillada junto a su cama, exactamente donde había pronunciado su plegaria.
+
+El reloj de la habitación seguía funcionando.
+
+Eleanor se levantó apresuradamente, encendió una lámpara y tomó una hoja de papel. Dibujó el símbolo que acababa de contemplar y, debajo, escribió el nombre de la deidad.
+
+*Ifyum. Dios de la magia y la transformación.*
+
+---
+
+### Los pequeños milagros
+
+*Del 29 de junio al 5 de julio de 1349. Backlund.*
+
+El primero ocurrió a la mañana siguiente.
+
+Arthur Bell pidió a Eleanor que lo ayudara a revisar varios objetos que había heredado de un pariente aficionado a las ciencias naturales. Entre viejos instrumentos, minerales y piezas de colección, algo llamó inexplicablemente su atención.
+
+Una pequeña caja de madera parecía despedir un resplandor rojizo.
+
+Cuando la abrió, encontró un cristal translúcido con diminutos destellos internos. Reconoció su aspecto por el conocimiento que Ifyum había depositado en su memoria.
+
+**Eleanor:** —Señor Bell, ¿pensaba vender esto?
+
+**Arthur:** —¿Esa piedra? Lleva años en una caja. ¿La necesitas?
+
+**Eleanor:** —Sí. Muchísimo.
+
+Arthur consideró la petición durante un momento.
+
+**Arthur:** —Entonces llévatela. Hace tiempo que mereces algún reconocimiento por corregir mis cuentas.
+
+Eleanor sostuvo el cristal entre sus manos con incredulidad.
+
+No había gastado un solo penique.
+
+Aquella noche, regresó a su dormitorio y se arrodilló ante el emblema que había dibujado.
+
+**Eleanor:** —Señor Ifyum, he conseguido el cristal. Gracias.
+
+Dos días después, una segunda oportunidad surgió mientras acompañaba a su madre a visitar a una conocida cerca del puerto.
+
+Una viuda, Beatrice Hensley, estaba organizando los objetos que había dejado su esposo, un naturalista que comerciaba con especímenes exóticos. Eleanor la ayudó a ordenar el inventario de la colección. Entre los frascos encontró exactamente el otro ingrediente principal que necesitaba.
+
+Beatrice, agradecida por la ayuda, se lo regaló junto con varios materiales complementarios que ya no tenía intención de conservar. Al examinar la etiqueta y verificar que se trataba del material indicado en la fórmula, Eleanor apenas pudo contener la emoción.
+
+Los restantes componentes llegaron durante los días siguientes gracias a regalos de personas conocidas y pequeñas coincidencias guiadas por las señales de Ifyum.
+
+Incluso consiguió, entre unos libros destinados a ser retirados de la imprenta, un tratado introductorio de artes adivinatorias y meditación espiritual que había pertenecido a un antiguo estudioso del ocultismo.
+
+No había tenido que gastar dinero.
+
+Margaret fue testigo de cómo se acumulaban los extraños objetos en la habitación de su hija.
+
+**Margaret:** —Eleanor, ¿qué estás haciendo exactamente?
+
+La joven vaciló antes de responder.
+
+**Eleanor:** —Mamá, estoy intentando encontrar a Thomas. Un dios escuchó mi plegaria.
+
+**Margaret:** —¿La Diosa?
+
+**Eleanor:** —No... otro dios. Se llama Ifyum.
+
+Margaret observó a su hija con preocupación. No conocía ninguna iglesia dedicada a ese nombre.
+
+**Margaret:** —Ten cuidado, hija. No quiero perderos a los dos.
+
+Eleanor abrazó a su madre.
+
+**Eleanor:** —No voy a dejar de buscarlo. Te lo prometo.
+
+---
+
+### La primera creyente
+
+*5 de julio de 1349, por la noche.*
+
+Tras reunir todos los componentes y estudiar las advertencias del tratado, Eleanor preparó la poción siguiendo la fórmula sobrenatural revelada por Ifyum.
+
+La sustancia adquirió un tono azul oscuro. Por un instante, pareció contener un cielo lleno de estrellas.
+
+Eleanor respiró profundamente.
+
+**Eleanor:** —Señor Ifyum, confío en vos.
+
+Bebió la poción.
+
+Los contornos de la habitación se distorsionaron. Percibió murmullos imposibles de comprender, luces que no provenían de ninguna lámpara y una extraña sensación de que sus sentidos se extendían más allá de su cuerpo.
+
+Recordó las enseñanzas del tratado y consiguió recuperar la calma.
+
+Cuando abrió los ojos, se sintió diferente.
+
+Había obtenido la capacidad de aprender las artes de la adivinación. No dominaba todavía sus nuevos poderes, pero ya no era una mortal ordinaria.
+
+Eleanor Whitmore se había convertido en una Beyonder de Secuencia 9, Vidente.
+
+En Tingen, tres días antes, otro joven llamado Klein Moretti había alcanzado la misma Secuencia sin que ninguno tuviera conocimiento del otro.
+
+---
+
+### El Santuario de la Transformación
+
+A lo largo de aquella semana, Ifyum había recibido varias plegarias provenientes de una misma persona.
+
+En ocasiones eran breves expresiones de agradecimiento. En otras, Eleanor le contaba sus progresos o expresaba su inquietud por Thomas.
+
+Finalmente, una nueva plegaria llegó con una conexión espiritual más clara que la primera.
+
+**Eleanor:** —Mi señor Ifyum, he bebido la poción. Vuestra promesa se ha cumplido. Gracias por no abandonarme.
+
+Hizo una pausa.
+
+**Eleanor:** —Os prometo que recordaré vuestra bondad. Ahora aprenderé a utilizar este don y encontraré a mi hermano.
+
+No había una iglesia, un templo ni una congregación.
+
+Pero ya existía una mujer que pronunciaba el nombre de Ifyum con auténtica fe.
