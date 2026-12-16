@@ -1332,3 +1332,14 @@ Escrituras:
 02_historial_narrativo.md 3312358cd99c63c89d5617b39631d70e1604d533 → 064227cae8579bf84b0a71d108fcd169acf1ce43; commit 3c941c05394bd2d82ce49fa8f7c05db6125bd216; relectura exacta positiva
 03_estado_continuidad.md 2c9c95fc9cceba4e25b46c8e9febc0f59768b008 → ec74ceed44a57fc89a78e4e7c9fef5b155c43d68; commit e5564cac470dc713d57b8a9c9472831e3fa91289; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 86 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, patio y corredor de Valdrec, cerca del mediodía.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 064227cae8579bf84b0a71d108fcd169acf1ce43; 03_estado_continuidad.md ec74ceed44a57fc89a78e4e7c9fef5b155c43d68; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md 24cafe5f6cb867a32ff3aa97b83bf6711e11eacb. Archivos recuperados por conector; consultados antecedentes de visita, compromiso político, secreto marcial, práctica del turno 85 y carta. No existe 00_documento_origen.md; turnos 59–74 siguen resumidos.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar Alexia Midgar princess magic swordsmanship official Crunchyroll character». Fuente recuperada: https://www.crunchyroll.com/es/games/eminenceinshadow (Iris, caballera firme, primera princesa y hermana de Alexia). Secuencia original de campaña: práctica de maná fantástica y confirmación delegada de recepción, sin lectura ni acuerdo; se conserva rol independiente de Iris, secreto de Ifyum, obligaciones previas y ausencia de cambio afectivo. No se usan imágenes de otras campañas.
+GATE A: aprobado; normativa, contexto y búsqueda recuperados y contrastados.
+Escrituras:
+02_historial_narrativo.md 064227cae8579bf84b0a71d108fcd169acf1ce43 → 19a2357fa901012ac306e7e6fef1d83b4522e508; commit 170cb815bc2888cf4eb29ac3e59030df9d01248d; relectura exacta positiva
+03_estado_continuidad.md ec74ceed44a57fc89a78e4e7c9fef5b155c43d68 → a3799d8751526f9572b56084a42fbb8313e8a476; commit 6bec63bc82756cd9583ec5b22b26ffad1715a6e5; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
