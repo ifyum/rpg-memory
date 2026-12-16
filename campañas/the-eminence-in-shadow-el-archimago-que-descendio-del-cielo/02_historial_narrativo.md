@@ -3914,3 +3914,55 @@ Fenrir dirigió también su atención hacia el archimago.
 **Iris:** —Decidme, Ifyum... ¿tenía vuestra aparición alguna relación con esos otros mundos?
 
 La pregunta quedó suspendida en el recinto. Hasta aquel momento, la princesa había conocido numerosas facetas del poder de su prometido, pero aquella explicación abría una posibilidad completamente nueva acerca de su procedencia.
+
+## Turno 97
+
+### Día 40 — Light Garden, recinto de entrenamiento
+
+**Ifyum:** —Sí, la tiene. Esa fue mi llegada a este mundo.
+
+**Iris:** —Chile.
+
+Fenrir apartó la vista de las esferas luminosas.
+
+**Fenrir:** —¿Qué es Chile?
+
+**Iris:** —El lugar del que dijo venir cuando le preguntaron en el patio de la Academia.
+
+Se llevó dos dedos a la mejilla. Todavía recordaba lo incómodo que había sido hablar con aquel vendaje en el rostro durante la audiencia con su padre.
+
+**Iris:** —El rey quería saber si nos enfrentábamos a una amenaza extranjera. Tuve que explicarle, delante de mi hermana y de varios funcionarios, que ignorábamos dónde se encontraba vuestro país. Uno de los profesores creía que podía estar al otro lado del mar.
+
+Al ver cómo volvían a separarse las dos esferas, a Iris se le escapó una risa breve.
+
+**Iris:** —Por los dioses… ¿Qué habría puesto yo en aquel informe si os hubiese entendido a la primera?
+
+**Fenrir:** —A mí me gustaría saber cuántos hombres de vuestra tierra son tan fuertes como vos, maestro.
+
+**Iris:** —A mi padre también le habría interesado mucho saberlo.
+
+**Fenrir:** —¿Y a vos, alteza?
+
+**Iris:** —Me basta con uno.
+
+Fenrir soltó una carcajada. Iris lo dejó dar unos pasos hacia la salida antes de llamarlo.
+
+**Iris:** —Fenrir, en el mensaje para Zenon decidle únicamente que deseo hablar con él en privado. Prefiero escuchar lo que tenga que contarme antes de que sepa cuánto he averiguado.
+
+**Fenrir:** —Le transmitiré esas mismas palabras.
+
+El anciano salió a cursar la petición. Iris esperó a que la puerta se cerrara.
+
+**Iris:** —En aquella audiencia, Alexia fue la primera en sugerir que quizá a ninguno de los dos, ni a Shadow ni a vos, le interesaba lo más mínimo nuestro reino. Me enfadé tanto con ella que apenas la dejé terminar. Teníamos sobre la mesa los informes de daños de vuestro duelo. Y allí estaba mi hermana pequeña, preguntándose por qué ninguno de los dos había intentado tomar el palacio. A veces me desespera esa facilidad que tiene para fijarse en lo que a mí se me escapa.
+
+Iris contempló las dos luces que se alejaban.
+
+**Iris:** —Cuando aparecisteis en la Academia, había cientos de testigos. Se nos ocurrió interrogar a todos los que pudimos encontrar. Y hasta ahora ni siquiera me había preguntado qué vio la gente al otro lado.
+
+Se volvió hacia su prometido.
+
+**Iris:** —Alexia ha salido esta tarde a visitar los comercios de Valdrec. Sé adónde ha ido y quiénes la acompañan. Aun así, si al anochecer no ha vuelto, saldré a buscarla yo misma.
+
+Bajó un poco la voz.
+
+**Iris:** —Ifyum, ¿pudisteis avisar a alguien en Chile de que seguís vivo… o todavía os están buscando?
