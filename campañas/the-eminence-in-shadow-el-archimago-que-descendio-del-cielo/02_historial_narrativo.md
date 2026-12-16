@@ -3330,3 +3330,37 @@ Revisó las referencias a los talleres y a las explotaciones de hierro y cobre.
 **Gamma:** —Preparad una propuesta de colaboración comercial para el conde de Valdrec. Quiero conocer sus productos y sus condiciones de venta.
 
 La presidenta de Mitsugoshi todavía ignoraba quién se encontraba realmente detrás de aquel nuevo dominio.
+
+## Turno 82
+
+### Día 39 — Instalaciones mineras de Valdrec
+
+**Ifyum:** —Pretendo competir con ellos, princesa. También quiero que el reino pueda competir a nivel tecnológico. Estoy diseñando maquinaria a vapor, aunque, si conseguimos alimentarla con maná, podremos desarrollar excavadoras que funcionen mediante magia.
+
+**Iris:** —¿Maquinaria minera alimentada por maná? Eso sería de considerable interés para el reino.
+
+**Ifyum:** —Venid. Os mostraré algo.
+
+Los condujo a otra explotación pública del condado. Allí, varios gólems de piedra trasladaban grandes bloques hacia las zonas de procesamiento. Entre ellos trabajaban figuras esqueléticas de aspecto humanoide, algunas de las cuales utilizaban magia para separar el mineral de la roca.
+
+Alexia se detuvo en seco.
+
+**Alexia:** —¡¿Esqueletos?!
+
+Dos miembros de la escolta se sobresaltaron. Iris llevó instintivamente la mano a la empuñadura de su espada.
+
+**Iris:** —Lucien. ¿De dónde proceden esos restos?
+
+**Ifyum:** —Tranquila. No son restos humanos. Los huesos de un monstruo también sirven para crear un esqueleto. Simplemente reorganizo su estructura mediante magia hasta darle una forma humanoide. De hecho, son mucho más resistentes.
+
+Uno de los esqueletos magos continuó separando pequeñas concentraciones de mineral, indiferente a la presencia de las visitantes.
+
+**Alexia:** —Así que incluso pueden utilizar magia... ¿Y los gólems también os obedecen?
+
+El encargado explicó que aquellos trabajadores mágicos se ocupaban de las labores más pesadas, mientras los operarios humanos supervisaban la producción y clasificaban los materiales.
+
+Iris retiró lentamente la mano de su espada, aunque no apartó los ojos de las criaturas.
+
+**Iris:** —Comprendo las ventajas industriales. Sin embargo, nunca había visto una aplicación semejante de la magia. Quiero saber si esas criaturas pueden continuar trabajando sin vuestra presencia y qué ocurriría si perdierais el control sobre ellas.
+
+La princesa no estaba dispuesta a confundir una demostración industrial con una garantía de seguridad. Tampoco podía ignorar el potencial económico de lo que acababa de presenciar.
