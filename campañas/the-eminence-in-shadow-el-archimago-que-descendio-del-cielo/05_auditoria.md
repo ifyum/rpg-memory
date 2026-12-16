@@ -1387,3 +1387,14 @@ Escrituras:
 02_historial_narrativo.md 4a1ef44a71a25c6157e193992ad056e8a28c4651 → 443ffb1453a0a6e893ce84843722477dd4f3abd7; commit fc58ed52628f2ef7d64a895675a29c8ba7ce5936; relectura exacta positiva
 03_estado_continuidad.md 64363ef1f2e8c216c0d0efeccd9ef2179e4628c1 → c424598e45a1897002b649e255c0ad9566eb8747; commit a418e50ff2704302f929a0e5ddd4beb41245c167; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 91 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, comedor de Valdrec.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 443ffb1453a0a6e893ce84843722477dd4f3abd7; 03_estado_continuidad.md c424598e45a1897002b649e255c0ad9566eb8747; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md d876dace37c221d544467cdbb75f996bf7cc8fcd. Recuperación por conector y contraste de compromiso, independencia de Iris y turnos 89–90. Turnos 59–74 siguen resumidos.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar character first princess duty sword knight official profile». Fuentes recuperadas: https://www.crunchyroll.com/es/games/eminenceinshadow (princesa, caballera, firmeza y justicia); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (orgullo y deber). Diálogo original de campaña, no se establece aceptación de arreglo ni legislación matrimonial nueva. Sin imágenes de otras campañas.
+GATE A: aprobado; normativa, contexto, búsqueda y contraste realizados.
+Escrituras:
+02_historial_narrativo.md 443ffb1453a0a6e893ce84843722477dd4f3abd7 → fa06ac0dd56c1df34c08eb2436df2c14e6a02396; commit 06eb4bfd3bb7b1c6d32909e2ada4739219fb7bc2; relectura exacta positiva
+03_estado_continuidad.md c424598e45a1897002b649e255c0ad9566eb8747 → 1f316cc9b43a7badfe40a7060c5ff05a8dda70df; commit 03efc8d19599bde15e8c89568341dcfd58b9dcc3; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
