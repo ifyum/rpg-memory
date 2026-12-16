@@ -1558,3 +1558,39 @@ campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_histori
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 03f94995a77556a507f63d0603ed83944e832e39 → 1f013560af7f28c9cae7db88f618861d5c3afe3b, commit d91f28ad6129013819d744a7d9fd47bd2fa48ee5, relectura exacta positiva
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332 → b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2, commit 33ef83670b44bf5914a7d3621fe447bbf3436c30, relectura exacta positiva
 04_modificaciones.md registra la indicación expresa de dirección narrativa. 01_prompt_original.md permanece intacto. Persistencia de la narración VERIFICADA. Auditoría comprobable por relectura y commit externo.
+
+## Turno 100 — 16/12/2026
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Cronología: día 42, despacho privado de Luna, Mitsugoshi, capital de Midgar.
+
+Normativa recuperada en este turno (GitHub, main):
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto recuperado:
+- campañas/README.md — 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 8fd0ea030b58e910fa61f39d3bb11a62fb6e2dcb
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 1f013560af7f28c9cae7db88f618861d5c3afe3b
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 9c87ff5390273d173a0855cd7264187636db7f42
+Se consultó la dirección general del proyecto mediante su copia de trabajo; se enumeraron los directorios normativo y de campaña. No se encontró 00_documento_origen.md. Historial y estado recuperados íntegramente, con revisión específica del encuentro con Shadow, los informes de Alpha y Gamma, y turnos 81–99, especialmente el cierre del turno 99 y las modificaciones vigentes.
+
+Búsqueda web efectiva de este turno:
+- Consulta: The Eminence in Shadow Gamma Luna Mitsugoshi intelligence loyalty Shadow Garden merchant character. Resultados: «List of The Eminence in Shadow characters» (https://en.wikipedia.org/wiki/List_of_The_Eminence_in_Shadow_characters) corrobora alias Luna, tercera integrante, inteligencia y dirección financiera/comercial. «Mitsugoshi Company» (https://the-eminence-in-shadow.fandom.com/wiki/Mitsugoshi_Company) corrobora relación de la compañía con la organización, capacidad administrativa de Gamma y origen de su actividad comercial.
+- Consulta: site:shadow-garden.jp ガンマ ミツゴシ商会. Resultado: sinopsis del sitio oficial de la segunda temporada (https://shadow-garden.jp/2nd/story/) corrobora la presencia de Gamma en acontecimientos vinculados a Mitsugoshi. No se adelantan esos acontecimientos a la cronología de la campaña.
+La reacción y la conversación comercial son originales de esta campaña, no diálogos canónicos.
+
+Coherencia: se mantiene la separación entre conocimientos privados y públicos; Gamma recibió informes previos sobre Light y los rumores del sanador, pero no tenía confirmación del vínculo. El jugador revela solo que conoce Shadow Garden. Luna considera la coincidencia como hipótesis, no hecho. No se reabre el pasado de Ifyum; no se altera la afiliación de Iris ni el compromiso de Alexia. Sin acuerdos económicos ni cambios de poderes.
+
+GATE A: APROBADO. Lecturas nuevas y búsqueda web efectiva completadas antes de redactar.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 8fd0ea030b58e910fa61f39d3bb11a62fb6e2dcb; SHA de blob resultante 1e29b22ad5a488db1177a408b6e8b19a5e8c6d81; commit 53c968852ec4232ca5d5ce6ab315032d74e018c0; relectura comparativa exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 1f013560af7f28c9cae7db88f618861d5c3afe3b; SHA de blob resultante 14f29d2470b8d915f48c54e939a3b778eca32b59; commit 622a7c2759f848d95bed4d1f329c12f7db006798; relectura comparativa exacta positiva.
+- 04_modificaciones.md: no aplica; no hay nueva modificación autorizada. 01_prompt_original.md intacto.
+
+Persistencia de narración y continuidad: VERIFICADA. La auditoría se verifica por respuesta de escritura y relectura posterior.
