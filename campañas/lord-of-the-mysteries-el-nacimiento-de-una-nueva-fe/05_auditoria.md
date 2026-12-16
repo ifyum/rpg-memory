@@ -827,3 +827,38 @@ GATE A: APROBADO. Se cambia perspectiva a Backlund por solicitud del jugador, se
 - 04_modificaciones.md: no aplica; 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: acceso directo mediante find a dos páginas wiki.gg no disponible; búsqueda complementaria permitió verificar escala de alquiler; sin incidencias de persistencia.
+
+
+## Turno 22 — La bendición del discernimiento
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 10–15/08/1349, Santuario de la Transformación y Backlund.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original consultado, especialmente reglas 12–21, 34–36, 42–48.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 7fedba1baacdb0a384dc49ba63d036d16abe40f2; historial vigente, tramo final y antecedentes de Beatrice.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: c4c1937b465dcb24a47eff0fb30e6f1a60afa537; estado vigente, negocio y donaciones de Beatrice y tesorería.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 18185a14ed810fbbc0509af3ef84f3f1b80d4006; modificaciones vigentes.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: ddea49045d429135beaa337ffcd395bc928d590c; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg Lord of Mysteries churches God of Knowledge and Wisdom Church of Steam and Machinery names orthodox churches
+- site:lordofmysteries.wiki.gg Lord of Mysteries blessings knowledge prayer divinity boon Beyonder
+- site:lordofmysteries.wiki.gg Lord of Mysteries Beyonder ingredients materials trading herbs spiritual materials Backlund
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Church_of_the_God_of_Knowledge_and_Wisdom y https://lordofmysteries.wiki.gg/wiki/Church_of_the_God_of_Steam_and_Machinery (denominaciones de iglesias canónicas por deidad y dominios), https://lordofmysteries.wiki.gg/wiki/Orthodox_Churches (contexto iglesias ortodoxas; no asignar reconocimiento a Ifyum), https://lordofmysteries.wiki.gg/wiki/Boon_System (sistema canónico de dones como avance sobrenatural distinto de bendición ordinaria original bajo autoridad del conocimiento). La búsqueda de comercio no aportó resultado específico; se emplea negocio de especímenes de Beatrice previamente confirmado, sin añadir hechos canónicos comerciales. Operación, clientes, bendición y propuestas de nombres son originales.
+
+### Coherencia
+GATE A: APROBADO. Se interpreta beneficiaria singular como Beatrice por su negocio mencionado y donación previa; se aplica bendición temporal de conocimiento sin autoridad de fortuna, poderes Beyonder, permanencia, avatar ni promesa de resultados inevitables. Se desarrolla progreso comercial autónomo, £3 beneficio adicional y 10 soli de donación voluntaria; saldo £9 5 soli. No se fija nombre ni doctrina: sugerencias de nombre fuera de narración, decisión del jugador pendiente. Céleste y Eleanor conservan sus preguntas pendientes.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 7fedba1baacdb0a384dc49ba63d036d16abe40f2; blob resultante 82e9f93718e6d664861d3743a9ce28446899455f; commit e99ecc9a3e873956151b42cab63563901718e618; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior c4c1937b465dcb24a47eff0fb30e6f1a60afa537; blob resultante a599a75dc037a1d5b8b4b13da51d8d2089f633c0; commit 4ffb5bc7adcc9bb0dc7b3aa2eb037e67d372b428; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; acción puntual. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna de persistencia; beneficiaria interpretada, no explicitada por jugador.
