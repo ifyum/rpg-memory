@@ -1453,3 +1453,37 @@ Escrituras:
 02_historial_narrativo.md a8f0adff5502830e90d3dba15b4c190067b00f85 → 718f75905637cb627d82c7d65259060401d913c1; commit 79e43741191ea33b94e76dc51a698f847647dfe2; relectura exacta positiva
 03_estado_continuidad.md ceee135961608238acffc485088745709b21af66 → 731487ff96c7cea4eb9017ee3c4b584bac0ba043; commit 681237b8ae54e738ce0f29be8de16605f1bbf30a; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 97 — 16/12/2026
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, tarde, recinto de entrenamiento de Light Garden en Valdrec.
+Se consultó DIRECCIÓN-GENERAL-DEL-PROYECTO.txt del proyecto y se enumeraron fuentes/, campañas/ y el directorio de campaña en main. Normativa del repositorio:
+fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado en main:
+campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md 718f75905637cb627d82c7d65259060401d913c1
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 731487ff96c7cea4eb9017ee3c4b584bac0ba043
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md 886555e9a4c7403cdfa6d2a423ae683de9f8d28e
+Revisión del prompt original, modificaciones autorizadas, estado vigente e historial. Tramos pertinentes del historial: llegada al patio de la Academia, turnos 10 y 16 (herida y audiencia con Klaus y Alexia), 39–40, 44–49 (identidades y trato con Iris), 93–96 (salida de Alexia, Zenon, oferta y explicación de planos). Se conserva el tramo anterior ya resumido de 59–74. Sin 00_documento_origen.md en el directorio. Referencias visuales ajenas excluidas.
+Consultas web del turno:
+«site:shadow-garden.jp アイリス ミドガル 王女 アレクシア 性格 キャラクター»
+«The Eminence in Shadow Fenrir obsession strong swordsmen history stronger Rounds light novel»
+«site:shadow-garden.jp story 2nd season 12 Mordred 仮説 世界 モードレッド»
+«Iris Midgar first princess protection duty pride sister canon The Eminence in Shadow»
+«The Eminence in Shadow realms temporary connection parallel worlds Mordred hypothesis Light Novel Vol 4 realms other dimensions»
+Fuentes y alcance:
+STORY, TVアニメ「陰の実力者になりたくて！」2nd season, episodio 12, https://www.shadow-garden.jp/2nd/story/ — la sinopsis oficial sitúa en otra etapa la hipótesis expuesta por Mordred. No se adelanta ese encuentro.
+Fenrir - Chronology | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology — carácter de espadachín con siglos de experiencia e interés por superar su fuerza. Su vínculo de discípulo con Ifyum es divergencia de campaña.
+Iris Midgar | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar — sentido del deber, orgullo y protección de Midgar, contextualizados por su relación con Alexia y con Ifyum en esta campaña.
+Realms | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Realms — existencia de otros planos y conexiones temporales. La apertura directa no proporcionó la página completa. Se recuperó el extracto mediante una nueva búsqueda. Se limita su uso al contexto general. Las fichas comunitarias son secundarias.
+La confirmación verbal procede del jugador. Chile, la búsqueda infructuosa de su ubicación y las observaciones de Alexia se recuperan del historial de la campaña. Las reacciones y la salida de Fenrir para cursar la solicitud son desarrollos narrativos originales. No se identifica mecanismo del viaje, no se asume ninguna búsqueda en Chile, ni se adelanta la respuesta de Zenon.
+GATE A APROBADO. Lecturas, búsqueda y contraste completados antes de la redacción.
+Escrituras:
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md 718f75905637cb627d82c7d65259060401d913c1 → d83d113f0318592a961a20a7399a1372157b020e, commit 90f29a9af8babb1e1d453eccc4a00f2f2e6b6512, relectura exacta positiva
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 731487ff96c7cea4eb9017ee3c4b584bac0ba043 → 7dd96b5d255e2bd7ff83f6aa39ad21baf662110e, commit db4012becff0a13339b6dd3fafff01158f002e9e, relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia de la narración VERIFICADA. La auditoría se comprueba mediante relectura y su commit externo.
