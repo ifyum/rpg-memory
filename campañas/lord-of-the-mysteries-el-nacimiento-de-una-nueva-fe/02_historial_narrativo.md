@@ -1667,3 +1667,103 @@ Ifyum recibió una plegaria dirigida específicamente a él mediante su emblema,
 Mientras tanto, Mariel había comenzado sus primeras lecciones en Bayam, y la pequeña comunidad de Backlund continuaba reuniéndose por su propia iniciativa.
 
 La pregunta de Céleste aguardaba una respuesta.
+
+
+---
+
+### La pequeña iglesia de Ifyum
+
+*8 de agosto de 1349. Backlund.*
+
+Los cuatro primeros creyentes de Ifyum estaban reunidos alrededor de la mesa de Beatrice Hensley. Sobre ella descansaban dieciocho hojas impresas con el emblema sagrado y el nombre de su dios.
+
+Elias había conseguido permiso para utilizar la imprenta fuera de su jornada laboral y había pagado el papel de su propio bolsillo.
+
+**Elias:** —No es mucho, pero al menos ya no tendremos que dibujar el símbolo cada vez que queramos mostrárselo a alguien.
+
+Gideon abrió su libro de cuentas.
+
+**Gideon:** —Tenemos seis libras. Hoy puedo aportar otra.
+
+**Beatrice:** —Yo contribuiré con dos. El negocio marcha bastante mejor desde que aprendí a interpretar los cuadernos de mi esposo.
+
+Eleanor añadió diez soli de sus ahorros.
+
+**Eleanor:** —Entonces tenemos nueve libras y diez soli. Creo que ya podemos dejar de reunirnos entre las cajas de especímenes de Beatrice.
+
+**Beatrice:** —Mis especímenes nunca se han quejado de vosotros.
+
+Elias soltó una carcajada.
+
+Gideon había encontrado una habitación en alquiler en el distrito Este. No era especialmente bonita, pero tenía espacio para una docena de personas y el propietario aceptaba alquilarla por seis soli semanales.
+
+La propuesta fue aceptada. No pretendían erigir una catedral ni tenían dinero suficiente para adquirir un edificio propio. Por el momento, querían contar con una sala donde reunirse regularmente.
+
+---
+
+*10 de agosto. Distrito Este de Backlund.*
+
+Tras pagar las primeras dos semanas de alquiler, los cuatro creyentes acondicionaron la habitación. Consiguieron muebles usados y gastaron otros tres soli en limpiar el lugar y comprar aceite para las lámparas.
+
+Thomas, el hermano de Eleanor, se ofreció a reparar las sillas. Una vez terminado el trabajo, contempló el emblema que Elias había colocado en la pared.
+
+**Thomas:** —Si no hubiera sido por él, probablemente seguiría encerrado en aquella habitación.
+
+**Eleanor:** —No tienes que acompañarnos por agradecimiento, Thomas.
+
+**Thomas:** —Lo sé. Pero quiero quedarme.
+
+Aquella tarde se unió voluntariamente a la plegaria de los cuatro fundadores. Margaret, por su parte, acudió a llevarles algo de comer. Todavía conservaba sus reservas respecto a aquella religión y, especialmente, respecto a Gideon, pero se alegró al ver que su hijo estaba bien.
+
+La pequeña sala ya tenía siete sillas, una mesa, lámparas de aceite y el emblema de Ifyum en la pared del fondo.
+
+Durante la primera reunión se presentaron también dos conocidos invitados por Elias. Escucharon los testimonios y preguntaron por las experiencias de los demás. Uno de ellos quería regresar; el otro se marchó sin manifestar interés por la nueva fe.
+
+Ninguno de los fundadores se atribuyó autoridad para prometer milagros.
+
+---
+
+### Una comunidad que empieza a organizarse
+
+A falta de sacerdotes, los creyentes habían comenzado a distribuirse las responsabilidades de manera informal.
+
+Gideon llevaba las cuentas. Beatrice organizaba los encuentros y ofrecía compartir sus conocimientos. Elias se ocupaba de las reproducciones del emblema. Eleanor, por haber sido la primera en recibir una revelación, era quien respondía con mayor frecuencia a las preguntas sobre Ifyum.
+
+**Elias:** —Por cierto, ¿cómo deberíamos llamar a este lugar?
+
+**Gideon:** —La iglesia de Ifyum, supongo.
+
+**Beatrice:** —¿Y si nuestro dios tiene otro nombre en mente?
+
+Eleanor miró el emblema.
+
+**Eleanor:** —Será mejor preguntárselo. También deberíamos saber qué desea que enseñemos a quienes vengan a conocernos. Hasta ahora solo podemos contarles lo que ha hecho por nosotros.
+
+Esa noche, Eleanor se quedó unos minutos más en la pequeña sala.
+
+**Eleanor:** —Señor Ifyum, hemos conseguido nuestro primer lugar de reunión. Todavía es humilde, pero queremos que algún día sea digno de vos. ¿Qué nombre deseáis que lleve nuestra iglesia? ¿Qué queréis que enseñemos a quienes acudan a ella?
+
+---
+
+*Santuario de la Transformación.*
+
+Ifyum recibió la plegaria de su primera creyente. Por medio de ella tuvo noticia de la sala y de los progresos de la comunidad.
+
+No había tenido que construirles un templo, proporcionarles dinero ni organizar sus reuniones.
+
+Sus propios seguidores habían empezado a hacerlo.
+
+**Estado de la religión — 10 de agosto de 1349**
+
+| Concepto | Estado |
+|---|---:|
+| Creyentes en Backlund | 5 |
+| Creyentes en Bayam | 1 |
+| Total de creyentes confirmados | 6 |
+| Fondo religioso disponible | 8 libras y 15 soli |
+| Lugares de reunión | 1, alquilado |
+| Sacerdotes ordenados | 0 |
+| Emblemas investidos de poder | 2 |
+| Reconocimiento oficial | Ninguno |
+
+La primera congregación de Ifyum esperaba conocer el nombre y las enseñanzas de su futura iglesia.
