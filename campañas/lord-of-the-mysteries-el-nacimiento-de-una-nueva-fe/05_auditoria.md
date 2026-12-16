@@ -457,3 +457,43 @@ GATE A: APROBADO. Se responde a Gideon y se deriva el peligro a autoridades apro
 - campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, blob resultante e0802c1d767718b08c86246f7da8b2e4a2529c1a, commit 48138bed5fff2009aadc266e146028c90c818bd3; relectura idéntica confirmada.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+## Turno 12 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Cronología narrativa: noche del 19 de julio de 1349; Backlund y Santuario.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 3d98a2f741cc27c942152396f2158cc0f1620123, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 45d2a5b1d06438c09237b5f38952105785b9b73a, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: e0802c1d767718b08c86246f7da8b2e4a2529c1a, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 59f34222d9a64443c248910a52eabb6b3c89f98f, contenido recuperado.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+- Archivo visual del proyecto «emblema de ifyum 007 copia copy.jpg» (libfile_231b13e2d6ec8191aa57e466496ceec9), copia local disponible e inspeccionada visualmente: glifo caligráfico oscuro, reflejos plateados, resplandor rojo sobre fondo negro. Coincide con 04_modificaciones, turno 3.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Ritualistic_Magic spirituality wall protection symbol deity Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Charms deity symbol protective charm blessing Lord of Mysteries
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Ritualistic_Magic — símbolos sagrados y paredes de espiritualidad en magia ritual; el encantamiento de Ifyum es una manifestación original, no un ritual canónico textual.
+- https://lordofmysteries.wiki.gg/wiki/Mystical_Item — objetos y símbolos capaces de contener poder sobrenatural otorgado por una entidad, energía finita y duración variable; sirve de contexto, no se equipara a amuleto canónico ni se inventa regla universal.
+- https://lordofmysteries.wiki.gg/wiki/Category%3ACharms — contexto de diversidad de amuletos; no se usa amuleto existente.
+
+### Coherencia
+GATE A: APROBADO. Se integra solicitud de dibujar emblemas dentro de puertas de casa y tienda. Se usa diseño aprobado sin alterarlo. Gideon ya vio emblema durante rescate de Thomas, recibe diseño y protección localizada mediante autoridad propia de Ifyum. Energía depositada, no reservas infinitas ni mantenimiento constante; no invulnerabilidad ni conversión automática. Mundo y conflictos pendientes preservados. No se generaliza como doctrina.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 3d98a2f741cc27c942152396f2158cc0f1620123, blob resultante 5bb34f0c434769ab3ec643039c8efd2607f1d864, commit 6e637a3a8bc915eface421c708f2697b389727f2; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 45d2a5b1d06438c09237b5f38952105785b9b73a, blob resultante 1ff6e11f5f989a93585b1b7304f2a5fc06b6f417, commit c058a262f8085f40c21b36358735915708418eba; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica, símbolo ya aprobado y acción narrativa particular compatible con prompt.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
