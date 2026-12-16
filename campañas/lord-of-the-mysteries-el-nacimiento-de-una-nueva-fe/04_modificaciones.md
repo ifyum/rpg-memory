@@ -25,3 +25,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 15
 - Corrección de diálogo y continuidad del turno 14 autorizada por jugador: Ifyum no dice a Gideon el nombre del acompañante ni identifica por nombre a los Nighthawks; menciona únicamente que acudirán las autoridades. Se registra la acción como hacer sonar su alerta, sin explicación añadida de mecanismo. Los Nighthawks son división de la Iglesia de la Diosa de la Noche Eterna que opera clandestinamente, con cobertura policial o de seguridad; no revelar su identidad o existencia a civiles sin justificación. No cambiar conocimiento del narrador, de agentes o de personajes ya informados por fuentes legítimas. Se corrige el historial a solicitud expresa; auditoría anterior preservada y rectificación documentada.
+
+
+## 16/12/2026 — Turno 16
+- Preferencia narrativa expresa de Ifyum: comenzar a intervenir de forma menos directa, privilegiar inspiración, pistas, oportunidades, encuentros discretos y guía para que los mortales logren sus propios objetivos, en lugar de entregarles automáticamente respuestas mentales. En caso de realizar una manifestación, puede utilizar avatares breves y discretos; el jugador conserva libertad de decidir milagros o intervenciones directas cuando los considere necesarios. No es limitación nueva de poderes ni alteración del prompt, ni doctrina pública obligatoria.
