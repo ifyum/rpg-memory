@@ -3040,3 +3040,54 @@ El monarca regresó a la mesa y miró directamente a Ifyum.
 **Klaus:** —Decidme, conde. ¿Estáis interesado en ejercer como rey consorte con atribuciones de gobierno o aspiraríais a compartir la autoridad de la Corona con Iris cuando llegue el momento de mi sucesión?
 
 Iris permaneció atenta a vuestra respuesta. Aquello ya no era una simple negociación matrimonial, sino una discusión sobre el futuro gobierno de Midgar.
+
+## Recuperación de continuidad — turnos 59 a 74 (15/12/2026)
+
+Registro retrospectivo resumido de escenas ya entregadas en la conversación; no son nuevas escenas ni auditorías contemporáneas. La transcripción íntegra de estos turnos sigue pendiente.
+
+- 59, día 35: Ifyum acepta participación futura en gobierno y critica que Iris priorice esgrima. Klaus propone familiarizarlo con asuntos de Corona y exige a Iris preparación política junto a deberes militares. No se formaliza autoridad.
+- 60: Ifyum invita a Iris a practicar ante Klaus. Oculta habilidad y realiza un desarme sorpresivo con espadas de práctica. Iris pide repetir.
+- 61: Ifyum finge inferioridad, pierde los intercambios restantes y sonríe provocadoramente. Iris sabe que finge; Klaus interpreta la primera victoria como mérito y los invita a cenar con Alexia.
+- 62: Ifyum susurra a Iris que no revelará habilidad en palacio y quizá no finja si lo visita. Iris acepta interés en visitar Valdrec y lo presenta como invitación ante Klaus. Cena familiar una hora después.
+- 63: Ifyum bromea y pregunta por compromiso de Alexia. Ella quiere cancelarlo, prefiere compañía de Cid; Klaus confirma compromiso Zenon vigente, sin autorización de ruptura. Alexia pregunta cómo logró que Iris considere matrimonio.
+- 64: Ifyum bromea que Iris le rogó casarse y aclara que es por magia curativa. Alexia conoce rumores y pregunta por restaurar miembro perdido. Klaus confirma recuperación de caballeros.
+- 65: Ifyum confirma regeneración de miembros. Iris menciona veteranos incapacitados; Klaus propone recepción remunerada. 
+- 66: Ifyum acepta sanar y advierte dolor. Iris seleccionará veteranos y explicará tratamiento. Klaus fija recepción día 38 y propone anuncio de compromiso allí; Iris desea visitar Valdrec antes.
+- 67: Ifyum hace broma de celos y segunda esposa a Alexia; ella rechaza la idea y menciona su propio compromiso. No hay relación ni propuesta efectiva con Alexia. Klaus contempla escolta para visita.
+- 68: Ifyum pregunta por prioridad de curación. Se aplaza visita hasta después de recepción día 38.
+- 69: Ifyum invita a Alexia a visitar Valdrec; ella acepta excursión familiar, Klaus autoriza condicionada a estudios. Solicita baños calientes. 
+- 70: Ifyum dice que Alexia le cae bien y sugiere que hermanas compartan más tiempo. Alexia menciona ausencia frecuente de Iris por obligaciones. Klaus apoya viaje familiar.
+- 71: Días 36–37 Iris convoca veteranos; día 38 Ifyum restaura a 24 voluntarios informados de dolor, incluyendo miembros y ojos perdidos, sin fatiga apreciable. Klaus ordena preparar remuneración sin importe ni entrega confirmada. Anuncia públicamente compromiso Iris–Lucien de Aurelmont, conde de Valdrec. Sin fecha de boda ni poderes de gobierno acordados.
+- 72: Día 38, conversación privada en terraza. Ifyum pregunta por torneos. Iris explica Festival Bushin internacional bienal y dice haber ganado edición anterior; menciona competiciones menores. 
+- 73: Ifyum sospecha que el espadachín negro participará y pretende hacerlo de incógnito. Iris identifica al adversario por descripción, no conoce identidad Cid/Shadow, teme daños y quiere defender título; pide que no finja ante ella.
+- 74: Ifyum corrige «esposo» por «prometido» y bromea; Iris dice que fue manera de hablar, sonríe brevemente. Alexia prepara equipaje. Iris propone viajar mañana, día 39, y recuerda práctica prometida en castillo. Salida no ejecutada.
+
+## Turno 75
+
+### Día 38 — Terraza del palacio real
+
+**Ifyum:** —La recuerdo. Aunque me preocupa que parezcáis más enamorada de vuestra espada que de mí. ¿Debería ponerme celoso?
+
+Iris lo miró de reojo.
+
+**Iris:** —Mi espada lleva muchos más años acompañándome que vos, Lucien. Tendréis que esforzaros bastante para competir con ella.
+
+La princesa apenas pudo contener una sonrisa al ver la expresión de su prometido.
+
+**Iris:** —Aunque debo reconocer que lo que habéis hecho hoy por aquellos veteranos me ha impresionado. Algunos eran hombres a quienes conocía desde mis primeros años en la Orden.
+
+Se volvió hacia los jardines.
+
+**Iris:** —No confundáis eso con una declaración de amor. Apenas estamos comenzando a conocernos.
+
+En ese momento, un sirviente apareció en el extremo de la terraza y esperó a que la princesa le permitiera acercarse.
+
+**Sirviente:** —Alteza, la princesa Alexia pregunta a qué hora partiréis mañana. Dice que necesita organizar sus asuntos en la academia.
+
+Iris suspiró.
+
+**Iris:** —Decidle que después del desayuno, si el conde está de acuerdo. Y que no necesita llevarse medio palacio a Valdrec.
+
+Cuando el sirviente se retiró, volvió a mirar a Ifyum.
+
+**Iris:** —En fin, quizá durante nuestra estancia en vuestras montañas consigáis que piense en algo más que mi espada.
