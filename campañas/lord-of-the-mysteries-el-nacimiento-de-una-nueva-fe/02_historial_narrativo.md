@@ -1250,3 +1250,60 @@ Sus reservas se habían recuperado durante los días de descanso. La protección
 Ifyum no conocía todavía la identidad de quien había atacado el emblema ni dónde se encontraba la hermana de Percival.
 
 La nueva plegaria aguardaba su respuesta.
+
+
+---
+
+### La primera ofrenda
+
+*22 de julio de 1349, al anochecer. Santuario de la Transformación.*
+
+Ifyum respondió a la plegaria sin necesidad de manifestar un avatar.
+
+**Ifyum:** —Gideon, permanece dentro de tu tienda y mantén a Percival contigo. Haré que los Nighthawks acudan. A cambio de mi ayuda, quiero que difundas mi nombre y comiences a realizar donaciones para la fundación de mi iglesia.
+
+**Gideon:** —Así lo haré, señor. Me habéis protegido más de una vez. Es justo que contribuya.
+
+A través del emblema, Ifyum hizo perceptible para los investigadores una señal espiritual del ataque que acababa de ser rechazado. No dañó a nadie ni necesitó abandonar su santuario.
+
+---
+
+*Backlund.*
+
+Los Nighthawks de la zona recibieron la alerta sobrenatural y acudieron al establecimiento, que ya constaba en sus expedientes por el incidente del reloj.
+
+Al llegar, encontraron a Gideon y Percival a salvo. La influencia hostil había cesado, pero el testimonio de ambos y la alteración sobrenatural que los agentes habían percibido bastaban para considerar el incidente real.
+
+**Investigador:** —Señor Ashcombe, parece que alguien tiene mucho interés en lo que poseía el difunto Alistair Vane.
+
+**Percival:** —¡Mi hermana! Tienen que encontrarla antes de que le ocurra algo.
+
+Los agentes tomaron declaración a Percival e iniciaron la búsqueda de su hermana. El responsable del ataque no estaba presente cuando llegaron. El expediente sobre el reloj pasó a incluir la intimidación de los familiares de Vane y el nuevo incidente.
+
+Uno de los investigadores dirigió una mirada al emblema de la puerta.
+
+**Investigador:** —¿Fue Ifyum quien os advirtió otra vez?
+
+**Gideon:** —Sí. Y su protección impidió que nos sucediera algo.
+
+El investigador anotó la respuesta. Aquella era ya una segunda intervención constatada por su división en favor de Gideon, aunque seguían ignorando la naturaleza de la entidad.
+
+---
+
+*23 de julio, por la mañana.*
+
+Gideon abrió un libro de cuentas nuevo y separó cinco libras de sus propios ahorros. No era una cantidad suficiente para construir una iglesia, pero sí el primer fondo destinado expresamente a ese propósito.
+
+Después se reunió con Eleanor y Beatrice.
+
+**Gideon:** —Quiero ayudaros a extender nuestra fe. Ifyum me ha pedido que contribuya a fundar su iglesia. De momento puedo aportar cinco libras y continuar haciendo donaciones cuando mi negocio me lo permita.
+
+**Beatrice:** —Podríamos comenzar por reunirnos y compartir lo que ha hecho por nosotros. No necesitamos un edificio propio todavía.
+
+**Eleanor:** —Y cuando tengamos más seguidores, podremos plantearnos cómo establecer un lugar donde rezar.
+
+Gideon estuvo de acuerdo. Los tres tenían motivos personales para creer en Ifyum y, por primera vez, empezaban a organizarse por voluntad propia.
+
+La primera contribución quedó apartada y bajo custodia de Gideon, sin gastarse aún. No habían fundado oficialmente una iglesia ni designado sacerdotes. Tampoco habían establecido una cuota general para los demás creyentes.
+
+Mientras tanto, los Nighthawks continuaban investigando el caso de los Vane. La amenaza contra la hermana de Percival seguía pendiente, y Silas Morrow permanecía en libertad.
