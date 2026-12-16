@@ -4218,3 +4218,31 @@ Gamma volvió a mirar al conde. Hasta entonces, Shadow Garden había considerado
 Tomó su taza de té, que ya se había enfriado.
 
 **Gamma:** —Si realmente habéis conseguido que renuncien a sus experimentos, me alegraré sinceramente. Pero decidme, Light, ¿hasta qué punto habéis dividido al Culto? ¿Habéis convencido a alguno de los Rounds para que se una a vos?
+
+## Turno 103
+
+### Día 42 — Despacho de Mitsugoshi
+
+**Ifyum:** —Sí, el objetivo es el mismo, solo que ya no necesitamos experimentar con seres vivos. Aunque aún los tenemos ahí. No he ordenado liberarlos.
+
+Gamma dejó la taza sobre el platillo.
+
+**Gamma:** —¿Todavía tenéis a las víctimas del Culto bajo vuestra custodia?
+
+Desapareció por completo su habitual sonrisa comercial.
+
+Para muchas integrantes de Shadow Garden, la posesión había significado el rechazo de sus propias familias y la pérdida de todo cuanto conocían antes de recibir ayuda. Gamma conocía demasiado bien aquella realidad como para permanecer indiferente.
+
+**Gamma:** —Comprendo que hayáis heredado instalaciones, personal y recursos al incorporar a miembros del Culto. Pero si ya no necesitáis experimentar con esas personas, tampoco necesitáis retenerlas.
+
+La elfa se inclinó hacia delante.
+
+**Gamma:** —Dejad que nos hagamos cargo de ellas. Tenemos experiencia atendiendo a personas afectadas por la posesión y Mitsugoshi asumirá los gastos de su recuperación. Quienes puedan regresar con sus familias tendrán la oportunidad de hacerlo, y quienes no tengan un hogar recibirán ayuda.
+
+Gamma apartó los documentos comerciales para dejar claro que no estaba negociando un precio por aquellas vidas.
+
+**Gamma:** —No os estoy pidiendo que renunciéis a vuestras investigaciones mágicas, Light. Os estoy ofreciendo resolver un asunto que, por lo que acabáis de contarme, ha dejado de tener utilidad para vuestra organización.
+
+La elfa sostuvo su mirada.
+
+**Gamma:** —¿Podemos acordar su liberación?
