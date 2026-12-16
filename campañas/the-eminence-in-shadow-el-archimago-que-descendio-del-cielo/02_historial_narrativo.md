@@ -3792,3 +3792,39 @@ La princesa se volvió hacia Ifyum.
 **Iris:** —Necesito que me aclaréis dos cosas. Primero, ¿qué pretendían realmente hacer los miembros del Culto con el poder de Diablos? Segundo, ¿qué peligro corría Alexia mientras estaba comprometida con Zenon?
 
 Su preocupación por su hermana había desplazado momentáneamente todo lo demás. El interés por aquella magia extraordinaria permanecía, pero ahora Iris comprendía que estaba ante una conspiración mucho más profunda de lo que había imaginado.
+
+## Turno 94
+
+### Día 40 — Light Garden, recinto de entrenamiento
+
+**Ifyum:** —A diferencia de ellos, nosotros buscamos la vida eterna por otro medio. Eso es lo que estoy enseñando. Mi plan es transmitir mi forma de utilizar la magia.
+
+Señaló a Fenrir.
+
+**Ifyum:** —Personalmente, como os dije, yo quiero un harén. Fenrir solo quiere ser más fuerte y vivir eternamente. En parte, se parece a vos: también deseáis ser más fuerte. Todos aquí tienen ambiciones diferentes.
+
+Fenrir soltó una carcajada.
+
+**Fenrir:** —Así es. ¿Para qué conformarme con lo que he conseguido durante todos estos siglos si todavía puedo mejorar?
+
+**Ifyum:** —La diferencia entre el Culto y mi organización es que nosotros no necesitamos sacrificar a nadie para conseguirlo. Todo se basa en el poder propio. El objetivo es desarrollar las capacidades de cada persona para que pueda alcanzar sus propias ambiciones.
+
+Iris observó a ambos. Hasta aquella mañana, había pensado que las lecciones que recibía eran poco más que una iniciativa personal de su prometido. Ahora comprendía que formaban parte de una filosofía mucho más amplia.
+
+**Iris:** —Si vuestro método permite que esos hombres abandonen los experimentos del Culto, entiendo por qué os han seguido.
+
+**Fenrir:** —No necesito las perlas si consigo dominar la magia de mi maestro. Y eso me interesa mucho más que conservar un asiento en la Mesa Redonda.
+
+Iris asintió lentamente.
+
+**Iris:** —La idea de desarrollar mi propio poder sin depender de otros sí me interesa. No os voy a mentir al respecto. Pero mi deber sigue siendo proteger Midgar.
+
+Miró de nuevo a Fenrir.
+
+**Iris:** —Y quiero hablar personalmente con Zenon. Mi hermana no puede continuar comprometida con un hombre del que desconocemos semejantes antecedentes sin que yo entienda qué ocurrió.
+
+**Fenrir:** —Podemos hacerle llegar vuestra petición, alteza. Su situación no es la misma que antes de conocer al maestro.
+
+La princesa volvió la vista hacia Ifyum.
+
+**Iris:** —Ahora entiendo mejor vuestra organización. Decidme, ¿las enseñanzas que me habéis ofrecido esta mañana eran simplemente un favor a vuestra prometida, o también pretendíais que me uniera a Light Garden?
