@@ -684,3 +684,38 @@ GATE A: APROBADO. Ampliación geográfica mediante plegaria abierta conforme a r
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 18 — El cargamento que nunca se perdió
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 30–31/07/1349, Bayam y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; campaña confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt recuperado, reglas de conocimiento, plegaria y visión revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 55cd846962f0b0b9ff52521667ffdc0376470f79; historial recuperado, turno 17 revisado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: e13526b45ef6e5d1f6c129b28414182e5d1386a1; continuidad vigente revisada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 404f5831a8a157cbb3e07e7caa249be7924029da; modificaciones autorizadas revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 483258b3e305c520dc531d45e0de8b27ccb6866a; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Divination dream divination spiritual world past vision Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Bayam Bayam port trading Rorsted Loen colonial Lord of Mysteries
+- site:lordofmysteries.wiki.gg/wiki/Spirit_World past divination revelations dreams information
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Bayam (ciudad canónica, colonia Loen, capital Rorsted); https://lordofmysteries.wiki.gg/wiki/Spirit_Vision (espiritualidad y adivinación distintas); https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities (contexto de adivinación onírica; no se otorgan facultades de vía canónica); https://lordofmysteries.wiki.gg/wiki/Spirit_World (contexto de mundo espiritual). Visión de Ifyum se basa en autoridad propia y regla 32, no viaje temporal, no uso de habilidad canónica ajena. Cargamento, administrador, recibo, investigación y desenlace provisional son originales.
+
+### Coherencia
+GATE A: APROBADO. Se investiga información pertinente antes de comunicar visión de hechos reales, no omnisciencia. Mariel actúa por propia iniciativa ante el propietario; resultado provisional, no se otorga conversión, patrimonio, milagro adicional ni avatar. No se revela identidad divina sin solicitud. No se modifica canon.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 55cd846962f0b0b9ff52521667ffdc0376470f79; blob resultante 225247782f4a5d5048d898ef937d41a5c40e7630; commit ee9e9f6fcbde0aeab97047590397fc213674cc9f; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior e13526b45ef6e5d1f6c129b28414182e5d1386a1; blob resultante 026d5a31a5e3670f825492c3ece4d34bbba78a31; commit 4b03fe9afa90715bf2931d22029ec86c5e4c1517; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica, acción narrativa compatible con prompt y modificaciones vigentes. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
