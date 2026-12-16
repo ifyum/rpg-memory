@@ -33,3 +33,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 17
 - Preferencia del jugador: variar las ubicaciones de las plegarias y no limitar la campaña a Backlund. Aplicar alcance geográfico del mundo y regla 26 del prompt (súplicas abiertas, conexiones pertinentes), respetando regla 27 (no interceptar plegarias dedicadas exclusivamente a otras deidades) y regla 20 (interferencia divina justificada). No se supone expansión automática de la fe, omnipresencia u omnisciencia.
+
+
+## 16/12/2026 — Turno 19
+- Corrección del ritmo solicitada por el jugador: después de una intervención ya decidida, desarrollar las consecuencias autónomas de los mortales y avanzar el tiempo hasta un punto que realmente requiera decisión de Ifyum, incluyendo una siguiente plegaria relevante cuando corresponda. No cortar escena solo porque termina su acción inmediata, ni detenerse en sucesos rutinarios que no requieren decisión. No resolver sin autorización decisiones divinas importantes. Complementa reglas 8, 13 y 71 del prompt y respeta mundo autónomo.
