@@ -3167,3 +3167,33 @@ Poco después llegó una nota de Iris, breve y estrictamente formal.
 *«Los carruajes y la escolta estarán preparados después del desayuno. Agradezco vuestra labor con los veteranos. —Iris Midgar»*
 
 No había una sola palabra afectuosa en el mensaje.
+
+## Turno 77
+
+### Día 38 — Anochecer
+
+Ifyum dejó la remuneración sin recoger y se retiró a descansar.
+
+### Día 39 — Palacio real de Midgar
+
+Iris ya estaba desayunando cuando Ifyum entró en el comedor. La princesa llevaba ropa de viaje y había dejado junto a su plato los documentos relativos a la visita a Valdrec.
+
+**Ifyum:** —Buenos días, querida prometida. ¿Me extrañasteis?
+
+**Iris:** —He dormido perfectamente, gracias. No he tenido necesidad de extrañaros.
+
+Ifyum tomó asiento frente a ella. Un sirviente le ofreció pan recién horneado, huevos y fruta.
+
+**Iris:** —La escolta está preparada. He solicitado también los últimos informes de vuestro condado. Quisiera conocer las explotaciones mineras y las nuevas vías comerciales durante nuestra estancia.
+
+La puerta se abrió y Alexia apareció, todavía ajustándose los guantes de viaje.
+
+**Alexia:** —Buenos días. Espero que mi hermana no pretenda convertir estas vacaciones en una auditoría de cuentas.
+
+**Iris:** —No son vacaciones, Alexia.
+
+**Alexia:** —Para ti nunca lo son.
+
+Iris dejó los documentos a un lado y miró a Ifyum.
+
+**Iris:** —Por cierto, ¿cuánto tiempo tenéis previsto permanecer en Valdrec? Necesito organizar mis obligaciones en la capital.
