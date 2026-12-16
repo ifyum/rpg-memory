@@ -10,3 +10,6 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 ## 16/12/2026 — Turno 5
 - Corrección expresa del jugador: no añadir un sistema de fe como energía ni hacer que la fe acelere artificialmente la recuperación divina. Mantener la lógica canónica de anclas y las limitaciones del prompt. Las reservas se recuperan progresivamente por sus reglas iniciales. Afecta a interpretación de reglas 16 y 21; no sustituye el prompt.
 - Eleanor promete difundir el nombre y el símbolo, sin obligación de convertirse en sacerdotisa. Esto constituye un compromiso narrativo, no una doctrina general.
+
+## 16/12/2026 — Turno 11
+- Corrección de tono expresa: preservar el carácter oscuro, peligroso y moralmente diverso de Lord of the Mysteries. No suavizar artificialmente a personajes malintencionados ni presentar siempre sus acciones como negociaciones benignas. Los Beyonders y antagonistas pueden cometer crímenes, ejercer coacción, manipular, intimidar o actuar con crueldad cuando sus motivaciones y circunstancias lo justifiquen. Incorporar consecuencias, drama y antagonistas autónomos conforme al canon y reglas del proyecto, sin imponer hostilidad universal, violencia gratuita ni convertir narrativa ficticia en instrucciones prácticas. Aplicable a toda la campaña; complementa reglas 4, 5, 8, 11 y 13 narrativas, sin modificar prompt original.
