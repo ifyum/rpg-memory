@@ -3298,3 +3298,35 @@ La princesa examinó las muestras recogidas por los trabajadores.
 **Iris:** —Si conseguís producir materiales que el resto del reino necesita, Valdrec podría convertirse en un centro comercial importante. Imagino que mi padre querrá conocer vuestras futuras exportaciones.
 
 Iris permaneció atenta a las explicaciones del conde. La prosperidad del territorio era evidente, pero todavía desconocía el alcance de sus actividades privadas.
+
+## Turno 81
+
+### Día 39 — Minas de Valdrec
+
+**Ifyum:** —¿No os recuerda a esos nuevos negocios? Ellos también saben aprovechar minerales que vosotros todavía no sabéis utilizar. La diferencia es que yo puedo escanear el terreno. Eso facilita saber dónde excavar y, con mi magia, extraerlos resulta casi tan sencillo como recogerlos con unas pinzas.
+
+**Alexia:** —¿Os referís a Mitsugoshi? Últimamente parece que tienen productos nuevos cada vez que visito sus establecimientos.
+
+**Iris:** —Una compañía mercantil que ha prosperado de manera extraordinaria en muy poco tiempo.
+
+Ifyum hizo una pequeña demostración. Una porción de cuarzo se desprendió de la roca y flotó hasta su mano, separada de la piedra que la rodeaba.
+
+El encargado de las minas observó el cristal con satisfacción.
+
+**Encargado:** —Con vuestro método podemos recuperar materiales que normalmente desecharíamos.
+
+Iris contempló el cuarzo. Aquella habilidad, aparentemente inofensiva, le recordó hasta qué punto desconocía los límites de la magia del conde.
+
+**Iris:** —¿Pretendéis vender vuestros materiales a Mitsugoshi o convertiros en sus competidores?
+
+### Mientras tanto — Capital de Midgar, oficinas de Mitsugoshi
+
+Gamma recibió los informes comerciales que había solicitado semanas atrás. Los comerciantes confirmaban que la nueva ruta de Valdrec ya estaba operativa.
+
+**Gamma:** —El condado ha progresado mucho más rápido de lo previsto.
+
+Revisó las referencias a los talleres y a las explotaciones de hierro y cobre.
+
+**Gamma:** —Preparad una propuesta de colaboración comercial para el conde de Valdrec. Quiero conocer sus productos y sus condiciones de venta.
+
+La presidenta de Mitsugoshi todavía ignoraba quién se encontraba realmente detrás de aquel nuevo dominio.
