@@ -1497,3 +1497,68 @@ El administrador todavía no sabía quién había revelado el paradero del carga
 Mariel había obtenido una oportunidad de defenderse. Ahora correspondía a ella y a los responsables de la investigación demostrar la verdad.
 
 La plegaria había sido atendida sin que Ifyum tuviera que manifestarse en Bayam.
+
+
+---
+
+### Las consecuencias de una visión
+
+*2 de agosto de 1349. Bayam.*
+
+El propietario de la casa comercial consiguió el recibo del segundo almacén y comprobó que la autorización llevaba la firma de su administrador. La revisión de las cuentas confirmó que el dinero de la venta no había ingresado en la empresa.
+
+El administrador fue despedido y denunciado ante las autoridades. Mariel recibió su salario íntegro y una disculpa del propietario.
+
+Aquella tarde, la joven alquiló la pequeña habitación que llevaba meses buscando. Todavía no tenía suficientes recursos para adquirir todos los materiales que necesitaba, pero podría comenzar con unos pocos alumnos.
+
+Antes de dormir, volvió a encender una vela.
+
+**Mariel:** —No sé quién sois, pero gracias por haberme escuchado.
+
+Ifyum recibió aquel agradecimiento. No era necesario intervenir de nuevo.
+
+---
+
+*3 de agosto. Backlund.*
+
+Elias asistió por primera vez a una reunión con Eleanor, Beatrice y Gideon. Después de escuchar sus experiencias y compartir la suya, decidió participar en la pequeña comunidad como creyente.
+
+El aprendiz ofreció imprimir unas pocas hojas con el emblema y los testimonios que los demás aceptaran compartir. Gideon añadió una libra más al fondo que guardaba para la futura iglesia.
+
+Mientras la comunidad daba sus primeros pasos, los investigadores de Backlund continuaban trabajando en el caso de los Vane. La declaración del detenido aportó indicios de que los secuestradores trabajaban para un intermediario, pero todavía no existían pruebas suficientes para incriminar a Silas Morrow.
+
+Ifyum no necesitó intervenir en ninguno de aquellos acontecimientos.
+
+---
+
+### El retrato que cambiaba durante la noche
+
+*4 de agosto de 1349. Trier, capital de la República de Intis.*
+
+En una ciudad conocida por sus artistas y su actividad cultural, una pintora llamada Céleste Laurent, de treinta años, había recibido un encargo extraño: restaurar el retrato de una desconocida.
+
+El cliente le había pagado por adelantado y le había pedido que no modificara el rostro de la mujer representada. Al principio, el trabajo había resultado sencillo.
+
+Sin embargo, al despertar aquella mañana, Céleste encontró algo que no recordaba haber pintado. En el fondo del retrato había aparecido una puerta entreabierta.
+
+Su hermano, que compartía el taller con ella, pensó que estaba trabajando demasiado. Pero cuando ambos regresaron después de cenar, la puerta de la pintura estaba completamente abierta y la figura femenina había desaparecido del cuadro.
+
+**Hermano de Céleste:** —No toques eso. Mañana buscaremos al hombre que te lo entregó.
+
+Céleste cubrió el lienzo y ambos se retiraron a otra habitación. No quería permanecer allí sola, pero tampoco sabía a quién acudir ni cómo explicar lo ocurrido sin que la tomaran por una farsante.
+
+Aquella noche, angustiada, formuló una plegaria abierta.
+
+**Céleste:** —Si algún dios puede escucharme, por favor, reveladme qué es lo que hay en ese cuadro. No quiero que mi hermano sufra por algo que he traído a nuestra casa.
+
+---
+
+*Santuario de la Transformación.*
+
+La oración alcanzó la conciencia de Ifyum. Percibió el miedo de la mujer, su preocupación por su hermano y una impresión espiritual relacionada con el cuadro.
+
+La súplica procedía de Trier, en una nación distinta a Loen. Céleste no conocía el nombre de Ifyum y la naturaleza del cuadro seguía sin determinarse.
+
+Esta vez, la plegaria estaba relacionada con un posible fenómeno sobrenatural activo.
+
+Ifyum aguardaba ante una nueva decisión.
