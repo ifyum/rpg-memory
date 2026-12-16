@@ -4022,3 +4022,107 @@ Volvió a mirar la sombra a sus pies.
 Alzó la vista hacia él.
 
 **Iris:** —Ifyum, desde que advertisteis que algo iba mal hasta que vuestro mundo dejó de existir… ¿cuánto tiempo tuvisteis?
+
+## Turno 99
+
+### Día 40 — Valdrec
+
+**Ifyum:** —No quiero hablar más del tema.
+
+Se encogió de hombros y las esferas de luz se desvanecieron.
+
+**Iris:** —Está bien.
+
+Antes de abandonar el recinto, la princesa le tendió la mano.
+
+**Iris:** —Acepto vuestra oferta, Ifyum. Formaré parte de Light Garden. Seguiré cumpliendo con mis deberes en Midgar y guardaré el secreto de lo que he visto aquí.
+
+**Ifyum:** —Entonces, bienvenida a Light Garden. Solo os pido que no interfiráis en mis planes. Y quiero que se mantenga el compromiso de vuestra hermana con Zenon.
+
+**Iris:** —Hablaré con él en privado, como acordamos. Si tengo alguna objeción a vuestros planes, podéis estar seguro de que seréis el primero en oírla.
+
+**Ifyum:** —De eso jamás he tenido dudas.
+
+Sellaron el acuerdo con un apretón de manos.
+
+Alexia regresó antes del anochecer. Durante la cena le enseñó a su hermana un pequeño joyero de cobre fabricado en uno de los talleres del condado. Al levantar la tapa, tres bandejas se desplegaban en abanico.
+
+**Iris:** —Es precioso. ¿Y para quién son los otros dos?
+
+**Alexia:** —Uno es para ti.
+
+**Iris:** —¿Y el tercero?
+
+**Alexia:** —También me gustaba en verde.
+
+Aquella noche, Ifyum abrió por fin la carta de Mitsugoshi. La presidenta de la compañía solicitaba una reunión para estudiar la compra de minerales y materiales de construcción. Le respondió que acudiría personalmente a sus oficinas en la capital.
+
+A la mañana siguiente, las princesas partieron con la escolta real. Ambas regresaron a palacio sin incidentes. Allí, Iris encontró la respuesta de Zenon a la petición que Fenrir le había transmitido. El instructor accedía a recibirla a solas al término de sus clases. El compromiso con Alexia seguía vigente.
+
+### Día 42 — Capital de Midgar, oficinas de Mitsugoshi
+
+Cuando el conde Lucien de Aurelmont llegó a la planta superior del establecimiento, la presidenta salió a recibirlo en persona.
+
+**Luna:** —Conde de Valdrec, es un placer conocer…
+
+El tacón se le enganchó en el borde de la alfombra. Ifyum alcanzó a ofrecerle el brazo antes de que la elfa terminara de bruces contra la mesa de recepción.
+
+Durante un segundo, ambos contemplaron el zapato que había quedado atrás.
+
+**Ifyum:** —¿Volvemos a empezar?
+
+**Luna:** —Os lo agradecería muchísimo.
+
+Recuperó el zapato, se acomodó el largo cabello índigo detrás de los hombros y, con una sonrisa impecable, le dio la bienvenida por segunda vez.
+
+Ifyum conocía el otro nombre de la mujer que lo condujo al despacho. Era Gamma, la tercera de las Siete Sombras. Para ella, en cambio, su invitado seguía siendo el célebre sanador a quien el rey había concedido un condado y la mano de su hija mayor.
+
+Sobre el escritorio había mapas de Valdrec y de la capital, varios libros de cuentas y un joyero de cobre idéntico al que Alexia le había regalado a Iris.
+
+**Ifyum:** —Ya veo que vuestros compradores han recorrido mis talleres.
+
+**Luna:** —Uno de ellos lleva cuatro días intentando conseguir otros cincuenta. Iba a traerme los tres que le quedaban al artesano, pero alguien se le adelantó.
+
+**Ifyum:** —Conozco a la culpable. Si queréis recuperarlos, tendréis que negociar con la familia real.
+
+Luna parpadeó. Luego se echó a reír.
+
+**Luna:** —Creo que me saldrá más barato esperar al próximo lote.
+
+Abrió el primer libro de cuentas y giró el mapa hacia el conde.
+
+**Luna:** —Nuestras caravanas atraviesan vuestro túnel cargadas de mercancías para los pueblos del otro lado de la montaña. Mirad cuánto peso transportaron de regreso las últimas seis.
+
+Ifyum recorrió las cifras con el dedo.
+
+**Ifyum:** —Tenéis los carros prácticamente vacíos. Podéis recoger la mercancía en Valdrec y ahorraros buena parte del transporte.
+
+**Luna:** —Exactamente. Quiero empezar con seis carros de hierro, dos de cobre y cuatro de cemento. Mitsugoshi se encargará de recogerlos y pagará los peajes ordinarios. Os ofrezco la mitad por adelantado y el resto al recibir la carga.
+
+**Ifyum:** —¿Y si os satisface la primera entrega?
+
+**Luna:** —Os garantizo un pedido igual cada mes durante medio año. Si algún mes necesito menos, pagaré igualmente la cantidad convenida.
+
+Era una buena oferta para una explotación que apenas comenzaba a vender su producción. Ifyum pasó la página. Había un segundo documento bajo el primero.
+
+**Ifyum:** —¿Qué tiene que ver la venta de hierro con los derechos de distribución de mis talleres?
+
+Luna cerró el libro de cuentas y abrió el joyero. Las tres bandejas se desplegaron sobre el mapa.
+
+**Luna:** —Pensaba ofreceros un contrato de suministro hasta que recibí esto. Mi comprador me asegura que las piezas de cualquiera de estos joyeros encajan en todos los demás. Si se rompe una bisagra, el artesano puede enviarme otra por correo sin haber visto siquiera el joyero.
+
+Extrajo de uno de los compartimentos una pequeña bisagra de repuesto.
+
+**Luna:** —Tengo proveedores en la capital que me cobran una jornada de trabajo por ajustar a mano cada juego. Vuestro artesano me ha enviado una docena en un sobre.
+
+**Ifyum:** —Y queréis la exclusiva.
+
+**Luna:** —Durante un año, solo en la capital, para los artículos de cobre de uso doméstico que fabriquen vuestros talleres. A cambio, Mitsugoshi pagará la ampliación del taller y os garantizará una compra mínima por escrito. Podemos firmar el suministro de materiales por separado.
+
+La elfa dejó la bisagra sobre el escritorio.
+
+**Luna:** —Aunque hay algo que me gustaría saber antes de poner una cifra sobre la mesa, conde.
+
+Con la punta de la pluma señaló un local en el plano comercial de la capital, justo enfrente de la entrada principal de Mitsugoshi.
+
+**Luna:** —Ese edificio acaba de quedar libre. Si tuvierais que elegir entre ver vuestros productos en mis escaparates o vuestro apellido sobre aquella puerta… ¿cuál de las dos cosas os haría más ilusión?
