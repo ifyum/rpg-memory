@@ -3828,3 +3828,49 @@ Miró de nuevo a Fenrir.
 La princesa volvió la vista hacia Ifyum.
 
 **Iris:** —Ahora entiendo mejor vuestra organización. Decidme, ¿las enseñanzas que me habéis ofrecido esta mañana eran simplemente un favor a vuestra prometida, o también pretendíais que me uniera a Light Garden?
+
+## Turno 95
+
+### Día 40 — Light Garden, recinto de entrenamiento
+
+**Ifyum:** —Sí, la oferta es que os unáis. Os necesito en mi organización. Podríais utilizar los recursos de Light Garden y el poder que adquiráis por vos misma para proteger el reino que tanto amáis.
+
+Iris guardó silencio unos instantes. Aquella propuesta era considerablemente distinta de la alianza matrimonial que había negociado su padre.
+
+**Ifyum:** —Sobre el compromiso de vuestra hermana, personalmente prefiero que se mantenga como está. Pero sí, puedo permitir que habléis con Zenon.
+
+La princesa frunció el ceño.
+
+**Iris:** —Espero que comprendáis que, para mí, ese asunto no es únicamente una cuestión política.
+
+**Ifyum:** —Lo cierto es que tener presencia dentro del reino es muy importante para la organización. Necesitamos desarrollar nuestras investigaciones mágicas. ¿O creéis que me conformo con lo que he conseguido hasta ahora? Claro que no.
+
+Fenrir esbozó una sonrisa de aprobación.
+
+**Fenrir:** —Por fortuna. Sería una decepción descubrir que mi maestro ya no tiene nada que enseñarme.
+
+Iris paseó la mirada por el recinto. Recordó el trabajo de los constructos en las minas, los veteranos a quienes el conde había curado y el dominio mágico que había presenciado durante su entrenamiento de aquella mañana. Las aplicaciones de semejantes conocimientos podían transformar Midgar, no solamente aumentar la fuerza de sus caballeros.
+
+**Iris:** —Reconozco que vuestra investigación podría resultar extraordinariamente beneficiosa para el reino. Y sería una necedad de mi parte despreciar la oportunidad de aprender.
+
+Se volvió hacia Ifyum con expresión resuelta.
+
+**Iris:** —Estoy dispuesta a colaborar con Light Garden y continuar mi formación. Pero no abandonaré mis responsabilidades como princesa y caballera. Si queréis contar conmigo, debéis saber que la seguridad de Midgar seguirá siendo mi prioridad.
+
+No había en su voz ni sumisión ni gratitud exagerada. Era una propuesta de colaboración, formulada en sus propios términos.
+
+**Iris:** —En cuanto a Zenon, escucharé lo que tenga que decir. Después hablaré con mi hermana. No tomaré una decisión sobre su compromiso sin conocer los hechos.
+
+Fenrir inclinó ligeramente la cabeza.
+
+**Fenrir:** —Le haré llegar vuestra petición de conversar en privado, alteza.
+
+Iris volvió a mirar a su prometido.
+
+**Iris:** —Aunque debo reconocer que hay algo que no esperaba de vos. Después de todo el poder que habéis demostrado, todavía dedicáis vuestro tiempo a investigar y enseñar a otros.
+
+La princesa hizo una breve pausa.
+
+**Iris:** —Quiero conocer también esa parte de vuestro trabajo. No solamente aprender a manejar mejor mi espada. Enseñadme qué habéis descubierto sobre la magia de este mundo y qué os queda por descubrir.
+
+Por primera vez desde que había entrado en la base, Iris contempló las instalaciones con el interés de alguien que podía llegar a trabajar allí, no únicamente con la cautela de una visitante.
