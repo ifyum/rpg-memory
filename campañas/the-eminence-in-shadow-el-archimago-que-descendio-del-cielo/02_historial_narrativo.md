@@ -3608,3 +3608,39 @@ Se reclinó en el asiento, todavía seria.
 ### Mientras tanto — Castillo de Valdrec
 
 Alexia salió con la escolta acordada para visitar los comercios del condado. Había oído hablar de los nuevos talleres durante el recorrido del día anterior y quería conocer lo que ofrecían, sin tener que escuchar otra conversación sobre obligaciones nobiliarias.
+
+## Turno 89
+
+### Día 40 — Castillo de Valdrec, comedor
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —¿La verdad? Quiero un harén. Lo demás lo hago por diversión.
+
+Iris parpadeó, sorprendida por la franqueza de su prometido.
+
+**Iris:** —¿Un harén? ¿Habéis negociado vuestra entrada en la familia real con esa intención?
+
+La princesa soltó un suspiro de incredulidad.
+
+**Ifyum:** —Si os muestro lo que realmente quiero hacer, ¿qué haréis? ¿Os uniréis a mis planes? Para empezar, ¿qué deseáis vos del futuro?
+
+Aquella última pregunta hizo que Iris abandonara momentáneamente su indignación. Miró por la ventana hacia las montañas de Valdrec.
+
+**Iris:** —Quiero que Midgar sea un reino seguro. Quiero que mi padre pueda gobernar sin temor y que Alexia pueda tomar sus propias decisiones. Y quiero seguir siendo caballera.
+
+Volvió la mirada hacia Ifyum.
+
+**Iris:** —Durante años he sido considerada una de las espadachinas más fuertes de nuestro reino. Vuestra llegada me demostró que eso no era suficiente. Quiero alcanzar un nivel en el que pueda proteger a quienes dependen de mí.
+
+Hizo una breve pausa.
+
+**Iris:** —En cuanto a vuestro harén, no confundáis nuestro compromiso con mi aceptación de cualquier decisión que toméis sobre otras mujeres.
+
+La princesa entrelazó los dedos sobre la mesa.
+
+**Iris:** —Pero sí me interesa conocer vuestros verdaderos planes. Si son compatibles con lo que acabo de deciros, podría considerar colaborar con vos. No voy a prometerlo antes de saber en qué consisten.
+
+Su expresión era expectante.
+
+**Iris:** —Adelante, Lucien. Mostradme qué es lo que consideráis verdaderamente importante.
