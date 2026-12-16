@@ -1097,3 +1097,42 @@ Escrituras:
 - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: SHA anterior 3580460b46f317bd5e14f7edf68fdea47c96eacb; blob 834609501b82bf8e14b0749c18083852636261e4; commit 6ba7cd6e77448b34d9c4be91ba8a666c89ec2533; relectura comparativa VERIFICADA.
 - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: SHA anterior 396abc4dd56fe6aba855e8f0416e95d1d1b0f7c7; blob ab6f202bfcbe7db0c1f9d08f503f0090fcdc4fd8; commit 9c5a382bd794ff7749889dce6b9783fa0bc67587; relectura comparativa VERIFICADA.
 Persistencia: VERIFICADA; auditoría a comprobar tras escritura.
+
+## Turno 82 — 2026-12-16
+Campaña beastars-el-lobo-blanco-del-norte. Capítulo VIII. Martes de enero después de clase, auditorio y patio de Cherryton. Aclaración del jugador sobre la aceptación incorporada al mismo turno antes de narrarlo.
+
+Normativa en ifyum/rpg-memory, main. Enumeración de fuentes/ y lectura de los cinco documentos vigentes. Se volvió a consultar el directorio y los archivos tras la aclaración. Contenidos coincidentes y tamaños UTF-8 verificados. La frase final de las reglas universales está incompleta en el archivo de origen.
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+Contexto consultado. Directorio campañas/, índice campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd (fila BEASTARS) y carpeta de campaña enumerada, sin 00_documento_origen.md. Recuperación íntegra con revisión de las partes pertinentes.
+- campañas/beastars-el-lobo-blanco-del-norte/01_prompt_original.md — dc7692943e037d3bc874a29a874d174aca360900 (prompt 1–108 y corrección de identidad).
+- campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — 834609501b82bf8e14b0749c18083852636261e4 (turnos 53–54, 77, 79–81 y búsquedas específicas de diálogos familiares).
+- campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — ab6f202bfcbe7db0c1f9d08f503f0090fcdc4fd8 (turnos recientes 76–81 y referencias familiares, residencia y vocación).
+- campañas/beastars-el-lobo-blanco-del-norte/04_modificaciones.md — 0290fefc986008e2893382361d4729a3d9e2a55b (modificaciones completas).
+- campañas/beastars-el-lobo-blanco-del-norte/05_auditoria.md — d9153342369d61e2f00b43e6514f7ef945285374 (última entrada, turno 81).
+
+Consultas de internet efectivas, incluida la repetición de la verificación tras precisar el jugador su decisión
+- «site:bst-anime.com ジュノ 演劇部 俳優 ハイイロオオカミ チェリートン»
+- «BEASTARS Juno acting career professional theater role scouted actress drama club Cherryton Juno ending canon manga Adler»
+- «site:netflix.com BEASTARS final season Juno drama club school segregation Legoshi»
+- «BEASTARS does Juno become a professional actress after Cherryton offered acting job Juno Adler stage play school anime manga ending career»
+- «theatre paid youth roles auditions 16 17 year olds no professional experience required young performers contract guardian theater auditions open call production theatre»
+- «Beastars Chapter 79 Juno Adler Sanu club choose cast Cherryton 役 アドラー ジュノ 79»
+- «theatre 'this is a paid' youth 'no previous professional experience' open auditions young actors stage role paid 16 auditions theatre child role»
+- «BEASTARS manga capítulo 79 club de teatro Cherryton Juno Adler segregación Sanu año nuevo»
+
+Fuentes recuperadas y alcance
+- TVアニメ「BEASTARS ビースターズ」 https://bst-anime.com/ — ficha oficial en resultados, Juno integra el equipo de intérpretes del club escolar.
+- The Final Chapter Begins: BEASTARS Final Season Part 1, About Netflix https://about.netflix.com/en/news/beastars-final-season-part-1-arrives-on-december-5 — sinopsis recuperada, Legoshi deja la academia después del enfrentamiento con Riz.
+- Chapter 079 (Beastars), Beastars Wiki https://beastars.fandom.com/wiki/Chapter_079_(Beastars) — página abierta, sinopsis líneas 311–313. Adler en la función escolar de Año Nuevo y reacción del club a la segregación. Contraste con Adler/History https://beastars.fandom.com/wiki/Adler/History y el estudio Meat, Sex, and Power https://uir.unisa.ac.za/bitstreams/26e871a1-1692-40ad-a21b-fa3a2ea88383/download#page=110 (extracto sobre el reparto en el capítulo 79). No se atribuye al canon la oferta profesional de esta campaña.
+- The Court Theatre, Auditions – School of Rock The Musical, Young Actors Edition https://courttheatre.org.nz/wp-content/uploads/2026/11/Audition-Info-School-of-Rock.pdf#page=1 — extracto de convocatoria juvenil que permite postular sin experiencia. Ejemplo de audición abierta, no prueba de remuneración ni de reglas legales universales.
+- Coherencia. Noviazgo autorizado y actuaciones escolares previas vigentes. La compañía de invierno, el calendario y la familia Hicaruz forman parte de la ficción propia. El permiso corresponde a las condiciones de la compañía del turno 80. La elección de Ifyum está expresamente autorizada. La futura carrera y las decisiones de Juno permanecen abiertas. No se altera la posición de Juno expresada en el turno 79 ni se confunde con su postura canónica.
+- GATE A APROBADO. Fuentes, índice, archivos, consulta web y comprobación de continuidad antes de redactar. Sin fallos de acceso.
+- Escrituras efectuadas y verificadas mediante relectura completa y comparación de texto y SHA
+  - campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md — anterior 834609501b82bf8e14b0749c18083852636261e4, blob 1c9a74fbb5ef16b49a8f1ada34bb3939226c17ac, commit 539fc187417ec50b12c091f672ed9188ae194640, VERIFICADO.
+  - campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md — anterior ab6f202bfcbe7db0c1f9d08f503f0090fcdc4fd8, blob 3db2444920b54d5f6a27d21b3c2fb30a6f88137f, commit e5e8657283f141c2eef36bac852164a648710b64, VERIFICADO.
+- 01 sin cambios. 04 no aplica, decisión de personaje. Persistencia de la narración y del estado VERIFICADA. La escritura de esta entrada se contrasta después de guardarla.
