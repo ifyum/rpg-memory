@@ -416,3 +416,44 @@ GATE A: APROBADO. Se conserva pausa de escena sin incorporar nueva autoridad tem
 - 04_modificaciones.md: no aplica.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: lectura directa adicional no accesible; búsquedas efectivas permitieron confirmar elementos necesarios.
+
+## Turno 11 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Cronología narrativa: 18–19 de julio de 1349, Backlund y Santuario.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 394461b0b06ba08ad6aa892beee85c8775cd8404, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 51a1933976cfd780d6445f2b7e266246d4193a13, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: c8f8188ad13de24401d6bb1bf5b96e3b7bab7d8e, contenido recuperado.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Backlund "South of the Bridge" Evernight law enforcement
+- site:lordofmysteries.wiki.gg/wiki/Nighthawks Backlund police supernatural cases sealed artifacts
+- site:lordofmysteries.wiki.gg/wiki/Church_of_the_Evernight_Goddess Nighthawks Backlund Saint Samuel Cathedral sealed artifacts
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Backlund — jurisdicción de la Iglesia de la Noche Eterna al sur del puente, cooperación policial.
+- https://lordofmysteries.wiki.gg/wiki/Nighthawks — división de Beyonders de la Iglesia, investigación sobrenatural y labores encubiertas.
+- https://lordofmysteries.wiki.gg/wiki/Sealed_Artifacts — artefactos de Grado 1 equivalentes a Santos, competencia y requisitos de custodia eclesiástica; reloj original, sin código asignado.
+- https://lordofmysteries.wiki.gg/wiki/Church_of_the_Evernight_Goddess/Misc — existencia de inventario de artefactos de la Iglesia. No se introduce artefacto canónico adicional.
+
+### Coherencia
+GATE A: APROBADO. Se responde a Gideon y se deriva el peligro a autoridades apropiadas; retirada del artefacto, investigación, agresión de Harrow y detención representadas en ficción sin instrucciones prácticas. No se avisa a compradores ni se modifica canon. Silas conserva objetivos y autonomía. Corrección expresa de tono oscuro registrada en 04, sin imponer hostilidad no justificada. La actuación de los agentes y personajes originales es desarrollo de esta novela.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 394461b0b06ba08ad6aa892beee85c8775cd8404, blob resultante 3d98a2f741cc27c942152396f2158cc0f1620123, commit ee6bfee04c02d623198c8aca8e8f0cf20757a3ef; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 51a1933976cfd780d6445f2b7e266246d4193a13, blob resultante 45d2a5b1d06438c09237b5f38952105785b9b73a, commit c845598d753f5a22b9109d419b1413333dc8488c; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, blob resultante e0802c1d767718b08c86246f7da8b2e4a2529c1a, commit 48138bed5fff2009aadc266e146028c90c818bd3; relectura idéntica confirmada.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
