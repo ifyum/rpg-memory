@@ -250,3 +250,43 @@ GATE A: APROBADO. Descanso hasta siguiente plegaria significativa. Recuperación
 - 04_modificaciones.md: no aplica.
 - Persistencia: VERIFICADA; auditoría comprobada por relectura.
 - Incidencias: ninguna.
+
+## Turno 7 — 16 de diciembre de 2026
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe.
+- Fecha narrativa: 7–15 de julio de 1349; Backlund y Santuario de la Transformación.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 36ae6befc7f9b9f181bb5c12896491ffe42cc2d7
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 81cccaae2d5afbf065f0c33d0b846d5190adeff1
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: f202832233fdba8abe3e8c299e928414f6110ffa
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Backlund port docks lodging trade Loen
+- site:lordofmysteries.wiki.gg/wiki/Loen_Kingdom Loenese language currency pound
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown July 9 1349 Tarot Club July 10
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown — cronología inicial: Klein es Vidente y miembro de los Nighthawks desde el 2 de julio; sus lecciones de misticismo comenzaron el 3. La trama de Ifyum permanece independiente.
+- https://lordofmysteries.wiki.gg/wiki/Currency — sistema monetario del Reino de Loen, libras, soli y peniques. No se impone precio de alojamiento, que se acuerda a cambio de enseñanza.
+- https://lordofmysteries.wiki.gg/wiki/Loen_Kingdom — Backlund y contexto del Reino de Loen.
+- https://lordofmysteries.wiki.gg/wiki/Tarot_Club/Gathering — contexto de reuniones iniciales; no se introduce interacción.
+No se afirma fecha de reunión nueva ni se atribuyen a canon personajes, cuadernos o negocio de Beatrice.
+
+### Coherencia
+GATE A: APROBADO. Se integra señal del viento, manifestación humana limitada, solicitud de alojamiento, frase acerca de ser guiado por el dios, enseñanza y convivencia prolongada sin revelar identidad ni avanzar años. La familia sigue actuando independientemente. No se confirma conversión automática ni se altera el canon.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: anterior 36ae6befc7f9b9f181bb5c12896491ffe42cc2d7, nuevo 894be7e1cf441cd46978573d2268e7fea80a696c, commit c1fae8ea37a426c831adaec196908d84f68e02b2; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: anterior 81cccaae2d5afbf065f0c33d0b846d5190adeff1, nuevo cba9e2c2eac6c0258073487b26bb3ed6a60ccb18, commit 13b1c19081e9fce929c5de3a5a68fcf066d920df; relectura idéntica sí.
+- 04_modificaciones.md: no aplica; avatar autorizado por el prompt original.
+- Persistencia: VERIFICADA, auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
