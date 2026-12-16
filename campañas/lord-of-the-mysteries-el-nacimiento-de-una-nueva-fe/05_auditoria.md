@@ -648,3 +648,39 @@ GATE A: APROBADO. Se aplica preferencia autorizada de reducir intervención dire
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 17 — Una plegaria al otro lado del mar
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 30/07/1349, Bayam y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; campaña confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt recuperado, reglas 18, 20, 26, 27 y presentación de plegarias revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 0811848d6056588bd50e71649608d98e18b7461f; historial recuperado, turno 16 revisado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: f05a7b2c91f074112fa6be68db1ad16a7cac1cb3; continuidad vigente revisada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0ee3da5c8026be51fbf4c5488896d3a9f80f914c; modificaciones autorizadas revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: da1d42b86173f0cd08a4670fcf89142b7dcb6e48; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Bay am Lord of Mysteries Bayam Rorsted Archipelago Loen colonial rule locals 1349
+- site:lordofmysteries.wiki.gg/wiki/Rorsted_Archipelago Bayam Church Lord of Storms native people colonial
+- site:lordofmysteries.wiki.gg/wiki/City_of_Silver prayer Forsaken Land of the Gods Derrick 1349 god
+Fuentes pertinentes: https://lordofmysteries.wiki.gg/wiki/Rorsted_Archipelago (Rorsted Archipelago, administración de Loen hasta 1351, ubicación en Sonia Sea, lengua nativa y loenés); https://lordofmysteries.wiki.gg/wiki/Bayam (Bayam, capital y colonia importante de Loen); https://lordofmysteries.wiki.gg/wiki/Resistance (contexto de población nativa y movimiento de independencia). Se respeta fecha 1349, sin introducir desarrollos posteriores. Las otras fuentes recuperadas sobre City of Silver no se aplican a esta escena. Mariel, su familia, empleador y situación son originales.
+
+### Coherencia
+GATE A: APROBADO. Ampliación geográfica mediante plegaria abierta conforme a regla 26, sin interceptar oración dedicada a otro dios ni atribuir fe previa. Ifyum recibe impresiones pertinentes, no información completa ni se manifiesta. Reservas, fondo y creyentes se mantienen; no modificación de canon, se detiene antes de respuesta divina.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 0811848d6056588bd50e71649608d98e18b7461f; blob resultante 55cd846962f0b0b9ff52521667ffdc0376470f79; commit 5c8c226cae4ca03dc04b9b8b75f42beddd86562f; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior f05a7b2c91f074112fa6be68db1ad16a7cac1cb3; blob resultante e13526b45ef6e5d1f6c129b28414182e5d1386a1; commit ba86010b2bf5c731196dbb83f166411a407fbca9; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 0ee3da5c8026be51fbf4c5488896d3a9f80f914c; blob resultante 404f5831a8a157cbb3e07e7caa249be7924029da; commit 7fae60bb8f37fde53b4b9e9e7b2755bd57a8df9d; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
