@@ -790,3 +790,40 @@ GATE A: APROBADO. Se integran dos revelaciones solicitadas sin avatar, nombre re
 - 04_modificaciones.md: no aplica, acciones específicas compatibles con reglas vigentes; 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 21 — La pequeña iglesia de Ifyum
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 8–10/08/1349, Backlund y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original consultado, especialmente reglas 40–50 y 56–57.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: d4137d8dcbec3f38e8cde6f00749d53aa63e3d21; historial vigente y turnos 16–20.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 26c1fd5010123be1ae65e1f7cbcda1d05a5771eb; estado vigente, origen y vínculos de Thomas, Eleanor y fundadores.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 18185a14ed810fbbc0509af3ef84f3f1b80d4006; modificaciones vigentes, especialmente 3, 13–19.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 5b6a24d962dff2825812a65ef122f080b63d03d3; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Backlund Backlund East Borough North Borough churches Loen
+- site:lordofmysteries.wiki.gg/wiki/Loen_Kingdom churches religion official Beyonders Loen currency pounds
+- site:lordofmysteries.wiki.gg Lord of Mysteries Backlund rent pounds shillings lodging currency
+- Lord of the Mysteries Backlund rental 13 soli per week 15 soli rent Klein Moriarty chapter
+- Lord of the mysteries list of prices and wages rent Backlund soli per week rent room
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Loen_Kingdom y https://lordofmysteries.wiki.gg/wiki/Currency (20 soli por libra); https://lordofmysteries.wiki.gg/wiki/Backlund (capital de Loen); https://lordofmysteries.wiki.gg/wiki/Disclosed_Information (deidades ortodoxas reconocidas); https://lordofthemysteries.fandom.com/wiki/List_of_Prices_and_Wages (habitación en distrito Este 4 soli 3 peniques semanales, viviendas mayores de mayor precio). Se intentó consultar por find páginas wiki.gg de precios y Backlund, devolvieron inaccesibilidad; búsqueda complementaria recuperó tabla de alojamiento de Fandom. Tarifa de sala, gastos, donaciones, reunión y decisiones de seguidores son originales y plausibles, no precios ni acontecimientos canónicos exactos.
+
+### Coherencia
+GATE A: APROBADO. Se cambia perspectiva a Backlund por solicitud del jugador, se desarrolla expansión autónoma según reglas 46–49 y se conserva la plegaria de Céleste pendiente. Aportaciones total £9 10 soli, gasto 15 soli, saldo £8 15 soli; Thomas se incorpora por decisión propia; seis creyentes confirmados. No se adopta nombre, doctrina ni ordenación sin decisión divina, no se añaden emblemas investidos ni inmuebles en propiedad. Se verifica contexto geográfico, dinero y escala de alquiler. Canon independiente sin cambios confirmados.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior d4137d8dcbec3f38e8cde6f00749d53aa63e3d21; blob resultante 7fedba1baacdb0a384dc49ba63d036d16abe40f2; commit d2f292d54a724534f026a7a372a89687a795ecc7; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 26c1fd5010123be1ae65e1f7cbcda1d05a5771eb; blob resultante c4c1937b465dcb24a47eff0fb30e6f1a60afa537; commit 24b796a891f135ef32c2e6d10e84dcf775164749; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: acceso directo mediante find a dos páginas wiki.gg no disponible; búsqueda complementaria permitió verificar escala de alquiler; sin incidencias de persistencia.
