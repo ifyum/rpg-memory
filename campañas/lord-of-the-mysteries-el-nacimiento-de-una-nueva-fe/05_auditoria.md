@@ -1,0 +1,49 @@
+# Auditoría de ejecución por turno
+
+## Turno 1 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha narrativa: 28 de junio de 1349, Quinta Época; distrito Este de Backlund y Santuario de la Transformación.
+
+### Normativa consultada
+Enumeración efectiva de fuentes/ en main y recuperación de los cinco documentos normativos:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+También se leyó el documento DIRECCIÓN-GENERAL-DEL-PROYECTO.txt disponible en las fuentes del proyecto, que establece GitHub como sistema vigente.
+
+### Contexto recuperado
+- campañas/README.md: blob anterior 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; directorio campañas/ enumerado, campaña no existente.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: creado y recuperado íntegro, blob 4e872638b8818c3e66a61fc4f13a68b0c462b534; coincidencia completa con texto enviado al conector.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: creado y recuperado, blob db8980f3b421255a2b213c1d82423698545f0a5f; no existen modificaciones.
+- Historial y continuidad no existían porque se trata del inicio de campaña; no se reconstruyeron antecedentes inexistentes.
+
+### Búsqueda web efectuada antes de redactar
+Consultas:
+- Lord of Mysteries novel chapter 1 July 1349 Tingen Klein Moretti Backlund East Borough Church Evernight Loen
+- site:webnovel.com Lord of the Mysteries chapter 1 1349 Klein Tingen
+- site:lordofmysteries.wiki.gg Backlund East Borough Loen churches poor working class
+- Lord of Mysteries Cuttlefish That Loves Diving webnovel chapter 1 Crimson novel 11022733006234505
+- Lord of Mysteries Loen kingdom three churches Evernight Storms Steam Machinery Backlund East Borough novel
+
+Fuentes recuperadas y hechos:
+- https://www.webnovel.com/book/11022733006234505/catalog — Lord of Mysteries, catálogo de la edición de la novela, capítulo inicial Crimson y autor.
+- https://lordofmysteries.wiki.gg/wiki/Timeline — Timeline: 28 de junio de 1349, llegada de Klein y fundación del Club del Tarot.
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown — Volume 1: Clown; cronología del volumen inicial.
+- https://lordofmysteries.wiki.gg/wiki/Backlund — Backlund: presencia de población trabajadora pobre en el distrito Este.
+- https://lordofmysteries.wiki.gg/wiki/Loen_Kingdom — Loen Kingdom: Backlund es capital de Loen; la página contiene estado posterior de las iglesias, no trasladado al inicio.
+- https://lordofmysteries.wiki.gg/wiki/Church_of_the_Lord_of_Storms — Church of the Lord of Storms: datos generales de la iglesia y relaciones; no se atribuyó ninguna acción relacionada con Ifyum.
+- https://lordofmysteries.wiki.gg/wiki/Tingen_City — Tingen City: ciudad inicial de Klein.
+
+### Coherencia
+Ifyum, su reino, la plegaria abierta y Eleanor, su familia y su entorno inmediato son incorporaciones originales. Sin cambios al desarrollo de Klein, sin conocimiento automático de acontecimientos ajenos. Sin respuesta divina automática. No hay dados. GATE A: APROBADO.
+
+### Escrituras y comprobación
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: nuevo, blob 4e872638b8818c3e66a61fc4f13a68b0c462b534, commit ca70506b2aa1b1e2ae3f34a1e9433a2eb934b3b7; relectura idéntica.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: nuevo, blob db8980f3b421255a2b213c1d82423698545f0a5f, commit a9c4e48b21e2aba5bbc21293d6206b0b0131e1b6; relectura idéntica; modificaciones posteriores: no aplica.
+- campañas/README.md: blob anterior 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd, nuevo blob 02829c67ec8635a9e005c4bf35baedebe54d1ac5, commit eceb2ba0e608422a6d6f8ffde55a2aaac4b3012f; relectura idéntica.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: nuevo, blob ce72ac72fc0f304648d12190fac8c483664c6bef, commit c1f43dc7d9cf847d394c00a948baa7a0c238b4fe, relectura idéntica: sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: nuevo, blob 9097dba93a3d985d60387a803a1d9de589cd29fd, commit d5d17108c7686361ad40b0e7235c1bdbab66bf99, relectura idéntica: sí.
+- Persistencia de la narración: VERIFICADA. La auditoría se verifica externamente mediante respuesta del conector y relectura, sin incluir SHA de su propio commit.
+- Incidencias: ninguna en las operaciones de lectura o escritura. Se aplicó la fuente de proyecto actual, que sustituye Google Drive por GitHub.
