@@ -1360,3 +1360,60 @@ La nueva plegaria llegó a Ifyum. Era la voz de un hombre joven que todavía no 
 Ifyum percibió su deseo de adquirir conocimiento y una impresión de los cálculos que ocupaban su pensamiento. No había una amenaza inmediata ni necesidad de intervención urgente.
 
 La petición aguardaba su respuesta.
+
+
+---
+
+### La respuesta que no parecía una respuesta
+
+*26 de julio de 1349. Backlund.*
+
+Ifyum decidió atender la plegaria de Elias sin transmitirle conocimientos directamente a su mente. El muchacho deseaba aprender por sí mismo, y resolverle el problema habría sido contrario a ese deseo.
+
+A la mañana siguiente, un hombre de apariencia ordinaria entró en la imprenta donde trabajaba Elias. Era un avatar de Ifyum, vestido como un caballero que había acudido a encargar unos documentos.
+
+Mientras esperaba, observó al joven intentar ajustar el mecanismo de una pequeña maqueta que había construido para mejorar la alimentación de papel de una prensa.
+
+**Ifyum:** —¿Qué intentáis conseguir con eso?
+
+**Elias:** —Que las hojas entren siempre en la misma posición, señor. Pero cada vez que corrijo un problema, aparece otro.
+
+El caballero contempló los bocetos unos instantes.
+
+**Ifyum:** —Quizá estéis intentando resolver demasiados problemas al mismo tiempo. ¿Qué ocurriría si os concentrarais primero en guiar la hoja, antes de pensar en cómo sujetarla?
+
+Elias miró la maqueta.
+
+**Elias:** —Nunca lo había planteado de esa manera...
+
+Ifyum escribió unas palabras en un trozo de papel:
+
+*No busquéis una respuesta antes de comprender la pregunta.*
+
+Debajo trazó su emblema sagrado, sin revelar su identidad ni explicar el significado del símbolo. Dejó el papel sobre la mesa, se despidió y salió de la imprenta.
+
+El avatar se desvaneció una vez fuera de la vista de los transeúntes.
+
+---
+
+*Tres días después.*
+
+Elias había desmontado su maqueta y vuelto a estudiar sus propios cálculos. Necesitó varios intentos antes de encontrar una solución prometedora, pero esta vez entendió por qué funcionaba. Todavía tenía mucho trabajo por delante.
+
+Buscó el pequeño papel que el desconocido había dejado sobre su mesa.
+
+Cuando Beatrice volvió a la imprenta, Elias se lo mostró.
+
+**Elias:** —Una noche recé a Ifyum y al día siguiente vino un hombre que me ayudó a encontrar el camino. Me dejó esto. ¿Reconoce el dibujo?
+
+Beatrice contempló el emblema y reconoció el símbolo de Ifyum.
+
+**Beatrice:** —Sí. Es el símbolo de aquel a quien le habéis rezado.
+
+Elias volvió a mirar el papel. No sabía si había conocido al propio dios, a un enviado suyo o simplemente a un seguidor. Sin embargo, aquella coincidencia le resultaba difícil de ignorar.
+
+**Elias:** —Me gustaría asistir a una de vuestras reuniones, si no os importa. Quizá también pueda ayudaros a imprimir algunos textos.
+
+Beatrice aceptó transmitir su ofrecimiento a Eleanor y Gideon.
+
+En el Santuario de la Transformación, Ifyum no necesitaba mantener ningún avatar ni un encantamiento sobre el aprendiz. Había respondido a la plegaria con una breve intervención, y el resto del progreso le pertenecía al propio Elias.
