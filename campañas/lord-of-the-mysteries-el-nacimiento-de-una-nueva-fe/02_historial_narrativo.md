@@ -1562,3 +1562,108 @@ La súplica procedía de Trier, en una nación distinta a Loen. Céleste no cono
 Esta vez, la plegaria estaba relacionada con un posible fenómeno sobrenatural activo.
 
 Ifyum aguardaba ante una nueva decisión.
+
+
+---
+
+### El nombre detrás del milagro
+
+*4 de agosto de 1349. Santuario de la Transformación.*
+
+Ifyum decidió responder a Céleste mediante sus sueños. Antes de hacerlo, examinó la naturaleza de la influencia espiritual que acompañaba su plegaria y los rastros mágicos conservados en el retrato.
+
+Aquella noche no enviaría ningún avatar. Tampoco sería necesario que Céleste conociera todavía su nombre.
+
+---
+
+*Trier, esa misma noche.*
+
+Céleste consiguió dormirse después de mucho tiempo, mientras su hermano permanecía en la habitación contigua.
+
+En sueños volvió a encontrarse ante el retrato.
+
+Vio al desconocido que le había encargado la restauración, sosteniendo el mismo lienzo en una habitación que no reconocía. Lo vio descubrir que la puerta pintada se había abierto por primera vez y que la mujer había desaparecido durante unos instantes.
+
+El hombre conocía el peligro cuando se lo entregó.
+
+La visión cambió. Bajo las capas de pintura, Céleste distinguió una ligadura espiritual que se había deteriorado con los años. El retrato mantenía aprisionado a un espectro, y la figura femenina era la representación de aquella presencia. La puerta que había aparecido en el lienzo anunciaba el debilitamiento de su prisión.
+
+Finalmente, vio el taller tal como se encontraba aquella noche. Una silueta femenina, apenas visible, se desprendía del cuadro cubierto. La presencia estaba recuperando la capacidad de manifestarse fuera del lienzo y se acercaba a la habitación donde descansaba su hermano.
+
+Entonces todas las imágenes desaparecieron.
+
+Ante ella quedó únicamente un emblema de trazos negros y plateados, rodeado de un resplandor carmesí.
+
+Céleste despertó sobresaltada.
+
+No había escuchado ninguna voz, recibido órdenes ni conocido el nombre de quien le había mostrado aquello. Pero comprendía perfectamente que no debía continuar con la restauración.
+
+**Céleste:** —¡Despierta! Tenemos que salir de aquí.
+
+Su hermano protestó al principio. Sin embargo, cuando ambos escucharon un ruido procedente del taller cerrado, dejó de hacer preguntas. Abandonaron la vivienda y pasaron el resto de la noche en casa de una conocida.
+
+---
+
+*5 de agosto. Trier.*
+
+A primera hora, los hermanos comunicaron lo sucedido a las autoridades. Inicialmente, el funcionario encargado de recibir su declaración se mostró escéptico. La coincidencia de ambos testimonios, sin embargo, hizo que el asunto llegara a los especialistas de la Iglesia del Sol Eterno y Ardiente.
+
+Los Purificadores comprobaron que el retrato poseía una influencia espiritual activa. Consiguieron contener al espectro y trasladaron el objeto bajo custodia para examinarlo.
+
+El encargo de restauración se convirtió en una investigación. Los hermanos entregaron la información que conservaban sobre el cliente, aunque todavía se desconocía su identidad.
+
+Céleste no recibió una explicación completa de lo sucedido. Solo supo que aquellos hombres consideraban peligroso el cuadro y que podían ocuparse de él.
+
+De vuelta en el taller, tomó una hoja y reprodujo de memoria el extraño emblema de su sueño. Lo guardó entre sus propios dibujos.
+
+---
+
+### La primera creyente de Bayam
+
+*5 y 6 de agosto. Archipiélago de Rorsted.*
+
+Ifyum también dirigió su atención a Mariel.
+
+Durante la primera noche, la joven soñó con la misma visión que había permitido descubrir el destino del cargamento. Esta vez, al desaparecer los recuerdos del puerto y los documentos comerciales, percibió un nombre:
+
+**Ifyum Hicaruz.**
+
+Al día siguiente no estaba segura de qué importancia debía concederle. Lo escribió para no olvidarlo y continuó con su trabajo.
+
+La segunda noche volvió a soñar con aquel nombre. Junto a él apareció el emblema sagrado de Ifyum, con sus trazos oscuros, plateados y su característico resplandor rojo.
+
+Al despertar, Mariel lo dibujó en una hoja.
+
+Más tarde, su madre la encontró preparando las primeras lecciones de lectura en la habitación alquilada.
+
+**Madre de Mariel:** —¿Y ese símbolo? Nunca lo había visto.
+
+**Mariel:** —Creo que pertenece al dios que respondió a mi oración. Se llama Ifyum. Gracias a su ayuda pude recuperar mi salario.
+
+**Madre de Mariel:** —¿Y qué te ha pedido a cambio?
+
+**Mariel:** —Nada.
+
+Aquella noche, por primera vez, Mariel dedicó deliberadamente su plegaria a Ifyum. Decidió conservar el emblema en su casa, agradecida por la oportunidad de enseñar. No había recibido una investidura mágica ni instrucciones para fundar un templo.
+
+La fe de Ifyum contaba ahora con una creyente fuera de Backlund.
+
+---
+
+*7 de agosto. Trier.*
+
+Céleste había pensado durante dos días en el símbolo que conservaba entre sus dibujos. Sabía que la visión le había salvado de continuar trabajando con un objeto peligroso, pero ignoraba por completo quién había respondido a su súplica.
+
+Encendió una vela junto a la reproducción del emblema.
+
+**Céleste:** —A vos, que me mostrasteis este símbolo y lo que ocultaba el retrato, os doy las gracias. Mi hermano está a salvo. Pero no conozco vuestro nombre ni sé a quién debo mi gratitud. ¿Me permitiríais conocerlo?
+
+---
+
+*Santuario de la Transformación.*
+
+Ifyum recibió una plegaria dirigida específicamente a él mediante su emblema, aunque Céleste todavía desconocía su nombre. La mujer deseaba saber quién le había concedido aquella revelación.
+
+Mientras tanto, Mariel había comenzado sus primeras lecciones en Bayam, y la pequeña comunidad de Backlund continuaba reuniéndose por su propia iniciativa.
+
+La pregunta de Céleste aguardaba una respuesta.
