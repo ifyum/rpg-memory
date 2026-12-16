@@ -4246,3 +4246,29 @@ Gamma apartó los documentos comerciales para dejar claro que no estaba negocian
 La elfa sostuvo su mirada.
 
 **Gamma:** —¿Podemos acordar su liberación?
+
+## Turno 104
+
+### Día 42 — Despacho de Mitsugoshi
+
+**Ifyum:** —No, no quiero aliarme con ustedes. De hecho, tampoco habrá comercio. Yo las quiero en mi harén, no tengo otro interés en ustedes.
+
+Gamma permaneció en silencio unos segundos.
+
+**Gamma:** —Entiendo. Entonces hemos terminado de negociar.
+
+Recogió tranquilamente los dos contratos y los guardó en una carpeta. La conversación había tomado un rumbo completamente distinto al que esperaba cuando redactó aquella carta.
+
+**Gamma:** —Ninguna de nosotras pertenece a vuestra organización, Light. Y no tengo intención de abandonar Shadow Garden.
+
+No había vacilación alguna en sus palabras.
+
+**Gamma:** —En cuanto a las personas que permanecen en vuestras instalaciones, no necesitáis ser nuestro aliado para devolverles la libertad. Mi ofrecimiento de ayudarlas se mantiene, independientemente de lo que decidáis respecto a Mitsugoshi.
+
+Se levantó de su asiento.
+
+**Gamma:** —Os deseo una buena jornada, conde de Valdrec.
+
+La presidenta abrió la puerta del despacho y dio por concluida la reunión con una reverencia formal.
+
+Lo que había empezado como una oportunidad comercial acababa de convertirse en un asunto que Gamma consideraba necesario comunicar personalmente a Alpha. La existencia de Light Garden, la adhesión de antiguos integrantes del Culto y la presencia de víctimas todavía retenidas eran mucho más importantes que cualquier contrato de suministro.
