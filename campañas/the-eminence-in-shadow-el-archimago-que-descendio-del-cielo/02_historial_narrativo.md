@@ -3498,3 +3498,39 @@ Al concluir la sesión, un sirviente se aproximó con una carta sellada.
 Iris miró el sobre.
 
 **Iris:** —Vaya. Parece que vuestros futuros competidores ya están interesados en vos.
+
+## Turno 86
+
+### Día 40 — Patio interior de Valdrec
+
+**Ifyum:** —Confírmale que la recibí. Luego la leeré. En fin, Iris, como os decía...
+
+El sirviente hizo una reverencia y se retiró para transmitir la confirmación al mensajero. La carta quedó sin abrir.
+
+**Ifyum:** —Vuestro maná es abundante. No obstante, hay una diferencia entre aumentar vuestras reservas y perfeccionar el dominio de la energía que ya poseéis. Ambas cosas requieren práctica.
+
+Ifyum volvió a manifestar una pequeña esfera de luz y propuso a Iris que probara a mantener una manifestación semejante de energía mágica. La princesa lo intentó. Su esfera era luminosa, aunque su intensidad fluctuaba.
+
+**Iris:** —Es más difícil de lo que parece.
+
+**Ifyum:** —Por eso conviene aprender los fundamentos antes de intentar algo más complejo.
+
+Iris repitió el ejercicio varias veces. El resultado mejoró ligeramente, pero todavía estaba lejos de la estabilidad que Ifyum había demostrado.
+
+**Iris:** —Entiendo. Cuando regrese a la capital, tendré que reservar tiempo para practicar esto por mi cuenta.
+
+Dejó que la luz se desvaneciera y recogió sus pertenencias.
+
+**Iris:** —No pienso abandonar mis obligaciones como caballera, Lucien. Y tampoco pretendo depender eternamente de vuestras capacidades. Si realmente estáis dispuesto a enseñarme, me tomaré estas lecciones en serio.
+
+### Cerca del mediodía
+
+Una vez guardadas las espadas de práctica, Alexia apareció en el corredor que comunicaba con el patio.
+
+**Alexia:** —¿Todavía estáis ocupados? Me dijeron que no os molestara, pero llevo un buen rato esperando para almorzar.
+
+**Iris:** —Ya hemos terminado.
+
+**Alexia:** —Excelente. Por un momento pensé que mi hermana había encontrado otra manera de convertir unas vacaciones en jornadas de trabajo.
+
+Iris soltó un suspiro y las dos princesas se encaminaron hacia el comedor. La correspondencia de Mitsugoshi permanecía pendiente de la atención del conde.
