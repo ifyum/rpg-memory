@@ -3534,3 +3534,45 @@ Una vez guardadas las espadas de práctica, Alexia apareció en el corredor que 
 **Alexia:** —Excelente. Por un momento pensé que mi hermana había encontrado otra manera de convertir unas vacaciones en jornadas de trabajo.
 
 Iris soltó un suspiro y las dos princesas se encaminaron hacia el comedor. La correspondencia de Mitsugoshi permanecía pendiente de la atención del conde.
+
+## Turno 87
+
+### Día 40 — Castillo de Valdrec, mediodía
+
+Ifyum alcanzó a las princesas en el corredor.
+
+**Ifyum:** —Recordad que estamos prometidos. Obviamente queremos tiempo a solas, ¿no, querida?
+
+Iris le dirigió una mirada severa.
+
+**Iris:** —Si por pasar tiempo a solas os referís a lo que hemos estado haciendo esta mañana, preferiría que no olvidarais que os he pedido instrucción.
+
+Alexia miró alternativamente a su hermana y al conde, antes de esbozar una sonrisa traviesa.
+
+**Alexia:** —Qué romántico. Supongo que en vuestra luna de miel también habrá espadas de práctica.
+
+**Iris:** —Alexia.
+
+**Alexia:** —¿Qué? Solo intento imaginar cómo serían unas vacaciones en familia.
+
+Iris se adelantó hacia el comedor. No estaba dispuesta a alimentar las bromas de su hermana ni a explicar en su presencia lo que todavía la enfrentaba con Ifyum.
+
+Los tres se sentaron a almorzar. Mientras los sirvientes servían los platos, Alexia anunció que quería conocer los comercios del condado durante la tarde.
+
+**Alexia:** —Así podréis seguir disfrutando de vuestro tiempo a solas. Yo tengo intención de aprovechar mi visita.
+
+**Iris:** —Siempre que vayas acompañada por la escolta.
+
+**Alexia:** —Sí, hermana.
+
+Cuando terminaron de comer, Alexia se retiró para preparar su salida y dejó a los prometidos en el comedor.
+
+Iris esperó a que su hermana estuviera fuera de alcance antes de dirigirse nuevamente al conde.
+
+**Iris:** —Ahora que mencionáis nuestro compromiso, hay un asunto que tendremos que resolver tarde o temprano. Tenéis vuestro condado y yo tengo mis obligaciones en la capital.
+
+Depositó su copa sobre la mesa.
+
+**Iris:** —¿Cómo imagináis nuestra vida después de la boda? No me refiero a las ceremonias ni a las apariencias ante la corte. Quiero saber dónde pensáis vivir y qué esperáis realmente de mí.
+
+Su expresión era seria. Por primera vez aquella tarde, no estaba respondiendo a una provocación, sino poniendo sobre la mesa una cuestión que ambos tendrían que afrontar.
