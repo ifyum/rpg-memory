@@ -3364,3 +3364,45 @@ Iris retiró lentamente la mano de su espada, aunque no apartó los ojos de las 
 **Iris:** —Comprendo las ventajas industriales. Sin embargo, nunca había visto una aplicación semejante de la magia. Quiero saber si esas criaturas pueden continuar trabajando sin vuestra presencia y qué ocurriría si perdierais el control sobre ellas.
 
 La princesa no estaba dispuesta a confundir una demostración industrial con una garantía de seguridad. Tampoco podía ignorar el potencial económico de lo que acababa de presenciar.
+
+## Turno 83
+
+### Día 39 — Minas de Valdrec
+
+Ifyum se encogió de hombros con naturalidad.
+
+**Ifyum:** —Qué pregunta... ¿Acaso no fui a la capital y volví? Ellos siguieron trabajando. Alexia, ¿qué os parece?
+
+La princesa menor observó cómo un gólem depositaba un bloque de mineral junto a los trabajadores. Un esqueleto mago se encargó de separar las impurezas.
+
+**Alexia:** —Al principio pensé que nos habíais traído a visitar una cripta. Ahora resulta que tenéis la mina más extraña y probablemente más eficiente que he visto.
+
+Se cruzó de brazos, pensativa.
+
+**Alexia:** —No necesitan descansar como nosotros y pueden encargarse de los trabajos más peligrosos. Si conseguís fabricar esas máquinas de las que habláis, Mitsugoshi tendrá motivos para preocuparse.
+
+**Iris:** —Su utilidad no está en discusión, Alexia.
+
+**Alexia:** —Lo sé, hermana. Pero admitid que es bastante más interesante que otra visita a una explotación minera ordinaria.
+
+Iris examinó por última vez a los constructos. La continuidad del trabajo durante la ausencia del conde respondía a una de sus preocupaciones, aunque seguía sin conocer los límites de aquella magia.
+
+Concluido el recorrido por las explotaciones públicas, la comitiva continuó hacia el castillo. Alexia contempló las montañas desde el carruaje, visiblemente satisfecha con lo que había descubierto durante la excursión.
+
+### Castillo de Valdrec
+
+Los sirvientes aguardaban en el patio para recibir a las invitadas y trasladar sus equipajes a los aposentos preparados.
+
+**Alexia:** —Bueno, conde, espero que esos baños calientes que me prometisteis sean tan impresionantes como vuestras minas.
+
+**Iris:** —Alexia, acabamos de llegar.
+
+**Alexia:** —Precisamente. Llevo todo el viaje esperando este momento.
+
+La princesa menor sonrió y siguió a una sirvienta hacia el interior. Iris, por su parte, se quedó observando las dependencias del castillo, interesada en conocer el lugar donde residiría su prometido.
+
+### Mientras tanto — Capital de Midgar
+
+En las oficinas de Mitsugoshi, Gamma revisó la carta comercial destinada al conde de Valdrec. La propuesta solicitaba una reunión para estudiar el suministro de minerales y materiales de construcción.
+
+Una vez aprobada, ordenó que un mensajero la llevara al castillo por la nueva ruta comercial. Ignoraba que su potencial proveedor ya tenía intención de convertirse en su competidor.
