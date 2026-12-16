@@ -397,3 +397,149 @@ Hizo una pausa.
 No había una iglesia, un templo ni una congregación.
 
 Pero ya existía una mujer que pronunciaba el nombre de Ifyum con auténtica fe.
+
+---
+
+### Capítulo III — Los recuerdos de los objetos
+
+*5 de julio de 1349, por la noche. Distrito Este de Backlund.*
+
+Mientras Eleanor permanecía arrodillada ante el emblema de Ifyum, el mundo que la rodeaba comenzó a desvanecerse.
+
+La joven vio su propia casa a la luz del amanecer.
+
+Thomas estaba junto a la puerta, colocándose el abrigo. Se despidió de Margaret con un gesto de la mano y salió a la calle llevando su bolsa de herramientas.
+
+**Eleanor:** —¡Thomas!
+
+Intentó alcanzarlo, pero su mano atravesó la imagen.
+
+La escena desapareció.
+
+**Ifyum:** —Busca objetos personales de tu hermano. Cada uno puede permitirme seguir una parte de su rastro espiritual.
+
+Eleanor reconoció inmediatamente la voz.
+
+**Eleanor:** —¡Mi señor!
+
+Se levantó y se dirigió a la habitación de Thomas. Desde su desaparición, Margaret apenas había permitido que nadie moviera sus pertenencias.
+
+Sobre la mesa había varias piezas de relojería, una pequeña caja de herramientas y el reloj de bolsillo de su padre, que Thomas había prometido reparar.
+
+Eleanor extendió la mano.
+
+#### El reloj de bolsillo
+
+En cuanto sus dedos tocaron el metal, apareció una nueva visión.
+
+Era el taller de Edmund Price.
+
+Thomas conversaba con un hombre de aspecto distinguido, vestido con un abrigo marrón oscuro.
+
+**Desconocido:** —Poseo un reloj antiguo que ningún maestro de Backlund ha conseguido reparar. El señor Price me ha hablado muy bien de tus habilidades.
+
+**Thomas:** —¿Y cuánto pagaríais?
+
+**Desconocido:** —Tres libras si consigues averiguar qué le ocurre.
+
+Thomas abrió mucho los ojos. Aquella suma representaba una oportunidad extraordinaria para un aprendiz.
+
+El hombre le entregó una tarjeta comercial.
+
+La visión se acercó lo suficiente como para que Eleanor e Ifyum pudieran leerla.
+
+*Gideon Ashcombe. Antigüedades y curiosidades. Calle de los Caldereros, al sur del puente de Backlund.*
+
+**Eleanor:** —¿Tres libras? Thomas nunca me habló de esto...
+
+Comprendió por qué su hermano había aceptado. Probablemente esperaba sorprender a la familia con aquel dinero.
+
+#### La libreta de tapas grises
+
+Eleanor recuperó el cuaderno que Edmund le había entregado.
+
+Al tocarlo, la habitación volvió a desaparecer.
+
+Thomas estaba sentado ante un peculiar reloj de madera oscura. Su esfera mostraba símbolos desconocidos y sus agujas permanecían inmóviles.
+
+Sin embargo, el tic-tac era perfectamente audible.
+
+El joven anotó una frase en su libreta durante una visita anterior a la tienda.
+
+*Si el reloj se detiene, ¿por qué continúa sonando?*
+
+**Thomas:** —Esto no tiene ningún sentido.
+
+La imagen cambió. Thomas regresaba al taller de Edmund, dejaba el cuaderno sobre una mesa y recogía su bolsa de herramientas antes de volver al establecimiento de Ashcombe el día en que desapareció.
+
+En la visión, el anticuario lo esperaba junto a una puerta interior.
+
+**Gideon:** —Lo he dejado en el estudio. Puedes trabajar allí tranquilamente.
+
+Thomas entró.
+
+El reloj comenzó a sonar.
+
+La visión se interrumpió.
+
+#### La caja de herramientas
+
+Eleanor abrió la pequeña caja que su hermano conservaba en casa y tomó una lupa de relojería que utilizaba habitualmente.
+
+Ifyum profundizó en el vínculo espiritual.
+
+Esta vez la visión no mostró simplemente un recuerdo antiguo. A través de aquella conexión surgió una imagen mucho más reciente.
+
+Thomas estaba sentado en el suelo del mismo estudio, con el cabello desordenado y el rostro cansado.
+
+Sobre una mesa quedaban algo de pan y una jarra de agua. El joven se levantó, caminó hacia la puerta y la abrió.
+
+Al otro lado no había un pasillo.
+
+Había otra vez el mismo estudio y el mismo reloj.
+
+Thomas cerró la puerta de golpe.
+
+**Thomas:** —¡Señor Ashcombe! ¿Me oye? ¡Necesito salir!
+
+No recibió respuesta.
+
+Eleanor se llevó ambas manos a la boca. Las lágrimas comenzaron a caer por sus mejillas.
+
+**Eleanor:** —¡Está vivo!
+
+Ifyum también percibió el fenómeno: una deformación sobrenatural del espacio vinculada al antiguo reloj. La habitación estaba atrapada en un bucle espacial. No era todavía posible determinar quién había creado el objeto ni el mecanismo exacto de su anomalía.
+
+Pero las visiones habían revelado el paradero del muchacho. La conexión con él seguía activa.
+
+---
+
+Margaret, alarmada por los sollozos de su hija, entró en la habitación.
+
+**Margaret:** —¿Eleanor? ¿Qué ha pasado?
+
+La joven se volvió hacia ella.
+
+**Eleanor:** —¡Mamá, lo he encontrado! ¡Thomas está vivo!
+
+**Margaret:** —¿Dónde? ¿Quién te lo ha dicho?
+
+Eleanor señaló el emblema de Ifyum.
+
+**Eleanor:** —Él. Me ha mostrado lo que le ocurrió.
+
+Margaret miró el dibujo y después a su hija.
+
+**Margaret:** —Entonces debemos ir a buscarlo.
+
+Eleanor asintió, pero recordó la puerta que conducía nuevamente a la misma habitación. Aunque ya era una Vidente, no tenía experiencia suficiente para enfrentarse por sí sola a un artefacto sobrenatural desconocido.
+
+**Eleanor:** —Está en una tienda de antigüedades, pero hay algo extraño que le impide salir. No quiero que nos pase lo mismo.
+
+Volvió a arrodillarse ante el símbolo sagrado.
+
+**Eleanor:** —Mi señor Ifyum... ahora sé dónde está. ¿Podéis ayudarme a liberarlo?
+
+En el santuario, Ifyum conservaba las imágenes obtenidas mediante las visiones. Había descubierto una pista concreta: la tienda de Gideon Ashcombe y el reloj que mantenía a Thomas prisionero.
+
+La plegaria de Eleanor permanecía abierta.
