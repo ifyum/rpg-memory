@@ -3664,3 +3664,27 @@ Se cruzó de brazos.
 **Iris:** —Y antes de hablar de esas cosas, quisiera entender qué proponéis exactamente. ¿Pretendéis contraer matrimonio con varias mujeres o simplemente tener otras relaciones?
 
 Iris aguardó su respuesta, sin mostrar disposición a aceptar ninguna de las dos posibilidades por adelantado.
+
+## Turno 91
+
+### Día 40 — Castillo de Valdrec, comedor
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Ah, eso es algo netamente carnal, por satisfacción lujuriosa. Me sorprende que os preocupe vuestra posición si queréis ser caballera. De hecho, eso debería haceros feliz: podríamos casarnos, yo podría tener otras mujeres y vos dedicaros a ser la caballera que queréis ser.
+
+Iris lo contempló con una mezcla de incredulidad y exasperación.
+
+**Iris:** —¿Y esperáis que os agradezca semejante propuesta?
+
+No obstante, reflexionó unos instantes sobre lo que acababa de escuchar.
+
+**Iris:** —Comprendo la diferencia. Me proponéis un matrimonio de conveniencia en el que yo pueda conservar mi independencia y mis obligaciones. Esa parte sí tiene cierto atractivo para mí.
+
+Apoyó un codo sobre la mesa.
+
+**Iris:** —Pero soy princesa y caballera. Una cosa no anula la otra. Tampoco quiero que la libertad de la que habláis exista solamente para vos. Si alguna vez consideramos semejante acuerdo, tendrá que ser voluntario y respetar nuestras obligaciones mutuas.
+
+Iris dejó escapar un suspiro.
+
+**Iris:** —Al menos ya sé qué pretendéis en ese aspecto. No voy a daros una respuesta definitiva ahora. Antes dijisteis que teníais otros planes que deseabais mostrarme. ¿En qué consisten?
