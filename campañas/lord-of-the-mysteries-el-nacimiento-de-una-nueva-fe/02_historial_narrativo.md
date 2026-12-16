@@ -979,3 +979,71 @@ Gideon no era todavía uno de sus creyentes, pero había recurrido directamente 
 La deidad se encontraba descansada, con sus reservas recuperadas y sin manifestaciones físicas activas.
 
 La plegaria esperaba su respuesta.
+
+---
+
+### Investigación divina — El reloj de las puertas cerradas
+
+*18 de julio de 1349, noche. La escena permanece en el instante de la plegaria.*
+
+Ifyum pospuso su respuesta a Gideon. Antes de concederle nada, quería comprender personalmente la naturaleza de aquel reloj y descubrir quién estaba interesado en recuperarlo.
+
+Desde el Santuario de la Transformación, utilizó la conexión espiritual de la plegaria para examinar el objeto. Reconoció también el rastro de su propia intervención durante el rescate de Thomas.
+
+La forma del reloj quedó representada ante él como una imagen espiritual: un cuerpo de madera oscura, una esfera cubierta de símbolos desconocidos y dos agujas inmóviles.
+
+Bajo su apariencia ordinaria existía algo mucho más valioso.
+
+#### La naturaleza del objeto
+
+Ifyum distinguió una característica Beyonder fusionada con el reloj. Su influencia correspondía a la **vía de la Puerta**, particularmente a las capacidades de ocultación y manipulación de espacios de un Hechicero de los Secretos, Secuencia 4.
+
+El reloj no detenía el tiempo. La anomalía que había atrapado a Thomas consistía en una distorsión espacial: la puerta del estudio lo devolvía incesantemente a la habitación de la que pretendía salir.
+
+El dios examinó los rastros del encantamiento original. El objeto conservaba una función de ocultación espacial que su aspecto de reloj disimulaba; el bucle era una manifestación defectuosa de ese poder.
+
+Era un artefacto de considerable valor, comparable por su origen a los que las iglesias considerarían altamente peligrosos, aunque nunca había recibido una clasificación oficial.
+
+#### Las personas involucradas
+
+Ifyum reconstruyó fragmentos de los acontecimientos vinculados al artefacto y contrastó las revelaciones con el libro de cuentas abierto ante Gideon.
+
+En él encontró un apellido: **Vane**.
+
+Una visión le mostró a un hombre joven entregando el reloj al anticuario junto con otras pertenencias de una herencia.
+
+Su nombre era **Percival Vane**, sobrino del difunto Alistair Vane, un Beyonder de la vía de la Puerta que había alcanzado la Secuencia 4. Percival había liquidado parte de la colección de su tío sin comprender la naturaleza sobrenatural de la pieza.
+
+El reloj había absorbido la característica del fallecido antes de que sus bienes fueran vendidos.
+
+Ifyum dirigió entonces su percepción hacia los rastros del encuentro ocurrido aquella tarde. Reconoció al hombre de los guantes grises y encontró, entre las conexiones espirituales del encargo, una breve revelación de su conversación previa con el comprador.
+
+**Silas Morrow:** —Edwin, recupera ese reloj. El anciano Vane no pudo llevárselo a la tumba. Lo que quedó dentro de esa pieza vale mucho más de lo que imagina el anticuario.
+
+**Edwin Harrow:** —¿Cuánto debo ofrecerle?
+
+**Silas:** —Empieza por cien libras. Si acepta, mejor.
+
+**Edwin:** —¿Y si se niega?
+
+**Silas:** —Entonces negociaremos. Necesito lo que contiene para continuar mi ascenso.
+
+La revelación se desvaneció.
+
+Ifyum había identificado al intermediario, **Edwin Harrow**, y a su cliente, **Silas Morrow**, un Beyonder de la vía de la Puerta que buscaba la característica de Secuencia 4 para su futura promoción.
+
+La oferta de cien libras era deliberadamente baja. Morrow contaba con que Gideon ignorase el verdadero valor del reloj.
+
+No había evidencia de que Thomas hubiera sido atrapado intencionalmente ni de que una de las grandes organizaciones estuviera detrás de la compra. La motivación de Morrow era, por lo que había podido verificar, adquirir una característica extraordinariamente valiosa para su propio beneficio.
+
+---
+
+### Santuario de la Transformación
+
+Ifyum concluyó su investigación sin modificar ni trasladar el artefacto. No había necesitado crear otro avatar ni responder públicamente a la plegaria.
+
+El reloj seguía en posesión de Gideon y bajo la restricción temporal que Ifyum había establecido anteriormente. Harrow pretendía regresar al día siguiente.
+
+La deidad conservaba sus reservas prácticamente completas y disponía ahora de información suficiente para decidir qué hacer con el reloj y con la solicitud del anticuario.
+
+Gideon todavía aguardaba su respuesta.
