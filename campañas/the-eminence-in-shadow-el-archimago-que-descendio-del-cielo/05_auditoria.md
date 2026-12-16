@@ -1354,3 +1354,14 @@ Escrituras:
 02_historial_narrativo.md 19a2357fa901012ac306e7e6fef1d83b4522e508 → 5374fc1289b3a5d9cd4105d9ead01bb6ddd4e949; commit 80988ad86a3eb7c3fb19c9c12e5ac642cab49f78; relectura exacta positiva
 03_estado_continuidad.md a3799d8751526f9572b56084a42fbb8313e8a476 → c2fad392c65429bb94785390a56251648d4d7d79; commit 274a3ee53eb64cf2eb4a161b9487d708904bb678; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 88 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, comedor de Valdrec.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 5374fc1289b3a5d9cd4105d9ead01bb6ddd4e949; 03_estado_continuidad.md c2fad392c65429bb94785390a56251648d4d7d79; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md 3094fdc1049e96c7387d39324f06d805555723ab. Recuperación por conector; revisión particular de turnos 9–12, 44–48, 76 rectificado, 87 y estado/modificaciones. Los turnos 59–74 continúan resumidos.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar character pride sense of justice princess official character profile». Fuente oficial recuperada: https://www.crunchyroll.com/es/games/eminenceinshadow (firmeza, deber y relación protectora con Alexia). Fuente complementaria https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (orgullo y deber); sin trasladar acontecimientos posteriores. Diálogo, conflicto de confianza y salida de Alexia son continuidad original; no se atribuye amor, perdón ni aprobación de amenazas a Iris. No se incorporan referencias visuales de otras campañas.
+GATE A: aprobado; normativa, contexto, búsqueda y contraste realizados.
+Escrituras:
+02_historial_narrativo.md 5374fc1289b3a5d9cd4105d9ead01bb6ddd4e949 → 39587a0518bba74bb31fe1537bfeda1a26e5906b; commit d5f2284ecb8b0c1016bf445456ea517402690d14; relectura exacta positiva
+03_estado_continuidad.md c2fad392c65429bb94785390a56251648d4d7d79 → 5036fca29be314af4fa5effcca7d74d7ce725e9a; commit fbb1f17aca0857cf690521594a64acdb97712888; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
