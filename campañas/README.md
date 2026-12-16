@@ -50,3 +50,5 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 - [The Eminence in Shadow — El archimago que descendió del cielo](the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/): novela narrativa sin dados, llegada celestial durante el primer año de Cid en Midgar, antes de su relación fingida con Alexia.
 
 - [Metamorphosis — Un destino diferente](metamorphosis-un-destino-diferente/): novela de drama escolar no sexual, sin dados, divergencia al inicio de secundaria superior.
+
+- [Lord of the Mysteries — El nacimiento de una nueva fe](lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/): novela narrativa sin dados; Ifyum Hicaruz es una deidad extranjera original en la Quinta Época, 1349.
