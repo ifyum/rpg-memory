@@ -5484,3 +5484,101 @@ Sanu, que se encontraba revisando el calendario del club, se acercó a felicitar
 Juno contempló de nuevo su correo.
 
 **Juno:** —Entonces hablaré con mis padres esta noche. ¿Tú también vas a aceptar, Ifyum?
+
+Turno 82 | Capítulo VIII | Martes de enero, tras las clases | Auditorio y patio de Cherryton
+
+## Capítulo VIII — Un escenario dividido
+
+*Martes de enero · Academia Cherryton*
+
+**Ifyum:** —Sí, voy a aceptar la mía. Voy a llamar a mis padres para que firmen los papeles y me den la autorización.
+
+**Juno:** —Entonces, cuando te den el calendario, pásamelo. Quiero saber cuántos sábados nos van a quedar libres para salir juntos.
+
+La loba guardó el teléfono y volvió junto a Sanu, que había extendido sobre el piano las hojas con los horarios del club. Ifyum respondió al correo de la compañía para confirmar que aceptaba el papel y salió al patio a llamar a su padre.
+
+Manuel contestó al cuarto tono.
+
+**Manuel:** —Hola, hijo. ¿Cómo estás?
+
+**Ifyum:** —Bien, papá. ¿Está mamá contigo? Tengo algo que contarles.
+
+**Manuel:** —Un momento.
+
+Se oyó el roce del teléfono contra la mesa y, a cierta distancia, la voz de su padre llamando a María Angélica. Cuando ella saludó, Ifyum ya les había reenviado los documentos.
+
+**Ifyum:** —¿Se acuerdan de la obra de otoño? Alguien de una compañía de teatro de la ciudad fue a verla y después preguntó por mí. Fui a la audición el sábado. Hoy me avisaron que me eligieron.
+
+**María Angélica:** —¡Hijo! ¿Y por qué no nos contaste que ibas a presentarte?
+
+**Ifyum:** —Porque ibas a llamarme en cuanto saliera para preguntarme si me habían elegido. Y acabo de enterarme hace diez minutos.
+
+**María Angélica:** —Bueno, también podría haberte preguntado cómo te fue.
+
+**Manuel:** —Me habrías pedido a mí que lo llamara.
+
+Ifyum soltó una carcajada. Desde el otro extremo de la línea llegó el ruido de una silla arrastrándose.
+
+**Ifyum:** —Es un papel secundario en la obra de invierno. Me van a pagar y ya les dije que acepto. Necesito que los dos firmen la autorización que les acabo de enviar.
+
+Su madre abrió el correo. Mientras ella leía las condiciones en voz alta, Manuel fue comparando las fechas de ensayo con los días de clase. Se detuvo en la primera convocatoria.
+
+**Manuel:** —¿El sábado a las ocho de la mañana tienes que estar en el teatro?
+
+**Ifyum:** —Sí.
+
+**Manuel:** —¿Y a qué hora vas a tener que levantarte?
+
+Ifyum hizo el cálculo. Con el trayecto desde Cherryton y el tiempo que tardaba en arreglarse, tendría que poner la alarma a las seis y media.
+
+**Ifyum:** —Empiezo a entender por qué me pagan.
+
+Su madre se echó a reír. Hasta Manuel tuvo que apartarse un momento del teléfono.
+
+**Manuel:** —Está bien, hijo. Tienes mi permiso. Si algún ensayo coincide con un examen, habla con la compañía con tiempo.
+
+**María Angélica:** —Y el mío, cariño. Avísame en cuanto sepas la fecha del estreno. Esta vez quiero sentarme un poco más atrás.
+
+**Ifyum:** —¿No veías bien en el festival?
+
+**María Angélica:** —Veía perfectamente. El problema fue que dijiste «Todos…», miraste hacia donde estábamos y tu padre me apretó la mano tan fuerte que tuve que quitarle los dedos de encima.
+
+**Manuel:** —Creí que nos había reconocido.
+
+**María Angélica:** —Manuel, por favor. Te sabes hasta lo que le contestó el tigre.
+
+Hubo un breve silencio.
+
+**Manuel:** —«Entonces juzga lo que hacemos, no lo que hicieron quienes llegaron antes».
+
+Ifyum se quedó con las orejas erguidas. Habían pasado meses desde aquella función. Su padre acababa de repetir la réplica de Bill palabra por palabra.
+
+**Ifyum:** —Papá, ¿a cuánta gente le has contado lo de la obra?
+
+**Manuel:** —Tu madre está terminando de firmar. Revisa el correo.
+
+Un minuto después llegó el documento con las dos firmas. Ifyum lo adjuntó a su respuesta para la compañía y pulsó enviar.
+
+**Ifyum:** —Listo. Gracias a los dos.
+
+**María Angélica:** —De nada, hijo. Te dejo con tu padre, que lleva un rato haciéndome señas.
+
+Se oyó un clic al desactivar el altavoz. Cuando Manuel volvió a hablar, su voz sonaba mucho más cerca.
+
+**Manuel:** —A todos.
+
+**Ifyum:** —¿A todos?
+
+**Manuel:** —A todos los que me preguntan cómo te va en Cherryton. Y a un par que ni siquiera me preguntaron.
+
+Desde el interior del auditorio llegó el sonido del piano. Todavía sonriendo, Ifyum se sentó en el respaldo de un banco, con los pies sobre el asiento.
+
+**Manuel:** —Cuando te mandamos a Cherryton, tu madre y yo estuvimos meses hablando de lo que podrías estudiar después. Entre los dos debimos de elegirte unas diez carreras.
+
+**Ifyum:** —¿Y en cuántas de esas conversaciones estuve yo?
+
+**Manuel:** —En muy pocas. Por eso quería preguntártelo ahora.
+
+Su padre hizo una pausa.
+
+**Manuel:** —Hijo, ¿te gustaría dedicarte a la actuación cuando termines en Cherryton?
