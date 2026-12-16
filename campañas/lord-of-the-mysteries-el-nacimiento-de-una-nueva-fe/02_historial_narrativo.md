@@ -1814,3 +1814,83 @@ Eleanor rio. Los creyentes todavía no habían decidido cómo denominar su congr
 La bendición de Ifyum había comenzado a dar frutos. Beatrice conservaba sus beneficios restantes para sostener el negocio, mientras la tesorería de la pequeña congregación ascendía a nueve libras y cinco soli.
 
 La decisión sobre el nombre de la religión seguía correspondiendo a Ifyum.
+
+
+---
+
+### El nacimiento de la Iglesia de la Transformación
+
+*15 de agosto de 1349. Santuario de la Transformación.*
+
+Ifyum comunicó a Eleanor el nombre definitivo de su religión mediante una revelación durante su descanso:
+
+**Iglesia de la Transformación.**
+
+Además, concedió a Gideon Ashcombe, el anticuario que había contribuido desde el principio a financiar la congregación, una bendición para favorecer la prosperidad de su establecimiento.
+
+Su discernimiento se agudizó temporalmente. Le resultaría más fácil apreciar la autenticidad, la procedencia y el valor de las antigüedades mediante indicios que su experiencia comercial le permitía interpretar.
+
+---
+
+*16 de agosto. Backlund.*
+
+Eleanor llegó a la sala de reunión con una noticia.
+
+**Eleanor:** —Nuestro señor ha respondido. Nos llamaremos Iglesia de la Transformación.
+
+Elias tomó inmediatamente uno de sus papeles y comenzó a trazar el nombre debajo del emblema.
+
+**Beatrice:** —Por fin podemos identificarnos como una congregación.
+
+**Gideon:** —Ahora solo necesitamos conseguir suficientes creyentes para llenar todas las sillas.
+
+**Thomas:** —Tampoco son tantas, señor Ashcombe.
+
+Los presentes rieron. Elias preparó un cartel con el nombre y el emblema para colocarlo dentro de la sala.
+
+---
+
+*20 de agosto. La tienda de antigüedades de Gideon.*
+
+Desde que había recibido la bendición, Gideon había conseguido identificar correctamente varias piezas que antes no sabía valorar. Entre ellas se encontraban un juego de platería antigua y una pequeña colección de monedas históricas.
+
+Un coleccionista aceptó comprarlas. Además, Gideon rechazó otras dos adquisiciones al detectar inconsistencias en sus certificados de procedencia, evitando pérdidas innecesarias.
+
+Al cerrar sus cuentas, comprobó que había obtenido seis libras adicionales de beneficio durante los últimos días.
+
+Aquella noche, durante la reunión de la Iglesia de la Transformación, depositó dos libras en el fondo religioso.
+
+**Gideon:** —Parece que nuestro señor también aprecia el trabajo de un comerciante.
+
+**Beatrice:** —Ahora entenderéis por qué estoy tan agradecida.
+
+La congregación tenía ya once libras y cinco soli. Gideon conservó el resto para reinvertirlo en su negocio.
+
+Uno de los hombres que había asistido a la primera reunión de la iglesia regresó aquel día. Tras conversar con Eleanor, le formuló una pregunta.
+
+**Visitante:** —Si Ifyum es un dios de la magia, ¿también puede enseñarnos a utilizarla? Siempre he querido comprender esos fenómenos, pero nunca he conocido a nadie dispuesto a enseñarme.
+
+Eleanor no le prometió ninguna capacidad sobrenatural. Le explicó que necesitaría consultar a su dios antes de ofrecerle algo semejante.
+
+Al finalizar la reunión, elevó una nueva plegaria.
+
+**Eleanor:** —Señor Ifyum, algunas de las personas que nos visitan desean aprender magia. ¿Queréis que vuestra iglesia también sea un lugar donde puedan aprenderla?
+
+---
+
+*Santuario de la Transformación.*
+
+La nueva petición llegó a Ifyum. Su iglesia ya tenía nombre, un primer local y dos comerciantes cuyas actividades comenzaban a prosperar. Ahora se planteaba la posibilidad de convertirse también en una institución dedicada a la enseñanza de la magia.
+
+**Estado de la Iglesia de la Transformación — 20 de agosto de 1349**
+
+| Concepto | Estado |
+|---|---:|
+| Creyentes confirmados | 6 |
+| Tesorería | 11 libras y 5 soli |
+| Lugares de reunión | 1 |
+| Comerciantes bendecidos | 2 |
+| Sacerdotes ordenados | 0 |
+| Reconocimiento de otras iglesias | Ninguno |
+
+La enseñanza de la magia todavía no había sido autorizada.
