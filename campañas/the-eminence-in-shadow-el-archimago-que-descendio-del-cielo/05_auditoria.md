@@ -1218,3 +1218,20 @@ Escrituras verificadas mediante comparación de texto y SHA:
 - 03_estado_continuidad.md feb53acaad326b0fbcbc501e9bf364a154215107 → c383cb0e96fc392325aba3cbad29e056337c5626; commit 421c4bccb72000e7cff8fb08e7bf9f73f3ee3516.
 - 04_modificaciones.md: no aplica.
 Persistencia del turno 75 VERIFICADA; recuperación de 59–74 PARCIAL (resumen, no transcripción). Auditoría verificable mediante relectura y commit externo. No certificar GATE A/B plenos retrospectivamente.
+
+## Turno 76 — 15/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 38, terraza del palacio y anochecer en capital.
+Normativa enumerada y recuperada de fuentes/:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md c856f67c8aa8ff08ffa00981ffe1485524000609 (3094 líneas, final turno 75); 03_estado_continuidad.md c383cb0e96fc392325aba3cbad29e056337c5626 (41 líneas); 04_modificaciones.md 62b3e5739f478174ede85a152872a9ea1660d1dc; 05_auditoria.md f2e11a7bdc1d377be7474d3a56349356960bdb0a. Conector recuperó textos completos; extractos pertinentes revisados. Persiste recuperación resumida de turnos 59–74, no transcripción íntegra.
+Búsqueda web efectiva previa: «The Eminence in Shadow Iris Midgar official character first princess sword justice». https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (Iris Midgar, primera princesa y espadachina, fuente secundaria); https://anibase.net/en/character/l925n/Iris-Midgar (Iris Midgar, reputación de fuerza y justicia); https://luako.com/en/series/the-eminence-in-shadow (guía de personajes, carácter protector de Iris). Se consultaron extractos indexados, no páginas completas. La reacción particular, nota, viaje y gestión de pago son originales de campaña, no hechos canónicos. Sin confesión amorosa, sin cobro confirmado, sin salida anticipada.
+GATE A: consultas, búsqueda y contraste efectuados antes de redacción. Limitación histórica: turnos 59–74 solo recuperados en resumen.
+Escrituras verificadas mediante comparación de texto y SHA:
+- 02_historial_narrativo.md c856f67c8aa8ff08ffa00981ffe1485524000609 → ada38158496ab8fbf5bbf264b191df2aee4fbd5e; commit 7ba53ea34af123db7841dd519e6b525291f640d2.
+- 03_estado_continuidad.md c383cb0e96fc392325aba3cbad29e056337c5626 → a014c483edc3cfed901360a4c7d2a1b7e826c2ec; commit 5ff91e98484b09a0090f6a12949b1e3c8a545b24.
+- 04_modificaciones.md: no aplica.
+Persistencia narrativa turno 76 VERIFICADA. Auditoría verificable por relectura y commit externo.
