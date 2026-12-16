@@ -3456,3 +3456,45 @@ Guardó silencio unos instantes antes de volver a mirarlo.
 **Iris:** —Decidme, ¿cuántos años habéis dedicado a dominar la espada? Quiero comprender cómo habéis alcanzado semejante nivel.
 
 Mientras tanto, un mensajero de Mitsugoshi llegó a la recepción del castillo y entregó al personal una carta dirigida al conde. La correspondencia quedó preparada para serle presentada cuando concluyera su entrenamiento.
+
+## Turno 85
+
+### Día 40 — Patio interior de Valdrec
+
+**Ifyum:** —¿Y esa pregunta? ¿Eso importa? Deberíais aumentar vuestro maná.
+
+Iris frunció el ceño.
+
+**Iris:** —Mis reservas de magia son considerablemente superiores a las de la mayoría de los caballeros.
+
+**Ifyum:** —Lo sé. Pero también podéis mejorar vuestro control. Tener mucho maná y saber aprovecharlo son cosas distintas.
+
+Ifyum levantó su espada de práctica y comenzó a explicarle los principios de la esgrima moderna que conocía.
+
+**Ifyum:** —Existen escuelas que se especializan en distintas modalidades de esgrima: florete, espada y sable. Se estudian el equilibrio, la coordinación, el ritmo, la distancia y la precisión por separado. No se trata únicamente de quién posee mayor fuerza o velocidad.
+
+Iris prestó atención, aunque conservaba una expresión severa.
+
+**Ifyum:** —La esgrima deportiva también permite evaluar el progreso mediante ejercicios controlados y reglas claras. Podéis aprender de cada intercambio sin necesidad de convertir cada entrenamiento en una prueba de resistencia.
+
+Durante el resto de la sesión, Ifyum le mostró diferentes estilos con las espadas de práctica y le explicó sus diferencias. Después introdujo los conceptos mágicos de eficiencia y compresión del maná, adaptando la explicación a los conocimientos que ya poseía la princesa.
+
+Para ilustrarlo, hizo aparecer dos esferas luminosas de apariencia semejante, aunque una irradiaba una energía mucho más estable que la otra.
+
+Iris observó el fenómeno con interés.
+
+**Iris:** —Así que pretendéis que refine mi control además de aumentar mis reservas.
+
+**Ifyum:** —Exactamente. Tenéis talento, princesa. Sería absurdo conformaros con lo que ya sabéis.
+
+Iris no respondió inmediatamente. Había aprendido algo que podía resultarle útil, aunque admitirlo delante de Ifyum no era precisamente de su agrado.
+
+**Iris:** —No confundáis mi interés por vuestras enseñanzas con un cambio de opinión sobre vos. Pero me gustaría continuar practicando durante mi estancia.
+
+Al concluir la sesión, un sirviente se aproximó con una carta sellada.
+
+**Sirviente:** —Mi señor, ha llegado correspondencia de la compañía Mitsugoshi. Su mensajero solicita confirmación de recepción.
+
+Iris miró el sobre.
+
+**Iris:** —Vaya. Parece que vuestros futuros competidores ya están interesados en vos.
