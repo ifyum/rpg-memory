@@ -47,3 +47,46 @@ Ifyum, su reino, la plegaria abierta y Eleanor, su familia y su entorno inmediat
 - campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: nuevo, blob 9097dba93a3d985d60387a803a1d9de589cd29fd, commit d5d17108c7686361ad40b0e7235c1bdbab66bf99, relectura idéntica: sí.
 - Persistencia de la narración: VERIFICADA. La auditoría se verifica externamente mediante respuesta del conector y relectura, sin incluir SHA de su propio commit.
 - Incidencias: ninguna en las operaciones de lectura o escritura. Se aplicó la fuente de proyecto actual, que sustituye Google Drive por GitHub.
+
+## Turno 2 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha narrativa: 28 de junio de 1349, noche; Backlund y Santuario.
+
+### Normativa consultada
+Enumeración nueva del directorio fuentes/ y recuperación íntegra:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; entrada correspondiente confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido íntegro recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: ce72ac72fc0f304648d12190fac8c483664c6bef, contenido íntegro recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 9097dba93a3d985d60387a803a1d9de589cd29fd, contenido íntegro recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: db8980f3b421255a2b213c1d82423698545f0a5f, contenido íntegro recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: fc49d4c4f651d744a624d81d48f18f7eebefba9e, contenido íntegro recuperado.
+
+### Búsquedas web efectivas
+- Lord of Mysteries Seer sequence 9 potion ingredients formula divination locating missing person spirit world chapter 32 37
+- Lord of Mysteries novel Seer potion formula chapter 32 star crystal horned adult hornacis gray mist divination
+- site:webnovel.com/book/lord-of-mysteries_11022733006234505 "Seer" "potion" "Old Neil" chapter 31
+- site:lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities Seer divination spiritual intuition objects locating people
+- site:lordofmysteries.wiki.gg/wiki/Divination "locate" person pendulum Seer Lord of Mysteries
+
+Fuentes recuperadas:
+- https://www.webnovel.com/book/lord-of-mysteries_11022733006234505/potion_31326301566593179 — Chapter 31, Potion: fórmula de la Secuencia 9 Vidente verificada; los ingredientes principales son sangre de calamar de Lavos y cristal estelar. La narración representa la entrega completa de la fórmula sin reproducir sus proporciones ni los componentes tóxicos del mundo real.
+- https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/data/sequence_9 — fórmula de la poción y características.
+- https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities — capacidades de espiritualidad, visión espiritual y talento para aprender las artes adivinatorias.
+- https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/Sequences — la poción confiere capacidad para aprender, no todos los conocimientos prácticos automáticamente.
+
+### Coherencia
+El jugador decide convocar una proyección astral, velar su presencia y transmitir la fórmula del Vidente. La fórmula se representa íntegra dentro de la ficción; no se infiere autoridad sobre otra vía. Eleanor no recibe materiales ni poder sin autorización. Su pregunta es coherente con su profesión y presupuesto. GATE A: APROBADO.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: anterior ce72ac72fc0f304648d12190fac8c483664c6bef, blob actualizado ac0c8bdbd67ef65f53f0c25526170cfc9a01b4a1, commit 71a4ea641d66db90154ea37e916be4ad41f36370, relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: anterior 9097dba93a3d985d60387a803a1d9de589cd29fd, blob actualizado 7393e303bd37d66c7757ef60ddb90ad9f2249e5c, commit 94aa4befb536ba712008e4360f763cc8593f6943, relectura idéntica sí.
+- 04_modificaciones.md: no aplica, no se autorizaron cambios al prompt.
+- Persistencia: VERIFICADA; auditoría verificada externamente tras escritura.
+- Incidencias: ninguna.
