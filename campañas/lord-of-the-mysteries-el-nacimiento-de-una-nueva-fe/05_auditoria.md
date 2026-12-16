@@ -211,3 +211,42 @@ GATE A: APROBADO. Se integran promesa de difusión, visita, contacto de puerta y
 - campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: anterior 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, nuevo 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, commit c3d58eddc4fb4cae6fd12b55c94786ed1c26450f; relectura idéntica sí.
 - Persistencia: VERIFICADA, auditoría verificada externamente por relectura.
 - Incidencias: ninguna.
+
+## Turno 6 — 16 de diciembre de 2026
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe.
+- Cronología narrativa: 6 y 7 de julio de 1349, Backlund y Santuario.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: e2a85124b7d77399e31563fdb8bceb2c831e4a4a, recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 6cecb488722a67c4cee29e45a3a52d7cacbf5ce7, recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 5f8d300ffeb98e68c4bfeb884320fe8551e03d79, recuperado.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown July 6 July 7 1349 Klein Moretti
+- site:lordofmysteries.wiki.gg/wiki/Backlund East Borough workers factory unemployment Loen
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown — volumen inicial de la novela, situación independiente de Klein como Beyonder y sus actividades como Nighthawk.
+- https://lordofmysteries.wiki.gg/wiki/Lord_of_Mysteries_%28Novel%29 — fechas del volumen 1, 28 de junio a 16 de septiembre de 1349.
+- https://lordofmysteries.wiki.gg/wiki/Timeline — Klein permanece en etapa inicial en Tingen, Vidente desde el 2 de julio.
+- https://lordofmysteries.wiki.gg/wiki/Tarot_Club/Gathering — reuniones iniciales, no hay encuentro canónico con Ifyum.
+No se introducen acontecimientos canónicos adicionales no verificados; Beatrice y su negocio son originales.
+
+### Coherencia
+GATE A: APROBADO. Descanso hasta siguiente plegaria significativa. Recuperación progresiva y no por fe. Mundo autónomo, difusión de Eleanor, nueva voz pide conocimiento. No respuesta ni conversión automática.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: anterior e2a85124b7d77399e31563fdb8bceb2c831e4a4a, nuevo 36ae6befc7f9b9f181bb5c12896491ffe42cc2d7, commit 81969fbefabe3e0615563d1871387e195b5cfc8d; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: anterior 6cecb488722a67c4cee29e45a3a52d7cacbf5ce7, nuevo 81cccaae2d5afbf065f0c33d0b846d5190adeff1, commit c8dbc889bb7d91fb59835dc20220f931821fc8b3; relectura idéntica sí.
+- 04_modificaciones.md: no aplica.
+- Persistencia: VERIFICADA; auditoría comprobada por relectura.
+- Incidencias: ninguna.
