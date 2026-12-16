@@ -1,32 +1,27 @@
-# Estado de continuidad — turno 2
+# Estado de continuidad — turno 3
 
-## Tiempo y canon
-- 28 de junio de 1349, Quinta Época; tarde/noche en distrito Este de Backlund, reino de Loen.
-- Inicio paralelo al despertar de Klein Moretti en Tingen y formación inicial del Club del Tarot. Ifyum no conoce estos hechos por defecto y no ha interferido.
-- Las iglesias y organizaciones canónicas conservan su situación inicial; ninguna tiene evidencia confirmada de Ifyum en esta escena.
+## Fecha y canon
+- 5 de julio de 1349, Quinta Época, noche, Backlund y Santuario de la Transformación. Se avanzó desde la noche del 28 de junio hasta el 5 de julio.
+- Klein Moretti continúa su trayectoria independiente en Tingen. El 2 de julio se convirtió canónicamente en Vidente y se reunió el Club del Tarot por segunda vez; no conoce a Eleanor ni a Ifyum, tampoco ellos lo conocen. No se introdujo desviación en las iglesias o las organizaciones canónicas.
 
 ## Ifyum Hicaruz
-- Deidad extranjera de rango aproximado Secuencia 0, no perteneciente a una de las 22 vías; autoridades conocimiento, magia, transformación.
-- En el Santuario de la Transformación (reino original; no Sefirah). Conciencia estable; reservas completas. Sin avatar físico ni bendiciones activas.
-- Forma divina verdadera aún no definida. Apariencia humana conforme al prompt.
-- Sin iglesia, creyentes, sacerdotes, templos, recursos materiales religiosos, símbolos aprobados, doctrina, artefactos sagrados ni contratos. Nombre honorífico propuesto en prompt sin haber sido transmitido.
-- Primera plegaria respondida: Ifyum invitó a Eleanor mediante proyección astral a un espacio protegido del Santuario; su cuerpo permanece en Backlund. Se presentó como dios, velado como una enorme sombra sin rostro; le transmitió la fórmula completa de Secuencia 9, Vidente, y explicó las capacidades y necesidad de aprender adivinación. No le concedió la poción ni los ingredientes y no adquirió autoridad de la vía del Loco. Eleanor preguntó cómo conseguir materiales y con qué nombre dirigirse a él. No ha recibido aún el nombre honorífico. Ifyum no conoce la ubicación de Thomas ni la causa de su desaparición.
+- Deidad extranjera aproximadamente Secuencia 0, fuera de las 22 vías, autoridades conocimiento, magia, transformación; Santuario de la Transformación, no Sefirah. Conciencia estable; desgaste leve por señales, transferencia de conocimiento y pequeños milagros, recuperándose. Sin avatar físico.
+- Se presentó a Eleanor como «Ifyum, dios de la magia y la transformación», le pidió fe y prometió disponer lo necesario. Emblema aprobado por el jugador: archivo del proyecto «emblema de ifyum 007 copia copy.jpg» (Library ID libfile_231b13e2d6ec8191aa57e466496ceec9); figura caligráfica abstracta de trazos negros y plateados, resplandor rojo sobre fondo negro. Apareció gigante detrás del trono y brilló antes de devolver a Eleanor a su habitación. Eleanor lo dibujó fielmente en papel.
+- Mediante pequeñas señales y milagros guio la adquisición legítima de todos los ingredientes durante una semana, sin gasto monetario para las Whitmore. No creó características Beyonder ni se apropió de otra vía.
+- Sin nombre honorífico de tres líneas transmitido, sin doctrina formal, templo, sacerdote ni bienes eclesiásticos. Una creyente confirmada (Eleanor). Margaret conoce el nombre por Eleanor, pero no se ha convertido. Símbolo espiritual revelado; dibujo ordinario de Eleanor, no artefacto con facultades propias confirmadas.
+- Eleanor ha enviado agradecimientos durante la semana; última plegaria informa que bebió la poción y pretende aprender a encontrar a su hermano. No hay nuevos ruegos explícitos pendientes; conexión espiritual de Eleanor más clara.
 
-## Personajes originales
-- Eleanor Whitmore, 27 años; contable de una imprenta, cabello castaño oscuro, ojos verdes, serena y perspicaz; humor seco. Vive en una vivienda alquilada del distrito Este con su madre y hermano. Compra libros de segunda mano. Fe tradicional en la Diosa de la Noche Eterna, no especialmente devota. Sabe que un dios respondió su súplica y recibió la fórmula completa del Vidente; aún desconoce su nombre. No ha bebido poción ni se ha convertido. Sus ahorros son limitados.
-- Margaret Whitmore, madre; viuda, preocupada por su hijo y la estabilidad laboral de Eleanor. Ha visitado dos vecinos y una tía cerca del puente de Backlund. Reserva comida para Thomas.
-- Thomas Whitmore, 19 años, aprendiz de relojero; desaparecido hace dos días sin avisar, conducta inusual. Prometió reparar reloj de bolsillo de su padre difunto. Reloj sigue en casa. Se desconoce su ubicación y motivo de desaparición.
-- Arthur Bell, dueño/encargado de la imprenta, severo pero aprecia competencia de Eleanor; empleado de confianza.
-- Edmund Price, maestro relojero, anciano; su otro aprendiz visitó la vivienda el día previo. Thomas terminó sus labores, pidió permiso para llevarse libros comprados. Entregó a Eleanor un cuaderno de tapas grises que Thomas dejó; incluye mecanismos y la frase «Si el reloj se detiene, ¿por qué continúa sonando?». No confirma vínculo con ocultismo; solo expresó preocupación.
-- Policía recogió declaración nueva; sin información aún.
+## Personajes
+- Eleanor Whitmore, 27 años, contable de una imprenta. Cabello castaño oscuro, ojos verdes; serena, perspicaz y de humor seco. Vive con madre y hermano (desaparecido) en vivienda alquilada distrito Este. Creyente sincera de Ifyum; Secuencia 9 Vidente desde noche 5 de julio. Capacidad de desarrollar adivinación y magia ritual, no las domina. Conoce nombre divino, fórmula y símbolo. Ha adquirido tratado introductorio de adivinación y meditación, y lo estudió. Ingredientes consumidos en poción; sin gasto de dinero. Conserva dibujo del emblema, cuaderno de Thomas y ahorros.
+- Margaret Whitmore, viuda, madre de Eleanor y Thomas. Preocupada por prácticas desconocidas de su hija, conoce nombre de Ifyum por ella. Sigue buscando a Thomas. No ha cambiado su antigua fe.
+- Thomas Whitmore, 19 años, aprendiz de relojero; desaparecido desde aproximadamente 26 de junio, ubicación desconocida. El reloj de su padre sigue en casa y su cuaderno de tapas grises contiene dibujos de engranajes y frase «Si el reloj se detiene, ¿por qué continúa sonando?».
+- Arthur Bell, dueño/encargado de imprenta, severo pero aprecia competencia de Eleanor. Le regala cristal estelar de una colección heredada en reconocimiento de su trabajo; no conoce la fe de Eleanor.
+- Beatrice Hensley, viuda conocida de Margaret, cerca del puerto; difunto esposo naturalista y comerciante de especímenes exóticos. Recibió ayuda de Eleanor al organizar inventario y le regaló sangre de calamar de Lavos y componentes complementarios de la colección. No conoce Ifyum.
+- Edmund Price, maestro relojero, anciano, empleador de Thomas. Entregó cuaderno a Eleanor. Su otro aprendiz había visitado la casa. Sospecha en términos generales de reuniones ocultistas, sin pruebas.
+- Policía sin información nueva confirmada.
 
-## Pendientes y relaciones
-- Resolver o investigar la desaparición de Thomas. Eleanor conserva el cuaderno y sigue buscando con su familia. No existe conversión a Ifyum.
-- La primera plegaria fue respondida con conocimiento, no con una localización directa. Eleanor permanece en proyección astral ante Ifyum, esperando información sobre acceso a los ingredientes y el nombre del dios.
-- La información de las escenas de Eleanor es para el lector, no conocimiento de Ifyum salvo lo recibido expresamente.
-- Las imágenes adjuntas de otras campañas no se incorporaron automáticamente.
-
-## Cambios del turno 2
-- Fecha narrativa sin cambio: noche del 28 de junio. Proyección invitada, no exposición al plano astral sin protección.
-- Transferencia puntual de conocimiento; coste menor, reservas prácticamente completas. Sin vínculo permanente impuesto, sin bendición sostenida y sin conversión confirmada.
-- La fórmula canónica fue verificada en el capítulo 31, y las capacidades del Vidente en documentación de la vía. Si la mortal obtiene los ingredientes, aún necesita preparación y formación. Sus preguntas están pendientes.
+## Pendientes
+- Localizar a Thomas. Eleanor desea aprender adivinación y seguir buscando; no tiene experiencia suficiente aún. Su madre sigue preocupada.
+- No se ha establecido iglesia organizada, condiciones doctrinales, donaciones ni estructura.
+- No asumir que Ifyum conoce las escenas narradas fuera de su presencia salvo señales observadas, plegarias e información compartida.
+- No importar imágenes ni personajes de campañas ajenas. El emblema de Ifyum es una excepción explícita y su archivo de referencia visual está identificado.
