@@ -3091,3 +3091,41 @@ Iris suspiró.
 Cuando el sirviente se retiró, volvió a mirar a Ifyum.
 
 **Iris:** —En fin, quizá durante nuestra estancia en vuestras montañas consigáis que piense en algo más que mi espada.
+
+## Turno 76
+
+### Día 38 — Terraza del palacio real
+
+**Ifyum:** —Sí, sí, descuidad. No tenéis que fingir. Sé que me odiáis.
+
+Con un despreocupado encogimiento de hombros, Ifyum se despidió y abandonó la terraza.
+
+**Iris:** —Yo no he dicho que os odie...
+
+La princesa se quedó mirando cómo se alejaba. No había tenido ocasión de terminar de explicarse.
+
+Más tarde, mientras Iris supervisaba los preparativos del viaje, Alexia entró en sus aposentos.
+
+**Alexia:** —¿Ya habéis discutido con vuestro prometido?
+
+**Iris:** —No exactamente.
+
+**Alexia:** —Entonces, ¿por qué tenéis esa cara?
+
+**Iris:** —Es un hombre difícil de comprender. Un día se comporta como un completo insolente y al siguiente devuelve a veinticuatro hombres la posibilidad de llevar una vida normal.
+
+**Alexia:** —Una cosa no impide la otra, hermana.
+
+Iris dejó sobre el escritorio la relación de equipajes.
+
+**Iris:** —Supongo que no.
+
+### Al anochecer
+
+Un funcionario de la Tesorería Real buscó al conde para entregarle la liquidación de los servicios prestados aquella mañana. Le comunicó que la remuneración estaba autorizada y que podía recogerla antes de partir.
+
+Por su parte, Iris hizo llegar un breve mensaje a Ifyum: la escolta y los carruajes estarían preparados después del desayuno.
+
+Al pie del mensaje había añadido personalmente una frase.
+
+*«No os odio. Procurad no interpretar mis palabras como os convenga. —Iris»*
