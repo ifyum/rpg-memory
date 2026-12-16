@@ -3644,3 +3644,23 @@ La princesa entrelazó los dedos sobre la mesa.
 Su expresión era expectante.
 
 **Iris:** —Adelante, Lucien. Mostradme qué es lo que consideráis verdaderamente importante.
+
+## Turno 90
+
+### Día 40 — Castillo de Valdrec, comedor
+
+**Ifyum:** —Primero quiero saber qué quisisteis decir con eso de que no confunda nuestro compromiso con vuestra aceptación de cualquier decisión que tome sobre otras mujeres. ¿Qué queréis decir?
+
+Iris arqueó una ceja.
+
+**Iris:** —Que hemos negociado un matrimonio entre vos y yo, Lucien. No hemos discutido vuestro deseo de tener un harén.
+
+La princesa mantuvo un tono sereno.
+
+**Iris:** —Si pretendéis tomar otras esposas, eso afectaría a nuestra casa, a nuestros futuros descendientes y a mi posición como princesa. No es una decisión que podáis dar por acordada.
+
+Se cruzó de brazos.
+
+**Iris:** —Y antes de hablar de esas cosas, quisiera entender qué proponéis exactamente. ¿Pretendéis contraer matrimonio con varias mujeres o simplemente tener otras relaciones?
+
+Iris aguardó su respuesta, sin mostrar disposición a aceptar ninguna de las dos posibilidades por adelantado.
