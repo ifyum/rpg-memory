@@ -1153,3 +1153,100 @@ El anticuario cerró las puertas.
 Por primera vez desde que el reloj había llegado a su establecimiento, sintió que podía descansar con relativa tranquilidad.
 
 En el Santuario de la Transformación, Ifyum conservaba sus reservas prácticamente completas. Había establecido dos protecciones discretas, sin crear un avatar ni comprometerse a una vigilancia continua.
+
+
+---
+
+### El rastro de una nueva deidad
+
+*19 de julio de 1349, por la noche. Backlund.*
+
+La protección de Ifyum comenzó a actuar en cuanto Gideon terminó de dibujar los emblemas.
+
+En la tienda, una tenue luz carmesí se extendió desde el símbolo del interior de la puerta. Al alcanzar la habitación donde había permanecido el reloj, encontró los residuos sobrenaturales que aún impregnaban sus paredes y muebles. Las últimas distorsiones espaciales se disiparon, junto con cualquier influencia maligna que pudiera afectar al anticuario.
+
+El mismo efecto recorrió su vivienda.
+
+Cuando los símbolos dejaron de brillar, ambos lugares quedaron purificados. Los emblemas conservaron su función protectora, alimentados por la energía que Ifyum ya había depositado en ellos. La purificación no afectó al reloj, que se encontraba bajo custodia de las autoridades, ni a los documentos y pruebas de la investigación.
+
+Ifyum regresó a su descanso en el Santuario de la Transformación. No necesitaba mantener un avatar para que sus protecciones cumplieran su cometido.
+
+---
+
+*20 de julio. Backlund, dependencias de los Nighthawks.*
+
+Durante una segunda declaración, Gideon relató cómo Eleanor había liberado a Thomas de aquella habitación y cómo una voz sobrenatural le había advertido de la naturaleza del reloj.
+
+**Investigador:** —¿Esa entidad os pidió algo a cambio de su ayuda?
+
+**Gideon:** —No. Me aconsejó que entregara el reloj a las autoridades. También me mostró su símbolo y me dijo que lo dibujara en mis puertas.
+
+**Investigador:** —¿Conocéis su nombre?
+
+**Gideon:** —Ifyum.
+
+El investigador dejó de escribir durante unos segundos.
+
+No reconocía el nombre entre las entidades contempladas en los registros que había estudiado. Tampoco podía concluir que fuese una divinidad por el mero testimonio de un anticuario.
+
+Sin embargo, la liberación de una persona atrapada por un artefacto extraordinariamente peligroso, la información precisa sobre su naturaleza y la aparente purificación posterior justificaban una investigación independiente.
+
+El expediente fue remitido a los superiores eclesiásticos. Se elaboró una circular confidencial para advertir a otras diócesis de la aparición de una entidad sobrenatural desconocida, posiblemente vinculada a nuevos creyentes.
+
+---
+
+*22 de julio. Tingen, compañía de seguridad Blackthorn.*
+
+Dunn Smith examinaba la correspondencia oficial de su división cuando encontró el informe procedente de Backlund.
+
+Leyó dos veces el apartado dedicado al reloj y se detuvo en el nombre de la entidad. El capitán de los Nighthawks de Tingen no tenía jurisdicción sobre aquella investigación, pero debía mantenerse informado de sucesos sobrenaturales relevantes en el reino.
+
+Cuando Klein Moretti entró en el despacho para entregar unos documentos, Dunn levantó la mirada.
+
+**Dunn Smith:** —Klein, en Backlund han identificado a una entidad sobrenatural cuyo comportamiento no comprenden del todo. Al parecer, ha intervenido en favor de varios civiles.
+
+**Klein Moretti:** —¿Una entidad reconocida por alguna de las iglesias?
+
+**Dunn Smith:** —Hasta donde sabemos, no. Se hace llamar Ifyum. Los investigadores todavía no han establecido qué es ni cuáles son sus intenciones. No intentes establecer contacto con ella. Por ahora basta con que conozcas el nombre si aparece en algún informe.
+
+Klein asintió. La advertencia le resultaba bastante pertinente: sabía mejor que muchos lo que podía ocurrir cuando los mortales se relacionaban con poderes que apenas comprendían.
+
+Dunn archivó la circular y volvió a los asuntos de Tingen.
+
+Por primera vez, el nombre de Ifyum había llegado al conocimiento de ambos Nighthawks, aunque ninguno conocía su verdadera naturaleza.
+
+---
+
+*Esa misma tarde. Backlund.*
+
+Silas Morrow había recibido la noticia de la detención de Edwin Harrow. El reloj ya no se encontraba al alcance de una simple compra y, según sus averiguaciones, la entrega había ocurrido después de que Gideon recibiera ayuda sobrenatural.
+
+Aquello no acabó con su interés por la característica. Su atención se desplazó hacia el sobrino de Alistair Vane, Percival, quien había vendido el reloj junto con otros objetos de la herencia.
+
+Apenas había oscurecido cuando Percival llegó a la tienda de Gideon. Tenía el rostro desencajado y entró en cuanto el anticuario le abrió la puerta.
+
+**Percival Vane:** —Señor Ashcombe, tengo que hablar con usted. Alguien me está preguntando por las posesiones de mi tío. No sé qué quieren de mí, pero esta mañana amenazaron a mi hermana.
+
+Gideon recordó inmediatamente a Harrow.
+
+Antes de que pudiera responder, el emblema de la puerta brilló con intensidad. Una influencia sobrenatural hostil intentó alcanzar el interior del establecimiento, pero la protección la rechazó. El resplandor se extinguió sin que ninguno de los dos sufriera daño.
+
+Gideon cerró la puerta y miró a Percival.
+
+**Gideon:** —No sé quién os ha metido en esto, pero no pienso dejaros solos. Esperad aquí.
+
+Una vez a resguardo, el anticuario se dirigió al símbolo.
+
+**Gideon, en plegaria:** —Ifyum, señor mío, vuestra protección acaba de salvarnos. El sobrino del hombre que poseía el reloj está aquí. Amenazan a su familia. Os suplico que nos ayudéis a entender qué está sucediendo.
+
+---
+
+*Santuario de la Transformación.*
+
+La alerta de uno de los emblemas llegó a Ifyum, seguida por la plegaria de Gideon. Percibió el rechazo de la influencia hostil, el temor del anticuario y su petición de ayuda para Percival.
+
+Sus reservas se habían recuperado durante los días de descanso. La protección seguía activa y ambos hombres estaban a salvo dentro de la tienda por el momento.
+
+Ifyum no conocía todavía la identidad de quien había atacado el emblema ni dónde se encontraba la hermana de Percival.
+
+La nueva plegaria aguardaba su respuesta.
