@@ -574,3 +574,41 @@ GATE A: APROBADO. Protección de Gideon, señales sobrenaturales y acceso de Nig
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna de persistencia; incertidumbre canónica sobre alarma específica registrada arriba.
+
+
+## Turno 15 — Una segunda alerta
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 23–25/07/1349, Backlund y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; campaña confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original recuperado; autoridades, limitaciones y plegarias revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 33fd9c5b80124f86d42d38ad39c051ea38f0a6dd; historial recuperado, turno 14 revisado y corregido por orden expresa.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 1bcd5fae0c1b91354a17d2e60002ba824b233e29; continuidad vigente revisada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 494d34a17aa4bdc3cb03241c0f8356334b503794; modificaciones autorizadas revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 958c48a524179d9dd78f689d6bb1b564ed5b93ba; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Nighthawks confidentiality law enforcement police undercover jurisdiction Nighthawks
+- site:lordofmysteries.wiki.gg/wiki/Spirit_World divination finding missing person Lord of Mysteries spiritual connection
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown July 23 July 30 1349 Tingen Klein
+- Lord of the Mysteries Nighthawks strict confidentiality laws prohibited disclosing presence ordinary people police church
+- Lord of the Mysteries Nighthawks police special operations department undercover law enforcement church police chapter Dunn Smith
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Nighthawks y https://lordofthemysteries.fandom.com/wiki/Nighthawks (Nighthawks, división eclesiástica bajo cobertura policial o de seguridad); https://lotm-wiki-psi.vercel.app/wiki/Loen_Police_Force (Loen Police Force: coordinación policial y eclesiástica, fuente secundaria); https://lordofmysteries.wiki.gg/wiki/Spirit_World (Spirit World, contexto de conexión espiritual y adivinación); https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown y https://lordofmysteries.wiki.gg/wiki/Timeline (continuidad de Klein en Tingen). Intento de apertura y búsqueda interna de páginas wiki.gg devolvió error de acceso; resultados de búsqueda y fuente alternativa Fandom recuperados. No se confirma nombre de alarma concreta. La respuesta y personajes originales no son hechos del canon.
+
+### Coherencia
+GATE A: APROBADO. Corrección autorizada del diálogo y descripción de alerta en historial del turno 14, no alteración del prompt. Nighthawks bajo cobertura, se preserva conocimiento individual. Se verifica situación de hermana por conexión pertinente, se hace sonar alerta tras confirmar cautiverio, agentes la liberan; no se atribuye culpabilidad de Morrow a hechos sin prueba. Ifyum descansa hasta nueva plegaria relevante no urgente, de Elias Ward, sin conversión automática. Patrimonio y creyentes intactos.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 33fd9c5b80124f86d42d38ad39c051ea38f0a6dd; blob resultante 4953e1a4cfe4ffe589bb9f24c5503ef5c078b495; commit dda84db7804c4baea04fe524253768cfcffef340; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 1bcd5fae0c1b91354a17d2e60002ba824b233e29; blob resultante e40bf1426344cddac4269fac7e24a7bad7faa928; commit 6ace6626feda6ca00e0a6f31f13580f2c9156038; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 494d34a17aa4bdc3cb03241c0f8356334b503794; blob resultante b1939cdeaff2fff1c50c7189b93fc7cb61788820; commit 75d6d7a17dd2708f05ad54d2d4c8415f264f891c; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado. Auditoría anterior preservada; rectificación documentada.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: apertura directa de wiki.gg falló; búsqueda alternativa exitosa. Ninguna incidencia de persistencia.
