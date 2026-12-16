@@ -330,3 +330,43 @@ GATE A: APROBADO. Escena integra diálogo sobre compañía, entrega de la totali
 - 04_modificaciones.md: no aplica; decisión narrativa particular compatible con prompt vigente.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría se comprobará externamente por relectura.
 - Incidencias: ninguna.
+
+## Turno 9 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha narrativa: del 16 al 18 de julio de 1349, Backlund y Santuario de la Transformación.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: c67d25f2d209b7698caea837b068ae1f9a1580c5, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 2626e9bccf88c0da71389d37466d8bb906fc27b6, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 2080a80660ebae1e2f1143393c9a7a24a011d49d, contenido recuperado.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Sealed_Artifact Lord of Mysteries artifacts negative effects dangerous sealing
+- site:lordofmysteries.wiki.gg/wiki/Backlund South of the Bridge borough Loen
+- site:lordofmysteries.wiki.gg/wiki/Timeline July 16 1349 Klein Moretti Tingen
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Sealed_Artifact — artefactos sobrenaturales con efectos adversos y necesidad de contención; reloj de Gideon original no clasificado.
+- https://lordofmysteries.wiki.gg/wiki/Backlund — distrito al sur del puente, jurisdicción eclesiástica, cercanía al distrito Este. No se impone reacción eclesiástica.
+- https://lordofmysteries.wiki.gg/wiki/Timeline — Klein Vidente y Nighthawk desde el 2 de julio de 1349, aún en periodo inicial de Tingen; sin interacción con él. No se afirma evento canónico específico nuevo del 18.
+
+### Coherencia
+GATE A: APROBADO. Descanso sin avatar, recuperación conforme al prompt sin fe como combustible. Beatrice cumple intención de contar a Eleanor. Se desarrolla trama original pendiente del reloj: nuevo visitante y oferta sin aceptación. Plegaria dirigida por nombre a Ifyum: Gideon conoce nombre y milagro previo, no es creyente confirmado. Se detiene al recibir la solicitud, sin decidir por el jugador ni introducir conocimiento omnisciente.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior c67d25f2d209b7698caea837b068ae1f9a1580c5, blob resultante 7d817039fc8983a90dc8fa4cbb27624fa27ba386, commit 5c3882b5e21808f5e002b3027ddd6305fe2a14e6; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 2626e9bccf88c0da71389d37466d8bb906fc27b6, blob resultante aca8e263540d8e6ba0c7ba66b03a69532017837f, commit c1b32791cf3a95d5e53b340d73747377fa566a4a; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
