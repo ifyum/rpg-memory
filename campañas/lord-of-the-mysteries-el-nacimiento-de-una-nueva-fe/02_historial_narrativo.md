@@ -1260,11 +1260,11 @@ La nueva plegaria aguardaba su respuesta.
 
 Ifyum respondió a la plegaria sin necesidad de manifestar un avatar.
 
-**Ifyum:** —Gideon, permanece dentro de tu tienda y mantén a Percival contigo. Haré que los Nighthawks acudan. A cambio de mi ayuda, quiero que difundas mi nombre y comiences a realizar donaciones para la fundación de mi iglesia.
+**Ifyum:** —Gideon, permanece dentro de tu tienda y mantén a tu acompañante contigo. Haré que las autoridades acudan. A cambio de mi ayuda, quiero que difundas mi nombre y comiences a realizar donaciones para la fundación de mi iglesia.
 
 **Gideon:** —Así lo haré, señor. Me habéis protegido más de una vez. Es justo que contribuya.
 
-A través del emblema, Ifyum hizo perceptible para los investigadores una señal espiritual del ataque que acababa de ser rechazado. No dañó a nadie ni necesitó abandonar su santuario.
+Ifyum hizo sonar la alerta de las autoridades. No necesitó abandonar su santuario.
 
 ---
 
@@ -1307,3 +1307,56 @@ Gideon estuvo de acuerdo. Los tres tenían motivos personales para creer en Ifyu
 La primera contribución quedó apartada y bajo custodia de Gideon, sin gastarse aún. No habían fundado oficialmente una iglesia ni designado sacerdotes. Tampoco habían establecido una cuota general para los demás creyentes.
 
 Mientras tanto, los Nighthawks continuaban investigando el caso de los Vane. La amenaza contra la hermana de Percival seguía pendiente, y Silas Morrow permanecía en libertad.
+
+
+---
+
+### Una segunda alerta
+
+*23 de julio de 1349. Backlund.*
+
+Desde el Santuario de la Transformación, Ifyum investigó el paradero de la hermana de Percival mediante la conexión establecida por la plegaria de Gideon y el rastro sobrenatural del incidente anterior.
+
+La investigación confirmó que la mujer estaba viva, pero retenida contra su voluntad. Sus captores pretendían obtener información sobre otras pertenencias del difunto Alistair Vane.
+
+Ifyum hizo sonar la alerta de las autoridades en el lugar donde se encontraba.
+
+No se manifestó físicamente ni reveló su nombre a los captores.
+
+Los agentes que acudieron encontraron a la mujer y lograron liberarla. Uno de los responsables quedó detenido; otro huyó. Los interrogatorios posteriores tendrían que esclarecer quién había encargado la captura.
+
+Ante los civiles, los Nighthawks se presentaron como investigadores de la policía, sin revelar la existencia de su división sobrenatural.
+
+Aquella tarde, Percival pudo reunirse con su hermana. Ella estaba asustada y agotada, pero no había sufrido heridas graves.
+
+El anticuario Gideon recibió la noticia con alivio y agradeció en silencio a Ifyum.
+
+El dios regresó a su descanso sin mantener un avatar.
+
+---
+
+### Un hombre que deseaba aprender
+
+*25 de julio de 1349. Backlund.*
+
+Elias Ward, un aprendiz de imprenta de veinticuatro años, había dedicado buena parte de su escaso tiempo libre a estudiar mecánica. Su sueño era abrir un taller propio, pero los libros técnicos eran caros y sus conocimientos de matemáticas todavía resultaban insuficientes.
+
+Había conocido a Beatrice Hensley cuando ella llevó unos documentos traducidos a la imprenta donde trabajaba. Elias, sorprendido por la calidad de aquellos textos, le preguntó quién había realizado la traducción.
+
+Beatrice terminó contándole que había recibido ayuda de una entidad llamada Ifyum, vinculada al conocimiento y la magia. No le exigió que abandonara sus creencias ni prometió que obtendría un milagro.
+
+El joven regresó a casa aquella noche con la historia todavía en la cabeza.
+
+Sobre su mesa tenía los cálculos de una máquina que llevaba meses intentando diseñar. Volvió a equivocarse en el mismo problema. Finalmente apartó el lápiz, cerró los ojos y formuló una plegaria.
+
+**Elias Ward:** —Ifyum, si de verdad escucháis a quienes desean aprender, quisiera pediros ayuda. No os pido riquezas ni que hagáis mi trabajo. Quiero comprender aquello que todavía no soy capaz de entender. Si puedo aprender, algún día podré construir algo mío.
+
+---
+
+*Santuario de la Transformación.*
+
+La nueva plegaria llegó a Ifyum. Era la voz de un hombre joven que todavía no pertenecía a su religión, pero que pronunciaba su nombre con una curiosidad sincera y una profunda frustración.
+
+Ifyum percibió su deseo de adquirir conocimiento y una impresión de los cálculos que ocupaban su pensamiento. No había una amenaza inmediata ni necesidad de intervención urgente.
+
+La petición aguardaba su respuesta.
