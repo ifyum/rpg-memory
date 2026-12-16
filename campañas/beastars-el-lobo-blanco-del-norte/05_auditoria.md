@@ -1077,3 +1077,7 @@ Búsqueda web efectiva previa: «Beastars final season Cherryton segregation dra
 campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md: anterior aa2859a9fc9e6d0b97e3b84d221eee5154fff637; blob 3c8b9b5d21901e17287cc0e5b7ea2a8517cf5adc; commit 71a5a32474f42eb5d31b1067c17c23ba3953ac75; relectura VERIFICADA
 campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md: anterior a6ca367a92a472f39c46d52be88f51982f2f028a; blob 404c25d1733953f3d4f8fa12a574dc03c6f349ff; commit cd9b69855de3b444ae2da5a3fa95f383276c749b; relectura VERIFICADA
 Persistencia verificada.
+
+## Turno 80 — 2026-12-16
+Fuentes normativas enumeradas y recuperadas, SHA coincidentes con turno 79; extractos visibles parciales. Índice y cinco archivos recuperados. Búsqueda efectiva: Beastars Juno drama club acting ambition Cherryton. Resultados visibles https://beastars.fandom.com/wiki/Drama_club y https://beastars.fandom.com/es/wiki/Juno (actriz, ambición, carácter competitivo). Casting original, corrección del jugador integrada; no contratación automática.
+[{"path":"campañas/beastars-el-lobo-blanco-del-norte/02_historial_narrativo.md","commit_sha":"af186d825d5df36cdaaf69659a6e1e08d40b5640","content_sha":"3580460b46f317bd5e14f7edf68fdea47c96eacb","verified":true},{"path":"campañas/beastars-el-lobo-blanco-del-norte/03_estado_continuidad.md","commit_sha":"b5eefc7d89e4116bb6f5be4205dc2e810c2dbc2f","content_sha":"396abc4dd56fe6aba855e8f0416e95d1d1b0f7c7","verified":true}]
