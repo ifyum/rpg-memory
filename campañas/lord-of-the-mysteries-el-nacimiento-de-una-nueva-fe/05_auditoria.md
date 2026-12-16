@@ -131,3 +131,44 @@ Se integra diálogo del jugador, emblema especificado, retorno al lugar de oraci
 - campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior db8980f3b421255a2b213c1d82423698545f0a5f, blob nuevo 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, commit 87dbacc9df5cb8d7c6852308bd1d2804cc91ae95; relectura idéntica sí.
 - Persistencia: verificada. Auditoría comprobada posteriormente por relectura.
 - Incidencias: ninguna.
+
+## Turno 4 — 16 de diciembre de 2026
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Cronología narrativa: 5 de julio de 1349, noche, Backlund y Santuario.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 2114e56ca99bca04739f7fda53b16665ce0d07d5, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 409cf5d241dbeeb46d781e318bff873b936bab1b, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: a008723143de07c9c94442b62f40387e733653b4, contenido recuperado.
+
+### Búsquedas web efectivas
+- Lord of Mysteries divination missing person personal object dream divination spiritual connection Klein belongings
+- site:lordofmysteries.wiki.gg/wiki/Divination dream divination personal belongings target spiritual world
+- site:webnovel.com/book/lord-of-mysteries_11022733006234505 "current location" "handkerchief" "divination"
+- site:lordofmysteries.wiki.gg/wiki/Backlund Backlund Bridge region East Borough
+
+Fuentes recuperadas:
+- https://lordofmysteries.wiki.gg/wiki/Divination_Art — la adivinación obtiene revelaciones mediante conexión al mundo espiritual; pueden ser ambiguas y no garantizan omnisciencia.
+- https://lordofmysteries.wiki.gg/wiki/Ritualistic_Magic — ejemplos de revelación mediada por un objeto personal y una entidad.
+- https://tales.nglyrics.net/wp-content/uploads/2022/08/Lord-Of-Mysteries-chapter-401-500.pdf#page=156 — capítulo 422, ejemplo de objeto personal empleado para localizar a un objetivo mediante adivinación.
+- https://lordofmysteries.wiki.gg/wiki/Backlund — distrito al sur del puente y ubicación relativa al distrito Este.
+
+### Coherencia
+Se ejecuta acción del jugador: visión inicial de Thomas saliendo de casa y visiones sucesivas cuando Eleanor toca objetos personales, proporcionadas por la autoridad original de Ifyum (no habilidad canónica exclusiva de la vía del Loco). Se desarrolla un misterio original sin equiparar la adivinación con omnisciencia. La calle de los Caldereros, anticuario y reloj son elementos originales, no datos oficiales del canon. Thomas es localizado vivo; rescate pendiente. GATE A: APROBADO.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: anterior 2114e56ca99bca04739f7fda53b16665ce0d07d5, nuevo 52f9a3887c3a218371ac02bf6b2c9d77ee7b06e8, commit aae504d20ef6c8e8bf4fb8953a516b6b9c73cfa7; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: anterior 409cf5d241dbeeb46d781e318bff873b936bab1b, nuevo c77c6b76ee6c44ed97dd5116e89223f4eeda7657, commit 9df1cbf3c0a2223187a1c4843da9afbbacd709ec; relectura idéntica sí.
+- 04_modificaciones.md: no aplica; ninguna regla nueva.
+- Persistencia: VERIFICADA. Auditoría se verifica externamente después de escritura.
+- Incidencias: ninguna.
