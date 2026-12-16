@@ -4126,3 +4126,33 @@ La elfa dejó la bisagra sobre el escritorio.
 Con la punta de la pluma señaló un local en el plano comercial de la capital, justo enfrente de la entrada principal de Mitsugoshi.
 
 **Luna:** —Ese edificio acaba de quedar libre. Si tuvierais que elegir entre ver vuestros productos en mis escaparates o vuestro apellido sobre aquella puerta… ¿cuál de las dos cosas os haría más ilusión?
+
+## Turno 100
+
+### Día 42 — Capital de Midgar, oficinas de Mitsugoshi
+
+La pregunta de Luna provocó una carcajada en Ifyum.
+
+**Ifyum:** —¡Ja, ja, ja, ja! ¿En serio planeáis comerciar conmigo, Shadow Garden…?
+
+La pluma de la elfa se detuvo sobre el plano.
+
+Durante un instante, su sonrisa desapareció. Luego dejó la pluma sobre el escritorio con toda naturalidad.
+
+**Luna:** —Vaya. No esperaba que esa reunión resultara tan interesante.
+
+Hasta ese momento, había preparado la negociación con el prometido de la princesa Iris, un noble cuyos talleres amenazaban con transformar el comercio regional. Pero aquel hombre acababa de pronunciar un nombre que ningún cliente ordinario tenía motivos para relacionar con Mitsugoshi.
+
+Recordó el informe de Alpha sobre el desconocido que se había enfrentado a Shadow. También los rumores acerca del sanador de Valdrec. ¿Y si ambos informes hablaban del mismo hombre?
+
+Era una posibilidad, todavía no una certeza.
+
+**Luna:** —Me habéis hecho una pregunta bastante peculiar, conde. Supongo que no habéis venido hasta aquí únicamente para venderme hierro.
+
+Apartó el contrato de exclusividad, pero dejó sobre la mesa la propuesta de suministro de materiales.
+
+**Luna:** —Mi oferta comercial sigue en pie. Vuestros talleres producen mercancías que me interesan adquirir. No veo motivo para retirar una buena propuesta por una conversación inesperada.
+
+Se acomodó en su asiento y entrelazó las manos. Esta vez, observó al conde con una atención muy distinta a la de una comerciante que estudiaba a un proveedor.
+
+**Luna:** —Aunque debo reconocer que habéis despertado mi curiosidad. ¿Os habéis presentado aquí en calidad de conde de Valdrec… o representáis intereses que todavía desconozco?
