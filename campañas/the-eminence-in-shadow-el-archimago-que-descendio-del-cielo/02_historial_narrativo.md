@@ -3263,3 +3263,38 @@ Iris observó las muestras.
 **Iris:** —¿También pretendéis desarrollar nuevas industrias aquí?
 
 El recorrido se mantuvo exclusivamente en las explotaciones públicas. Ninguna de las princesas ni sus escoltas recibió información sobre Light Garden, sus miembros o la base interior.
+
+## Turno 80
+
+### Día 39 — Minas de Valdrec
+
+**Ifyum:** —Obviamente. Hay muchos minerales sin explotar. Una montaña puede contener una enorme variedad de recursos. Lo que sucede es que vosotros no siempre sabéis identificarlos ni extraerlos. Con mi magia resulta mucho más sencillo.
+
+Ifyum apoyó una mano sobre la roca y extendió su percepción mágica a través del macizo. Reconoció los depósitos que ya estaban explotando y distinguió nuevas concentraciones minerales entre los estratos.
+
+Además del hierro, cobre, caliza y arcilla conocidos, localizó:
+
+- Cuarzo de buena pureza, aprovechable para vidrio y óptica.
+- Esfalerita, mineral del que podría obtener zinc para proteger el hierro de la corrosión.
+- Scheelita, fuente de tungsteno para materiales industriales resistentes al desgaste.
+- Molibdenita, útil para desarrollar aleaciones especiales.
+- Granates, aprovechables como abrasivos y, en algunos casos, como piedras ornamentales.
+- Pequeñas concentraciones de plata asociadas a otras mineralizaciones.
+
+Ifyum identificó las zonas de interés sin necesidad de abrir nuevas galerías. La extensión y riqueza comercial de cada depósito quedaban por determinar.
+
+**Encargado:** —¿Habéis encontrado algo más, mi señor?
+
+**Ifyum:** —Sí. Algunos de estos minerales nos permitirán fabricar materiales que aquí todavía no se utilizan habitualmente.
+
+Alexia miró la montaña con incredulidad.
+
+**Alexia:** —¿Podéis saber lo que hay dentro de ella sin siquiera excavar?
+
+**Iris:** —Eso explicaría la rapidez con la que habéis desarrollado vuestro territorio.
+
+La princesa examinó las muestras recogidas por los trabajadores.
+
+**Iris:** —Si conseguís producir materiales que el resto del reino necesita, Valdrec podría convertirse en un centro comercial importante. Imagino que mi padre querrá conocer vuestras futuras exportaciones.
+
+Iris permaneció atenta a las explicaciones del conde. La prosperidad del territorio era evidente, pero todavía desconocía el alcance de sus actividades privadas.
