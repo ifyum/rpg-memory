@@ -4156,3 +4156,35 @@ Apartó el contrato de exclusividad, pero dejó sobre la mesa la propuesta de su
 Se acomodó en su asiento y entrelazó las manos. Esta vez, observó al conde con una atención muy distinta a la de una comerciante que estudiaba a un proveedor.
 
 **Luna:** —Aunque debo reconocer que habéis despertado mi curiosidad. ¿Os habéis presentado aquí en calidad de conde de Valdrec… o representáis intereses que todavía desconozco?
+
+## Turno 101
+
+### Día 42 — Despacho de Mitsugoshi
+
+**Ifyum:** —Vaya, veo que no habéis hablado con vuestro líder… Qué aburrido…
+
+Luna arqueó ligeramente las cejas. Aquella familiaridad al referirse a Shadow terminó de dar sentido a la sospecha que acababa de formarse.
+
+**Luna:** —Lord Shadow no acostumbra a explicarnos todos sus encuentros. Confía en nosotras para resolver nuestros propios asuntos.
+
+La elfa contempló al hombre sentado frente a ella durante unos segundos.
+
+**Luna:** —Light.
+
+Pronunció el nombre con cautela, pendiente de su reacción.
+
+**Luna:** —¿Es así como debería dirigirme a vos?
+
+Si su deducción era correcta, el hombre que había provocado tanta preocupación en Alpha era también el futuro esposo de la princesa Iris y el propietario de las explotaciones que Mitsugoshi pretendía convertir en uno de sus proveedores.
+
+Gamma cerró el libro de cuentas.
+
+**Gamma:** —En cualquier caso, la iniciativa de comerciar con Valdrec ha sido mía. No una orden de Lord Shadow.
+
+Deslizó hacia Ifyum la propuesta de suministro.
+
+**Gamma:** —Si queréis abrir vuestros propios establecimientos y competir con Mitsugoshi, sois libre de hacerlo. Podemos rivalizar vendiendo productos y, al mismo tiempo, beneficiarnos del comercio de materias primas.
+
+Sonrió nuevamente.
+
+**Gamma:** —¿O es que vuestra rivalidad con nuestro señor se extiende también a los negocios?
