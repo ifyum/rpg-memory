@@ -1343,3 +1343,14 @@ Escrituras:
 02_historial_narrativo.md 064227cae8579bf84b0a71d108fcd169acf1ce43 → 19a2357fa901012ac306e7e6fef1d83b4522e508; commit 170cb815bc2888cf4eb29ac3e59030df9d01248d; relectura exacta positiva
 03_estado_continuidad.md ec74ceed44a57fc89a78e4e7c9fef5b155c43d68 → a3799d8751526f9572b56084a42fbb8313e8a476; commit 6bec63bc82756cd9583ec5b22b26ffad1715a6e5; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 87 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, mediodía, corredor y comedor de Valdrec.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 19a2357fa901012ac306e7e6fef1d83b4522e508; 03_estado_continuidad.md a3799d8751526f9572b56084a42fbb8313e8a476; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md 77a8de3bb35049cea5fe6182ce92150cdb58ede0. Se recuperaron los registros por conector y se contrastaron compromiso, resentimiento, visita, carta pendiente y conocimientos separados de las princesas. Los turnos 59–74 siguen resumidos en la recuperación histórica; no se reconstruyen.
+Búsqueda web efectiva: «site:crunchyroll.com/games/eminenceinshadow Iris Midgar Alexia Midgar princess character personality». Fuente recuperada: https://www.crunchyroll.com/es/games/eminenceinshadow (firmeza de Iris, relación entre hermanas y carácter protector). Broma, almuerzo, propuesta de visita comercial y conversación sobre residencia matrimonial son elementos originales de campaña; no se atribuye romance automático a Iris ni conocimientos secretos a Alexia. No se utilizan imágenes ajenas a esta continuidad.
+GATE A: aprobado; normativa, contexto, búsqueda y contraste realizados.
+Escrituras:
+02_historial_narrativo.md 19a2357fa901012ac306e7e6fef1d83b4522e508 → 5374fc1289b3a5d9cd4105d9ead01bb6ddd4e949; commit 80988ad86a3eb7c3fb19c9c12e5ac642cab49f78; relectura exacta positiva
+03_estado_continuidad.md a3799d8751526f9572b56084a42fbb8313e8a476 → c2fad392c65429bb94785390a56251648d4d7d79; commit 274a3ee53eb64cf2eb4a161b9487d708904bb678; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
