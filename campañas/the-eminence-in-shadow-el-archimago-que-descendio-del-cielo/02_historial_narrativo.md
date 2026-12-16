@@ -3197,3 +3197,39 @@ La puerta se abrió y Alexia apareció, todavía ajustándose los guantes de via
 Iris dejó los documentos a un lado y miró a Ifyum.
 
 **Iris:** —Por cierto, ¿cuánto tiempo tenéis previsto permanecer en Valdrec? Necesito organizar mis obligaciones en la capital.
+
+## Turno 78
+
+### Día 39 — Palacio real de Midgar
+
+**Ifyum:** —¿Me lo preguntáis a mí? ¿Pretendéis que vuelva con vos? Son mis tierras. No pensaba regresar a la capital hasta que volvierais a llamarme.
+
+Iris dejó la taza sobre su plato.
+
+**Iris:** —No pretendía que regresarais conmigo. Necesito saber durante cuánto tiempo podréis recibirnos. Yo tengo obligaciones aquí y Alexia debe regresar a la academia.
+
+Ifyum miró a la princesa menor.
+
+**Ifyum:** —Pobre Alexia. ¡Qué hermana tan rígida!
+
+**Alexia:** —Por fin alguien comprende mi sufrimiento.
+
+**Iris:** —Si tanto te desagrada mi compañía, puedes quedarte en la capital.
+
+**Alexia:** —Tampoco exageremos, hermana. Ya he preparado las maletas.
+
+Tras el desayuno, los tres salieron al patio, donde aguardaban los carruajes y la escolta real.
+
+### Camino a Valdrec
+
+A medida que dejaron atrás la capital, los edificios dieron paso a campos de cultivo y, finalmente, a las montañas.
+
+Al llegar a la nueva vía comercial, Iris observó con atención los carros de mercancías que atravesaban el paso. La princesa había leído los informes, pero ver aquellas obras terminadas en tan poco tiempo era otra cuestión.
+
+**Alexia:** —¿Todo esto se construyó desde vuestra investidura?
+
+Antes de alcanzar el castillo, un administrador de Valdrec salió a recibirlos. Informó al conde de que Lutheran había preparado los aposentos de las invitadas y de que Fenrir se encontraba ocupado con su entrenamiento.
+
+Iris examinó la fortaleza desde el carruaje. No había olvidado quién era realmente su propietario.
+
+**Iris:** —Debo reconocer que habéis hecho mucho en estas montañas, Lucien. Me interesará conocer cómo lo habéis conseguido.
