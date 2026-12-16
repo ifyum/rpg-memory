@@ -862,3 +862,39 @@ GATE A: APROBADO. Se interpreta beneficiaria singular como Beatrice por su negoc
 - 04_modificaciones.md: no aplica; acción puntual. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna de persistencia; beneficiaria interpretada, no explicitada por jugador.
+
+
+## Turno 23 — El nacimiento de la Iglesia de la Transformación
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 15–20/08/1349, Santuario de la Transformación y Backlund.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original consultado, reglas de bendiciones, autoridad de conocimiento y nombre, 42–49.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 82e9f93718e6d664861d3743a9ce28446899455f; historial vigente, último turno 22 y continuidad de Gideon.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: a599a75dc037a1d5b8b4b13da51d8d2089f633c0; estado vigente, patrimonios, bendiciones y plegarias.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 18185a14ed810fbbc0509af3ef84f3f1b80d4006; modificaciones autorizadas vigentes.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: c4993e9279f115774fcb11483843cd5ea24123d5; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg Lord of Mysteries orthodox churches Loen Kingdom Backlund churches naming
+- site:lordofmysteries.wiki.gg Lord of Mysteries Backlund antique shop antique dealer artifact antiques exchange
+- site:lordofmysteries.wiki.gg Lord of Mysteries Backlund Nighthawks official Beyonders investigation
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Disclosed_Information (siete deidades ortodoxas, Backlund capital de Loen), https://lordofmysteries.wiki.gg/wiki/Backlund (entorno urbano y comercio), https://lordofmysteries.wiki.gg/wiki/Harvest_Church (existencia de infraestructura religiosa oficial en la ciudad, no se concede reconocimiento a congregación original). Consultas de antigüedades y Nighthawks no produjeron resultados pertinentes adicionales en esta búsqueda; la tienda y su actividad están establecidas en continuidad, no se introduce acontecimiento canónico ni intervención de agentes. Denominación, bendición, ganancias, visitantes y plegaria son originales. 
+
+### Coherencia
+GATE A: APROBADO. Se corrige el término dictado antes de ejecutar y se adopta único nombre «Iglesia de la Transformación» por decisión expresa. Gideon recibe bendición temporal bajo autoridad de conocimiento, conserva voluntad, no se añade suerte sobrenatural ni facultades de vía. Beneficio £6 realizado, donativo voluntario £2, saldo £11 5 soli. La congregación recibe denominación pero no doctrina, clero, protección adicional ni reconocimiento estatal. Nueva petición de autorización para enseñar magia; no se conceden facultades ni se resuelve plegaria de Céleste. 
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 82e9f93718e6d664861d3743a9ce28446899455f; blob resultante 497479c64b8805bd9120426868543bb6abeed0be; commit c32f3ab6cb75a606429f6f3320d0cb4d1fe9c1aa; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior a599a75dc037a1d5b8b4b13da51d8d2089f633c0; blob resultante 1bcf55903b40132822f70842654d1503e3d7af47; commit 262c787d9580954a9f3968c6bb76efb776979649; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 18185a14ed810fbbc0509af3ef84f3f1b80d4006; blob resultante 9929a230ad61abacc3384c414eff6b58fa516f30; commit c9d429246acf0a9d0cd1f1a6a0c7d970298a9450; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: turno anterior abortado antes de escrituras, corregido nombre por jugador; nuevas lecturas y búsqueda efectuadas tras corrección. Sin incidencias de persistencia.
