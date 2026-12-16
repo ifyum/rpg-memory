@@ -755,3 +755,38 @@ GATE A: APROBADO. Se corrige ritmo, resuelve consecuencias autónomas sin otra i
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 20 — El nombre detrás del milagro
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 16/12/2026. Narración: 4–7/08/1349, Trier, Bayam y Santuario de la Transformación.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original consultado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: b06a99c1ec2e339f79309354ecc9a28d6317616b; historial vigente y tramo relevante de turnos 17–19.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: e27282e48a3b34aecd2d1ab531562fe149e3b098; estado vigente y plegarias pendientes.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 18185a14ed810fbbc0509af3ef84f3f1b80d4006; modificaciones vigentes, especialmente 3, 13, 16, 17 y 19.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 2ff47b2f9a05ae02f9ade64e358cd8edc6864cd2; auditoría vigente recuperada.
+- Carpeta enumerada; no existe 00_documento_origen.md. También consultada fuente del proyecto DIRECCIÓN-GENERAL-DEL-PROYECTO.txt.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg Lord of Mysteries paintings mystical item sealed artifact portrait painting spirit world trapped painting
+- site:lordofmysteries.wiki.gg Lord of Mysteries dreams revelations dream divination ritual deity prayer dreams
+- site:lordofmysteries.wiki.gg/wiki/Trier Church Eternal Blazing Sun purification official Beyonders Inquisitors Intis Trier
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Specter_Portrait_Frame (artefacto canónico de marco y cautiverio espiritual, capítulo 447); https://lordofmysteries.wiki.gg/wiki/Scroll_of_God (pintura canónica con manifestación de figuras fuera del lienzo, no se introduce este artefacto en campaña); https://lordofmysteries.wiki.gg/wiki/Inquisition (división oficial de Beyonders de la iglesia del Sol Eterno y Ardiente; título Purificador). Mecánica del retrato, espectro, cliente, investigadores sin nombre y resultado del caso son originales; ninguna identificación con artefactos canónicos. Sueños autorizados por prompt y jugador, no se introduce facultad de vía canónica.
+
+### Coherencia
+GATE A: APROBADO. Se integran dos revelaciones solicitadas sin avatar, nombre reservado a Mariel; Céleste recibe emblema y visión de hechos reconstruidos por autoridad propia, no viaje temporal u omnisciencia. Céleste y hermano deciden acudir a autoridades; Purificadores contienen retrato, caso permanece abierto. Mariel decide voluntariamente profesar fe, quinta creyente; emblemas dibujados ordinarios sin investidura; no nuevas donaciones, clero ni doctrina. Nueva plegaria de Céleste solicita conocer nombre. No se altera canon ni se adoptan decisiones divinas adicionales.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior b06a99c1ec2e339f79309354ecc9a28d6317616b; blob resultante d4137d8dcbec3f38e8cde6f00749d53aa63e3d21; commit 5b5935e0cb471fa7e0e2fe3467fdd73f7dd54378; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior e27282e48a3b34aecd2d1ab531562fe149e3b098; blob resultante 26c1fd5010123be1ae65e1f7cbcda1d05a5771eb; commit 6eb1735158dc042164cd3ee11c5eda73c1fe2b9b; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica, acciones específicas compatibles con reglas vigentes; 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
