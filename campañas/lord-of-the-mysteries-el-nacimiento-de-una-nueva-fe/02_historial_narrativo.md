@@ -1119,3 +1119,37 @@ Aquella noche, Gideon volvió a dirigir una plegaria al dios que lo había acons
 En el Santuario de la Transformación, Ifyum recibió sus palabras. El reloj había sido retirado de la circulación y el anticuario seguía con vida.
 
 Sin embargo, la ambición de Silas Morrow no había desaparecido con el arresto de su intermediario.
+
+---
+
+### Las puertas protegidas
+
+*19 de julio de 1349, por la noche. Backlund.*
+
+La plegaria de Gideon recibió otra respuesta.
+
+**Ifyum:** —Gideon, para protegerte en caso de que intenten hacerte daño, dibuja mi símbolo en la parte interior de las puertas de tu casa y de tu tienda.
+
+Ante los ojos del anticuario apareció la figura que había visto durante el rescate de Thomas: el emblema sagrado de Ifyum, una composición de trazos caligráficos oscuros y plateados, rodeados por un resplandor rojo.
+
+**Gideon:** —¿El mismo símbolo que apareció cuando aquella muchacha liberó a su hermano?
+
+**Ifyum:** —Exactamente.
+
+Gideon reprodujo fielmente el diseño en un papel antes de trasladarlo a las puertas de su vivienda y de su establecimiento. Colocó los dibujos en las caras interiores, fuera de la vista de quienes pasaran por la calle.
+
+Cuando terminó el último trazo, Ifyum depositó una porción de su poder mágico en ambos emblemas.
+
+Por un instante, las figuras emitieron un tenue brillo carmesí. Después recuperaron su apariencia ordinaria.
+
+Los símbolos habían quedado investidos de una protección espiritual: ofrecerían resistencia a las intrusiones sobrenaturales hostiles y permitirían que Ifyum percibiera una alerta si la protección era atacada. La energía depositada permanecería en reserva hasta que fuese necesaria, sin exigirle mantener una presencia física ni alimentar constantemente las barreras. No constituían una garantía de invulnerabilidad absoluta.
+
+Gideon contempló los dibujos con una mezcla de alivio y admiración.
+
+**Gideon:** —Gracias, señor Ifyum. Recordaré lo que habéis hecho por mí.
+
+El anticuario cerró las puertas.
+
+Por primera vez desde que el reloj había llegado a su establecimiento, sintió que podía descansar con relativa tranquilidad.
+
+En el Santuario de la Transformación, Ifyum conservaba sus reservas prácticamente completas. Había establecido dos protecciones discretas, sin crear un avatar ni comprometerse a una vigilancia continua.
