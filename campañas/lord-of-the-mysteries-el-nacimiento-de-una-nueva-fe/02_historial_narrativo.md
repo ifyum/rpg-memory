@@ -187,3 +187,69 @@ La conexión espiritual permaneció abierta.
 En algún lugar de Backlund, Eleanor seguía arrodillada junto a su cama, esperando una respuesta que no tenía ninguna garantía de recibir.
 
 Y en el Santuario de la Transformación, una deidad desconocida acababa de escuchar su primera plegaria.
+
+---
+
+### Capítulo I — La respuesta
+
+*28 de junio de 1349, por la noche. Santuario de la Transformación.*
+
+Ifyum decidió responder.
+
+Extendió su conciencia a través de la conexión que había establecido la plegaria y atrajo la proyección astral de la mujer a un espacio protegido de su reino. Su cuerpo material permaneció en Backlund.
+
+Eleanor abrió los ojos.
+
+Ya no estaba en su habitación.
+
+Se encontraba sobre un suelo de piedra pulida, rodeada de columnas que desaparecían en la penumbra. Frente a ella se alzaba un trono y, sobre él, una enorme silueta oscura.
+
+No distinguía su rostro ni los contornos precisos de su cuerpo. Ifyum había velado cuidadosamente su presencia divina para que la mortal pudiera contemplarlo sin sufrir daño.
+
+Eleanor retrocedió un paso.
+
+**Eleanor:** —¿Dónde... dónde estoy?
+
+Una voz profunda resonó en la sala.
+
+**Ifyum:** —He escuchado tu plegaria.
+
+La joven se quedó inmóvil.
+
+Miró sus manos, después el suelo bajo sus pies y finalmente aquella sombra gigantesca. Todo parecía demasiado real para ser un sueño ordinario.
+
+**Eleanor:** —¿Sois un dios?
+
+**Ifyum:** —Así es. Y voy a proporcionarte un conocimiento que podría ayudarte a encontrar a tu hermano.
+
+Ante Eleanor apareció una hoja de pergamino suspendida en el aire. Sobre ella comenzaron a formarse palabras.
+
+**Secuencia 9: Vidente.**
+
+La fórmula completa de la poción quedó inscrita ante sus ojos, con sus ingredientes principales —sangre de calamar de Lavos y cristal estelar—, los componentes complementarios y las proporciones correspondientes.
+
+Ifyum transmitió aquel conocimiento a su memoria mediante su autoridad, de manera que pudiera recordarlo al regresar al mundo material.
+
+**Ifyum:** —Esta poción te permitirá convertirte en una Beyonder. Desarrollarás tu espiritualidad y tendrás la capacidad de aprender distintas formas de adivinación. Podrás valerte de ellas para investigar la desaparición de Thomas.
+
+Eleanor levantó la mirada.
+
+**Eleanor:** —¿Adivinación? ¿Como las personas que leen las cartas en las ferias?
+
+**Ifyum:** —No me refiero a simples trucos de feria. La adivinación sobrenatural puede revelar información que escapa a tus sentidos. Pero tendrás que aprender a utilizarla. Beber la poción no te concederá todo ese conocimiento de inmediato.
+
+La muchacha volvió a examinar el pergamino.
+
+**Eleanor:** —Jamás he oído hablar de un calamar de Lavos... ni sé dónde se venden cristales estelares.
+
+Se mordió el labio inferior. Era consciente de que apenas disponía de algunos ahorros y de que aquellos nombres no parecían corresponder a mercancías ordinarias.
+
+**Eleanor:** —Disculpad mi ignorancia. ¿Cómo podría conseguir estos ingredientes? No tengo mucho dinero, pero estoy dispuesta a trabajar por ellos.
+
+Durante unos instantes permaneció en silencio. Después se inclinó ante la inmensa sombra, más por respeto y temor que por conocimiento de alguna ceremonia apropiada.
+
+**Eleanor:** —Y perdonadme por atreverme a preguntar algo más... ¿con qué nombre debo dirigirme a vos?
+
+Todavía no había prometido abandonar su antigua fe ni consagrar su vida a una nueva religión. Sin embargo, por primera vez desde la desaparición de Thomas, tenía la certeza de que alguien había escuchado su súplica.
+
+Y esperaba la respuesta de aquel dios desconocido.
