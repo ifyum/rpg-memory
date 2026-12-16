@@ -1522,3 +1522,39 @@ Escrituras verificadas:
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md d83d113f0318592a961a20a7399a1372157b020e → c69297c1015f682873807913422721ee3703934e, commit 2a9a67ce0a8493404854cae19a4849352744bf6e, relectura exacta positiva
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 7dd96b5d255e2bd7ff83f6aa39ad21baf662110e → 03f94995a77556a507f63d0603ed83944e832e39, commit 685cfc2c0986f20965f87bf28bf662d04e1dfdf2, relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia de la narración VERIFICADA. La auditoría se comprueba por relectura y commit externo.
+
+## Turno 99 — 16/12/2026
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Desde el día 40, tarde, Light Garden en Valdrec, hasta el día 42, despacho de la presidenta de Mitsugoshi, capital de Midgar.
+Se leyó DIRECCIÓN-GENERAL-DEL-PROYECTO.txt del proyecto y se enumeraron fuentes/, campañas/ y la carpeta de la campaña del índice en ifyum/rpg-memory, rama main. Fuentes normativas recuperadas, leídas y cotejadas con las versiones completas del turno anterior:
+fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Archivos de contexto recuperados íntegramente:
+campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md c69297c1015f682873807913422721ee3703934e
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 03f94995a77556a507f63d0603ed83944e832e39
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md b2c1ef0267faae8f1a692b765f7aa778868af919
+Revisión específica del prompt (organizaciones, Gamma, Iris, Alexia, iniciativa, comercio, libertad, salto temporal, formato), modificaciones (30–31, 33–37, 52, 76–82), estado (especialmente 53–54, 77–98), historial de Valdrec, solicitudes e informes de Gamma, 79–88, 93, 95 y 97–98, final de la auditoría anterior. Sin 00_documento_origen.md. Se mantiene salvedad histórica de 59–74. Se comprobó longitud en bytes de archivos contra los listados.
+Consultas web efectivas:
+«The Eminence in Shadow Gamma Luna Mitsugoshi company founder negotiation Midgar business intelligence and clumsiness»
+«site:shadow-garden.jp ガンマ ミツゴシ商会 ルーナ 七陰 頭脳»
+«site:yenpress.com the eminence in shadow light novel volume 3 Mitsugoshi trade alliance»
+«The Eminence in Shadow Gamma Luna blue hair blue eyes clumsy high heels Mitsugoshi trade intelligence Seven Shadows Midgar»
+«The Eminence in Shadow original Zenon Alexia fiancé Iris Midgar engagement Cid light novel volume 1»
+Fuentes y alcance:
+STORY｜TVアニメ「陰の実力者になりたくて！」公式サイト, https://www.shadow-garden.jp/1st/story/ — se abrió la fuente y se localizaron アレクシア y ミツゴシ. La primera temporada sitúa a Cid y Alexia en la academia de la capital y presenta la tienda de Mitsugoshi. La campaña modificó la evolución de Zenon y del compromiso. No importar secuestro ni posteriores hechos del arco.
+STORY｜TVアニメ「陰の実力者になりたくて！ 2nd season」公式サイト, https://www.shadow-garden.jp/2nd/story/ — expansión comercial y participación de Gamma en Mitsugoshi como referencia de caracterización, sin adelantar el enfrentamiento mercantil posterior.
+Gamma | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Gamma — resultados de búsqueda sobre su identidad civil como Luna, presidencia, cabello índigo y compostura habitual.
+Mitsugoshi Company | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Mitsugoshi_Company — extracto de búsqueda sobre la labor administrativa de Gamma y relación con Shadow Garden.
+The Eminence in Shadow (Light Novel), Volume 1 | Summary, Audio, Analysis, FAQ, https://sobrief.com/books/the-eminence-in-shadow-light-novel-volume-1 — fuente secundaria en resultados de búsqueda para el contraste entre habilidad empresarial y torpeza de Gamma y la relación fingida de Alexia durante su compromiso con Zenon.
+Continuidad de campaña: el jugador cierra el tema del mundo desaparecido, confirma la adhesión de Iris sin interferencia y pide mantener el compromiso de su hermana, el regreso de las princesas y la reunión. La oferta de suministros desarrolla la carta existente. Joyeros, condiciones, plazos, local, cita, respuesta de Zenon y diálogos son aportaciones originales. No se presupone aceptación ni conocimiento recíproco de identidades. Directorio de la campaña existente sin duplicados ni mezcla de imágenes.
+GATE A APROBADO. Lecturas, búsqueda y contraste realizados antes de redactar.
+Escrituras verificadas:
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md c69297c1015f682873807913422721ee3703934e → 8fd0ea030b58e910fa61f39d3bb11a62fb6e2dcb, commit 4ed9d1b8c4b751fd7fd4a6e661eb0fe1608149ea, relectura exacta positiva
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 03f94995a77556a507f63d0603ed83944e832e39 → 1f013560af7f28c9cae7db88f618861d5c3afe3b, commit d91f28ad6129013819d744a7d9fd47bd2fa48ee5, relectura exacta positiva
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332 → b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2, commit 33ef83670b44bf5914a7d3621fe447bbf3436c30, relectura exacta positiva
+04_modificaciones.md registra la indicación expresa de dirección narrativa. 01_prompt_original.md permanece intacto. Persistencia de la narración VERIFICADA. Auditoría comprobable por relectura y commit externo.
