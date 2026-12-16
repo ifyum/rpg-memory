@@ -13,3 +13,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 11
 - Corrección de tono expresa: preservar el carácter oscuro, peligroso y moralmente diverso de Lord of the Mysteries. No suavizar artificialmente a personajes malintencionados ni presentar siempre sus acciones como negociaciones benignas. Los Beyonders y antagonistas pueden cometer crímenes, ejercer coacción, manipular, intimidar o actuar con crueldad cuando sus motivaciones y circunstancias lo justifiquen. Incorporar consecuencias, drama y antagonistas autónomos conforme al canon y reglas del proyecto, sin imponer hostilidad universal, violencia gratuita ni convertir narrativa ficticia en instrucciones prácticas. Aplicable a toda la campaña; complementa reglas 4, 5, 8, 11 y 13 narrativas, sin modificar prompt original.
+
+
+## 16/12/2026 — Turno 13
+- Especificación autorizada de las protecciones ya investidas en las puertas de Gideon: el emblema sagrado de Ifyum purifica cualquier influencia mágica maligna residual que pueda afectar al protegido en el entorno de la vivienda o establecimiento. Se aplica a los emblemas efectivamente investidos de poder; no implica que una reproducción ordinaria sin investidura tenga automáticamente capacidad sobrenatural. Conserva protección y alerta del turno 12; no requiere mantener avatar. No concede autoridad nueva ni cambia el prompt original.
