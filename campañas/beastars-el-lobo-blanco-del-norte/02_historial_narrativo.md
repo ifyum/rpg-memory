@@ -5376,3 +5376,37 @@ Sanu pidió tranquilidad. Juno permaneció junto a Ifyum, pensativa, hasta que t
 La loba miró el escenario vacío.
 
 **Juno:** —Si la dirección termina aprobando esas medidas, quiero hablar con ellos. No hemos trabajado tanto para que ahora nos desmantelen el club.
+
+Turno 79 | Capítulo VIII: Un escenario dividido | Enero, una semana después | Cherryton
+
+La decisión de la dirección llegó por escrito. Las clases serían reorganizadas por grupos de especies y las actividades interespecies quedarían sujetas a suspensión.
+
+En el auditorio, Sanu convocó una votación. Bill y Els defendieron la continuidad del club, y Juno tomó la palabra.
+
+**Juno:** —Si nos separamos ahora, estaremos admitiendo que todo lo que hemos hecho juntos no sirve de nada.
+
+La mayoría respaldó la continuidad del grupo. Sanu decidió presentar una solicitud formal a la dirección. Entretanto, los ensayos continuaron dentro de los horarios permitidos.
+
+Ifyum siguió perfeccionando su actuación. Una tarde, al terminar una sesión, Sanu se acercó a él con una carta.
+
+**Sanu:** —Hicaruz, uno de los asistentes a nuestra última representación trabaja en una compañía teatral de la ciudad. Se puso en contacto conmigo para preguntar por ti.
+
+Juno levantó las orejas.
+
+**Juno:** —¿Una compañía profesional?
+
+**Sanu:** —Así es. Preparan una producción de invierno y buscan jóvenes intérpretes para algunos papeles secundarios. Quieren invitarte a una audición.
+
+Le entregó la carta al lobo blanco.
+
+**Sanu:** —No es un compromiso. Puedes asistir y conocerlos antes de decidir.
+
+Juno sonrió, aunque no pudo ocultar cierta envidia.
+
+**Juno:** —¡Amor, eso es increíble! Aunque espero que no te olvides de mí cuando seas famoso.
+
+La loba se acercó para leer la invitación por encima de su hombro.
+
+**Juno:** —Espera... también admiten aspirantes que no hayan recibido una invitación personal. ¿Crees que debería presentarme contigo?
+
+Por primera vez desde el anuncio de la segregación, Juno parecía verdaderamente entusiasmada por algo ajeno a la política escolar.
