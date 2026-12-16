@@ -1365,3 +1365,14 @@ Escrituras:
 02_historial_narrativo.md 5374fc1289b3a5d9cd4105d9ead01bb6ddd4e949 → 39587a0518bba74bb31fe1537bfeda1a26e5906b; commit d5f2284ecb8b0c1016bf445456ea517402690d14; relectura exacta positiva
 03_estado_continuidad.md c2fad392c65429bb94785390a56251648d4d7d79 → 5036fca29be314af4fa5effcca7d74d7ce725e9a; commit fbb1f17aca0857cf690521594a64acdb97712888; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 89 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, comedor de Valdrec.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 39587a0518bba74bb31fe1537bfeda1a26e5906b; 03_estado_continuidad.md 5036fca29be314af4fa5effcca7d74d7ce725e9a; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md 454a4d345500ce58fc666073147cd7079b3629ae. Registros recuperados por conector; contraste de relación, compromiso político, objetivos, secreto y turno 88. Los turnos 59–74 permanecen resumidos.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar official character ambitions protect kingdom strongest knight princess». Fuente oficial recuperada: https://www.crunchyroll.com/es/games/eminenceinshadow (firmeza, sentido de justicia, hermana mayor y reputación marcial). Complementaria: https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (orgullo y deber de proteger Midgar). La conversación y los deseos expresados son interpretación original acorde con la campaña, no citas canónicas. Iris conserva autonomía; no concede aceptación del harén, perdón ni afiliación. No se incorporan imágenes de otras campañas.
+GATE A: aprobado; normativa, contexto, búsqueda y contraste realizados.
+Escrituras:
+02_historial_narrativo.md 39587a0518bba74bb31fe1537bfeda1a26e5906b → 4a1ef44a71a25c6157e193992ad056e8a28c4651; commit 435d0d156d2a092c39a1152850ce38aaf77ca32d; relectura exacta positiva
+03_estado_continuidad.md 5036fca29be314af4fa5effcca7d74d7ce725e9a → 64363ef1f2e8c216c0d0efeccd9ef2179e4628c1; commit 4e80f6a9a408ae7d46d6003d377b50fec3a01b52; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
