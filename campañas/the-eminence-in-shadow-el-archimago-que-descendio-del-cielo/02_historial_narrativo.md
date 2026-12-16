@@ -3688,3 +3688,27 @@ Apoyó un codo sobre la mesa.
 Iris dejó escapar un suspiro.
 
 **Iris:** —Al menos ya sé qué pretendéis en ese aspecto. No voy a daros una respuesta definitiva ahora. Antes dijisteis que teníais otros planes que deseabais mostrarme. ¿En qué consisten?
+
+## Turno 92
+
+### Día 40 — Castillo de Valdrec, comedor
+
+Ifyum abrió considerablemente los ojos, genuinamente sorprendido.
+
+**Ifyum:** —¿Qué? ¿En serio os preocupa que yo tenga otras mujeres?
+
+Iris lo miró como si no comprendiera qué tenía de sorprendente su pregunta.
+
+**Iris:** —¡Sois mi prometido! ¿Acaso esperabais que me resultara indiferente todo lo que hicierais después de casarnos?
+
+Al advertir la expresión de Ifyum, frunció el ceño.
+
+**Iris:** —No pongáis esa cara. No estoy confesándoos mis sentimientos.
+
+Se levantó de la mesa y se acercó a la ventana.
+
+**Iris:** —Reconozco vuestra habilidad con la espada. Me interesa aprender de vos, y preferiría poder confiar en el hombre con quien se supone que voy a casarme. Pero una cosa no implica la otra.
+
+Volvió a mirarlo.
+
+**Iris:** —Y ahora, antes de que inventéis otra interpretación de mis palabras, ¿vais a mostrarme esos planes vuestros o tendremos que pasar toda la tarde hablando de vuestro harén?
