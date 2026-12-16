@@ -1767,3 +1767,50 @@ Sus propios seguidores habían empezado a hacerlo.
 | Reconocimiento oficial | Ninguno |
 
 La primera congregación de Ifyum esperaba conocer el nombre y las enseñanzas de su futura iglesia.
+
+
+---
+
+### La bendición del discernimiento
+
+*10 de agosto de 1349. Santuario de la Transformación.*
+
+Antes de decidir el nombre de su religión, Ifyum concedió una bendición a Beatrice Hensley para favorecer la prosperidad de su negocio.
+
+Mediante su autoridad sobre el conocimiento, agudizó temporalmente su capacidad para reconocer propiedades valiosas en los especímenes, interpretar sus registros comerciales y distinguir oportunidades que antes habrían pasado inadvertidas. La bendición no alteraba la voluntad de sus clientes: le permitiría aprovechar mejor su propio trabajo.
+
+---
+
+*11 de agosto. Backlund.*
+
+Beatrice revisaba un lote de fósiles y minerales que su esposo había adquirido años atrás cuando se percató de una discrepancia entre las antiguas etiquetas y sus cuadernos traducidos.
+
+Tras contrastar las anotaciones, identificó varias piezas que podían interesar a los naturalistas de la ciudad. Las reorganizó, escribió descripciones más precisas y contactó con dos antiguos clientes de su marido.
+
+Uno de ellos acudió al establecimiento al día siguiente.
+
+**Cliente:** —No sabía que todavía disponíais de una colección como esta, señora Hensley.
+
+**Beatrice:** —Llevaba demasiado tiempo sin saber exactamente qué tenía en mis manos.
+
+El hombre compró varias piezas y le encargó que le consiguiera otros especímenes para su trabajo. También se ofreció a recomendar su establecimiento a dos colegas.
+
+Durante los días siguientes, Beatrice recibió más encargos y obtuvo tres libras de beneficio adicional mediante las ventas ya realizadas.
+
+---
+
+*15 de agosto. La sala de reunión de Ifyum.*
+
+Beatrice llegó con una sonrisa y depositó diez soli sobre la mesa de Gideon.
+
+**Beatrice:** —Otra pequeña contribución. Esta semana ha sido especialmente buena.
+
+**Gideon:** —A este paso tendré que empezar a buscar un local más grande.
+
+**Elias:** —¡Al menos esperad a que nuestra iglesia tenga un nombre!
+
+Eleanor rio. Los creyentes todavía no habían decidido cómo denominar su congregación, ni habían recibido una doctrina oficial.
+
+La bendición de Ifyum había comenzado a dar frutos. Beatrice conservaba sus beneficios restantes para sostener el negocio, mientras la tesorería de la pequeña congregación ascendía a nueve libras y cinco soli.
+
+La decisión sobre el nombre de la religión seguía correspondiendo a Ifyum.
