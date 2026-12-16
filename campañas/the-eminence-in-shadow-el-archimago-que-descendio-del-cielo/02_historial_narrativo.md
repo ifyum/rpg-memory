@@ -3406,3 +3406,53 @@ La princesa menor sonrió y siguió a una sirvienta hacia el interior. Iris, por
 En las oficinas de Mitsugoshi, Gamma revisó la carta comercial destinada al conde de Valdrec. La propuesta solicitaba una reunión para estudiar el suministro de minerales y materiales de construcción.
 
 Una vez aprobada, ordenó que un mensajero la llevara al castillo por la nueva ruta comercial. Ignoraba que su potencial proveedor ya tenía intención de convertirse en su competidor.
+
+## Turno 84
+
+### Día 39 — Castillo de Valdrec, al atardecer
+
+Antes de la cena, Ifyum condujo a las dos princesas hasta las termas que había construido en el castillo. Las piscinas de piedra estaban rodeadas por jardines y protegidas de las miradas exteriores. El vapor se elevaba lentamente hacia el aire fresco de las montañas.
+
+**Ifyum:** —Aquí tenéis las aguas termales que os prometí. Podréis utilizarlas durante vuestra estancia.
+
+**Alexia:** —¡Esto sí que son unas vacaciones! Hermana, deberíamos venir más a menudo.
+
+**Iris:** —Primero termina tus estudios.
+
+**Alexia:** —Era una sugerencia, no una solicitud de abandono de la academia.
+
+Las princesas disfrutaron de las instalaciones en privado. Más tarde, los tres compartieron la cena en el comedor del castillo. La conversación transcurrió entre comentarios sobre las montañas, las minas y el viaje, hasta que se retiraron a descansar.
+
+### Día 40 — Patio interior del castillo
+
+A la mañana siguiente, después del desayuno, Ifyum llevó a Iris a un patio reservado para el entrenamiento. Había dispuesto dos espadas de práctica y se aseguró de que pudieran entrenar en privado.
+
+**Ifyum:** —Bien, princesa. Os prometí que aquí no volvería a fingir ser más débil de lo que soy.
+
+Iris tomó una de las espadas.
+
+**Iris:** —Eso espero. No necesito vuestra condescendencia.
+
+La princesa adoptó una actitud seria desde el primer momento. Su experiencia y dominio de la magia eran evidentes; no en vano se había ganado una reputación extraordinaria entre los caballeros de Midgar.
+
+El sonido de las espadas resonó en el patio.
+
+Esta vez, Ifyum no ocultó su habilidad. Iris empleó su velocidad y poder mágico, pero sus esfuerzos no bastaron para superar el dominio de la espada del archimago. El primer asalto terminó con una victoria inequívoca de Ifyum.
+
+**Iris:** —Otra vez.
+
+Volvieron a enfrentarse. La princesa intensificó su esfuerzo, pero el resultado no cambió. Ifyum mantuvo el control del encuentro y evitó causarle daño. En los asaltos siguientes, Iris tampoco consiguió imponerse.
+
+Finalmente, bajó su espada, respirando con esfuerzo. Ifyum permanecía tranquilo.
+
+**Iris:** —Es suficiente.
+
+No parecía satisfecha. Había dedicado gran parte de su vida a perfeccionar su esgrima y, aunque ya conocía la fuerza extraordinaria de aquel hombre, comprobar la diferencia en un entrenamiento era otra cosa.
+
+**Iris:** —Así que ni siquiera necesitáis esa armadura para vencerme...
+
+Guardó silencio unos instantes antes de volver a mirarlo.
+
+**Iris:** —Decidme, ¿cuántos años habéis dedicado a dominar la espada? Quiero comprender cómo habéis alcanzado semejante nivel.
+
+Mientras tanto, un mensajero de Mitsugoshi llegó a la recepción del castillo y entregó al personal una carta dirigida al conde. La correspondencia quedó preparada para serle presentada cuando concluyera su entrenamiento.
