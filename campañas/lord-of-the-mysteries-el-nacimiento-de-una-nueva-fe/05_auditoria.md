@@ -172,3 +172,42 @@ Se ejecuta acción del jugador: visión inicial de Thomas saliendo de casa y vis
 - 04_modificaciones.md: no aplica; ninguna regla nueva.
 - Persistencia: VERIFICADA. Auditoría se verifica externamente después de escritura.
 - Incidencias: ninguna.
+
+## Turno 5 — 16 de diciembre de 2026
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe.
+- Cronología narrativa: noche del 5 de julio de 1349; Backlund, Santuario.
+
+### Normativa recuperada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+
+### Contexto recuperado
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 52f9a3887c3a218371ac02bf6b2c9d77ee7b06e8, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: c77c6b76ee6c44ed97dd5116e89223f4eeda7657, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, contenido recuperado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 4236ba4f7b1ea5addb63d132eebe9b7ab643d3ae, contenido recuperado.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Anchor faith believers stabilize deity Lord of Mysteries anchor
+- site:lordofmysteries.wiki.gg/wiki/Sealed_Artifact Lord of Mysteries side effects sealing artefact
+- site:lordofmysteries.wiki.gg/wiki/Backlund South of the Bridge church authority
+
+Fuentes:
+- https://lordofmysteries.wiki.gg/wiki/Anchor — los creyentes y fe como anclas estabilizadoras; no como combustible energético automático. Se respeta la corrección del jugador.
+- https://lordofmysteries.wiki.gg/wiki/Sealed_Artifact — los artefactos pueden provocar efectos anómalos y requieren contención; el reloj de esta campaña sigue siendo original y no tiene clasificación canónica asignada.
+- https://lordofmysteries.wiki.gg/wiki/Backlund — ubicación al sur del puente y jurisdicción eclesiástica; no se ha impuesto una reacción de iglesias sin información.
+
+### Coherencia
+GATE A: APROBADO. Se integran promesa de difusión, visita, contacto de puerta y ruptura de anomalía. Se resuelve rescate sin imponer rango de sacerdotisa ni conversiones. No se altera la fe como ancla ni se aumenta la recuperación divina por fe; reloj original no destruido. Se mantienen acciones independientes de Margaret y Gideon.
+
+### Escrituras
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: anterior 52f9a3887c3a218371ac02bf6b2c9d77ee7b06e8, nuevo e2a85124b7d77399e31563fdb8bceb2c831e4a4a, commit 557971716be1c60654c97c0261c4de926c15769b; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: anterior c77c6b76ee6c44ed97dd5116e89223f4eeda7657, nuevo 6cecb488722a67c4cee29e45a3a52d7cacbf5ce7, commit efa1dca748ce5ea9e71b1a609b065fce6079d9fa; relectura idéntica sí.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: anterior 30b3c6545131527fe49f8ea7e2e8d8b45268ae29, nuevo 3b279715e490e119c04383a9ab72fbd2d3aa8ce9, commit c3d58eddc4fb4cae6fd12b55c94786ed1c26450f; relectura idéntica sí.
+- Persistencia: VERIFICADA, auditoría verificada externamente por relectura.
+- Incidencias: ninguna.
