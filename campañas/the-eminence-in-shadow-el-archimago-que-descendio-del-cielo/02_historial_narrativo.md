@@ -3233,3 +3233,33 @@ Antes de alcanzar el castillo, un administrador de Valdrec salió a recibirlos. 
 Iris examinó la fortaleza desde el carruaje. No había olvidado quién era realmente su propietario.
 
 **Iris:** —Debo reconocer que habéis hecho mucho en estas montañas, Lucien. Me interesará conocer cómo lo habéis conseguido.
+
+## Turno 79
+
+### Día 39 — Explotaciones mineras de Valdrec
+
+Ifyum decidió mostrar a las princesas las instalaciones industriales del condado antes de conducirlas al castillo.
+
+Los trabajadores transportaban mineral de hierro y cobre hacia los talleres. En otra sección se procesaban la caliza y la arcilla para fabricar materiales de construcción.
+
+**Ifyum:** —Además de extraer metales, aquí fabricamos cemento. Lo utilizamos para construir el túnel que acabáis de atravesar.
+
+Iris examinó una muestra del material endurecido.
+
+**Iris:** —¿Es esto lo que os ha permitido construir tan rápidamente?
+
+**Ifyum:** —En parte. También empleamos la magia para acelerar el trabajo.
+
+Alexia contempló los talleres con interés.
+
+**Alexia:** —Así que no dependéis únicamente de los ingresos del peaje.
+
+El encargado de las minas se aproximó con varias muestras de roca.
+
+**Encargado:** —Mi señor, hemos separado algunas de las muestras que todavía no hemos conseguido identificar. Están disponibles para vuestro análisis.
+
+Iris observó las muestras.
+
+**Iris:** —¿También pretendéis desarrollar nuevas industrias aquí?
+
+El recorrido se mantuvo exclusivamente en las explotaciones públicas. Ninguna de las princesas ni sus escoltas recibió información sobre Light Garden, sus miembros o la base interior.
