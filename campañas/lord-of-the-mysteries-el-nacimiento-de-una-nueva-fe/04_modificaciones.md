@@ -29,3 +29,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 16
 - Preferencia narrativa expresa de Ifyum: comenzar a intervenir de forma menos directa, privilegiar inspiración, pistas, oportunidades, encuentros discretos y guía para que los mortales logren sus propios objetivos, en lugar de entregarles automáticamente respuestas mentales. En caso de realizar una manifestación, puede utilizar avatares breves y discretos; el jugador conserva libertad de decidir milagros o intervenciones directas cuando los considere necesarios. No es limitación nueva de poderes ni alteración del prompt, ni doctrina pública obligatoria.
+
+
+## 16/12/2026 — Turno 17
+- Preferencia del jugador: variar las ubicaciones de las plegarias y no limitar la campaña a Backlund. Aplicar alcance geográfico del mundo y regla 26 del prompt (súplicas abiertas, conexiones pertinentes), respetando regla 27 (no interceptar plegarias dedicadas exclusivamente a otras deidades) y regla 20 (interferencia divina justificada). No se supone expansión automática de la fe, omnipresencia u omnisciencia.
