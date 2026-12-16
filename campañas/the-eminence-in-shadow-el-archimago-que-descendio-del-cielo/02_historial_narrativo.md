@@ -3966,3 +3966,59 @@ Se volvió hacia su prometido.
 Bajó un poco la voz.
 
 **Iris:** —Ifyum, ¿pudisteis avisar a alguien en Chile de que seguís vivo… o todavía os están buscando?
+
+## Turno 98
+
+### Día 40 — Light Garden, recinto de entrenamiento
+
+**Ifyum:** —¡Ja, ja, ja! Mi mundo ya no existe. ¿No entendisteis lo que os expliqué?
+
+**Iris:** —¡Claro que os entendí! Acabáis de enseñarme cómo…
+
+Se interrumpió con el índice levantado hacia una de las esferas. La luz azulada le atravesaba la punta del dedo.
+
+**Iris:** —Las habéis vuelto a separar.
+
+**Ifyum:** —Cuando os expliqué cómo llegó la magia a vuestro mundo, sí. ¿Y qué os dije al principio?
+
+Iris siguió un instante el movimiento de las luces.
+
+**Iris:** —Que del choque de dos mundos podía nacer uno nuevo.
+
+Acercó las manos, imitando el movimiento de las esferas. Al juntarlas, se quedó mirando el hueco entre sus palmas.
+
+**Iris:** —Y yo preguntándoos si habíais podido mandar una carta a casa…
+
+Le vino a la memoria la despedida de Alexia en el comedor. Su hermana se había burlado de ella a propósito de la luna de miel y las espadas de práctica. Iris, por toda respuesta a sus planes para la tarde, le había recordado que se llevara a la escolta.
+
+*«Siempre que vayas acompañada por la escolta».*
+
+Si en aquel momento desapareciera Midgar y solo quedara ella, esas serían las últimas palabras que le habría dicho a su hermana.
+
+Cuando levantó la cabeza, descubrió que Ifyum la observaba.
+
+**Iris:** —Podéis ahorraros esa mirada. Ya he descubierto en qué parte de la lección me perdí.
+
+**Ifyum:** —Al principio, por lo visto.
+
+Iris frunció el ceño, pero la réplica que tenía preparada se le quedó en la punta de la lengua.
+
+**Iris:** —Lo siento, Ifyum.
+
+Por un momento pareció que iba a añadir algo más. Al final dejó que aquellas palabras bastaran.
+
+Una de las esferas pasó junto a su hombro y proyectó la sombra de la princesa sobre las losas. Iris se volvió a mirarla.
+
+**Iris:** —Cuando regrese a la capital, voy a pedir las declaraciones originales de los alumnos que estaban en el patio. El informe que recibí detallaba a quiénes habíais herido y cuántos daños habíais causado. De la luz apenas recuerdo unas líneas.
+
+**Ifyum:** —¿Y qué esperáis encontrar?
+
+**Iris:** —El primer indicio. Tal vez alguno de ellos viera algo extraño antes de que apareciese aquella columna. Si consigo averiguar qué ocurrió aquí, vos podréis decirme si ocurrió algo parecido en vuestra tierra.
+
+Volvió a mirar la sombra a sus pies.
+
+**Iris:** —Esta mañana os habría dicho que, si alguna vez Midgar corría peligro, quería ser lo bastante fuerte para defenderlo. Ahora intento imaginar qué orden habría dado de haber estado en ese patio con todos aquellos muchachos a mi cargo.
+
+Alzó la vista hacia él.
+
+**Iris:** —Ifyum, desde que advertisteis que algo iba mal hasta que vuestro mundo dejó de existir… ¿cuánto tiempo tuvisteis?
