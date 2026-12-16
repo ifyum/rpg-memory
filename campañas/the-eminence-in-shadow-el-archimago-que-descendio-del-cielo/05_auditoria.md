@@ -1697,3 +1697,38 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 6804d3435da575c857ad26406fe732dbf0bc0a51; blob resultante 0da1eb8534a067e687a31f4bb9ac911f8e00f5cc; commit 426399f6800154ebb735dde5d050acb7c9548baf; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 104 — 16/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42; despacho privado de Mitsugoshi.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general leída de archivo local de fuentes de proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 823b722bf1a886146ef77234de999d89c358650e
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 0da1eb8534a067e687a31f4bb9ac911f8e00f5cc
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — b4093a5a3abf1c3c7199233db6fa53b54802c2b8
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Se recuperaron prompt original, estado, historial, modificaciones y auditoría vigentes, con revisión del cierre del turno 103 y negociación comercial 99–102; el prompt reserva los romances a adultos y exige decisiones y relaciones coherentes.
+
+Búsqueda web efectiva:
+- The Eminence in Shadow Gamma character loyalty to Shadow Mitsugoshi personality Shadow Garden victims possession. «Gamma - Relationships», https://the-eminence-in-shadow.fandom.com/wiki/Gamma/Relationships, respalda su lealtad a Shadow y propósito de fortalecer la organización, así como importancia de su rescate. «Gamma», https://the-eminence-in-shadow.fandom.com/wiki/Gamma, corrobora su pertenencia y papel en la organización.
+- The Eminence in Shadow Gamma age character Seven Shadows novel. «Gamma — AniBase», https://anibase.net/en/character/mjnYP/Gamma, informa de edades adolescentes, 15–17, y de su papel administrativo. No se presupone adultez ni se establece romance.
+La respuesta de Gamma y cierre de la negociación son originales, no pasajes canónicos. Se respeta su autonomía y la negativa del protagonista a comerciar o aliarse.
+
+GATE A: APROBADO. Lecturas nuevas y búsqueda web efectiva antes de redactar. No hay liberación acordada; oferta de ayuda sigue disponible sin obligación comercial. El informe a Alpha permanece pendiente, no se narra salida de Ifyum ni acción posterior suya.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 823b722bf1a886146ef77234de999d89c358650e; blob resultante 857bda3caa9b22459ea6470150f68e9f5dbe99ff; commit 3f8e494814455874ff3ddd53a90c6cb378a66121; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 0da1eb8534a067e687a31f4bb9ac911f8e00f5cc; blob resultante 74af152a59910e4c77bfeda5c3318224b8de83d1; commit b682090efaadb9b6e4360d627ad9b004908744f3; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
