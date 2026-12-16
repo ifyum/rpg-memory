@@ -543,3 +543,129 @@ Volvió a arrodillarse ante el símbolo sagrado.
 En el santuario, Ifyum conservaba las imágenes obtenidas mediante las visiones. Había descubierto una pista concreta: la tienda de Gideon Ashcombe y el reloj que mantenía a Thomas prisionero.
 
 La plegaria de Eleanor permanecía abierta.
+
+---
+
+### Capítulo III — El milagro de la puerta
+
+*5 de julio de 1349, por la noche. Backlund.*
+
+**Ifyum:** —Liberaré a tu hermano. A cambio, deseo que difundas mi nombre y mi símbolo sagrado entre aquellos que estén dispuestos a conocerme. Júramelo.
+
+Eleanor contempló el emblema dibujado.
+
+**Eleanor:** —Os lo juro, mi señor. Hablaré de vos y de todo lo que habéis hecho por mi familia.
+
+**Ifyum:** —Bien. Ve al lugar donde está tu hermano.
+
+La joven se puso en pie, tomó su abrigo y salió de casa con Margaret. Su madre se negó rotundamente a permanecer allí mientras existiera la posibilidad de recuperar a Thomas.
+
+Atravesaron las calles iluminadas por faroles hasta llegar al establecimiento de Gideon Ashcombe.
+
+La tienda estaba cerrada, pero una luz seguía encendida en su interior.
+
+Eleanor llamó a la puerta.
+
+Un hombre de rostro cansado apareció detrás del cristal. Era el mismo que había visto en sus visiones.
+
+**Gideon:** —Lo siento, señoritas. Estamos cerrados.
+
+**Eleanor:** —Soy Eleanor Whitmore. Vengo por mi hermano Thomas.
+
+El hombre palideció.
+
+**Margaret:** —¿Dónde está mi hijo?
+
+Gideon guardó silencio unos segundos antes de abrirles.
+
+**Gideon:** —Está en el estudio. No he conseguido sacarlo. Todo comenzó cuando intentó reparar aquel maldito reloj. He podido pasarle comida y agua por un pequeño ventanuco, pero cuando intenta salir por la puerta aparece otra vez dentro.
+
+**Margaret:** —¿Y no se os ocurrió avisar a su familia?
+
+**Gideon:** —Temía que las autoridades descubrieran lo que había comprado. He cometido un terrible error.
+
+Margaret apretó los labios. No tenía intención de perdonarlo tan fácilmente.
+
+Al fondo del establecimiento, Eleanor reconoció la puerta de madera que había visto durante la adivinación.
+
+**Ifyum:** —Toca la puerta.
+
+Eleanor obedeció.
+
+**Gideon:** —¡No, espera!
+
+La advertencia llegó tarde.
+
+Los dedos de la joven se posaron sobre la madera.
+
+Un resplandor rojo emergió de su palma y reprodujo el emblema de Ifyum sobre la superficie de la puerta.
+
+Desde su santuario, la deidad examinó la deformación que mantenía aquel espacio encerrado sobre sí mismo. No encontró una autoridad divina comparable a la suya, sino una anomalía sobrenatural vinculada al reloj.
+
+Ifyum ejerció su autoridad sobre la magia.
+
+El sonido del reloj se aceleró durante un instante y luego cesó. Las sombras de la habitación recuperaron su posición natural y la distorsión espacial se deshizo.
+
+**Ifyum:** —Abre.
+
+Eleanor giró el pomo.
+
+Al otro lado estaba Thomas.
+
+**Thomas:** —¿Eleanor?
+
+**Eleanor:** —¡Thomas!
+
+La joven se abalanzó sobre su hermano y lo abrazó. Margaret se acercó inmediatamente, llorando mientras acariciaba el rostro de su hijo.
+
+**Margaret:** —¡Mi niño! ¡Por fin!
+
+**Thomas:** —Mamá... lo siento tanto. Intentaba salir, pero...
+
+**Margaret:** —Luego hablaremos de eso. Lo importante es que estás aquí.
+
+Gideon observó la puerta con incredulidad.
+
+Había pasado más de una semana intentando abrir una salida para Thomas sin conseguirlo. Aquella muchacha había puesto una mano sobre la puerta y la anomalía había desaparecido.
+
+**Gideon:** —¿Quién sois vos? ¿Cómo habéis hecho eso?
+
+Eleanor miró el lugar donde había brillado el emblema.
+
+**Eleanor:** —No he sido yo. Ha sido Ifyum, el dios de la magia y la transformación.
+
+Pronunciar su nombre ante un desconocido fue el primer cumplimiento de su juramento.
+
+Ifyum había interrumpido el fenómeno activo y dejado el reloj bajo una restricción temporal para evitar que atrapara inmediatamente a alguien más. El objeto seguía conteniendo una influencia sobrenatural; no había sido destruido ni incorporado a sus autoridades.
+
+El esfuerzo había provocado un desgaste leve. Su existencia divina permanecía estable.
+
+---
+
+*Más tarde, en la vivienda de los Whitmore.*
+
+Margaret preparó una cena caliente mientras Thomas escuchaba el relato de su hermana.
+
+Cuando Eleanor terminó de explicarle las plegarias, las visiones y la ayuda que había recibido, Thomas observó en silencio el emblema dibujado sobre el papel.
+
+**Thomas:** —Entonces... le debo la vida a ese dios.
+
+**Eleanor:** —Sí.
+
+Margaret se acercó a la mesa.
+
+**Margaret:** —No conozco a ese dios, pero no voy a olvidar lo que ha hecho por nosotros.
+
+Eleanor sonrió y depositó el emblema en un lugar visible de su habitación. Tenía la intención de hablar de Ifyum a las personas de su confianza, tal como había prometido.
+
+Mientras tanto, Gideon Ashcombe permanecía en su tienda, muy preocupado por el reloj. Tendría que decidir qué hacer con aquel objeto y responder por lo que había sucedido.
+
+En el Santuario de la Transformación llegó una nueva plegaria.
+
+**Eleanor:** —Mi señor Ifyum, Thomas está en casa. Gracias. Cumpliré mi juramento.
+
+Y, por primera vez, otras dos voces pronunciaron el nombre de Ifyum en aquella vivienda.
+
+No eran todavía sacerdotes ni miembros de una iglesia. Sus sentimientos y convicciones tendrían que desarrollarse con el tiempo.
+
+Pero la primera historia de un milagro concedido por el dios de la magia y la transformación ya había comenzado a propagarse.
