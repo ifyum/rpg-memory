@@ -1454,3 +1454,46 @@ Mariel nunca había escuchado el nombre de Ifyum. Su oración estaba dirigida a 
 Por primera vez desde su llegada a este mundo, Ifyum recibió una petición procedente de aquellas lejanas islas.
 
 La plegaria aguardaba su respuesta.
+
+
+---
+
+### El cargamento que nunca se perdió
+
+*30 de julio de 1349. Bayam.*
+
+Ifyum atendió la súplica de Mariel. A través de la conexión de su plegaria, examinó los registros comerciales vinculados al cargamento y los rastros de su traslado. Reconstruyó lo ocurrido antes de transmitirle una visión.
+
+La luz de la vela pareció desvanecerse ante los ojos de Mariel.
+
+Vio el puerto, los trabajadores descargando varios cajones de especias y al administrador que pretendía descontarle parte de su salario.
+
+El hombre había autorizado personalmente el traslado de la mercancía a otro almacén, propiedad de un comerciante con el que mantenía negocios privados. El cargamento no se había extraviado: lo había vendido sin autorización de la casa comercial.
+
+La última imagen mostró al encargado del segundo almacén firmando el recibo de entrega. El documento conservaba la fecha, la descripción de la mercancía y la autorización del administrador.
+
+Mariel abrió los ojos de golpe.
+
+**Mariel:** —¡Él se quedó con el dinero!
+
+No había escuchado ninguna voz ni recibido el nombre de la divinidad que había respondido. Sin embargo, reconoció el almacén y comprendió que existía un documento capaz de demostrar su inocencia.
+
+---
+
+*A la mañana siguiente.*
+
+Mariel acudió directamente al propietario de la casa comercial y solicitó que comprobara los registros de la entrega antes de autorizar el descuento salarial.
+
+Cuando explicó que la mercancía había sido trasladada a otro almacén, el propietario frunció el ceño.
+
+**Propietario:** —¿Estáis segura de lo que decís?
+
+**Mariel:** —Podéis comprobarlo personalmente. Existe un recibo de entrega.
+
+El propietario suspendió provisionalmente el descuento y ordenó revisar las cuentas y solicitar el documento correspondiente.
+
+El administrador todavía no sabía quién había revelado el paradero del cargamento.
+
+Mariel había obtenido una oportunidad de defenderse. Ahora correspondía a ella y a los responsables de la investigación demostrar la verdad.
+
+La plegaria había sido atendida sin que Ifyum tuviera que manifestarse en Bayam.
