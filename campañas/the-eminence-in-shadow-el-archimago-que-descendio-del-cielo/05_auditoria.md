@@ -1179,3 +1179,42 @@ Escrituras verificadas por relectura exacta y SHA:
 - 03_estado_continuidad.md cc3c6614328e8f5eb631d2ce46e492462e45fa90 → 0e107a1dad13162395171b5d2bf52fd7475d322a; commit 78f88364589ee5c43ec75e71dc4c7aaee570e784.
 - 04_modificaciones.md: no aplica.
 Persistencia narrativa VERIFICADA. Auditoría comprobable mediante relectura y commit externo.
+
+## Recuperación de incidencias anteriores — 15/12/2026
+- Turno 55: anotación retrospectiva de incidencia, no auditoría contemporánea. Persistencia histórica confirmada por lectura actual del historial y estado hasta 58; no se certifica búsqueda ni GATE A/B anteriores.
+- Turno 56: anotación retrospectiva de incidencia, no auditoría contemporánea. Persistencia histórica confirmada por lectura actual del historial y estado hasta 58; no se certifica búsqueda ni GATE A/B anteriores.
+- Turno 57: anotación retrospectiva de incidencia, no auditoría contemporánea. Persistencia histórica confirmada por lectura actual del historial y estado hasta 58; no se certifica búsqueda ni GATE A/B anteriores.
+- Turno 58: anotación retrospectiva de incidencia, no auditoría contemporánea. Persistencia histórica confirmada por lectura actual del historial y estado hasta 58; no se certifica búsqueda ni GATE A/B anteriores.
+- Turno 59: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 60: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 61: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 62: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 63: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 64: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 65: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 66: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 67: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 68: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 69: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 70: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 71: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 72: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 73: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+- Turno 74: anotación retrospectiva de incidencia, no auditoría contemporánea. Continuidad recuperada en resumen desde conversación durante turno 75; transcripción íntegra y evidencia contemporánea pendientes; GATE A/B anteriores no certificados.
+
+## Turno 75 — 15/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 38, terraza del palacio real.
+Normativa enumerada y recuperada de fuentes/:
+- IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 8c9b59d4a8e5f621955020e70679e43b8f9c11cf (hasta turno 58, 3043 líneas); 03_estado_continuidad.md feb53acaad326b0fbcbc501e9bf364a154215107 (39 líneas); 04_modificaciones.md 62b3e5739f478174ede85a152872a9ea1660d1dc; 05_auditoria.md d284b6742783c4d696577bff7ea0770fe61332a0. Archivos recuperados completos por conector, extractos pertinentes revisados. Enumeración adicional de carpeta de campaña produjo JSON incompleto, por lo que no se certifica ausencia de otros archivos. Turnos 59–74 recuperados en resumen de conversación.
+Búsqueda web efectiva: «The Eminence in Shadow Iris Midgar first princess swordsmanship official character». https://www.crunchyroll.com/es/games/eminenceinshadow (Crunchyroll Games, primera princesa y hermana mayor de Alexia); https://the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar (wiki secundaria, reputación como espadachina sobresaliente). Extractos indexados, no lectura de novela completa. Compromiso, curación, viaje y diálogo son divergencias originales. No se afirma enamoramiento ni fecha de boda.
+GATE A: consulta y búsqueda efectuadas antes de redactar; INCOMPLETO por enumeración adicional de carpeta fallida y recuperación resumida de turnos anteriores. Se conserva evidencia de la incidencia, sin certificar cumplimiento pleno.
+Escrituras verificadas mediante comparación de texto y SHA:
+- 02_historial_narrativo.md 8c9b59d4a8e5f621955020e70679e43b8f9c11cf → c856f67c8aa8ff08ffa00981ffe1485524000609; commit cb771cea41df5e971750edbaf9bba230d271151d.
+- 03_estado_continuidad.md feb53acaad326b0fbcbc501e9bf364a154215107 → c383cb0e96fc392325aba3cbad29e056337c5626; commit 421c4bccb72000e7cff8fb08e7bf9f73f3ee3516.
+- 04_modificaciones.md: no aplica.
+Persistencia del turno 75 VERIFICADA; recuperación de 59–74 PARCIAL (resumen, no transcripción). Auditoría verificable mediante relectura y commit externo. No certificar GATE A/B plenos retrospectivamente.
