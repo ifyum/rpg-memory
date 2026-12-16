@@ -669,3 +669,83 @@ Y, por primera vez, otras dos voces pronunciaron el nombre de Ifyum en aquella v
 No eran todavía sacerdotes ni miembros de una iglesia. Sus sentimientos y convicciones tendrían que desarrollarse con el tiempo.
 
 Pero la primera historia de un milagro concedido por el dios de la magia y la transformación ya había comenzado a propagarse.
+
+---
+
+### Capítulo IV — Una nueva voz
+
+*Del 6 al 7 de julio de 1349.*
+
+Ifyum permaneció en el Santuario de la Transformación, descansando y dejando que sus reservas divinas se recuperaran naturalmente.
+
+Mientras tanto, en Backlund, la vida de los Whitmore comenzó a recuperar su normalidad.
+
+Thomas regresó al taller de Edmund Price, quien lo recibió con una reprimenda que terminó en un abrazo. Margaret comenzó a hablar del regreso de su hijo con los vecinos que la habían ayudado a buscarlo.
+
+Eleanor, por su parte, continuó estudiando las artes de la adivinación y regresó a su trabajo en la imprenta. No olvidó su juramento.
+
+El 7 de julio visitó a Beatrice Hensley, la viuda que le había regalado varios de los ingredientes de la poción.
+
+**Eleanor:** —Quería agradecerle personalmente su ayuda. Mi hermano ha vuelto a casa.
+
+**Beatrice:** —¡Qué buena noticia! ¿Lo encontraron por fin los agentes?
+
+Eleanor negó con la cabeza.
+
+**Eleanor:** —Fue Ifyum, el dios de la magia y la transformación.
+
+Le relató el rescate y le mostró el emblema, sin revelar la fórmula de la poción ni su condición de Beyonder.
+
+Beatrice escuchó con atención. No estaba convencida de que un dios desconocido hubiera realizado aquel milagro, pero sabía que Eleanor no solía inventar historias.
+
+**Beatrice:** —¿Y hay alguna iglesia a la que pueda acudir para conocerlo?
+
+**Eleanor:** —Todavía no. Yo le hablo directamente mediante mis plegarias.
+
+Antes de despedirse, le dejó una copia del símbolo.
+
+---
+
+### Los cuadernos del naturalista
+
+*7 de julio de 1349, al anochecer.*
+
+Beatrice Hensley llevaba treinta años viviendo cerca del puerto de Backlund. Había ayudado a su esposo a administrar su pequeño comercio de especímenes naturales, pero él siempre se había ocupado personalmente de identificar y clasificar las mercancías más extrañas.
+
+Tras su muerte, había comenzado a vender parte de la colección. No por necesidad inmediata, sino porque no sabía qué hacer con todos aquellos materiales desconocidos.
+
+Aquella tarde volvió a abrir varios cuadernos de investigación.
+
+Entre las páginas descubrió anotaciones sobre plantas medicinales, criaturas marinas y minerales poco comunes. Algunas estaban escritas en idiomas que desconocía; otras empleaban símbolos que no conseguía interpretar.
+
+Su hijo mayor le había sugerido liquidar el negocio e instalarse con él. Era una solución sensata, pero Beatrice no quería abandonar treinta años de trabajo.
+
+**Beatrice:** —Tantos años viéndote estudiar estas cosas y nunca se me ocurrió pedirte que me enseñaras...
+
+Pasó la mano por una ilustración realizada por su esposo y suspiró.
+
+Entonces vio el papel que Eleanor le había dejado.
+
+Después de pensarlo durante un largo rato, lo colocó sobre la mesa, junto a los cuadernos, y entrelazó las manos.
+
+**Beatrice:** —Si realmente existís, señor Ifyum, quisiera solicitar vuestra ayuda. No deseo dinero ni riquezas. Quisiera comprender el trabajo de mi esposo y continuar con nuestro negocio sin depender de mis hijos.
+
+Sonrió con cierta vergüenza.
+
+**Beatrice:** —Tengo cincuenta y dos años. Quizá sea demasiado tarde para comenzar a aprender estas cosas, pero me gustaría intentarlo.
+
+---
+
+### Santuario de la Transformación
+
+Ifyum percibió una voz distinta a la de Eleanor.
+
+La nueva conexión transmitía curiosidad, inseguridad y una profunda voluntad de aprender. Pudo distinguir la imagen espiritual de una mujer madura, varios cuadernos y una colección de especímenes naturales.
+
+El desgaste de sus intervenciones anteriores había desaparecido durante el descanso.
+
+La mujer acababa de invocar su nombre ante una copia de su emblema, pero todavía no era una creyente convencida. Era una mortal que había escuchado el testimonio de Eleanor y estaba dispuesta a comprobarlo por sí misma.
+
+**Beatrice:** —¿Podríais enseñarme?
+
+Por primera vez, una persona acudía al dios Ifyum no para ser rescatada de una desgracia, sino para solicitar conocimiento.
