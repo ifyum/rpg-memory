@@ -497,3 +497,40 @@ GATE A: APROBADO. Se integra solicitud de dibujar emblemas dentro de puertas de 
 - 04_modificaciones.md: no aplica, símbolo ya aprobado y acción narrativa particular compatible con prompt.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 13 — El rastro de una nueva deidad
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Fecha de ejecución: 16/12/2026. Fecha narrativa: 19–22/07/1349 (Backlund, Tingen, Santuario de la Transformación).
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; identidad confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original recuperado, secciones pertinentes revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 5bb34f0c434769ab3ec643039c8efd2607f1d864; historial recuperado, tramo reciente pertinente revisado.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 1ff6e11f5f989a93585b1b7304f2a5fc06b6f417; continuidad y acontecimientos recientes revisados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: e0802c1d767718b08c86246f7da8b2e4a2529c1a; modificaciones vigentes revisadas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: f53d77760ef7e13d60c02605efb61fe37916aacc; auditoría vigente y entrada anterior revisadas.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg/wiki/Dunn_Smith Nighthawks Tingen captain Klein 1349
+- site:lordofmysteries.wiki.gg/wiki/Nighthawks Backlund report captain headquarters church
+- site:lordofmysteries.wiki.gg/wiki/Timeline July 20 1349 Klein Tingen
+- site:lordofmysteries.wiki.gg/wiki/Crestet_Cesimir high ranking deacon Backlund Nighthawks
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Dunn_Smith (Dunn Smith, capitán de Tingen, Nighthawks de Iglesia de Noche Eterna); https://lordofmysteries.wiki.gg/wiki/Timeline (Timeline: Klein miembro activo desde 2 de julio, permanece en Tingen en julio); https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown (Volume 1: Clown, antecedentes de cooperación Backlund/Tingen); https://lordofmysteries.wiki.gg/wiki/Crestet_Cesimir (Crestet Cesimir, contexto de estructura eclesiástica; no se introduce en escena); https://lordofmysteries.wiki.gg/wiki/Church_of_the_Evernight_Goddess/List_of_Members (miembros y cargos); https://lordofmysteries.wiki.gg/wiki/Backlund (contexto de ciudad). La circular, declaraciones, ataque y diálogo son elementos originales, no hechos textuales del canon; no se afirma que Dunn dirija Backlund.
+
+### Coherencia
+GATE A: APROBADO. Se aplica purificación a ambos lugares protegidos sin modificar artefacto en custodia ni pruebas; no avatar ni mantenimiento continuo. Descanso 19–22, se avanza el conflicto y se detiene en siguiente plegaria relevante. Iglesia investiga entidad desconocida, Dunn recibe aviso interdiocesano, Klein recibe información limitada. No omnisciencia ni conversión forzada; queda abierta investigación de Percival y su hermana. 
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 5bb34f0c434769ab3ec643039c8efd2607f1d864; blob resultante ac3be128f26df6298e504180540aa24bbdc1c3eb; commit 8906678621f5bb6d7d935c0700e114b15e150670; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 1ff6e11f5f989a93585b1b7304f2a5fc06b6f417; blob resultante 84d32f0efef8baf11c5a41838123072a0bbb356f; commit c66d2a2beac69215b03f22ecef20c4fb26f6101c; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior e0802c1d767718b08c86246f7da8b2e4a2529c1a; blob resultante 070c376b2205d58d3db02763c0b543c0a719d6b0; commit 337c6156d97bf9805c3bbd1d25395ac40be2ab86; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
