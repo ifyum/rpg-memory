@@ -5440,3 +5440,47 @@ La directora de casting dejó el lápiz sobre la mesa.
 **Directora:** —Interesante. ¿Has recibido formación fuera de Cherryton?
 
 Los demás evaluadores levantaron la vista de sus anotaciones, esperando la respuesta.
+
+## Turno 81 | Capítulo VIII | Enero, sábado a martes siguiente | Teatro de la ciudad y Cherryton
+
+**Ifyum:** —No, empecé a actuar este año.
+
+La directora levantó las orejas, sorprendida. Volvió a mirar la ficha del lobo blanco.
+
+**Directora:** —¿Y toda tu experiencia procede del club de teatro de Cherryton?
+
+Ifyum asintió.
+
+**Directora:** —Tienes buenos recursos interpretativos, aunque todavía te falta experiencia trabajando con una dirección profesional. Me gustaría verte en la segunda prueba.
+
+Aquella mañana, los aspirantes seleccionados realizaron lecturas con otros actores. Ifyum y Juno participaron por separado: él interpretó al hermano menor de una familia aristocrática y ella a una joven que intentaba persuadir a su familia de cambiar de opinión.
+
+Al salir del teatro, Juno se acercó al lobo blanco con las orejas erguidas.
+
+**Juno:** —¡También me han llamado para la segunda prueba! Ahora solo queda esperar. Aunque espero que no estés pensando que vas a convertirme en tu admiradora mientras tú te haces famoso.
+
+La loba soltó una pequeña carcajada.
+
+**Juno:** —Yo también quiero mi nombre en los carteles.
+
+### Tres días después — Cherryton
+
+El martes, tras las clases, ambos recibieron un correo de la compañía. Juno abrió el suyo en cuanto vio el remitente.
+
+**Juno:** —¡Me han seleccionado!
+
+Su cola comenzó a moverse de un lado a otro.
+
+Ifyum también había superado el proceso. A ambos les ofrecían papeles secundarios con diálogo en la producción de invierno, con ensayos durante los fines de semana y algunas tardes. La oferta incluía remuneración, pero la contratación quedaba pendiente de revisar las condiciones y conseguir la autorización de sus respectivos tutores.
+
+Juno leyó el mensaje de Ifyum y luego el suyo.
+
+**Juno:** —¡Ni siquiera interpretamos a personajes de la misma familia! Esto sí que va a ser diferente a la obra de Cherryton.
+
+Sanu, que se encontraba revisando el calendario del club, se acercó a felicitarlos. Sin embargo, no tardó en señalar otro asunto.
+
+**Sanu:** —Será una buena experiencia. Solo tendréis que coordinar los ensayos. La dirección de Cherryton todavía no ha resuelto nuestra solicitud para mantener el club unido.
+
+Juno contempló de nuevo su correo.
+
+**Juno:** —Entonces hablaré con mis padres esta noche. ¿Tú también vas a aceptar, Ifyum?
