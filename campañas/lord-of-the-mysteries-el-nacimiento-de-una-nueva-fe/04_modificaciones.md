@@ -17,3 +17,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 13
 - Especificación autorizada de las protecciones ya investidas en las puertas de Gideon: el emblema sagrado de Ifyum purifica cualquier influencia mágica maligna residual que pueda afectar al protegido en el entorno de la vivienda o establecimiento. Se aplica a los emblemas efectivamente investidos de poder; no implica que una reproducción ordinaria sin investidura tenga automáticamente capacidad sobrenatural. Conserva protección y alerta del turno 12; no requiere mantener avatar. No concede autoridad nueva ni cambia el prompt original.
+
+
+## 16/12/2026 — Turno 14
+- Ifyum solicita a Gideon expresamente que, a cambio de la ayuda recibida, difunda su nombre y comience a realizar donaciones para fundar su iglesia. Es un compromiso particular aceptado por Gideon, no cuota o condición universal de acceso a ayuda, ni doctrina general obligatoria. Se permite registrar económicamente las donaciones voluntarias efectivamente entregadas; conservar separadas del poder divino. No se fija cuantía ni frecuencia por orden divina.
