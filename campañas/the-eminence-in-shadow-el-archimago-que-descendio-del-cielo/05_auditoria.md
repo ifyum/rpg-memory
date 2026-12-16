@@ -1376,3 +1376,14 @@ Escrituras:
 02_historial_narrativo.md 39587a0518bba74bb31fe1537bfeda1a26e5906b → 4a1ef44a71a25c6157e193992ad056e8a28c4651; commit 435d0d156d2a092c39a1152850ce38aaf77ca32d; relectura exacta positiva
 03_estado_continuidad.md 5036fca29be314af4fa5effcca7d74d7ce725e9a → 64363ef1f2e8c216c0d0efeccd9ef2179e4628c1; commit 4e80f6a9a408ae7d46d6003d377b50fec3a01b52; relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
+
+## Turno 90 — 16/12/2026
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, comedor de Valdrec.
+Normativa enumerada y recuperada: fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592; fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456; fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89; fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7; fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+Contexto: campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd; 01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a; 02_historial_narrativo.md 4a1ef44a71a25c6157e193992ad056e8a28c4651; 03_estado_continuidad.md 64363ef1f2e8c216c0d0efeccd9ef2179e4628c1; 04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332; 05_auditoria.md 77ba881d9a1bb2241090dd45575494279a050cb3. Recuperación por conector; contraste de capitulaciones, compromiso público y turno 89. Turnos 59–74 siguen resumidos.
+Búsqueda web efectiva: «site:crunchyroll.com/games/eminenceinshadow Iris Midgar princess firm justice character». Fuente recuperada: https://www.crunchyroll.com/es/games/eminenceinshadow (primera princesa y caballera destacada). Conversación original de campaña; no se inventa legalidad matrimonial ni asentimiento de Iris. No se mezclan imágenes de otras campañas.
+GATE A: aprobado; normativa, contexto, búsqueda y contraste realizados.
+Escrituras:
+02_historial_narrativo.md 4a1ef44a71a25c6157e193992ad056e8a28c4651 → 443ffb1453a0a6e893ce84843722477dd4f3abd7; commit fc58ed52628f2ef7d64a895675a29c8ba7ce5936; relectura exacta positiva
+03_estado_continuidad.md 64363ef1f2e8c216c0d0efeccd9ef2179e4628c1 → c424598e45a1897002b649e255c0ad9566eb8747; commit a418e50ff2704302f929a0e5ddd4beb41245c167; relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia narrativa VERIFICADA; auditoría comprobable por relectura y commit externo.
