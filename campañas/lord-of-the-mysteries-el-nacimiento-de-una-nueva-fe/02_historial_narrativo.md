@@ -1417,3 +1417,40 @@ Elias volvió a mirar el papel. No sabía si había conocido al propio dios, a u
 Beatrice aceptó transmitir su ofrecimiento a Eleanor y Gideon.
 
 En el Santuario de la Transformación, Ifyum no necesitaba mantener ningún avatar ni un encantamiento sobre el aprendiz. Había respondido a la plegaria con una breve intervención, y el resto del progreso le pertenecía al propio Elias.
+
+
+---
+
+### Una plegaria al otro lado del mar
+
+*30 de julio de 1349. Bayam, capital del archipiélago de Rorsted, en el mar de Sonia.*
+
+Muy lejos de Backlund, bajo la administración colonial del reino de Loen, vivía una joven llamada Mariel, de veintisiete años. Ejercía como intérprete para una casa comercial del puerto, pues dominaba tanto el idioma de los habitantes nativos como el loenés.
+
+Su padre había fallecido años atrás y su madre subsistía vendiendo fruta. Mariel llevaba meses ahorrando para alquilar una pequeña habitación donde enseñar a leer a los hijos de los trabajadores portuarios.
+
+Aquella tarde, el administrador de la casa comercial le anunció que descontaría de su salario una mercancía extraviada, pese a que ella no había participado en su transporte.
+
+**Mariel:** —¿Cómo voy a pagar por algo que nunca tuve en mis manos?
+
+**Administrador:** —Si no estáis conforme, podéis buscar empleo en otra parte.
+
+Perder el sueldo significaba perder también la oportunidad de abrir su pequeña escuela. Y abandonar el trabajo pondría en dificultades a su madre.
+
+Al regresar a su vivienda, Mariel dejó las cuentas sobre la mesa y encendió una vela. Allí, lejos de los templos y de las autoridades coloniales, formuló una súplica sin dedicarla a ninguna divinidad concreta.
+
+**Mariel:** —Si existe algún dios dispuesto a escucharme, os ruego que me ayudéis a encontrar una manera de defenderme. No quiero arrebatarle nada a nadie. Solo quiero conservar lo que he ganado con mi trabajo y enseñar a esos niños.
+
+---
+
+*Santuario de la Transformación.*
+
+La plegaria llegó a Ifyum desde una región completamente distinta a la de sus primeros creyentes.
+
+A través de la conexión percibió la frustración de una mujer, su preocupación por su madre y su deseo de enseñar. La ubicación aproximada de la súplica correspondía al archipiélago de Rorsted.
+
+Mariel nunca había escuchado el nombre de Ifyum. Su oración estaba dirigida a cualquier divinidad dispuesta a ayudarla, por lo que no constituía una invocación exclusiva de él.
+
+Por primera vez desde su llegada a este mundo, Ifyum recibió una petición procedente de aquellas lejanas islas.
+
+La plegaria aguardaba su respuesta.
