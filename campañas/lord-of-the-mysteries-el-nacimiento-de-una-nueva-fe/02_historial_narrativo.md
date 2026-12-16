@@ -749,3 +749,97 @@ La mujer acababa de invocar su nombre ante una copia de su emblema, pero todaví
 **Beatrice:** —¿Podríais enseñarme?
 
 Por primera vez, una persona acudía al dios Ifyum no para ser rescatada de una desgracia, sino para solicitar conocimiento.
+
+## Capítulo II — Un huésped inesperado
+
+*9 de julio de 1349, Backlund, Reino de Loen.*
+
+Después de la plegaria de Beatrice, una corriente de aire entró por la ventana y agitó las páginas de los cuadernos de su difunto esposo.
+
+Las hojas se detuvieron en una ilustración de varios especímenes marinos, acompañada de anotaciones que ella nunca había conseguido comprender.
+
+Beatrice cerró la ventana y miró el dibujo del emblema sagrado que Eleanor le había entregado.
+
+No sucedió nada más.
+
+Dos días después, mientras ordenaba las estanterías de su establecimiento, escuchó que alguien llamaba a la puerta.
+
+Al abrir encontró a un hombre de unos treinta y seis años, de complexión robusta, cabello negro y largo, barba oscura y ojos marrones. Vestía como un viajero y llevaba consigo un bolso de cuero.
+
+Era Ifyum. No obstante, la presencia divina que Beatrice había invocado permanecía en el Santuario de la Transformación. Aquel cuerpo era un avatar físico, una manifestación limitada de su voluntad que compartía su conciencia.
+
+Para la mujer, era simplemente un desconocido.
+
+**Ifyum:** —Disculpad la molestia. Soy un viajero y necesito un lugar donde quedarme. Creo que me ha guiado hasta aquí el dios de la magia y la transformación.
+
+Beatrice se quedó inmóvil.
+
+**Beatrice:** —¿El dios Ifyum?
+
+**Ifyum:** —Así es.
+
+La mujer miró hacia el interior de su establecimiento, donde todavía conservaba el emblema.
+
+**Beatrice:** —Qué extraña coincidencia... Hace dos noches le dirigí una plegaria.
+
+Tras unas preguntas sobre el viajero y sus motivos, decidió invitarlo a pasar. Tenía una pequeña habitación desocupada en la planta superior, aunque quería conocer mejor a su huésped antes de comprometerse a alojarlo durante mucho tiempo.
+
+**Beatrice:** —Podéis llamarme Beatrice Hensley. ¿Y vos?
+
+**Ifyum:** —Rubén.
+
+Mientras ella preparaba té, Ifyum se acercó a los cuadernos abiertos sobre la mesa.
+
+**Ifyum:** —¿Estudiáis especímenes sobrenaturales?
+
+**Beatrice:** —Mi esposo lo hacía. Yo intento comprender sus anotaciones, pero me temo que no estoy avanzando mucho.
+
+**Ifyum:** —Es un campo que llevo tiempo estudiando. Puedo enseñaros.
+
+El rostro de Beatrice cambió por completo.
+
+**Beatrice:** —¿En serio? ¿Comprendéis lo que está escrito ahí?
+
+Ifyum examinó una de las páginas. Las abreviaturas particulares del naturalista requerirían cierta investigación, pero reconoció varias descripciones de materiales y comprendió la estructura de sus registros.
+
+Comenzó a explicarle la diferencia entre un espécimen ordinario y otro que conservaba propiedades espirituales. Después la ayudó a interpretar algunas anotaciones que hasta entonces parecían inconexas.
+
+Beatrice tomó asiento, olvidándose por completo del té.
+
+**Beatrice:** —¡Ah! Entonces por eso mi esposo guardaba esos materiales por separado...
+
+Cuando llegó la hora de cenar, ambos habían avanzado apenas unas páginas. Para ella, sin embargo, aquellas horas habían sido más provechosas que semanas enteras de estudio solitario.
+
+**Beatrice:** —Señor Rubén, tengo una propuesta. Podéis alojaros aquí y compartir nuestra mesa. Si estáis dispuesto a enseñarme y ayudarme a comprender estos cuadernos, no os cobraré alojamiento.
+
+**Ifyum:** —Me parece razonable. No hay necesidad de apresurarnos.
+
+---
+
+### Los días siguientes
+
+El viajero empezó a colaborar en el establecimiento. Por las mañanas, Beatrice atendía a sus clientes; por las tardes, estudiaba junto a él.
+
+Ifyum adaptó las lecciones a su experiencia como comerciante, enseñándole a distinguir materiales, organizar investigaciones y reconocer cuándo necesitaba información adicional. No le entregaba simplemente respuestas: le enseñaba a encontrarlas y a comprobarlas.
+
+La mujer comenzó un cuaderno propio.
+
+El primer domingo que su hijo pasó a visitarla, Beatrice le mostró orgullosamente lo que había aprendido.
+
+**Beatrice:** —No voy a vender el negocio. Al menos, no por ahora.
+
+Su hijo observó al huésped con cierta reserva, pero al comprobar que su madre había recuperado el entusiasmo por su trabajo, aceptó darle tiempo y prometió volver a visitarla.
+
+Aquella noche, Beatrice colocó nuevamente el emblema sobre su escritorio.
+
+**Beatrice:** —Señor Ifyum, os pedí un maestro y habéis enviado uno a mi puerta. Empiezo a comprender por qué Eleanor confía tanto en vos. Gracias.
+
+---
+
+### Santuario de la Transformación
+
+Ifyum escuchó el agradecimiento mientras su avatar continuaba en la casa de los Hensley.
+
+El acuerdo podía durar meses o incluso años, cuanto necesitara Beatrice para adquirir sus conocimientos. Mantener aquella manifestación limitada exigía una pequeña atención y un gasto sostenido, pero no impedía que su conciencia divina permaneciera activa en el santuario, escuchando otras plegarias.
+
+La mujer ignoraba por completo que acababa de agradecer al mismo ser con el que compartía la mesa todos los días.
