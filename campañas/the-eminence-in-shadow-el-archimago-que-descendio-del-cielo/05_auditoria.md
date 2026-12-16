@@ -1487,3 +1487,38 @@ Escrituras:
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md 718f75905637cb627d82c7d65259060401d913c1 → d83d113f0318592a961a20a7399a1372157b020e, commit 90f29a9af8babb1e1d453eccc4a00f2f2e6b6512, relectura exacta positiva
 campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 731487ff96c7cea4eb9017ee3c4b584bac0ba043 → 7dd96b5d255e2bd7ff83f6aa39ad21baf662110e, commit db4012becff0a13339b6dd3fafff01158f002e9e, relectura exacta positiva
 04_modificaciones.md no aplica. Persistencia de la narración VERIFICADA. La auditoría se comprueba mediante relectura y su commit externo.
+
+## Turno 98 — 16/12/2026
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 40, tarde, Light Garden, recinto de entrenamiento de la base de Valdrec.
+Se leyó DIRECCIÓN-GENERAL-DEL-PROYECTO.txt del proyecto y se enumeraron fuentes/, campañas/ y la carpeta identificada en el índice del repositorio ifyum/rpg-memory, rama main. Fuentes normativas leídas con sus SHA de blob:
+fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt fb33c797a388f1e0e717201473137d78d3b5c592
+fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt a57c089bc4d8f87d36b6845a139b885d1d700456
+fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt 7f14ffe359d4c20efa7121a12594cd0d979314e7
+fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Archivos de contexto recuperados completos:
+campañas/README.md 1b3bac15a76a8ca55f4b79ab647990f21ac5b0bd
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md 83e26879489ce8fb4324e87755e0d13c641cf06a
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md d83d113f0318592a961a20a7399a1372157b020e
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 7dd96b5d255e2bd7ff83f6aa39ad21baf662110e
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md 2aa777baeb80d20e19704865b679a6dd1f03f332
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md e39e9a5b214dfb41090d35325f96a177844df778
+Ámbito consultado: prompt maestro y correcciones, estado de la campaña con atención a la identidad, capacidades, recursos, vínculos y turnos 87–97, final de la última auditoría, historial del capítulo I (sombras, columna y testigos, partes posteriores), turnos 87–88, 93, 96 y 97. Sin 00_documento_origen.md. Sigue vigente la salvedad histórica de la recuperación parcial de 59–74. La última frase de la sección 18 de las reglas universales acaba en «al» en el original, longitud UTF-8 coincidente con el directorio. La misma indicación está completa en las reglas obligatorias.
+Consultas efectivas:
+«site:shadow-garden.jp アイリス ミドガル 第一王女 アレクシア 姉 キャラクター»
+«site:shadow-garden.jp モードレッド 仮説 世界 第12話 2nd season»
+«The Eminence in Shadow Realms collision two worlds merge new world disperse magic light novel Mordred other dimensions»
+«Iris Midgar protective over Alexia sense of duty kingdom Eminence in Shadow first princess personality character»
+«site:the-eminence-in-shadow.fandom.com/wiki/Iris_Midgar "kingdom" Iris pride duty protect Alexia»
+Fuentes y alcance:
+STORY｜TVアニメ「陰の実力者になりたくて！」公式サイト, https://www.shadow-garden.jp/1st/story/ — sinopsis de la primera temporada, escenas en que Iris dirige personalmente la búsqueda de Alexia y pide apoyo para investigar. Se utilizaron para contrastar su iniciativa y actitud protectora, sin importar el secuestro ni organizaciones posteriores.
+STORY｜TVアニメ「陰の実力者になりたくて！ 2nd season」公式サイト, https://www.shadow-garden.jp/2nd/story/ — episodio 12, hipótesis que conocen Beta y Epsilon al enfrentarse a Mordred. Suceso posterior que no se adelanta.
+Realms | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Realms — resultado de búsqueda sobre colisiones y conexiones entre mundos. No implica que cada colisión haga desaparecer un mundo.
+Midgar Kingdom | The Eminence in Shadow Wiki, https://the-eminence-in-shadow.fandom.com/wiki/Midgar_Kingdom — extracto secundario sobre la actitud investigadora de Iris ante riesgos para Alexia.
+Incidencias: la URL individual de Iris en el sitio de la serie no fue accesible. Se consultaron el índice de personajes https://www.shadow-garden.jp/1st/character/ y las sinopsis oficiales. La ficha individual de Iris en la wiki tampoco se pudo abrir y la consulta específica indicó bloqueo por robots. Se contrastó con las sinopsis oficiales y el resultado accesible de Midgar Kingdom.
+Continuidad original: Ifyum confirma la desaparición de su mundo ante Iris, en privado. No se infiere que murieran todos sus habitantes ni que el mundo de Cid sea el resultado del choque. La despedida de Alexia reproduce el turno 87. La princesa decide buscar testimonios previos a la columna y solicita el plazo de advertencia. No se le atribuye conocer lo que observaron Cid, Skel y Po. Sin cambio en identidad pública, compromisos ni capacidades.
+GATE A APROBADO. Consultas normativas, web y comprobaciones de contexto realizadas antes de redactar.
+Escrituras verificadas:
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md d83d113f0318592a961a20a7399a1372157b020e → c69297c1015f682873807913422721ee3703934e, commit 2a9a67ce0a8493404854cae19a4849352744bf6e, relectura exacta positiva
+campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md 7dd96b5d255e2bd7ff83f6aa39ad21baf662110e → 03f94995a77556a507f63d0603ed83944e832e39, commit 685cfc2c0986f20965f87bf28bf662d04e1dfdf2, relectura exacta positiva
+04_modificaciones.md no aplica. Persistencia de la narración VERIFICADA. La auditoría se comprueba por relectura y commit externo.
