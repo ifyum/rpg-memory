@@ -909,3 +909,73 @@ El gasto continuo de energía asociado al cuerpo cesó inmediatamente. Sus reser
 Desde el santuario, percibió la última plegaria de Beatrice, distinta de la primera: no contenía una petición, sino gratitud y una convicción nacida de lo que acababa de experimentar.
 
 Había conseguido conservar el trabajo de su esposo y, sin necesidad de mantener un avatar a su lado, había dejado a Beatrice algo que iba más allá del conocimiento.
+
+---
+
+## Capítulo — El precio de la curiosidad
+
+*Del 16 al 18 de julio de 1349.*
+
+Ifyum permaneció en su trono, en el Santuario de la Transformación. Sin ningún avatar que mantener, dedicó aquellos días al descanso y a la recuperación natural de sus reservas divinas.
+
+Mientras tanto, Beatrice visitó a Eleanor y le contó cómo había desaparecido su huésped.
+
+**Beatrice:** —¡Y me dejó todo traducido! Hasta las anotaciones que mi esposo había escrito en idiomas que jamás aprendí.
+
+Eleanor sonrió al escucharla. Ambas tenían ahora sus propias razones para creer en Ifyum.
+
+---
+
+### La tienda de antigüedades de Gideon Ashcombe
+
+*18 de julio, Backlund.*
+
+**Gideon:** —Le aseguro que ese reloj ya no está a la venta.
+
+El anticuario observó al hombre elegantemente vestido que había entrado en su establecimiento aquella tarde.
+
+El visitante llevaba guantes grises y sostenía una tarjeta de visita sin nombre.
+
+**Desconocido:** —Es una lástima. Mi cliente está dispuesto a ofrecer cien libras por él.
+
+Gideon quedó desconcertado. Era mucho más de lo que había pagado por aquella pieza.
+
+**Gideon:** —¿Y cómo sabe su cliente que tengo ese reloj?
+
+**Desconocido:** —Digamos que conoce bien su procedencia.
+
+El anticuario miró hacia la puerta del estudio. Desde el rescate de Thomas, había evitado manipular aquel objeto. Recordaba perfectamente lo que había ocurrido.
+
+**Gideon:** —Lo siento. No me interesa.
+
+El hombre guardó su tarjeta.
+
+**Desconocido:** —Piénselo. Volveré mañana.
+
+Cuando el visitante salió, Gideon cerró su establecimiento antes de la hora habitual. Sacó el libro de cuentas y buscó la anotación de la compra del reloj. El vendedor original no había dejado más que un apellido y una dirección.
+
+¿Qué podía tener aquella maldita pieza para que alguien estuviera dispuesto a pagar semejante suma?
+
+Al anochecer, recordó a Eleanor Whitmore y el emblema rojo que había aparecido sobre la puerta del estudio.
+
+Se sentó frente a su escritorio, entrelazó las manos y, con la incomodidad de quien no sabía exactamente cómo dirigirse a una deidad desconocida, comenzó a rezar.
+
+**Gideon:** —Ifyum, dios de la magia y la transformación... Fuisteis vos quien permitió que aquel muchacho volviera con su familia.
+
+Hizo una pausa.
+
+**Gideon:** —Me han ofrecido una fortuna por el reloj, pero no sé qué clase de objeto tengo entre manos. Tampoco quiero que otra persona termine atrapada como Thomas. Si podéis escucharme, os ruego que me reveléis qué es realmente ese reloj y por qué alguien está tan interesado en conseguirlo.
+
+---
+
+### Santuario de la Transformación
+
+La plegaria interrumpió el descanso de Ifyum.
+
+Reconoció la voz del anticuario. A través de la conexión espiritual percibió su inquietud, su curiosidad y una considerable tentación ante la suma ofrecida.
+
+Gideon no era todavía uno de sus creyentes, pero había recurrido directamente a él.
+
+La deidad se encontraba descansada, con sus reservas recuperadas y sin manifestaciones físicas activas.
+
+La plegaria esperaba su respuesta.
