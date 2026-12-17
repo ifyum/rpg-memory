@@ -1295,3 +1295,40 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 04_modificaciones.md: no aplica; 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: páginas de cronología inaccesibles vía find; se emplearon resultados efectivos de búsquedas y no se inventaron hitos precisos.
+
+
+## Turno 36 — El sacerdote y el aristócrata incrédulo
+- Campaña lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe; ejecución 17/12/2026; narración 11–18/10/1349, Bayam, Backlund, Santuario de la Transformación.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 0b1221dc9d0e208b99090b4278024f41ca3d91b7
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: daf50540a0d8a8f92b7031ab61693e1e22edbcca
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: ca1e540333a7e4e123c17b1f718433e420e33882
+- Se enumeraron fuentes y carpeta; sin documento de origen. Dirección general local leída. Se recuperaron antecedentes de turnos 29, 34, 35, don de Edmund, doctrina, poderes y límites de Ifyum, registros de tesorerías.
+### Búsqueda web efectiva
+- Lord of Mysteries Backlund aristocracy nobles West Borough Queens Borough churches Loen religion Edward
+- Lord of Mysteries volume 2 Faceless timeline October 15 1349 Tarot Club Roselle exhibition Black Emperor card
+- Lord of Mysteries boons granted by gods without potion priest blessing dream Lord of Mysteries
+- Lord of Mysteries "October 16, 1349" "Black Emperor" Roselle exhibition
+- Lord of Mysteries Backlund Queens Borough nobility mansions church private chapel West Borough
+- Backlund — https://lordofmysteries.wiki.gg/wiki/Backlund: capital de Loen, iglesias existentes, distrito Oeste con nobleza y magnates, relación geográfica con Cherwood.
+- Boon System — https://lordofmysteries.wiki.gg/wiki/Boon_System: dones otorgados por existencias divinas sin poción o característica; coste de mantenimiento. El don original de Ifyum no constituye vía convencional ni rango confirmado, conforme al prompt.
+- Volume 2: Faceless — https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless: cronología confirmada 15/10 16ª reunión del Tarot, 16/10 obtención de la carta del Emperador Negro en exposición Roselle; caps. 310–322.
+- Cards of Blasphemy — https://lordofthemysteries.fandom.com/wiki/Cards_of_Blasphemy: corroboración del evento de la carta el 16/10.
+### Coherencia
+- GATE A: APROBADO, fuentes vigentes y contexto recuperados, búsquedas nuevas realizadas antes de redactar; respetada naturaleza de dones y límites de conocimiento. Arthur Whitmore y capilla privada son originales; donación no equivale a conversión ni reconocimiento legal. Gabriel acepta y recibe don como el de Edmund. Mariel aún de visita, sin conocimiento automático de la ordenación en Bayam. El canon sigue independiente.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 0b1221dc9d0e208b99090b4278024f41ca3d91b7; blob resultante dc7278268eeef6b99236d4490ea7b7a43bdbc390; commit a8638a55ac2d270f0bb1dc70cdba7910e1d7a2c4; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior daf50540a0d8a8f92b7031ab61693e1e22edbcca; blob resultante d8e1a205cccff30a9c5c181c99b5c8dc55f59a8a; commit 22d6073b49d15681c13d00ae26ab9d04732df052; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior dc7278268eeef6b99236d4490ea7b7a43bdbc390; blob resultante e0e50a2a8a283838f165c653edcd5c27d1cdb7d7; commit 5b9037c84d70618dee55045b4076b3de1515ad83; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior d8e1a205cccff30a9c5c181c99b5c8dc55f59a8a; blob resultante e645904dfb9d206c41c29d6d4bc68f30a8ed3a92; commit 46eb7bf604f6563db025766101374d78a57a51d5; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica, acciones particulares del jugador no modifican reglas. 01_prompt_original.md inalterado.
+- Incidencia corregida antes de entregar: se eliminó referencia de Mariel al nombre de Gabriel, que todavía no había recibido por el tiempo de tránsito, y se precisó fecha de aceptación; ambas reescrituras verificadas.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
