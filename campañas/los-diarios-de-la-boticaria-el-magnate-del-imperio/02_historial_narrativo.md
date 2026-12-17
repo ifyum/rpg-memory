@@ -354,3 +354,14 @@ La administradora cruzó los brazos. Resultaba evidente que aquella conversació
 **Pairin:** —Eso podéis discutirlo después. Por ahora, me interesa conocer al caballero.
 
 Y, con toda naturalidad, acercó la tetera para servirle otra taza.
+
+
+### El precio del contrato
+
+La anciana administradora fue directamente al asunto.
+
+**Administradora:** —Por cancelar el contrato de Pairin, diez mil taeles de plata, excelencia. También podéis plantear una oferta por Meimei o Joka. Las tres continúan en la Casa Verdigris.
+
+**Pairin:** —Por mí, podemos hablar seriamente de mi retiro.
+
+La anciana esperó la respuesta del gran duque.
