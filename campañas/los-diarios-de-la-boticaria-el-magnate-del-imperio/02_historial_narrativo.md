@@ -673,3 +673,40 @@ Jin Wei entró poco después, con una sonrisa de oreja a oreja.
 Se acomodó frente a su hijo.
 
 **Jin Wei:** —No te preocupes, no he venido a reprenderte. ¡Quería enterarme por ti antes de que tu madre empiece a encargar cunas!
+
+
+### Una confesión entre padre e hijo
+
+**Jin Ifyum:** —Bueno, son hermosas y tienen talento... De hombre a hombre, es que me gustan las mujeres de busto enorme. De esas no hay en la nobleza.
+
+Jin Wei se quedó mirándolo unos segundos antes de estallar en carcajadas.
+
+**Jin Wei:** —¡Por los cielos, hijo! ¡Treinta y seis años! ¡Tu madre lleva años organizando banquetes y presentándote a las hijas de las mejores familias de Li, y resulta que el problema era ese!
+
+Se secó una lágrima de la risa.
+
+**Jin Wei:** —Por tu propio bien, cuando tu madre te pregunte, limítate a mencionar lo del talento.
+
+En aquel momento, Shen anunció que la cena estaba casi preparada.
+
+**Jin Wei:** —Por cierto, tu madre ya ha tenido el privilegio de conocerlas. Yo también quisiera saludarlas.
+
+---
+
+*Durante la cena.*
+
+El antiguo patriarca de los Jin conoció finalmente a Pairin, Meimei y Joka. Su carácter afable hizo que las presentaciones fueran bastante menos ceremoniosas de lo habitual.
+
+**Jin Wei:** —Mi esposa me ha hablado muy bien de vosotras. Me alegra que esta residencia tenga un poco más de vida.
+
+**Pairin:** —Vuestro hijo también parece bastante satisfecho con nuestra compañía.
+
+Jin Wei miró a Ifyum de reojo y tuvo que disimular una nueva carcajada tomando un sorbo de té.
+
+**Meimei:** —¿Sucede algo, señor Jin?
+
+**Jin Wei:** —Nada, nada. Estaba recordando una conversación muy interesante que he tenido con mi hijo.
+
+Después de la cena, el padre se despidió de todos. Meimei permaneció junto a Ifyum mientras Pairin y Joka conversaban con Shen.
+
+**Meimei:** —Ifyum, hay algo que me gustaría proponeros. Ahora que dispongo de tanto tiempo libre, quisiera dedicar una parte del día a enseñar a leer y escribir a quienes trabajan en la residencia, si les interesa aprender. ¿Qué os parece?
