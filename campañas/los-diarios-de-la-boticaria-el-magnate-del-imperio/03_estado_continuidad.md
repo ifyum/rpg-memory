@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 2
+# Estado de continuidad — Turno 3
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -13,3 +13,5 @@
 - Maomao: resolvió incidente de enfermedad de hijos imperiales, fue catadora de Gyokuyou, despedida por repercusiones del caso Fengming y readmitida voluntariamente tras adquirir Jinshi su contrato. Ahora trabaja en su residencia exterior y debe presentarse al examen de doncella de la corte. Primer encuentro original con Ifyum; conoce su apellido, título y comercio medicinal por presentación de Jinshi y pregunta de Gaoshun. No hay romance ni compromiso. Jinshi y Gaoshun reconocen a Ifyum por su posición. Ifyum sabe solamente lo comunicado: Maomao nueva empleada, conocimientos medicinales. Restantes acontecimientos canónicos resumidos son información del lector.
 - Lenguas: lengua de Li, conocimientos extranjeros procedentes de viajes; nombres concretos se fijarán al introducir regiones verificadas.
 - Sin modificaciones autorizadas del prompt. No mezclar otras campañas; imágenes adjuntas no se incorporan como vestuario moderno ni poderes.
+
+- Turno 3: Ifyum solicita a Jinshi trato por nombre personal Ifyum debido a parecido sonoro. Jinshi acepta. Ifyum ha oído rumor del contrato de Maomao; confirma que es la boticaria ya presente. Pregunta por las tres princesas y plantea hipotéticamente qué sucedería si quisiera comprarlas a las tres. Maomao las considera hermanas y aclara que se trataría de liberarlas de sus contratos, con autonomía de cada una. Pairin bailarina enérgica; Meimei culta, poesía y juegos de estrategia; Joka reservada y aficionada a música. Jinshi pregunta motivación. No hay ofertas, contratos, compras ni compromisos; ninguna de las tres ha sido contactada ni conoce interés de Ifyum. Sigue pendiente visita al emperador.
