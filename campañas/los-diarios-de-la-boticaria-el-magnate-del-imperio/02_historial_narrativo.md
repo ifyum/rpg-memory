@@ -245,3 +245,32 @@ Maomao asintió. Conocía demasiado bien a la anciana para imaginar una reacció
 Jinshi se volvió hacia Ifyum, intrigado.
 
 **Jinshi:** —Confieso que tengo curiosidad. ¿Por qué las tres, precisamente? ¿Buscáis sus talentos para vuestra residencia o tenéis alguna otra intención?
+
+
+### Los deseos del gran duque
+
+Ifyum se encogió de hombros, como si la respuesta fuera evidente.
+
+**Jin Ifyum:** —Las quiero para mí. ¿Acaso no puedo desear tener tres mujeres para mí? Son cortesanas, es obvio para qué las quiero. ¡Qué pregunta!
+
+Jinshi soltó una breve carcajada.
+
+**Jinshi:** —No me sorprende vuestro interés por las cortesanas, Ifyum. Me sorprende que hayáis puesto los ojos en las tres princesas a la vez. Siempre habéis tenido gustos… ambiciosos.
+
+**Gaoshun:** —Sin duda, semejante noticia daría bastante de qué hablar en la capital.
+
+Maomao, lejos de escandalizarse, consideró las circunstancias con el pragmatismo de quien había crecido en el Barrio Rojo. Conocía bien a sus hermanas mayores y sabía que no todas buscaban lo mismo.
+
+**Maomao:** —Pairin tiene sus preferencias. Meimei es más diplomática. Y Joka es especialmente exigente con los hombres. Si deseáis tomarlas como concubinas, no esperéis que las tres reaccionen de la misma manera.
+
+**Jinshi:** —Tenéis fortuna y posición suficientes para resultar un pretendiente importante. Otra cosa será cuál de ellas desee abandonar la Casa Verdigris para vivir en vuestra residencia.
+
+En ese momento, un eunuco se acercó e hizo una profunda reverencia.
+
+**Eunuco:** —Excelencia, Su Majestad os espera.
+
+Jinshi apartó sus documentos y sonrió.
+
+**Jinshi:** —Parece que tendremos que aplazar nuestra conversación sobre las tres princesas. Dadle mis saludos a Su Majestad.
+
+Maomao volvió a sus tareas, aunque no olvidó el inesperado interés del gran duque por sus hermanas.
