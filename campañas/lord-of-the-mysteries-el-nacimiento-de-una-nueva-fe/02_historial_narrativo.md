@@ -2325,3 +2325,38 @@ El hombre se inclinó respetuosamente ante el trono.
 **Edmund:** —Si me consideráis digno, quisiera ayudar a vuestra congregación y transmitir estas enseñanzas. Pero decidme, señor… ¿deseáis que vuelva a ejercer el sacerdocio, esta vez en vuestro nombre?
 
 Edmund aguardó la respuesta de Ifyum.
+
+
+---
+
+## 1 de septiembre de 1349 — Santuario de la Transformación
+
+**Ifyum:** —Sí, haz crecer mi iglesia.
+
+Edmund inclinó profundamente la cabeza.
+
+**Edmund:** —Acepto, señor. Dedicaré mis esfuerzos a transmitir vuestras enseñanzas.
+
+Cuando regresó a su cuerpo, encontró a Eleanor esperando junto a la puerta de la sala.
+
+**Edmund:** —He estado ante vuestro dios. Ahora comprendo por qué me trajisteis aquí.
+
+Le pidió papel y tinta. Antes de regresar a su casa junto a Isabel, anotó los seis principios que acababa de conocer.
+
+---
+
+*4 de septiembre de 1349. Iglesia de la Transformación, Backlund.*
+
+Durante los días siguientes, Edmund alternó su trabajo con Beatrice y sus nuevas responsabilidades religiosas. Con la ayuda de Eleanor, organizó una reunión abierta en la sala alquilada.
+
+Elias preparó una copia manuscrita de los principios para colocarla junto al emblema del dragón. Thomas acomodó las sillas. Además de los creyentes habituales, tres vecinos acudieron por curiosidad.
+
+Edmund les habló del conocimiento, la voluntad y la transformación. Escuchó también sus preocupaciones, tal como había hecho durante sus años de sacerdocio.
+
+Al terminar, una de las visitantes se quedó conversando con él. Su marido estaba enfermo y ella quería saber si aquella nueva iglesia podía ofrecerle alguna ayuda. Edmund la escuchó y le ofreció orientación, evitando prometer un milagro que no estaba en su poder realizar.
+
+Esa noche, tras regresar a casa y atender a Isabel, elevó una plegaria.
+
+**Edmund:** —Señor Ifyum, he comenzado a transmitir vuestras enseñanzas. Algunos vienen buscando consuelo; otros, respuestas. ¿Podría aprender a emplear vuestra magia para ayudar a quienes acudan a vuestra iglesia?
+
+La plegaria llegó al Santuario de la Transformación. Edmund ya ejercía como el primer sacerdote de Ifyum, aunque todavía no había recibido de él ninguna facultad sobrenatural.
