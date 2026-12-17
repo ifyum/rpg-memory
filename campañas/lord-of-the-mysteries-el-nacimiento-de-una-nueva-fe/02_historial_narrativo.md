@@ -2094,3 +2094,80 @@ Aquella noche, la mujer elevó su plegaria habitual. Le contó a su dios cómo h
 Por primera vez, los representantes de otra iglesia intentaban establecer, a través de una creyente, una comunicación con Ifyum.
 
 No le estaban ofreciendo reconocimiento ni le habían declarado la guerra. Querían conocer sus intenciones.
+
+
+---
+
+## Capítulo — Una nueva religión entre las antiguas
+
+*26 de agosto de 1349. Santuario de la Transformación.*
+
+Ifyum respondió a la pregunta que Eleanor había transmitido.
+
+**Ifyum:** —Expandir mi religión.
+
+No añadió condiciones ni prometió una alianza a los representantes de la Iglesia de la Diosa de la Noche Eterna.
+
+---
+
+*27 de agosto. Backlund.*
+
+**Eleanor:** —La respuesta de mi señor es que desea expandir su religión.
+
+El investigador dejó la pluma sobre la mesa.
+
+**Investigador:** —Comprendo.
+
+En Loen, las iglesias ortodoxas no eran únicamente instituciones religiosas. También participaban en la administración de los asuntos sobrenaturales del reino. La aparición de una entidad que pretendía establecer una fe propia planteaba un problema mucho mayor que el de una simple asociación de creyentes.
+
+El segundo hombre abrió el expediente de Eleanor.
+
+**Investigador:** —Hay otro asunto pendiente, señorita Whitmore. Habéis adquirido poderes mediante una poción sin pertenecer a una organización reconocida. Necesitamos registrar vuestra condición, conocer vuestra secuencia y comprobar que no presentáis indicios de pérdida de control.
+
+**Eleanor:** —Soy una Vidente. Secuencia nueve.
+
+**Investigador:** —Bien. Os solicitaremos que acudáis a una evaluación. También existe la posibilidad de incorporaros a nuestra organización. Recibiríais formación, remuneración y asistencia si surgiera algún problema relacionado con vuestra poción.
+
+Eleanor negó con suavidad.
+
+**Eleanor:** —Agradezco el ofrecimiento, pero ya tengo un empleo y soy creyente de Ifyum. No deseo cambiar de religión.
+
+**Investigador:** —No era la única posibilidad que íbamos a plantearos.
+
+Le explicó que podían estudiar una modalidad de cooperación externa, siempre que sus superiores la aprobaran. No tendría que abandonar necesariamente su trabajo, pero sí someterse a un seguimiento relacionado con sus facultades y colaborar cuando existieran peligros sobrenaturales.
+
+Eleanor aceptó acudir a la evaluación. No aceptó aún el reclutamiento ni la condición de colaboradora.
+
+---
+
+*28 de agosto. Dependencias de los investigadores.*
+
+La evaluación se llevó a cabo bajo supervisión de un Beyonder experimentado. Eleanor respondió a preguntas acerca de su progresión, su estado y las experiencias que había tenido desde que tomó la poción.
+
+No se observaron indicios manifiestos de pérdida de control durante aquella entrevista. Eso no despejaba todas las preocupaciones de los especialistas, especialmente respecto a la entidad que le había proporcionado la fórmula.
+
+Su condición de Vidente quedó registrada en el expediente. Después le permitieron regresar a casa, a la espera de que sus superiores decidieran cómo proceder.
+
+---
+
+*29 de agosto. Iglesia de la Transformación.*
+
+Gideon permaneció mirando el cartel con el nombre de la iglesia.
+
+**Gideon:** —Nos preguntan quién dirige nuestra congregación, quién responde por los conocimientos que compartimos y quién tiene autoridad para hablar en nombre de nuestro dios.
+
+**Beatrice:** —Y nosotros seguimos respondiendo que no tenemos sacerdote.
+
+**Elias:** —Al menos tenemos un tesorero.
+
+Gideon alzó una ceja.
+
+**Gideon:** —Eso no parece tranquilizarlos demasiado.
+
+Eleanor sonrió brevemente, pero la conversación había puesto de manifiesto una carencia real. Cualquiera de los cinco podía contar la historia de su dios; ninguno había recibido autoridad para representarlo oficialmente.
+
+Esa noche, al elevar su plegaria, Eleanor informó a Ifyum del registro, la evaluación y el ofrecimiento de colaboración. Después presentó una solicitud que los fundadores habían discutido entre ellos.
+
+**Eleanor:** —Señor Ifyum, si nuestra religión ha de crecer, necesitaremos a alguien que pueda representaros y encargarse de sus enseñanzas. ¿Consideráis que ha llegado el momento de designar a nuestro primer sacerdote?
+
+En Backlund, la pequeña congregación seguía abierta. Sin embargo, los Nighthawks habían pasado de investigar los milagros atribuibles a Ifyum a examinar la existencia de una religión que tenía la intención expresa de expandirse.
