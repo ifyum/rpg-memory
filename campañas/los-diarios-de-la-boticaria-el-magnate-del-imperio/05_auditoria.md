@@ -393,3 +393,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 5feb3fe8cf649641f54ee8c849f55c4554ea7343; blob 62fa394f4cfc04d9369a13021927e641286ee931; commit a516b2e4cfe3484f3fc6c926f74626e2949d7935; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior db98d850b1a265354804d6b690b29aedd3d5cdef; blob 802649c473781f4f8067b0b087a36747a06add7f; commit ae6f3be0432d3f3b7a47c94082c5c0b1d74736ac; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 16 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Residencia Jin, despacho y cena, tarde-noche.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 62fa394f4cfc04d9369a13021927e641286ee931
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 802649c473781f4f8067b0b087a36747a06add7f
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 87d836a16208d2b16d83347ebaba8387e61bd29d
+Directorio de campaña comprobado: no existe 00_documento_origen.md.
+Búsqueda efectiva: The Apothecary Diaries three princesses Verdigris House Pairin Meimei Joka beauty talents skills character guide.
+- https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters — confirma posición destacada de las tres cortesanas.
+- https://daddyjim.com/apothecary-diaries/character/Meimei — ficha de Meimei, miembro del trío y figura de hermana mayor para Maomao.
+Coherencia: humor privado entre dos adultos, primera presentación de Jin Wei a las tres residentes, propuesta voluntaria de Meimei como actividad original acorde con su formación y nueva situación. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 62fa394f4cfc04d9369a13021927e641286ee931; blob 0bfccffb2ab862f1a8cac855092a8392c802d909; commit af9d539c66a4f0bc7f2388ea2d0a8a5ed07c2072; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 802649c473781f4f8067b0b087a36747a06add7f; blob ddf49ef92d1cbcd816fb128f3c2aaf2047723fc7; commit 753f8c85bf48dcf3acd88f7ca4994795bd759fcb; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
