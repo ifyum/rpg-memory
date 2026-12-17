@@ -419,3 +419,40 @@ Joka cerró su abanico.
 Las tres comenzaron a organizar sus pertenencias. La anciana dispuso, además, que se enviara una carta a Maomao para comunicarle lo sucedido.
 
 La Casa Verdigris acababa de perder a sus tres figuras más célebres.
+
+
+## Capítulo IV — Las tres princesas de la residencia Jin
+
+**Jin Ifyum:** —Iréis a algo más que conocerla. Ahora viviréis allí.
+
+Pairin sonrió y se volvió hacia sus compañeras.
+
+**Pairin:** —¡Estupendo! No tendré que despedirme de ninguna de vosotras.
+
+**Meimei:** —En ese caso, aceptaré vuestra hospitalidad, excelencia. Me alegra que podamos seguir juntas.
+
+**Joka:** —Espero que tengáis algún lugar tranquilo para tocar música.
+
+Una vez reunidas sus pertenencias, las tres acompañaron a Ifyum a la residencia del clan Jin.
+
+Al cruzar el amplio patio de entrada, contemplaron los jardines, los corredores cubiertos y los estanques que rodeaban los pabellones privados. Shen, la jefa del servicio doméstico, las recibió personalmente.
+
+**Shen:** —Bienvenidas. He dispuesto tres habitaciones en el pabellón del jardín oriental. Vuestras pertenencias serán llevadas allí.
+
+Pairin tomó a Meimei del brazo y comenzó a recorrer las nuevas dependencias con entusiasmo. Joka examinó el jardín, satisfecha con su tranquilidad.
+
+Mientras tanto, Shen se acercó discretamente a Ifyum.
+
+**Shen:** —Mi señor, vuestra madre ha anunciado que vendrá mañana a almorzar. Parece que alguien ya le ha contado que tendréis nuevas residentes.
+
+La mujer mantuvo una expresión impecablemente seria, aunque no pudo disimular del todo su sonrisa.
+
+---
+
+*Residencia de Jinshi, Palacio Exterior.*
+
+Maomao recibió aquella tarde una carta de la Casa Verdigris. Leyó su contenido dos veces antes de dejarla sobre la mesa.
+
+**Maomao:** —¿Las tres?
+
+La boticaria recordó al gran duque que había conocido unos días antes. No había estado bromeando después de todo.
