@@ -190,3 +190,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior dce9e4befdbd3d7547ae750fa1a319a2cdf81d6c; blob 8d3ded86ba881a12a5324b3cb3e4db487e207d1d; commit b5460e59397352a969fe40b3bfc7a94a420719e0; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior 49f5e238a05f76b8ddfb26a98f024df377a8f805; blob 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de; commit f90412b6d43fd89abf7048e704ff4188ffc1f7ec; relectura coincide.
 Persistencia VERIFICADA.
+
+
+## Turno 8 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Misma tarde, Casa Verdigris.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: b22d31b9bb04e0d6b524c637fa12cbcbdcaf3022
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 8d3ded86ba881a12a5324b3cb3e4db487e207d1d
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: bcaea43ea71cbf3c660029165e2854a504904c87
+Búsqueda efectiva: The Apothecary Diaries Verdigris house three princesses Pairin Meimei Joka character guide official courtesans buyout contract episode 21.
+- https://www.anime.com/shows/the-apothecary-diaries/episode-summaries/21-how-to-buy-out-a-contract — resumen secundario confirma rescisión de contratos y las tres cortesanas.
+- https://weekend-anime.jp/en/apothecary-diaries-season1-cour2-recap/ — recapitulación secundaria confirma contexto del contrato de Pairin.
+Coherencia: oferta del jugador y aceptación de rescisión son divergencia original; no se adelanta trama canónica; se registra importe pendiente y movilización por administrador, no se presupone liquidez. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior b22d31b9bb04e0d6b524c637fa12cbcbdcaf3022; blob 76bf2f25391de7d6581351745c2d5835c1b0d71b; commit fe3fcb28c4f4a4f7771196eff74c416076bbffc4; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 8d3ded86ba881a12a5324b3cb3e4db487e207d1d; blob ae282cdf29a71bce6fa3dffdcd2ea48201c37028; commit 37f822c6e95cc5435bf8feb6bc9c9bc69d02b37e; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
