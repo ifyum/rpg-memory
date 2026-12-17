@@ -1894,3 +1894,102 @@ La nueva petición llegó a Ifyum. Su iglesia ya tenía nombre, un primer local 
 | Reconocimiento de otras iglesias | Ninguno |
 
 La enseñanza de la magia todavía no había sido autorizada.
+
+
+---
+
+## Capítulo — El conocimiento reservado
+
+*20 de agosto de 1349. Backlund.*
+
+Eleanor había aprendido que no todas las preguntas necesitaban una respuesta pronunciada.
+
+Aquella noche, todavía preocupada por la petición del visitante, recurrió a su propia capacidad de adivinación y dirigió su consulta a Ifyum.
+
+La respuesta llegó en forma de imágenes.
+
+Vio un templo con las puertas abiertas. En su interior, hombres y mujeres de distintas edades se congregaban ante el emblema del dragón.
+
+Después apareció una segunda estancia. Allí, una figura revestida con las vestiduras de un sacerdote recibió un libro de manos de una silueta divina. Las páginas contenían símbolos arcanos.
+
+La visión terminó.
+
+Ifyum no había pronunciado una sola palabra ni depositado nuevos conocimientos en la mente de Eleanor.
+
+La mujer permaneció pensativa. La distinción entre ambas estancias le pareció significativa: cualquiera podía acudir al templo, pero la enseñanza de la magia estaba destinada al sacerdocio.
+
+---
+
+*21 de agosto. La Iglesia de la Transformación.*
+
+Eleanor compartió su interpretación con los demás fundadores.
+
+**Gideon:** —Entonces, ¿podemos recibir a quienes deseen conocer nuestra fe, pero no enseñarles artes místicas?
+
+**Eleanor:** —Eso es lo que entendí. El conocimiento mágico está reservado a quienes nuestro señor designe como sacerdotes.
+
+**Elias:** —Pero todavía no tenemos ninguno.
+
+**Thomas:** —Entonces tendremos que esperar.
+
+Beatrice asintió. Cuando volvió el visitante, Eleanor le explicó que podía asistir a las reuniones, aunque estas no constituían una escuela de magia.
+
+El hombre pareció decepcionado.
+
+**Visitante:** —Entiendo. Pensé que podría aprender algo semejante a lo que hicisteis.
+
+Se marchó sin comprometerse a regresar.
+
+---
+
+*22 de agosto. Backlund, al finalizar la jornada laboral de Eleanor.*
+
+Dos hombres aguardaban junto a la entrada de la imprenta. Uno de ellos se identificó como investigador de la policía.
+
+**Investigador:** —Señorita Whitmore, estamos revisando el incidente que sufrió vuestro hermano en el establecimiento del señor Ashcombe. ¿Podríais acompañarnos para responder algunas preguntas?
+
+Eleanor reconoció inmediatamente el nombre del anticuario.
+
+La conversación tuvo lugar en una oficina. El investigador tenía ante sí la declaración de Gideon y varias anotaciones relativas al reloj.
+
+**Investigador:** —El señor Ashcombe afirma que fuisteis vos quien encontró la manera de liberar a vuestro hermano. ¿Cómo adquiristeis los conocimientos necesarios?
+
+**Eleanor:** —Recibí orientación de mi dios.
+
+El hombre levantó la vista del expediente.
+
+**Investigador:** —¿Ifyum?
+
+Eleanor asintió.
+
+**Investigador:** —¿También practicáis la adivinación?
+
+**Eleanor:** —Sí.
+
+Los dos investigadores intercambiaron una mirada. Uno de ellos recurrió discretamente a su visión espiritual, pero aquella observación no constituía por sí sola una identificación concluyente de la vía o secuencia de Eleanor.
+
+**Investigador:** —¿Habéis adquirido esas capacidades mediante una poción?
+
+Eleanor vaciló antes de contestar.
+
+**Eleanor:** —Sí.
+
+El investigador añadió una anotación. Ahora tenían el testimonio directo de una Beyonder vinculada a la entidad que estaban investigando.
+
+No la acusaron de haber cometido delito alguno. Sin embargo, le solicitaron una nueva entrevista para esclarecer la naturaleza de su congregación y las enseñanzas que impartía.
+
+---
+
+*Esa misma noche. La residencia de Eleanor.*
+
+Después de contarle a Thomas lo sucedido, Eleanor se retiró a su habitación.
+
+**Eleanor:** —Señor Ifyum, las autoridades conocen vuestro nombre y han descubierto que poseo capacidades sobrenaturales. Quieren saber qué hacemos en nuestra iglesia.
+
+Se quedó unos instantes en silencio.
+
+**Eleanor:** —¿Debemos permitirles conocer nuestro lugar de reunión?
+
+La plegaria alcanzó el Santuario de la Transformación.
+
+Los Nighthawks de Backlund habían comenzado a reunir pruebas sobre la nueva religión. Todavía desconocían la verdadera naturaleza de Ifyum, pero ya disponían de una testigo directamente relacionada con él.
