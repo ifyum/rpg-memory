@@ -390,3 +390,32 @@ Poco después, ambas cortesanas llegaron al salón. Meimei saludó al aristócra
 Meimei se volvió hacia Ifyum, sorprendida.
 
 **Meimei:** —Excelencia, confieso que no esperaba recibir semejante noticia esta tarde.
+
+
+### El acuerdo concluido
+
+Ifyum llamó al sirviente que lo acompañaba.
+
+**Jin Ifyum:** —Avisa a Qiao Wen. Que reúna los trescientos mil taeles y los entregue a la administradora.
+
+**Sirviente:** —Enseguida, excelencia.
+
+Durante los dos días siguientes, Qiao Wen movilizó las reservas de la Casa Jin y cobró créditos comerciales pendientes hasta reunir la suma acordada. La administración se encargó de todo el trámite sin necesidad de que Ifyum interviniera de nuevo.
+
+Consumado el pago, la anciana entregó a las tres princesas los documentos que certificaban la conclusión de sus antiguos contratos.
+
+**Administradora:** —Bien. Nunca imaginé que las tres abandonaríais esta casa al mismo tiempo.
+
+Pairin abrazó a la anciana antes de volverse hacia Ifyum, sonriente.
+
+**Pairin:** —Ahora sí, querido gran duque. Me gustaría conocer vuestra residencia.
+
+**Meimei:** —Si no os importa, quisiera acompañaros.
+
+Joka cerró su abanico.
+
+**Joka:** —Yo también iré a conocerla.
+
+Las tres comenzaron a organizar sus pertenencias. La anciana dispuso, además, que se enviara una carta a Maomao para comunicarle lo sucedido.
+
+La Casa Verdigris acababa de perder a sus tres figuras más célebres.
