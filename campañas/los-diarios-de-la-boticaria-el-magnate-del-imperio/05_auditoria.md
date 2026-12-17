@@ -524,3 +524,30 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior c81478304fc773ed314d3026abb891593caf833a; blob 8e8b32a16047915b421ab08977f8ba2247240926; commit 00d71e04d94e521131eb3dea3e8d861de0413d1f; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior f879da2ebe6ca0b893c983824bebeb73ed999ab5; blob 69509420e1bf1e1f82ebdc67a32ebe83b046a6d2; commit 2fdf112b31a55d964a03f231af74f43bde93303c; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 21 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Residencia Jin, pabellón oriental, tarde.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 8e8b32a16047915b421ab08977f8ba2247240926
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 69509420e1bf1e1f82ebdc67a32ebe83b046a6d2
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: f5bcb2dfb10c3fa1a309ab31e1be322879072d2c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: d035534272efbfd01d21bf7b1309027ef6793df5
+Directorio comprobado, no existe 00_documento_origen.md.
+Búsquedas efectivas: Apothecary Diaries Joka Joka's dream ambition wants to become madam brothel novel Joka desire; Kusuriya no Hitorigoto Joka wants wish future courtesan novel Joka poetry business own brothel; Joka Apothecary Diaries manager in training madam future Verdigris House light novel Joka inheritance; Joka manager Apothecary Diaries wants madam succession; Joka madam take over Apothecary Diaries; Joka dream wish future light novel Apothecary Diaries Joka wants to become independent madam reddit.
+- https://kusuriya.fandom.com/wiki/Joka — ficha indexada confirma que es adulta y su ocupación posterior como aprendiz de administradora; apertura directa no accesible, se empleó extracto indexado.
+- https://kusuriya.fandom.com/wiki/Madam — resultado indexado confirma trayectoria de la administradora y rechazo a ofertas de rescisión.
+- Extractos indexados de novela ligera volumen 13, capítulo A Flower Called Joka: rechazo a depender de una adquisición de contrato, consideración de su futuro. No se abrió copia no oficial.
+Coherencia: continuidad del gesto afectuoso consentido; aspiración de independencia y aprendizaje de gestión adaptada a la campaña, no afirmación de una petición literal de la obra. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 8e8b32a16047915b421ab08977f8ba2247240926; blob 46956354afff2cf1317f464a608b581927bcdf38; commit 26fff74e4b20b754e76df8d8c4bf0fd5699c396a; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 69509420e1bf1e1f82ebdc67a32ebe83b046a6d2; blob dd60bd24ac55ea33d13b804d1158664f71c6e28f; commit 3b4a2b4f790753c3c83d6fa7c04bb927d28ec940; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
