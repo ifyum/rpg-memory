@@ -2784,3 +2784,22 @@ Una nueva plegaria llegó desde Bayam. Gabriel informó de su incorporación y d
 - Bayam: terreno adquirido y 30 libras destinadas a la construcción.
 - Benefactor no creyente: barón Arthur Whitmore.
 - Reservas divinas: desgaste leve por las revelaciones y el mantenimiento de dos dones curativos.
+
+
+---
+
+## Turno 37 — El origen de los dones
+
+*18 de octubre de 1349, Bayam.*
+
+La respuesta de Ifyum llegó mientras Gabriel permanecía en oración.
+
+**Ifyum:** —El don depende de dos cosas: la fe y vuestro propio deseo. Edmund deseaba sanar a su esposa enferma; vos deseabais sanar a los enfermos. Por eso ambos habéis recibido el don de curación.
+
+Gabriel abrió los ojos lentamente. Aquella respuesta aclaraba una cuestión que había estado meditando desde su ordenación.
+
+**Gabriel:** —Comprendo, mi señor. No todos los que os sirven necesitan recibir el mismo don.
+
+El sacerdote tomó su cuaderno y anotó las palabras de Ifyum para recordarlas. No pidió otra facultad. Por ahora, tenía suficientes motivos para aprender a ejercer la que había recibido.
+
+La Iglesia de la Transformación comenzaba así a distinguir la vocación individual de sus sacerdotes del ejercicio de un poder uniforme.
