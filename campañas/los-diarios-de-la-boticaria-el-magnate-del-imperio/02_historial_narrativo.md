@@ -710,3 +710,10 @@ Jin Wei miró a Ifyum de reojo y tuvo que disimular una nueva carcajada tomando 
 Después de la cena, el padre se despidió de todos. Meimei permaneció junto a Ifyum mientras Pairin y Joka conversaban con Shen.
 
 **Meimei:** —Ifyum, hay algo que me gustaría proponeros. Ahora que dispongo de tanto tiempo libre, quisiera dedicar una parte del día a enseñar a leer y escribir a quienes trabajan en la residencia, si les interesa aprender. ¿Qué os parece?
+
+
+### Corrección autorizada al cierre del turno 16
+
+La propuesta de alfabetizar al servicio queda anulada por corrección del jugador; no ocurrió en la continuidad. Se sustituye únicamente aquella intervención final de Meimei por:
+
+**Meimei:** —Ifyum, ¿jugáis al go? Hace días que no disputo una buena partida. Me gustaría jugar con vos.
