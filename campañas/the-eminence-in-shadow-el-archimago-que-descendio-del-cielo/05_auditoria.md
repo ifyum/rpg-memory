@@ -1767,3 +1767,36 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 74af152a59910e4c77bfeda5c3318224b8de83d1; blob resultante 557865c3aacbd3e023a19607fbc8fea8caea8e01; commit 129aa9c2a45dbeabc285b81228dc55aaa69c1ca5; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 106 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, dependencias de Light Garden en Valdrec.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general leída de archivo local de fuentes de proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 90feb0d6f3ae50fb7dd98fa25972442f3a11e0a8
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 557865c3aacbd3e023a19607fbc8fea8caea8e01
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — bb61ea6bcaad4851e9de6260eb6529628cfa3c9d
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Se recuperaron los cinco archivos de campaña, revisando historial 23–27, 53–57, 99–105 y continuidad correspondiente; modificaciones vigentes.
+
+Búsqueda web efectiva:
+- The Eminence in Shadow Cult of Diablos Knights of the Rounds Fenrir Lutheran Zenon beads immortality hierarchy anime. «Fenrir - Chronology», https://the-eminence-in-shadow.fandom.com/wiki/Fenrir/Chronology, confirma quinto asiento y longevidad por perlas; «Cult of Diablos», https://the-eminence-in-shadow.fandom.com/wiki/Cult_of_Diablos, confirma estructura de doce asientos; «Beads of Diablos», https://the-eminence-in-shadow.fandom.com/wiki/Beads_of_Diablos, confirma función fantástica de las perlas; «Zenon Griffey - Chronology», https://the-eminence-in-shadow.fandom.com/wiki/Zenon_Griffey/Chronology, confirma su anterior aspiración a la Mesa Redonda. Deserciones, aprendizaje, rejuvenecimiento y nueva carta son acontecimientos propios de campaña.
+
+GATE A: APROBADO. Lecturas y búsqueda nueva realizadas antes de redactar. Se conserva la interpretación contextual de que el castigo se dirige a quienes no se unieron voluntariamente, no a los discípulos existentes. Sin nuevos dominios de magia, conquistas ni cambios de custodia, sin detalles prácticos de violencia. Se respetan funciones y personalidad de los discípulos.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 90feb0d6f3ae50fb7dd98fa25972442f3a11e0a8; blob resultante 93598c7a61f1e05a95edaaa6fc0afed8e40013e5; commit 4ff224f05f7e8f1d126ff31de7303ef11c279772; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 557865c3aacbd3e023a19607fbc8fea8caea8e01; blob resultante 69852dfdbf36f24361902eb68ebc060b00f758de; commit 575c5080ded504fc177897a3a2816f3c951524a9; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
