@@ -1161,3 +1161,37 @@ GATE A: APROBADO. Normativa y campaña recuperadas, búsqueda web nueva realizad
 - 04_modificaciones.md: no aplica; don individual registrado en continuidad, sin nueva regla general. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 32 — El final de Tingen y la llegada a Backlund
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; narrativa 08–17/09/1349, Tingen, Backlund y Santuario.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: c46345de3fa1119cbc2440f0464db2cff0eccf74
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 003cb8b5e278cf2ea451a264726f1ff43ed94479
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: de29752b49793dd97980c49bb976530ed90f0ba4
+- Carpeta enumerada sin 00_documento_origen.md; se recupera antecedente relevante 22/07 (Dunn comunica nombre Ifyum a Klein), turnos 24 y 27–31, reglas 45–59 y 61–66.
+### Búsqueda web efectiva
+- Lord of Mysteries timeline September 1349 Klein Moretti September 7 1349 Tingen Backlund September 1349 Sherlock Moriarty
+- Lord of Mysteries timeline September 1349 September 9 10 1349 Klein Moretti volume two Backlund Audrey Tarot Club
+- site:lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown "September" "Dunn" "1349" September 1349 Tingen Klein 202 213
+- Lord of Mysteries Volume 1 Clown timeline September 1349 September 9 10 12 13 14 Klein Tingen Dunn exact date chapter 213
+- Lord of Mysteries Xio Derecha East Borough Backlund bounty hunter September 1349 Fors Xio Arbitrator East Borough
+- https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown — cronología: desenlace 09/09, funeral y resurrección de Klein 15/09, partida 16/09.
+- https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless — capítulos 214–221, llegada de Klein 16/09, 12ª reunión del Tarot y ascenso de Audrey 17/09.
+- https://lordofmysteries.wiki.gg/wiki/Xio_Derecha y https://lordofmysteries.wiki.gg/wiki/Xio_Derecha/History — trabajo de cazarrecompensas/mediadora, contactos en Distrito Este, relación con Fors y vínculos previos con Audrey; visita y conversación de 17/09 son acontecimientos originales.
+### Coherencia
+GATE A: APROBADO. Recuperados archivos normativos, continuidad y antecedentes pertinentes. Búsquedas web actuales devuelven cronología explícita y contexto canónico de Xio. Salto pedido por jugador hasta inicio del volumen 2; separación de conocimiento de Ifyum y del lector. Se conserva que Klein ya oyó el nombre en julio, sin identificar aún la congregación. Se establece contacto original plausible de Xio y Fors con las noticias de la iglesia sin alterar sus decisiones canónicas. Expansión, donaciones y renovación de alquiler autónomas registradas con cifras consistentes; sin nuevos dones ni decretos.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior c46345de3fa1119cbc2440f0464db2cff0eccf74; blob resultante 40129c6d9173bff93a3d83e9ab55f87873d766ec; commit 4fc0b939141b65f83b536ee7e4fdf72d180bc6e3; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 003cb8b5e278cf2ea451a264726f1ff43ed94479; blob resultante 3f50f053b74e075585da1003b897b9470b3abe98; commit fd3d177ba38cd18324ebefe86ed28fbb920c4bb0; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; avance narrativo autorizado, sin reglas nuevas. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: herramienta find no pudo abrir páginas wiki.gg; búsqueda específica de septiembre devolvió cronología con fechas, y segunda fuente (Fandom) corroboró los hitos. No se afirma que find tuvo éxito. Sin incidencias de persistencia.
