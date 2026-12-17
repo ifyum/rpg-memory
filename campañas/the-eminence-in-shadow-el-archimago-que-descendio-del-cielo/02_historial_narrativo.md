@@ -4422,3 +4422,27 @@ La elfa contempló sus manos durante unos instantes. Después levantó la mirada
 **Elfa:** —¿Quién… sois?
 
 Todavía parecía tener dificultades para creer que había recuperado su cuerpo. Lutheran aguardó junto al archimago, consciente de que los demás afectados podrían beneficiarse de aquel mismo descubrimiento.
+
+## Turno 109
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Tu salvador y tu amo. ¿Tu nombre?
+
+La elfa abrió ligeramente los labios. Todavía sostenía la manta con ambas manos, contemplando sus dedos como si temiera que aquella transformación pudiera revertirse.
+
+**Elfa:** —Seriel… Me llamo Seriel.
+
+Pronunciar su propio nombre después de tanto tiempo pareció conmoverla. Se secó una lágrima con el dorso de la mano.
+
+**Seriel:** —Creí que jamás recuperaría mi cuerpo. Gracias.
+
+Lutheran consultó sus anotaciones y volvió a observar el maná de la mujer.
+
+**Lutheran:** —Su energía permanece estable, maestro. No observo indicios de que la posesión esté regresando.
+
+Seriel dirigió una mirada inquieta al antiguo investigador antes de volver a fijarse en Ifyum.
+
+**Seriel:** —Cuando decís que sois mi amo… ¿qué esperáis de mí?
+
+Su voz era débil, pero cada palabra resultaba más clara que la anterior. Por primera vez desde que había recuperado la conciencia, podía mantener una conversación.
