@@ -898,3 +898,41 @@ GATE A: APROBADO. Se corrige el término dictado antes de ejecutar y se adopta �
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: turno anterior abortado antes de escrituras, corregido nombre por jugador; nuevas lecturas y búsqueda efectuadas tras corrección. Sin incidencias de persistencia.
+
+
+## Turno 24 — El conocimiento reservado
+- Campaña: Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; 20–22/08/1349, Backlund.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original consultado, reglas 25–33, 39–49, continuidad y diálogos.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 497479c64b8805bd9120426868543bb6abeed0be; historial vigente, declaración de Gideon el 20/07 y pregunta de Eleanor el 20/08.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 1bcf55903b40132822f70842654d1503e3d7af47; estado vigente, creyentes, economía, facultades, investigaciones y plegarias.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 9929a230ad61abacc3384c414eff6b58fa516f30; modificaciones autorizadas, comunicación indirecta y ritmo.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: d6af0f15d10b0d22df08cd48e6884dfa9a1e9cd4; auditoría vigente.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- Lord of the Mysteries Nighthawks device detection Beyonders detect Beyonder spirituality wild Beyonders artifact detector
+- Lord of the Mysteries detect Beyonders Nighthawks can tell if someone is Beyonder spirit vision cannot identify Beyonder
+- site:lordofmysteries.wiki.gg Lord of Mysteries divination dowsing pendulum yes no spiritual intuition Seer
+- site:lordofmysteries.wiki.gg Lord of Mysteries detector supernatural fluctuations alarm Nighthawks artifact
+- "Beyonder" "Spirit Vision" "couldn't tell" Lord of the Mysteries detect
+- Lord of the Mysteries Nighthawks alarm detects beyonder mystical disturbance sealed artifact alarm Backlund
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Spirit_Vision (cap. 32, percepción de cuerpos y auras espirituales); https://lordofmysteries.wiki.gg/wiki/Divination_Art (cap. 126, símbolos e interpretación no infalible); https://lordofmysteries.wiki.gg/wiki/Fool_Pathway/Abilities (Vidente, espiritualidad y adivinación); https://lordofmysteries.wiki.gg/wiki/Nighthawks (división de la Iglesia de la Noche Eterna, investigación bajo cobertura); https://lordofthemysteries.fandom.com/wiki/Nighthawks (equipamiento y acceso a artefactos sellados); https://lordofmysteries.wiki.gg/wiki/Sealed_Artifacts (artefactos con capacidades particulares). No se ha confirmado un dispositivo universal capaz de identificar automáticamente a todos los Beyonders; no se inventa. No se demuestra identificación de vía o secuencia por visión espiritual, se mantiene la incertidumbre. Visión, congregación, interrogatorio y personajes originales son elementos propios de la adaptación.
+
+### Coherencia
+GATE A: APROBADO. Se recuperaron fuentes, índice, prompt, historial, continuidad, modificaciones y auditoría, y se efectuaron búsquedas pertinentes antes de narrar. Se reserva instrucción mágica al sacerdocio por decisión del jugador, sin ordenar a nadie. Respuesta simbólica mediante adivinación de Eleanor, sin voz ni implantación de palabras. Se desarrolla investigación independiente a partir de declaración de Gideon del 20/07; Eleanor admite voluntariamente haber tomado una poción en entrevista, sin identificar secuencia ni vía. No se inventa radar, no se altera cronología canónica ni se resuelve la siguiente decisión divina. Sin cambio económico o de creyentes.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 497479c64b8805bd9120426868543bb6abeed0be; blob resultante 61356e51df66c765cebfeead09d61e75d21c6698; commit 3ad766854c68f462dec74a2984b606078f607ef6; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 1bcf55903b40132822f70842654d1503e3d7af47; blob resultante 36d430a58e01b29460ac301aee54537cc4de5025; commit 2b948996e8516eeb31847d801f2c57c3087937a7; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 9929a230ad61abacc3384c414eff6b58fa516f30; blob resultante c33d02a30fe015577aecbefac6e322834af7f267; commit f33979b70bd3435c588fb55daf605cca8248a9f6; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
+- Incidencias: sin incidencias de persistencia.
