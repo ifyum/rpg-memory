@@ -1011,3 +1011,37 @@ GATE A: APROBADO. Fuentes vigentes, índice, prompt, historial, continuidad, mod
 - 04_modificaciones.md: no aplica; respuesta particular y aplicación de canon existente. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: sin incidencias de persistencia.
+
+
+## Turno 27 — El sacerdote sin congregación
+- Campaña: Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; 29–31/08/1349, Backlund y Santuario.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original: autoridades de conocimiento/magia, plegarias abiertas, elegidos, iniciativa de creyentes, doctrina y sacerdocio.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 6044502cc32d0fd6dfe5fc47cb929ba552c115b2; historial vigente, petición de Eleanor del 29/08 y situación de Beatrice.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 1e83bebb157ab81180a3535784d4289fcbe68b79; estado vigente, economía, creyentes, sacerdocio, registro de Eleanor y plegarias pendientes.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: c33d02a30fe015577aecbefac6e322834af7f267; modificaciones autorizadas, comunicación indirecta, instrucción reservada y ritmo.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 1ba91becff937a6a40ff4f8f2bd37e0df73b10c3; auditoría vigente.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- Lord of Mysteries Backlund East Borough poverty church charity clergy Harvest Church 1349
+- Lord of Mysteries Church of the Evernight Goddess priests clergymen ordinary not all Beyonders Backlund
+- Lord of Mysteries Backlund East Borough relief soup kitchen charitable churches poor 1349
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Backlund (distrito Este populoso y pobre); https://lordofmysteries.wiki.gg/wiki/Church_of_the_Evernight_Goddess (iglesia ortodoxa, valoración del matrimonio y roles familiares); https://lordofmysteries.wiki.gg/wiki/Church_of_the_Evernight_Goddess/List_of_Members (existencia de clero y organización); https://lordofmysteries.wiki.gg/wiki/Harvest_Church (presencia de iglesias con clérigos en Backlund, no se utiliza ese templo en la escena). Edmund, Isabel, historial laboral y súplica son personajes y eventos originales de la campaña; no se presupone que todo sacerdote sea Beyonder ni se atribuye a la Iglesia una política canónica sobre renuncias. No se introduce personaje canónico.
+
+### Coherencia
+GATE A: APROBADO. Se enumeraron y recuperaron fuentes normativas, índice, prompt, historial, continuidad, modificaciones y auditoría; se buscaron fuentes web pertinentes antes de narrar. Se integra instrucción de localizar sacerdote necesitado y atender plegaria abierta simultáneamente a visión de Eleanor, sin interceptar oraciones a otra deidad. Ayuda indirecta mediante encuentro, oferta laboral autónoma de Beatrice sin condición de conversión, sin nuevo gasto eclesiástico ni poderes. Edmund conserva criterio y fe no comprometida, no se designa aún como sacerdote; doctrina pendiente. Se respeta cronología y estado de casos abiertos.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 6044502cc32d0fd6dfe5fc47cb929ba552c115b2; blob resultante d587caa90a78bb69dbab200f2622251888612ffa; commit 22b0ebd0db66a082ddbc260008b9965769e92038; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 1e83bebb157ab81180a3535784d4289fcbe68b79; blob resultante 354439b66ecaebaaa51a8dacf6fc886dc0694232; commit 33784263d9fb3c87f0aea34f962664b9bfbd59fd; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; acción narrativa puntual. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: sin incidencias de persistencia.
