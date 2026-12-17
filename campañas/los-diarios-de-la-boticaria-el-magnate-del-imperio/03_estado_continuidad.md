@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 20
+# Estado de continuidad — Turno 21
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -49,3 +49,5 @@
 - Turno 19: Ifyum acepta partidas de go por gusto mutuo y expresa que no requiere complacencia. Permite a las tres visitar el Barrio Rojo con escolta; Meimei aprecia poder mantener vínculos, Joka solicita discreción y Pairin se alegra. A la mañana siguiente Meimei y Pairin visitan Casa Verdigris con guardias de Jin, Joka permanece en residencia. Meimei ve a Fengxian, antigua maestra, en perspectiva secundaria; Ifyum no recibe información de esa visita particular ni conoce identidad familiar de Fengxian. Pairin conversa con antiguas conocidas; ambas regresan primera hora de tarde. Ningún contrato restaurado, gasto extraordinario ni nueva relación formal. Cronología: tarde del día posterior a la visita de Maomao y cena con Jin Wei.
 
 - Turno 20: Ifyum solicita mimos a Joka. Ella responde con ironía reservada, acepta voluntariamente compañía tranquila y le acaricia el cabello, gesto afectuoso limitado; bromea sobre Pairin. Desarrollo original gradual, no hay intimidad sexual, compromiso formal ni cambio abrupto de personalidad. Misma tarde en pabellón oriental. Sin cambios patrimoniales.
+
+- Turno 21: Ifyum descansa con la cabeza en el regazo de Joka y pregunta por sus deseos y ausencia de la visita. Ella explica que prefirió quedarse y expresa admiración por la independencia de la administradora de Casa Verdigris; solicita aprender administración general de los empleados de la Casa Jin para gestionar sus propios asuntos. Aspiración original adaptada a su trayectoria canónica posterior como aprendiz de administradora y rechazo de depender del matrimonio; no se le atribuye petición textual canónica. Ifyum aún no acepta ni rechaza. No se formaliza relación, puesto, gasto ni compromiso. Misma tarde en pabellón oriental.
