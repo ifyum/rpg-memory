@@ -936,3 +936,39 @@ GATE A: APROBADO. Se recuperaron fuentes, índice, prompt, historial, continuida
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación. Auditoría comprobable por relectura posterior.
 - Incidencias: sin incidencias de persistencia.
+
+
+## Turno 25 — Los primeros visitantes oficiales
+- Campaña: Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; del 22 al 26/08/1349, Backlund y Santuario.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original, incluidas reglas 25–33, 45–50, 56–66, formato.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 61356e51df66c765cebfeead09d61e75d21c6698; historial vigente, preparación de poción, alquiler inicial y entrevista del 22/08.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 36d430a58e01b29460ac301aee54537cc4de5025; estado vigente, tesorería, creyentes, investigaciones y plegaria.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: c33d02a30fe015577aecbefac6e322834af7f267; modificaciones autorizadas, enseñanza reservada y comunicación indirecta.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 14dc76646a6474181a14ae9a4cb4cc72874b4ebd; auditoría vigente.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- site:lordofmysteries.wiki.gg Lord of Mysteries Nighthawks wild Beyonders registration official churches Backlund
+- site:lordofmysteries.wiki.gg Lord of Mysteries Backlund Saint Samuel Cathedral Nighthawks Church Evernight investigating unknown deity
+- site:lordofmysteries.wiki.gg Lord of Mysteries 1349 August Tingen Klein Moretti timeline
+- Lord of the Mysteries Nighthawks Backlund Saint Samuel Cathedral Evernight supernatural investigations undercover
+- Lord of Mysteries wild Beyonders official Beyonders report register Church illegal Beyonder organizations
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Timeline y https://lordofmysteries.wiki.gg/wiki/Volume_1%3A_Clown (cronología: Klein se encuentra en Tingen durante agosto de 1349); https://lordofmysteries.wiki.gg/wiki/Nighthawks (división de la Iglesia de la Noche Eterna, cobertura policial); https://lordofmysteries.wiki.gg/wiki/Beyonder (conocimiento de Beyonders no público y actuación de autoridades para limitar exposición civil). No se halló confirmación de normativa específica aplicable a una nueva congregación como la original de esta campaña, por tanto no se establece ley inventada, reconocimiento, permiso ni prohibición oficial. Los dos primeros términos de búsqueda con site no produjeron resultados pertinentes en la primera consulta; la segunda aportó el contexto institucional. Investigación y diálogo originales, no eventos canónicos.
+
+### Coherencia
+GATE A: APROBADO. Normativa enumerada y recuperada, índice, prompt, historial, continuidad, modificaciones y auditoría recuperados; fuentes web pertinentes consultadas. Autorización expresa de acceso por jugador, sin nombramiento de clero, poderes, nueva doctrina o alianza. Visita y reacciones coherentes con declaraciones previas; reproducción sin investidura no se trata como objeto mágico. Investigadores no conocen a Mariel ni Céleste. Renovación de dos semanas a precio establecido, 12 soli de gasto, saldo £10 13 soli. Nueva pregunta diplomática no respondida. Cronología canónica independiente, sin intervención.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 61356e51df66c765cebfeead09d61e75d21c6698; blob resultante e42a37f9024d72d957d96386d59e371a6d61a94b; commit b4dbdbd726e555b82384aeb9af029a3098c0b1c8; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 36d430a58e01b29460ac301aee54537cc4de5025; blob resultante d7e2721ea7a0c20e5a1bef86bdd18a96e12ee932; commit 0a9c5aa49113686bacdfa0548dcf240f00d17195; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; autorización puntual, no modificación permanente. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: sin incidencias de persistencia.
