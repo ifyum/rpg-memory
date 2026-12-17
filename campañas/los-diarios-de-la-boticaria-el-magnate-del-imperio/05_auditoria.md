@@ -240,3 +240,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 76bf2f25391de7d6581351745c2d5835c1b0d71b; blob 51ef02510faf7047193a398f9ee7c1c829051725; commit 807f593f37de1c8e4cca90c911bf4878f759e3b0; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ae282cdf29a71bce6fa3dffdcd2ea48201c37028; blob fd239a6df3c2561aee7be10313bc616f025e1c15; commit f392ae2371aa3d531fda663dbb7c469a9b63cb85; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 10 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Misma jornada de conclusión de contratos, traslado a residencia Jin.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 51ef02510faf7047193a398f9ee7c1c829051725
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: fd239a6df3c2561aee7be10313bc616f025e1c15
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 110e8e5b29b66d49344c07ab11881ecddfb244af
+Búsqueda efectiva: The Apothecary Diaries Pairin Meimei Joka three princesses personality skills Maomao Crunchyroll character guide.
+- https://www.crunchyroll.com/id/news/guides/2025/6/4/the-apothecary-diaries-characters — guía del distribuidor confirma que son las tres cortesanas de mayor rango y hermanas adoptivas mayores de Maomao.
+- https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters — fuente secundaria confirma carácter maternal de Pairin con Maomao y rasgos de Meimei.
+Coherencia: traslado voluntario y reacción de Maomao vía carta establecida anteriormente; almuerzo anunciado por Lin y habitaciones son elementos originales. No hay cambios patrimoniales cuantificados. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 51ef02510faf7047193a398f9ee7c1c829051725; blob 114d0d023f4fd31a39ea19fc8b584e5703ba03c0; commit 16ad489732982b20e402bb9acdab0c4f371b46a0; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior fd239a6df3c2561aee7be10313bc616f025e1c15; blob 4eb050d2c3fb0bc0b56f96e1d2ac09c9c0c3e00e; commit 920f11b086f316ca58286f56d76444558f08ebf0; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
