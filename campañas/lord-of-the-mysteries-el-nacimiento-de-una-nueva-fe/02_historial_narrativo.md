@@ -2283,3 +2283,45 @@ El antiguo sacerdote juntó las manos e inclinó la cabeza.
 Su plegaria llegó al Santuario de la Transformación.
 
 Ifyum podía responder directamente. Edmund aguardó, sin haber pronunciado todavía ningún voto de fidelidad.
+
+
+---
+
+## 1 de septiembre de 1349 — Santuario de la Transformación
+
+Mientras Edmund permanecía en oración, Ifyum extendió su conciencia a través de la conexión espiritual y atrajo su proyección astral al Santuario, tal como había hecho con Eleanor meses atrás.
+
+En Backlund, su cuerpo permaneció inmóvil ante el emblema del dragón.
+
+Cuando Edmund abrió los ojos, estaba sobre un suelo de piedra pulida. Las columnas se perdían en la penumbra y, al otro lado de la sala, las figuras geométricas que rodeaban el trono divino cambiaban lentamente de forma.
+
+Sobre el trono distinguió una silueta cuya verdadera naturaleza permanecía velada.
+
+El antiguo sacerdote se quedó sin palabras. Había dedicado más de veinte años de su vida al sacerdocio, pero jamás había experimentado una audiencia semejante.
+
+**Edmund:** —¿Sois… Ifyum Hicaruz?
+
+Ante él apareció un pergamino suspendido en el aire. En su superficie se inscribieron las seis enseñanzas que Ifyum había decidido establecer como fundamento de su religión.
+
+### Los seis principios de la Transformación
+
+1. **La transformación.** Ningún ser está condenado a permanecer como nació. Todo individuo tiene la capacidad de superarse.
+2. **La naturaleza de la magia.** La magia no es buena ni mala. Son las decisiones de quien la emplea las que determinan su naturaleza moral.
+3. **La búsqueda del conocimiento.** Cuestionar, investigar y aprender son actos de devoción.
+4. **La responsabilidad del poder.** Cuanto mayor sea el poder adquirido, mayor será la responsabilidad de quien lo posee.
+5. **La voluntad propia.** Una bendición divina es una oportunidad, no un sustituto del esfuerzo personal.
+6. **La superación del miedo.** Lo desconocido no debe ser condenado por ignorancia, sino estudiado con prudencia.
+
+Edmund leyó cada principio detenidamente. Se detuvo especialmente en el tercero y el quinto.
+
+**Edmund:** —Entonces, ¿estudiar y hacer preguntas también son formas de honraros?
+
+Volvió a leer el pergamino. La oportunidad de trabajar que había recibido comenzaba a cobrar un significado distinto para él.
+
+**Edmund:** —Me habéis escuchado cuando necesitaba ayuda, pero no me habéis exigido abandonar a mi esposa ni entregar cuanto poseo.
+
+El hombre se inclinó respetuosamente ante el trono.
+
+**Edmund:** —Si me consideráis digno, quisiera ayudar a vuestra congregación y transmitir estas enseñanzas. Pero decidme, señor… ¿deseáis que vuelva a ejercer el sacerdocio, esta vez en vuestro nombre?
+
+Edmund aguardó la respuesta de Ifyum.
