@@ -2360,3 +2360,56 @@ Esa noche, tras regresar a casa y atender a Isabel, elevó una plegaria.
 **Edmund:** —Señor Ifyum, he comenzado a transmitir vuestras enseñanzas. Algunos vienen buscando consuelo; otros, respuestas. ¿Podría aprender a emplear vuestra magia para ayudar a quienes acudan a vuestra iglesia?
 
 La plegaria llegó al Santuario de la Transformación. Edmund ya ejercía como el primer sacerdote de Ifyum, aunque todavía no había recibido de él ninguna facultad sobrenatural.
+
+
+---
+
+## 4 de septiembre de 1349 — El primer don divino
+
+*Santuario de la Transformación.*
+
+Ifyum atendió la plegaria del sacerdote. A través de la conexión espiritual que los unía, le concedió una facultad de curación vinculada a su autoridad de la Transformación.
+
+Edmund podría reparar tejidos dañados y sanar enfermedades ordinarias mediante aquel poder, aunque necesitaría administrar sus fuerzas. Las dolencias de origen sobrenatural más complejo podrían superar sus capacidades.
+
+No recibió ninguna característica Beyonder ni tuvo que beber una poción.
+
+---
+
+*Residencia de los Hale, Backlund.*
+
+Edmund abrió los ojos. Una tenue luz dorada apareció entre sus manos.
+
+Se quedó contemplándolas durante unos segundos. Entonces volvió la mirada hacia la habitación donde descansaba su esposa.
+
+**Edmund:** —¡Isabel!
+
+**Isabel:** —¿Qué ocurre, querido?
+
+Se sentó junto a ella y le explicó la bendición que acababa de recibir. Isabel, sorprendida, aceptó que intentara ayudarla.
+
+La luz envolvió suavemente a la mujer. Edmund sintió que el don respondía a su voluntad y que su propia energía comenzaba a disminuir.
+
+**Isabel:** —Edmund… Ya no me siento tan débil.
+
+Su marido le tomó la mano. Después de meses de angustia, tuvo que contener las lágrimas.
+
+**Edmund:** —Gracias, señor Ifyum.
+
+---
+
+## 7 de septiembre de 1349 — Backlund
+
+Con el paso de los días, Isabel recuperó las fuerzas que había perdido durante su enfermedad. Aquella mañana pudo levantarse y preparar el desayuno junto a su marido por primera vez en mucho tiempo.
+
+Edmund le contó nuevamente las circunstancias de su encuentro con Eleanor y las enseñanzas de su nuevo dios.
+
+**Isabel:** —Quiero conocer vuestra iglesia. También quiero dar las gracias a quien nos ha ayudado.
+
+Esa tarde, acompañó a Edmund a la reunión. Escuchó los seis principios y, por voluntad propia, se unió a las plegarias de la congregación.
+
+La historia de su recuperación comenzó a circular entre sus vecinos. Dos personas que habían oído hablar de la iglesia acudieron a consultar al sacerdote. Edmund pudo ayudar a una de ellas con una dolencia menor y aconsejó a la otra que regresara después de descansar, pues no quería agotar sus fuerzas.
+
+Mientras tanto, Gideon renovó el alquiler de la sala por una semana más.
+
+La Iglesia de la Transformación contaba ahora con algo que antes no tenía: un sacerdote capaz de realizar personalmente pequeños milagros de curación en nombre de su dios.
