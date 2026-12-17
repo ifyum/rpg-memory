@@ -1133,3 +1133,31 @@ GATE A: APROBADO. Consulta normativa y contexto nuevo recuperados; búsqueda web
 - 04_modificaciones.md: no aplica; designación narrativa y consulta informativa, sin nueva regla. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 31 — El primer don divino
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe; ejecución: 16/12/2026; narrativa 04–07/09/1349, Santuario y Backlund.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 9be00117cf2635777d43ca39ce0f8fc32a61b944
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: ef192c95128cec391e8dde94f3ce9f0bbee1d1a1
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: ef217a4fd98e2d472061bb90fff607657a7d01fe
+- Carpeta enumerada sin 00_documento_origen.md; historial de Edmund e Isabel, turnos 27–30; reglas del prompt 14–19 y 34–39.
+### Búsqueda web efectiva
+- Lord of Mysteries Beyonder healing powers Doctor Apothecary Priest boon healing Circle of Inevitability
+- https://lordofmysteries.wiki.gg/wiki/Boon — Boon System: una entidad superior concede poderes sin pociones ni características; su mantenimiento puede suponer una carga. El don propio de Ifyum es original, conforme a sus autoridades, no una nueva vía o característica canónica.
+### Coherencia
+GATE A: APROBADO. Normativa y campaña recuperadas, búsqueda web nueva realizada. Se ejecuta la concesión expresamente autorizada y la finalidad de sanar a Isabel, sin imponer conversión ni decretos. Isabel acepta, experimenta recuperación y posteriormente se une voluntariamente; límites de energía y complejidad conservados según prompt. Salud previa no especificada, sin inventar diagnóstico. Renovación de alquiler a coste establecido; visitantes no se cuentan como fieles hasta confirmación.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 9be00117cf2635777d43ca39ce0f8fc32a61b944; blob resultante c46345de3fa1119cbc2440f0464db2cff0eccf74; commit 6804b058d28406dfe01f14889a87c257b1760250; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior ef192c95128cec391e8dde94f3ce9f0bbee1d1a1; blob resultante 003cb8b5e278cf2ea451a264726f1ff43ed94479; commit 4ab1c5e0354972a9a08713307269e928edad6c7b; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; don individual registrado en continuidad, sin nueva regla general. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
