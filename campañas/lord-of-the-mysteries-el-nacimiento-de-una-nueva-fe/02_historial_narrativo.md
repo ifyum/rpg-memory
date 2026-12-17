@@ -1993,3 +1993,104 @@ Se quedó unos instantes en silencio.
 La plegaria alcanzó el Santuario de la Transformación.
 
 Los Nighthawks de Backlund habían comenzado a reunir pruebas sobre la nueva religión. Todavía desconocían la verdadera naturaleza de Ifyum, pero ya disponían de una testigo directamente relacionada con él.
+
+
+---
+
+## Capítulo — Los primeros visitantes oficiales
+
+*22 de agosto de 1349. Santuario de la Transformación.*
+
+Ifyum escuchó la inquietud de Eleanor.
+
+**Ifyum:** —Dejadles.
+
+No era necesario manifestarse. A través de una breve imagen de las puertas abiertas de la iglesia, Eleanor recibió la aprobación que buscaba.
+
+---
+
+*23 de agosto. Distrito Este de Backlund.*
+
+Cuando los dos investigadores llegaron a la dirección que Eleanor les había proporcionado, encontraron una habitación alquilada, cinco creyentes y una docena de sillas de segunda mano.
+
+Sobre la pared presidía el emblema de Ifyum, acompañado de un cartel: **Iglesia de la Transformación**.
+
+**Investigador:** —¿Aquí se reúne toda vuestra congregación?
+
+**Gideon:** —Por ahora, sí. Aunque esperamos que en algún momento las sillas empiecen a faltarnos.
+
+Beatrice disimuló una sonrisa.
+
+El investigador observó el emblema. Su compañero examinó la estancia con atención, pero no encontró en aquella reproducción corriente una manifestación sobrenatural evidente.
+
+**Investigador:** —Señorita Whitmore, ¿cuántas personas han recibido poderes de vuestro dios?
+
+**Eleanor:** —Que yo sepa, soy la única aquí que ha tomado una poción.
+
+**Investigador:** —¿Os enseñó él a prepararla?
+
+**Eleanor:** —Sí. Necesitaba encontrar a mi hermano.
+
+Thomas, sentado junto a ella, intervino.
+
+**Thomas:** —Y lo consiguió. Si quieren saber si me hizo algún daño, les aseguro que estoy mucho mejor que cuando todavía estaba desaparecido.
+
+El investigador anotó la respuesta.
+
+**Investigador:** —¿Y ahora pretendéis enseñar esas mismas habilidades a cualquiera que venga?
+
+**Eleanor:** —No. Nuestro señor ha reservado la enseñanza de la magia al sacerdocio.
+
+**Investigador:** —¿Quién es vuestro sacerdote?
+
+Se produjo una pausa.
+
+**Gideon:** —Todavía no tenemos.
+
+Por primera vez, uno de los visitantes pareció verdaderamente desconcertado. Habían encontrado una congregación que afirmaba recibir ayuda de una entidad sobrenatural, pero que todavía no tenía ni siquiera un sacerdote.
+
+Examinaron los documentos que Gideon accedió a enseñarles y solicitaron una de las hojas impresas con el emblema. No había en ellas promesas de poderes, instrucciones para preparar pociones ni exigencias de pago a los visitantes.
+
+Antes de marcharse, el investigador se dirigió a Eleanor.
+
+**Investigador:** —No confundáis nuestra visita con un reconocimiento oficial. Hay muchas entidades capaces de responder a plegarias, y no todas desean el bienestar de quienes las veneran.
+
+**Eleanor:** —Lo comprendo. Pero yo también sé quién me ayudó cuando nadie encontraba a Thomas.
+
+El hombre no discutió ese último punto.
+
+---
+
+*24 de agosto. Backlund.*
+
+Gideon renovó el alquiler de la sala por otras dos semanas, pagando doce soli del fondo común. Los cinco creyentes continuaron reuniéndose, aunque Eleanor les pidió prudencia a la hora de hablar de asuntos sobrenaturales con los visitantes.
+
+Margaret, su madre, se mostró preocupada cuando supo de la visita.
+
+**Margaret:** —Primero desaparece Thomas y ahora vienen investigadores a preguntar por ti.
+
+**Eleanor:** —No me han detenido, mamá. Solo quieren saber qué hacemos.
+
+**Margaret:** —Espero que siga siendo así.
+
+Eleanor le tomó la mano. No le hizo promesas acerca de lo que las autoridades decidirían.
+
+---
+
+*26 de agosto. La pequeña iglesia.*
+
+Los investigadores regresaron, esta vez con una solicitud concreta.
+
+**Investigador:** —Hemos comunicado a nuestros superiores cuanto hemos averiguado. Nos gustaría transmitir una pregunta a esa entidad, sin que vos tengáis que realizar ninguna demostración peligrosa ni pronunciar una invocación desconocida en nuestra presencia.
+
+**Eleanor:** —¿Qué pregunta?
+
+**Investigador:** —¿Qué pretende Ifyum al establecer una religión en el Reino de Loen?
+
+Eleanor aceptó transmitirla, pero no garantizó que obtuvieran una respuesta.
+
+Aquella noche, la mujer elevó su plegaria habitual. Le contó a su dios cómo había transcurrido la visita y reprodujo la pregunta de las autoridades.
+
+Por primera vez, los representantes de otra iglesia intentaban establecer, a través de una creyente, una comunicación con Ifyum.
+
+No le estaban ofreciendo reconocimiento ni le habían declarado la guerra. Querían conocer sus intenciones.
