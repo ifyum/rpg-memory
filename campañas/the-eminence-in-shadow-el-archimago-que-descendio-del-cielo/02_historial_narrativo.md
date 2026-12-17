@@ -4356,3 +4356,37 @@ Fenrir miró el sello de la carta con una sonrisa burlona.
 Se volvió hacia Ifyum.
 
 **Fenrir:** —Maestro, permitidme comunicarles personalmente que ya no reconozco su autoridad. Quiero ver sus caras cuando comprendan que el quinto asiento de la Mesa Redonda ha dejado de pertenecerles.
+
+## Turno 107
+
+### Día 42 — Valdrec, dependencias de Light Garden
+
+Ifyum concedió a Fenrir el permiso que solicitaba.
+
+**Fenrir:** —Excelente. Llevaba mucho tiempo deseando tener esta conversación.
+
+El antiguo quinto asiento se despidió con una sonrisa, decidido a comunicar su ruptura con la Mesa Redonda personalmente.
+
+Antes de que terminara la reunión, Ifyum se volvió hacia Lutheran.
+
+**Ifyum:** —Por cierto, los sujetos de los experimentos que aún tenemos en prisión, ¿siguen allí? ¿Hay algunos que estén, ya sabéis, convertidos en esas masas asquerosas? Quisiera verlos.
+
+**Lutheran:** —Sí, maestro. Permanecen en las antiguas instalaciones del Culto que quedaron bajo nuestra autoridad. Los experimentos se suspendieron siguiendo vuestras órdenes, pero varios casos presentan una posesión muy avanzada.
+
+### Poco después — Antigua instalación del Culto, Midgar
+
+Lutheran acompañó a Ifyum hasta las dependencias donde se encontraban aquellos pacientes.
+
+En una de las estancias había una figura amorfa, oscura e irregular, apenas reconocible como un ser humanoide. Una tenue vibración de maná recorría su superficie.
+
+**Lutheran:** —Según los registros, era una elfa adulta antes de que su condición se agravara. Sigue viva, aunque apenas responde a lo que ocurre a su alrededor.
+
+Consultó el registro que había solicitado al llegar.
+
+**Lutheran:** —Tenemos otros casos parecidos. Algunos conservan su apariencia original; otros han llegado a un estado como este.
+
+La masa se estremeció ligeramente. Lutheran levantó la mirada hacia su maestro.
+
+**Lutheran:** —Recordando vuestra primera lección sobre la sobrecarga de maná, me pregunto si vuestra magia de purificación podría revertir un caso tan avanzado.
+
+Ifyum tenía ante sí a una de las personas afectadas por la posesión demoníaca. Todavía no había aplicado ningún hechizo.
