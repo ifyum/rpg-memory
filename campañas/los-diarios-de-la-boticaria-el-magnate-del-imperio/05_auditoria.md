@@ -163,3 +163,30 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 808b89b80246f4dc3d3792c3e7b97021c6c9e903; blob 93b306e533b1567712684ca673a2df8796dac62d; commit 21c0a36c1634a423a41a4638a9fde13452ba0927; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 9b26f97ecb9d6dd43272c12caf5263f51f9314d1; blob dce9e4befdbd3d7547ae750fa1a319a2cdf81d6c; commit 09d6b07f41f2ae60fe253c07af840a93ddb242df; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 7 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Misma tarde, Casa Verdigris.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 93b306e533b1567712684ca673a2df8796dac62d
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: dce9e4befdbd3d7547ae750fa1a319a2cdf81d6c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 49f5e238a05f76b8ddfb26a98f024df377a8f805
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 2968c5a18e89091133785c88a019d561855241e5
+Búsquedas pertinentes: Apothecary Diaries Pairin buyout price 10000 silver Lihaku novel courtesan contract Verdigris; site:kusuriyanohitorigoto.jp 21 身請け 白鈴 李白 薬屋 1期; Apothecary Diaries episode 21 Pairin ten thousand silver buyout recap price.
+- https://kusuriyanohitorigoto.jp/season1/episodes/21.html — sinopsis oficial confirma que el rescate de contrato de Pairin es canónico, sin fijar cifra.
+- https://sobrief.com/books/the-apothecary-diaries-light-novel-5 — resumen secundario corrobora importe aproximado 10.000 unidades de plata.
+- https://fliphtml5.com/xpyiz/iecw/Kusuriya_no_Hitorigoto_Volume_2/158/ — resultado indexado confirma conversación sobre rescisión y variabilidad de precio; no se verificó equivalencia monetaria exacta.
+Coherencia: cifra de 10.000 taeles adaptada a contabilidad propia de campaña, no equivalencia canónica confirmada. Sin pago ni compromiso. Se aplica corrección de ritmo. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 93b306e533b1567712684ca673a2df8796dac62d; blob b22d31b9bb04e0d6b524c637fa12cbcbdcaf3022; commit bc4fe0383f6a7626e9cafda91e2f7ed43cefd4f4; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior dce9e4befdbd3d7547ae750fa1a319a2cdf81d6c; blob 8d3ded86ba881a12a5324b3cb3e4db487e207d1d; commit b5460e59397352a969fe40b3bfc7a94a420719e0; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior 49f5e238a05f76b8ddfb26a98f024df377a8f805; blob 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de; commit f90412b6d43fd89abf7048e704ff4188ffc1f7ec; relectura coincide.
+Persistencia VERIFICADA.
