@@ -2692,3 +2692,95 @@ Gabriel todavía no había sido ordenado en la Iglesia de la Transformación. Si
 - Tesorería de Backlund: 23 libras y 10 soli.
 - Fondo de construcción de Bayam: 30 libras, además del terreno adquirido.
 - Influencia espiritual: creciente mediante la consolidación de nuevas anclas.
+
+
+---
+
+# Capítulo 36 — El sacerdote y el aristócrata incrédulo
+
+*11–18 de octubre de 1349, Quinta Época.*
+
+## Bayam — La respuesta de un dios
+
+Gabriel Voss todavía permanecía inclinado sobre su mesa cuando la luz de la lámpara desapareció de su vista.
+
+Una niebla espesa se extendió ante él. En medio de aquella inmensidad se alzaba un trono gigantesco, ocupado por una figura cuya apariencia no conseguía distinguir. Detrás del asiento aparecía el emblema de un dragón.
+
+**Ifyum:** —Gabriel Voss, he escuchado vuestra plegaria. En las afueras de Bayam se está levantando mi iglesia. Buscad a la familia de Mariel. Ellos os mostrarán el lugar.
+
+Ante Gabriel aparecieron la parcela y el trazado de sus futuros cimientos. Ifyum le comunicó los seis principios de la Transformación: la superación personal, la naturaleza de la magia, la búsqueda del conocimiento, la responsabilidad del poder, la voluntad propia y la prudencia ante lo desconocido.
+
+**Ifyum:** —Si os convertís en sacerdote de mi Iglesia de la Transformación, os concederé el don de sanar.
+
+Gabriel levantó lentamente la cabeza.
+
+**Gabriel:** —¿Podré ayudar a los enfermos, incluso a quienes no puedan ofrecerme nada?
+
+La visión se desvaneció. Durante la mañana siguiente, el antiguo sacerdote visitó la parcela y habló con la madre de Mariel. Todo cuanto había visto coincidía con la realidad. Escuchó también a los otros creyentes y conoció su pequeña escuela.
+
+Dos noches después, volvió a orar. Esta vez no dirigió sus palabras a una deidad desconocida.
+
+**Gabriel:** —Señor Ifyum, acepto. Consagraré mi vida a vuestra iglesia.
+
+En cumplimiento de su promesa, Ifyum estableció la conexión espiritual que le permitía ejercer el mismo don curativo que Edmund. Gabriel no necesitó beber una poción ni adquirió automáticamente una Secuencia. Su facultad, sostenida por la autoridad divina de la Transformación, podía sanar enfermedades y heridas ordinarias.
+
+Así quedó establecido el segundo sacerdote de la iglesia.
+
+## Backlund — Un hombre que no rezaba
+
+Ifyum dirigió entonces su atención a los barrios acomodados de Backlund. No buscaba una plegaria, sino a alguien que tuviera dinero de sobra y escaso interés por la religión.
+
+Entre los aristócratas del distrito Oeste encontró al barón Arthur Whitmore, de cincuenta y seis años, propietario de inmuebles y accionista de varias compañías comerciales. Asistía ocasionalmente a ceremonias por conveniencia social, pero consideraba que los sacerdotes tenían demasiada influencia sobre la nobleza.
+
+Una noche, mientras el barón dormía, Ifyum proyectó una visión del gigantesco trono entre las nieblas.
+
+**Ifyum:** —Arthur Whitmore, buscad a mi sacerdote, Edmund Hale. Encontraréis su congregación a través de Gideon Ashcombe, el anticuario de la calle de los Caldereros. Debéis donarles una iglesia.
+
+Al despertar, Whitmore se quedó contemplando el techo.
+
+**Arthur:** —Magnífico. Ahora hasta en mis sueños me solicitan donaciones.
+
+Su escepticismo no desapareció. Sin embargo, intrigado por la precisión de los nombres, decidió comprobar personalmente si existían aquellas personas.
+
+El 14 de octubre, su carruaje se detuvo frente al establecimiento de Gideon. El anticuario lo condujo hasta la sala donde Edmund atendía a los fieles.
+
+El barón presenció cómo el sacerdote restauraba una lesión en la mano de un trabajador. Después conoció a Mariel y escuchó el relato de la futura iglesia de Bayam.
+
+**Arthur:** —No sé si vuestro dios es realmente un dios. Pero lo que acabo de ver merece más consideración que muchos sermones que he escuchado.
+
+Recordó entonces una propiedad familiar: una pequeña capilla privada que su difunta tía había mandado construir cerca del distrito de Cherwood. Nunca había sido consagrada y llevaba años sin utilizarse.
+
+**Arthur:** —Tengo un edificio que os servirá. No pienso convertirme por un sueño, padre Hale, pero tampoco veo razón para dejar que un inmueble vacío continúe deteriorándose.
+
+## 18 de octubre — La primera iglesia
+
+Whitmore formalizó la donación de la capilla y su terreno. Como la congregación todavía carecía de reconocimiento institucional, Gideon recibió el inmueble en su propio nombre, comprometiéndose por escrito a destinarlo a la Iglesia de la Transformación.
+
+Edmund, Isabel y Mariel visitaron el lugar: una construcción de piedra, con un salón capaz de recibir unas ochenta personas, una pequeña sacristía y dos habitaciones anexas. Hacían falta limpieza y reparaciones menores, pero el edificio ya estaba construido.
+
+Mariel contempló el espacio con una sonrisa.
+
+**Mariel:** —Cuando regrese a Bayam, Gabriel tendrá mucho que aprender de lo que habéis conseguido aquí.
+
+**Edmund:** —Y nosotros de lo que estáis construyendo allí.
+
+Durante aquellos días, seis nuevos fieles se incorporaron en Backlund y tres en Bayam, incluido Gabriel. La contribución del barón no se contó como conversión. Gideon renovó el alquiler de la sala por última vez mientras acondicionaban el inmueble.
+
+### Mientras tanto, en el canon
+
+El 15 de octubre, Klein celebró la decimosexta reunión del Club del Tarot. Al día siguiente obtuvo la carta del Emperador Negro durante la exposición dedicada a Roselle. El desarrollo de estos acontecimientos siguió su curso, independientemente de la expansión de Ifyum.
+
+### Santuario de la Transformación
+
+Una nueva plegaria llegó desde Bayam. Gabriel informó de su incorporación y de los preparativos de la construcción.
+
+**Gabriel:** —Mi señor, ahora que puedo ayudar a los enfermos, deseo haceros una pregunta. ¿Deberían todos vuestros sacerdotes recibir la misma facultad o existen otros dones que podamos aprender a ejercer?
+
+**Estado de la Iglesia de la Transformación**
+
+- Creyentes: 46 (36 en la congregación de Backlund y 10 en la de Bayam, incluida Mariel, de visita).
+- Sacerdotes: Edmund Hale y Gabriel Voss; ambos poseen el don de curación.
+- Backlund: una capilla donada, pendiente de acondicionamiento, y una tesorería de 26 libras y 12 soli.
+- Bayam: terreno adquirido y 30 libras destinadas a la construcción.
+- Benefactor no creyente: barón Arthur Whitmore.
+- Reservas divinas: desgaste leve por las revelaciones y el mantenimiento de dos dones curativos.
