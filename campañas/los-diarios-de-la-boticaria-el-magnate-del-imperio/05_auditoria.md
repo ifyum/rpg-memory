@@ -85,3 +85,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 821092fe1bcdcef894cfd1537d5ef491775dfce6; blob 28c87a60b948fc04c6b13598e211ea74e1dd35d7; commit 22978650738a0a56173f89e9547845a5d67ba5bc; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 48cf7c9e9733c88c054f9f151d1fd8f81063563e; blob 576a2d2861301e4ef664d15620f544ac380014c5; commit 22d154dfc3fefb5ad38633b60c7d5458cbefbe50; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+## Turno 4 — 2026-12-17 (America/Santiago)
+Misma mañana, Palacio Exterior, episodio 13. El jugador aclara intención íntima adulta y pide evitar preguntas redundantes, respetando ambientación.
+Fuentes normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto leído:
+- README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- 01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- 02_historial_narrativo.md: 28c87a60b948fc04c6b13598e211ea74e1dd35d7
+- 03_estado_continuidad.md: 576a2d2861301e4ef664d15620f544ac380014c5
+- 04_modificaciones.md: e9ea20b08337fc67744f0e498da8046de07f22a1
+- 05_auditoria.md: 16aba589e3a116e4234e8b250b890b807f720370
+Búsqueda nueva: The Apothecary Diaries Pairin Meimei Joka three princesses Verdigris House Maomao character Crunchyroll; site:kusuriyanohitorigoto.jp/season1/episodes/21.html 身請け 白鈴.
+- https://www.crunchyroll.com/id/news/guides/2025/6/4/the-apothecary-diaries-characters — tres cortesanas principales y vínculo familiar con Maomao.
+- https://www.crunchyroll.com/pl/news/features/2025/3/8/apothecary-diaries-explores-female-relationships — pragmatismo adquirido en el Barrio Rojo y relación con hermanas.
+- https://kusuriyanohitorigoto.jp/season1/episodes/21.html — contexto canónico de interés en retiro de cortesana; episodio posterior, no se adelanta su acontecimiento.
+Coherencia: diálogo original, interés adulto reconocido sin imponer relaciones o compromisos. Cita imperial pendiente desde turno anterior continúa. GATE A: APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 28c87a60b948fc04c6b13598e211ea74e1dd35d7; blob a1a4e37318dc352e0b0fac2dabeb6b3ec9318963; commit 6e5f23ffa2f4427476aed2c7e0b0a309579c3d6f; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 576a2d2861301e4ef664d15620f544ac380014c5; blob 48403cf13beb153a987da60d31d1095a8c5167b4; commit c092059567d7ee00cd1931748df9486439457cf5; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior e9ea20b08337fc67744f0e498da8046de07f22a1; blob 49f5e238a05f76b8ddfb26a98f024df377a8f805; commit 80b5d5ea5263a70ce2db7964df4c06f99c831f08; relectura coincide.
+Persistencia VERIFICADA.
