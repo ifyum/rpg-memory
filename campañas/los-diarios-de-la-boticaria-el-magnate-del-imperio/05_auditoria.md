@@ -317,3 +317,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior f201e170ad98885c70b9e0cdcc76b74ee5d0a6b9; blob d555367cb7b8f35f411b1bbb0a279eb32110f871; commit 3b04264d3563952509ea66565946461eb997caf7; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior b406395b29be1546615db3a9392f0cf579d9038c; blob ac43e276f2801769e8fcd4aa53c78b202db24876; commit 576332f1386e23f41cafff513b6c51679720d18a; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 13 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Jardín, velada y siguiente mañana, residencia Jin.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: d555367cb7b8f35f411b1bbb0a279eb32110f871
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: ac43e276f2801769e8fcd4aa53c78b202db24876
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: b0669dfaf155bdd9d098b5150af92ae0dc2a9ba1
+Búsqueda efectiva: The Apothecary Diaries Pairin prince charming mother Maomao preference muscular men light novel Pairin personality.
+- https://daddyjim.com/apothecary-diaries/character/Pairin — fuente secundaria confirma carácter apasionado, aspiración romántica y cuidado de Maomao de bebé.
+- https://anibase.net/en/character/mRqYl/Pairin — fuente secundaria confirma carácter desenvuelto e instinto maternal.
+Coherencia: iniciativa romántica privada de Pairin adapta petición explícita del jugador y personalidad; voluntad mutua, elipsis, sin embarazo ni compromiso impuesto. Visita de Maomao en fecha acordada. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior d555367cb7b8f35f411b1bbb0a279eb32110f871; blob c771509276c9cb1d4f0299d353a2eb13e9bda3e8; commit dae200016b4079540a0ae3012ed0308f93782294; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ac43e276f2801769e8fcd4aa53c78b202db24876; blob 0a789d60254aa90f7c52ed092e01bb0d9b885ae4; commit adf2b4a8db932fb89dfa8cafb2dbf614fe23def6; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
