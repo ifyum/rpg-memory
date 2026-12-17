@@ -1732,3 +1732,38 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 0da1eb8534a067e687a31f4bb9ac911f8e00f5cc; blob resultante 74af152a59910e4c77bfeda5c3318224b8de83d1; commit b682090efaadb9b6e4360d627ad9b004908744f3; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 105 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42; despacho de Mitsugoshi y escena independiente de Shadow Garden posterior en la misma jornada.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general leída de archivo local de fuentes de proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 857bda3caa9b22459ea6470150f68e9f5dbe99ff
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 74af152a59910e4c77bfeda5c3318224b8de83d1
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 786b50d064b0504cb63d06d7da425d3be96895a0
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados prompt vigente, historial 99–104, estado, modificaciones y auditoría. Revisado informe anterior de Alpha y Beta y conocimiento de alias Light (turno 24).
+
+Búsqueda web efectiva:
+- The Eminence in Shadow Alpha Shadow Garden leader Gamma loyalty victims demon possession Alpha character personality. «Alpha - Chronology», https://the-eminence-in-shadow.fandom.com/wiki/Alpha/Chronology y «Alpha - Relationships», https://the-eminence-in-shadow.fandom.com/wiki/Alpha/Relationships, corroboran liderazgo de Alpha, propósito de rescate y papel administrativo de Gamma.
+- site:shadow-garden.jp/2nd/story ガンマ 自信満々 侵入者 ミツゴシ; The Eminence in Shadow Gamma personality fights intruders episode 5 season 2 clumsy loyal confident. Página oficial del anime, https://www.shadow-garden.jp/2nd/story/, confirma que Gamma se ofrece a enfrentar a los intrusos de Mitsugoshi pese a preocupación de Alpha, corroborando su falta de pacifismo. «List of The Eminence in Shadow episodes», https://en.wikipedia.org/wiki/List_of_The_Eminence_in_Shadow_episodes, como referencia complementaria.
+Se responde a la observación de jugador sobre la caracterización de Gamma: su prudencia ante Light es circunstancial, no pacifismo. Reacción y diálogo de Gamma y Alpha son originales. No se establece romance.
+
+GATE A: APROBADO. Fuentes y contexto recuperados, búsquedas web realizadas, diálogo del jugador integrado y decisiones del protagonista reservadas. Alpha conoce ahora el informe de Gamma, no identidades secretas de Rounds. No se narra acción posterior de Ifyum ni operación, combate, liberación o negociación.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 857bda3caa9b22459ea6470150f68e9f5dbe99ff; blob resultante 90feb0d6f3ae50fb7dd98fa25972442f3a11e0a8; commit a2d8a1fd59315081839a8972aa7b8ae3a152a0a4; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 74af152a59910e4c77bfeda5c3318224b8de83d1; blob resultante 557865c3aacbd3e023a19607fbc8fea8caea8e01; commit 129aa9c2a45dbeabc285b81228dc55aaa69c1ca5; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
