@@ -746,3 +746,34 @@ En la Casa Verdigris, el go había formado parte de su oficio. Aquella noche, en
 Recogió las piedras con una sonrisa.
 
 **Meimei:** —¿Sabéis? Me gustaría que convirtiéramos esto en una costumbre. Y, si vuestro padre vuelve a visitarnos, también quisiera enfrentarme a él.
+
+
+### Una nueva libertad
+
+**Jin Ifyum:** —Lo haré si lo hacéis por gusto. No tenéis que complacerme. También podéis visitar el Barrio Rojo si lo deseáis, pero comprenderéis que no podéis ir sin escolta, ¿no?
+
+Meimei sonrió.
+
+**Meimei:** —Acabo de derrotaros, Ifyum. Os aseguro que no estaba intentando complaceros.
+
+Joka dejó escapar una risita, y Pairin se acomodó junto a ellas.
+
+**Meimei:** —Y os agradezco lo del Barrio Rojo. Todavía hay personas muy queridas para mí en la Casa Verdigris. Me gustaría visitarlas de vez en cuando.
+
+**Joka:** —Una escolta discreta me parece razonable. No quisiera atravesar todo el barrio llamando la atención.
+
+**Pairin:** —¡Por una vez podremos entrar en la Casa Verdigris sin preocuparnos por los clientes!
+
+---
+
+*A la mañana siguiente.*
+
+Meimei y Pairin salieron juntas hacia su antigua residencia, acompañadas por guardias de la Casa Jin. Joka prefirió quedarse aquella mañana.
+
+En la Casa Verdigris, las aprendices recibieron con alegría a las dos antiguas princesas. Incluso la administradora, pese a sus habituales protestas, mandó servirles té.
+
+Meimei aprovechó la visita para pasar un rato con Fengxian, su antigua maestra. Pairin, por su parte, se entretuvo conversando con las jóvenes que conocía desde hacía años.
+
+Ninguna de las dos tenía que regresar a sus antiguas obligaciones. Cuando llegó el momento de despedirse, prometieron volver a visitarlas.
+
+Mientras tanto, en la residencia Jin, Ifyum continuó con sus asuntos habituales. Las dos mujeres regresaron a primera hora de la tarde, satisfechas de haber podido reencontrarse con sus conocidos.
