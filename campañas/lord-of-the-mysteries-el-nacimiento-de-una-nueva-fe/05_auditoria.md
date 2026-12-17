@@ -1074,3 +1074,32 @@ GATE A: APROBADO. Normativa, prompt, historial, continuidad y modificaciones con
 - 04_modificaciones.md: no aplica; sugerencias pendientes de aprobación. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: sin incidencias de persistencia.
+
+
+## Turno 29 — Los seis principios de la Transformación
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; narrativa 01/09/1349, Backlund y Santuario de la Transformación.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 0194524f993cf13a70709f218cf223c1aef420e8
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: b90d884293f81205be73024639c6bcdd3bcfbd11
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: c33d02a30fe015577aecbefac6e322834af7f267
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: e345e405e5e3eb002538711880d33403287bb787
+- Carpeta enumerada; no existe 00_documento_origen.md. Historial relevante: capítulo I, audiencia inicial de Eleanor; turnos 27 y 28, plegarias de Edmund.
+### Búsqueda web efectiva
+- Lord of the Mysteries Sefirah Castle spiritual body summoned gray fog Tarot Club prayer divine kingdom.
+- https://lordofmysteries.wiki.gg/wiki/The_Gray_Fog — Sefirah Castle: el reino divino de la niebla gris y el palacio de Klein constituyen elementos canónicos; el Santuario de Ifyum es un reino original diferente, no una Sefirah. La modalidad de audiencia deriva del precedente narrativo confirmado, no de equiparar los reinos.
+### Coherencia
+GATE A: APROBADO. Fuentes y archivos recuperados en este turno; búsqueda actual ejecutada. Se cumple aprobación expresa de seis principios y corrección posterior de lugar de revelación: audiencia por proyección astral, presencia velada y pergamino, tal como el precedente de Eleanor. Sin implantación mental, transferencia esotérica, incorporación automática al clero ni promesa a cambio de ayuda. Edmund ofrece servir y pregunta por autorización; decisiones pendientes preservadas. No se añade lema no ratificado.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 0194524f993cf13a70709f218cf223c1aef420e8; blob resultante 8fb5487c632e1fb9e6f6b5ede8ed387322471241; commit 70a981967d489253c039f3bcd2d12d1ecb379dfb; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior b90d884293f81205be73024639c6bcdd3bcfbd11; blob resultante 2d2bb878d1b0137620e2d46e2b89d6f9a3416aff; commit bb4207db83bc0372219d77d067edfdaa64792d31; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior c33d02a30fe015577aecbefac6e322834af7f267; blob resultante 0e64e8debe8b5fe1366f8990925fc927d5d06f2d; commit 1c1d8f59d3f794996b1e5ef8b40308114699f7b9; relectura idéntica confirmada.
+- 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración, continuidad y modificación autorizada. Auditoría comprobable por relectura posterior.
+- Incidencias: el primer intento de enumerar la carpeta con barra final no devolvió contenido; reintento sin barra final exitoso. Sin incidencias de persistencia.
