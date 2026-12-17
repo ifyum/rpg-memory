@@ -2478,3 +2478,77 @@ Mientras tanto, en otra parte de Backlund, un detective recién llegado todavía
 Klein no sabía dónde se reunían sus fieles. Tampoco conocía su doctrina.
 
 Pero ahora ambos desarrollaban sus respectivos caminos en la misma ciudad.
+
+
+---
+
+## Turno 33 — La prosperidad de los fieles
+*18–24 de septiembre de 1349. Quinta Época.*
+
+### Santuario de la Transformación
+
+Ifyum dejó que Edmund y los demás continuaran expandiendo la iglesia. Su siguiente intervención estaría destinada a mejorar la prosperidad de sus creyentes, de modo que pudieran sostenerse por sí mismos y disponer de recursos para contribuir a la congregación.
+
+Extendió sobre sus quince fieles una bendición temporal y discreta de claridad mental y facilidad de aprendizaje. La intensidad de la bendición era modesta: les ayudaría a aprovechar sus conocimientos y reconocer oportunidades reales en sus respectivos oficios. No les garantizaría riquezas ni alteraría el azar.
+
+Con cada nueva plegaria sincera, más vínculos alcanzaban el Santuario. El creciente número de anclas fortalecía su conexión con el mundo mortal y le permitía llegar a más personas, sin modificar por sí solo su rango divino ni la recuperación de sus reservas.
+
+### Distrito Este, Backlund
+
+Elias llevaba semanas intentando perfeccionar su mecanismo de alimentación de papel. El 19 de septiembre consiguió que su prototipo funcionara durante una pequeña tirada de pruebas sin atascarse. Su empleador, que hasta entonces había considerado aquello una pérdida de tiempo, le ofreció una gratificación y acceso al taller después de la jornada para continuar desarrollándolo.
+
+En su negocio, Beatrice recibió nuevos encargos de clasificación de especímenes y acordó suministrar varios a un naturalista. Gideon cerró dos ventas rentables sin comprometer sus ahorros. Eleanor, por su parte, descubrió una discrepancia en las cuentas de la imprenta que permitió recuperar un pago atrasado.
+
+Los beneficios no fueron iguales para todos, pero el progreso se hizo visible.
+
+El 21 de septiembre, Edmund tuvo que dividir la reunión en dos grupos porque ya no cabían todos en la sala alquilada. Isabel se encargó de recibir a los asistentes mientras Thomas acomodaba las sillas.
+
+Al terminar, Gideon abrió el libro de cuentas ante Edmund.
+
+**Gideon:** —Si seguimos creciendo, necesitaremos algo más amplio que esta sala.
+
+**Edmund:** —Y algún día otro sacerdote. No puedo atender a todos los enfermos y dirigir las reuniones al mismo tiempo.
+
+**Gideon:** —Empezaré a buscar otro local. No pienso comprar nada que después no podamos mantener.
+
+Durante aquella semana se incorporaron ocho nuevos creyentes voluntarios. Entre los donativos de los comerciantes, las aportaciones de los trabajadores y las contribuciones de otros fieles, la iglesia recaudó cuatro libras y ocho soli. Gideon renovó el alquiler semanal por seis soli y destinó cuatro a material impreso.
+
+En lugar de apresurarse a adquirir un templo, el grupo comenzó a reunir un fondo para establecer una sede más grande.
+
+---
+
+### 20–24 de septiembre — Sherlock Moriarty
+
+*Perspectiva canónica, independiente de Ifyum.*
+
+Mientras la congregación prosperaba, Klein recibió su primer encargo de importancia como detective privado. Ian Wright le pidió investigar la desaparición del detective Zreal, a quien Klein encontró muerto al día siguiente.
+
+Por aquellos mismos días, Fors Wall y Xio Derecha habían tomado prestado un libro del vizconde Glaint. Xio pronunció imprudentemente el nombre honorífico del Loco y aquella noche soñó con la misteriosa niebla gris.
+
+El incidente la dejó considerablemente inquieta. Su curiosidad respecto a la congregación de Ifyum quedó relegada por sus propias preocupaciones.
+
+El lunes 24, Klein volvió a celebrar una reunión del Club del Tarot, la decimotercera desde su fundación. Su identidad como Sherlock Moriarty continuaba siendo un medio para ganarse la vida e investigar asuntos sobrenaturales sin revelar quién era realmente.
+
+---
+
+### 24 de septiembre — Bayam, archipiélago de Rorsted
+
+La pequeña escuela de Mariel había cambiado. Donde inicialmente había unos pocos niños, ahora también acudían algunos adultos que deseaban aprender a leer contratos y llevar sus propias cuentas.
+
+Aquella tarde, una madre reparó en el dibujo del emblema que Mariel conservaba junto a sus libros.
+
+**Mujer:** —¿Qué representa ese símbolo?
+
+**Mariel:** —Pertenece al dios que me ayudó cuando estuve a punto de perder mi trabajo. Su nombre es Ifyum.
+
+La mujer escuchó su historia con interés. Al marcharse, preguntó si podía regresar con su marido para conocer algo más sobre aquella deidad.
+
+Mariel accedió, aunque ella misma apenas conocía sus enseñanzas. No sabía que existía una iglesia organizada en Backlund.
+
+Esa noche, después de cerrar la escuela, se arrodilló ante el dibujo.
+
+**Mariel:** —Señor Ifyum, gracias por permitirme enseñar a más personas. Algunos de los padres me han preguntado por vos. Quisiera hablarles de vuestras enseñanzas… pero no sé qué debo transmitirles. ¿Podríais orientarme?
+
+La voz de Mariel llegó al Santuario de la Transformación, acompañada de su alegría por el progreso de la escuela y de una incertidumbre sincera.
+
+Por primera vez se presentaba una oportunidad concreta de establecer una segunda comunidad de fieles fuera de Backlund.
