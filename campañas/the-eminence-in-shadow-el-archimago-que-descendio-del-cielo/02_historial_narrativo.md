@@ -4272,3 +4272,45 @@ Se levantó de su asiento.
 La presidenta abrió la puerta del despacho y dio por concluida la reunión con una reverencia formal.
 
 Lo que había empezado como una oportunidad comercial acababa de convertirse en un asunto que Gamma consideraba necesario comunicar personalmente a Alpha. La existencia de Light Garden, la adhesión de antiguos integrantes del Culto y la presencia de víctimas todavía retenidas eran mucho más importantes que cualquier contrato de suministro.
+
+## Turno 105
+
+### Día 42 — Despacho de Mitsugoshi
+
+**Ifyum:** —No los liberaré. No penséis que seremos aliados ni esas mierdas. No reflejéis vuestra moral en mí.
+
+Gamma se detuvo junto a la puerta. La expresión cortés de la presidenta de Mitsugoshi desapareció.
+
+**Gamma:** —No confundiréis mi educación con debilidad, espero.
+
+La elfa volvió el rostro hacia el conde, visiblemente disgustada.
+
+**Gamma:** —He combatido al Culto desde mucho antes de que aparecierais vos. Si algunos de sus integrantes han cambiado de señor, eso no los convierte en nuestros amigos.
+
+Por un instante, la magia oscura de Gamma se hizo perceptible. Recordaba el informe sobre el enfrentamiento entre Light y Shadow; iniciar un combate por orgullo, en plena sede de su compañía, sería una necedad.
+
+**Gamma:** —No habrá comercio, ni alianza. En eso estamos de acuerdo. Y no necesitamos vuestra autorización para seguir persiguiendo nuestros propios objetivos.
+
+Su voz perdió hasta el último vestigio de cordialidad.
+
+**Gamma:** —Transmitiré a Alpha lo que acabáis de decirme. La próxima vez que hablemos, conde, no esperéis encontrar sobre esta mesa un contrato comercial.
+
+---
+
+### Más tarde, aquella misma jornada — Shadow Garden
+
+Alpha escuchó el relato de Gamma sin interrumpirla.
+
+**Alpha:** —¿Light es el conde de Valdrec? ¿El prometido de la princesa Iris?
+
+**Gamma:** —Así es. Y me ha confirmado que al menos un miembro de la Mesa Redonda se ha unido a su organización. Desconozco quién.
+
+Alpha guardó silencio.
+
+La existencia de Light Garden acababa de introducir una tercera fuerza en su enfrentamiento con el Culto.
+
+**Alpha:** —Entonces no podemos dar por desaparecidos a los miembros del Culto que han dejado de actuar en Midgar. Necesito hablar con Shadow.
+
+Gamma asintió, todavía molesta por el encuentro.
+
+**Gamma:** —Espero que Lord Shadow conozca algo que nosotras ignoramos.
