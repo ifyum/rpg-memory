@@ -1363,3 +1363,39 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - Prompt original inalterado. Modificación autorizada: criterio de dones sacerdotales.
 - Persistencia: VERIFICADO en narración, continuidad y modificaciones. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna.
+
+
+## Turno 38 — Una visita sobre la niebla gris
+- Campaña lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe; ejecución 17/12/2026; narración 18/10/1349, Backlund y espacio sobre niebla gris.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: ead1d5633026ff3a9245185b941e0afa6be44e5a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 521ab97e27c8e26a126d1b31a40e772a9860d162
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 763aa41d9b581879abfd8ff0680e1a7306db3869
+- Directorios enumerados, sin documento de origen. Dirección general local consultada. Recuperación del antecedente circular de Dunn/Klein 22/07, cronología de octubre, reglas del prompt 18, 20, 24, 51, 55, estado y modificaciones vigentes.
+### Búsqueda web efectiva
+- Lord of Mysteries Sefirah Castle gray fog Klein private realm access summon invited other gods blocked connection sequence 7 October 1349
+- Lord of Mysteries Klein Moretti Zhou Mingrui transmigration luck enhancement ritual original world does not know why early volume 2
+- Lord of Mysteries Klein Moretti Sequence 7 Magician October 18 1349 Sefirah Castle
+- Lord of Mysteries Sefirah Castle other gods cannot enter gray fog Evernight detects aura Klein sequence 7 concealed divine connection
+- Lord of Mysteries Klein Moretti Magician sequence 7 September 1349 October 1349 date promotion chapter
+- Lord of Mysteries Klein above gray fog projection summons spirit body prayer crimson star invitation protection god outside Sefirah Castle
+- Sefirah Castle — https://lordofmysteries.wiki.gg/wiki/The_Gray_Fog y https://lordofmysteries.wiki.gg/wiki/Sefirah_Castle: niebla protege frente a divinación y existencias superiores; vínculos y convocatorias, control de Klein progresivo. No se equipara a reino propio de Ifyum ni se afirma mecanismo canónico de acceso de una deidad extranjera.
+- Luck Enhancement Ritual — https://lordofmysteries.wiki.gg/wiki/Luck_Enhancement_Ritual y https://lordofmysteries.wiki.gg/wiki/List_of_Publications: origen recordado por Klein, ritual de suerte anterior a transmigración; verdadera causa y descubrimientos posteriores no disponibles en octubre de 1349.
+- Klein Moretti/History — https://lordofthemysteries.fandom.com/wiki/Klein_Moretti/History: origen como Zhou Mingrui, no revelado en escena.
+- Volume 2: Faceless — https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless: cronología de Klein en Backlund. 
+### Coherencia
+- GATE A APROBADO: recuperación y búsqueda efectivas antes de redacción. Encuentro solicitado es divergencia original; forma de visita mediante proyección limitada y consentimiento, preserva defensas de Sefirah y no concede acceso automático al Tarot. Klein conserva cautela, no conoce verdad de transmigración ni revela información posterior; Ifyum no obtiene omnisciencia ni poder nuevo. Mantener fecha y estado religioso.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior ead1d5633026ff3a9245185b941e0afa6be44e5a; blob resultante d5ae55bbd8bdcbe3a4c7372bb9021403161fe559; commit 742fc85f2271e9616e37bf6a690aaf186e638a7c; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 521ab97e27c8e26a126d1b31a40e772a9860d162; blob resultante ee037ab4507b577e0eb6e85a11be90115f49ea68; commit 02389f64db2cc3e557414a9f2106d862c3ae44a2; relectura idéntica confirmada.
+- 04_modificaciones.md no aplica: intervención narrativa específica, no modificación permanente de reglas; prompt original inalterado.
+- Persistencia: VERIFICADO para narración y continuidad; auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
