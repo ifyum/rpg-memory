@@ -1,0 +1,34 @@
+# Auditoría de la campaña
+
+## Turno 1 — 2026-12-17 (America/Santiago)
+Campaña: los-diarios-de-la-boticaria-el-magnate-del-imperio. Cronología de la novela: primeras semanas de servicio de Maomao, día 1; residencia Jin y Palacio Interior.
+
+Normativa enumerada y recuperada íntegramente:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Fuente de proyecto local DIRECCIÓN-GENERAL-DEL-PROYECTO.txt leída; establece GitHub como memoria central.
+
+Contexto: índice campañas/README.md (blob 02829c67ec8635a9e005c4bf35baedebe54d1ac5) y lista de carpetas consultados; campaña no existente, sin historial ni modificaciones previas. Prompt íntegro remitido por jugador creado y releído coincidente con texto guardado: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6.
+
+Búsqueda del turno:
+- Consultas: site:j-novel.club the apothecary diaries volume 1 Maomao kidnapped palace Jinshi; site:kusuriyanohitorigoto.jp episode 1 Maomao Jinshi anime official story.
+- J-Novel Club, The Apothecary Diaries, volumen 1: https://j-novel.club/series/the-apothecary-diaries — secuestro, servicio en Palacio Interior, conocimientos médicos y posterior descubrimiento por Jinshi.
+- Consulta: 薬屋のひとりごと 公式 アニメ 第1話 猫猫 後宮 story 煌びやか.
+- Sitio oficial, episodio 1: https://kusuriyanohitorigoto.jp/season1/episodes/1.html — situación inicial antes del misterio de los niños imperiales.
+- Sitio oficial, personajes y sinopsis: https://kusuriyanohitorigoto.jp/season1/ — Maomao sirvienta, farmacéutica previa; se recuperó referencia oficial de personajes mediante búsqueda site:kusuriyanohitorigoto.jp/season1 character 猫猫. Búsqueda de imágenes en dominio oficial sin resultados; no se presentan imágenes generadas como oficiales.
+- Incertidumbre: día exacto de incorporación no establecido en fuentes recuperadas; se fija inicio relativo de campaña sin fechas canónicas inventadas.
+
+Coherencia: sin divergencia en sucesos canónicos iniciales; clan Jin, título, familia, personal, comercio, invitaciones y patrimonio son originales. No encuentro forzado ni decisión estratégica del protagonista. Sin dados. GATE A: APROBADO.
+
+Escrituras verificadas:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: nuevo, commit 3db9b8584a04c909a374ee49a05060275fba7c61, blob 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6, relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior no existía; commit b92fe86855cb1d463c6e7d3c9b27bed9d1c3c051; blob 8798d7bc0b6fc4278ac2f5d38e0e812e5d5e7c74; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior no existía; commit c9eb6091e87530d25ff6fa3bf361f0cb8ff14011; blob a358cc9908e36ab838d827aa3a87dc2580452721; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior no existía; commit e95ba4bd257f17a967a7384139876bad76aaaba8; blob e9ea20b08337fc67744f0e498da8046de07f22a1; relectura coincide.
+- campañas/README.md: SHA anterior 02829c67ec8635a9e005c4bf35baedebe54d1ac5; commit ef0000a56f548274b0c806c1eae08ab713fd7ef7; blob 5f90d11cea5bbfa420707b4fc018b1cadefe796a; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 8798d7bc0b6fc4278ac2f5d38e0e812e5d5e7c74; commit 8116f39eec12457ca59e8b0f6ea5d0f3d9461a64; blob db929afd07120da090fdb6104431f66789ab05cb; relectura coincide.
+- 04: inicialización, no modificaciones autorizadas.
+Persistencia de narración: VERIFICADO. Esta auditoría se verificará por relectura tras creación.
