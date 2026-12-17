@@ -777,3 +777,24 @@ Meimei aprovechó la visita para pasar un rato con Fengxian, su antigua maestra.
 Ninguna de las dos tenía que regresar a sus antiguas obligaciones. Cuando llegó el momento de despedirse, prometieron volver a visitarlas.
 
 Mientras tanto, en la residencia Jin, Ifyum continuó con sus asuntos habituales. Las dos mujeres regresaron a primera hora de la tarde, satisfechas de haber podido reencontrarse con sus conocidos.
+
+
+### Un momento con Joka
+
+Joka descansaba en el pabellón oriental, con un libro de poesía entre las manos, cuando Ifyum se acercó a ella.
+
+**Jin Ifyum:** —Joka, ¿me concederéis unos mimos?
+
+Joka alzó una ceja.
+
+**Joka:** —¿El gran duque de la Casa Jin necesita que lo mimen?
+
+Cerró el libro y observó a Ifyum durante unos instantes. A diferencia de Pairin, Joka era mucho más reservada con los hombres.
+
+Finalmente, apartó el libro y le hizo sitio a su lado.
+
+**Joka:** —Venid. Podéis descansar conmigo un rato.
+
+Cuando Ifyum se acomodó junto a ella, Joka le pasó suavemente la mano por el cabello, con una pequeña sonrisa.
+
+**Joka:** —Pero no se lo contéis a Pairin. No me dejaría en paz durante una semana.
