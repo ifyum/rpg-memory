@@ -4314,3 +4314,45 @@ La existencia de Light Garden acababa de introducir una tercera fuerza en su enf
 Gamma asintió, todavía molesta por el encuentro.
 
 **Gamma:** —Espero que Lord Shadow conozca algo que nosotras ignoramos.
+
+## Turno 106
+
+## Día 42 — Valdrec, dependencias de Light Garden
+
+Tras abandonar Mitsugoshi, Ifyum regresó a Valdrec y convocó a Fenrir, Lutheran y Zenon. Les relató su conversación con Gamma, incluyendo que Shadow Garden ya conocía la existencia de su organización y que no habría ningún acuerdo comercial ni alianza entre ambas.
+
+**Ifyum:** —Ha llegado el momento de someter al resto del Culto de Diablos. Los que se unieron a nosotros voluntariamente conservarán lo acordado. A los demás, como castigo por no haberse unido por las buenas, no les enseñaremos el secreto de la inmortalidad.
+
+Fenrir dejó escapar una carcajada.
+
+**Fenrir:** —¡Por fin! Me preguntaba cuánto tiempo más tendríamos que soportar las exigencias de la Mesa Redonda.
+
+El antiguo espadachín, rejuvenecido hasta los veinticinco años, contempló sus manos.
+
+**Fenrir:** —Durante siglos dependí de sus perlas. Ahora tengo un maestro capaz de devolverme la juventud y enseñarme a hacerlo por mí mismo. No tengo ninguna intención de volver a servirles.
+
+Lutheran cerró el libro que tenía delante.
+
+**Lutheran:** —Entonces nuestros antiguos superiores podrán formar parte de Light Garden, pero no adquirirán los mismos privilegios que nosotros. Comprendo vuestra decisión, maestro.
+
+Zenon sonrió con discreción.
+
+**Zenon:** —Resulta irónico. Durante años aspiré a ocupar uno de sus asientos. Ahora ya no significan nada para mí.
+
+Fenrir se incorporó.
+
+**Fenrir:** —Considerad que mi facción reconoce exclusivamente vuestra autoridad. No pienso seguir fingiendo obediencia a la Mesa Redonda.
+
+La reunión dio paso al inicio de aquella nueva etapa de Light Garden. Los tres discípulos aceptaron la orden; las facciones que permanecían fieles al Culto todavía no habían sido sometidas.
+
+Lutheran sacó entonces una carta que había recibido de sus antiguos asociados.
+
+**Lutheran:** —Precisamente esta mañana llegó otra exigencia de explicaciones por la suspensión de nuestras investigaciones.
+
+Fenrir miró el sello de la carta con una sonrisa burlona.
+
+**Fenrir:** —Qué oportuno. Seguramente todavía creen que necesito otra de sus perlas.
+
+Se volvió hacia Ifyum.
+
+**Fenrir:** —Maestro, permitidme comunicarles personalmente que ya no reconozco su autoridad. Quiero ver sus caras cuando comprendan que el quinto asiento de la Mesa Redonda ha dejado de pertenecerles.
