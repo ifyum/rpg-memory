@@ -1225,3 +1225,35 @@ GATE A: APROBADO. Consulta normativa y archivos efectivas, búsqueda actual con 
 - 04_modificaciones.md: no aplica, orden narrativa, no altera regla de anclas previamente autorizada. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: ninguna de recuperación, búsqueda o persistencia.
+
+
+## Turno 34 — Los cimientos de una nueva iglesia
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe; ejecución 17/12/2026; narrativa 24–29/09/1349 (Bayam, Backlund).
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: d9dcf712411031403a3a753705d6d53d2291b1b9
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: df5ec04605ea3dd34bb7209af966d48cffe3a1ff
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 16b7ddac06197954371f72bc847524212ab88d1c
+- Carpeta enumerada sin 00_documento_origen.md; antecedentes de Mariel desde 30/07 a 24/09, turno 33, modificaciones 16, 19, 23, 24, 29; prompt reglas 12–16, 24–32, 42–50, 61–75, normas vigentes.
+### Búsqueda web efectiva
+- Lord of Mysteries Bayam City of Generosity Blue Mountain Island gold mineral Church Lord Storms Loen
+- Lord of Mysteries Volume 2 Faceless timeline September 26 28 30 October 1 1349 Tarot club
+- site:lordofmysteries.wiki.gg/wiki/Volume_2 "September 26" "September 28" "1349" Klein
+- Lord of Mysteries "September 26, 1349" "September" Klein Backlund Appointee timeline
+- https://lordofmysteries.wiki.gg/wiki/Bayam — Bayam, capital de Rorsted en isla Blue Mountain, colonia de Loen en 1349, presencia del oro y otros minerales, predominio religioso de Iglesia de las Tormentas. Hallazgo, parcela, importes y personajes originales son de campaña, no hechos canónicos.
+- https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless y https://lordofthemysteries.fandom.com/wiki/Volume_2%3A_Faceless — Klein como Sherlock Moriarty en Backlund, 24/09 reunión Tarot y capítulos 243–245 el 26/09; no se adjudica un evento puntual adicional no recuperado el 29/09.
+### Coherencia
+GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limitado de visiones y sueño, continuidad de Mariel con madre (padre fallecido), preservación de doctrinas existentes y separación de conocimiento. Se continúa con interpretación de revelación de oro en Bayam anteriormente propuesta ante instrucción de avanzar; importes, sitio y evolución originales. Parcela a nombre de Mariel para iglesia, no reconocimiento automático. No ordenación implícita. Crecimiento en ambas ciudades y canon autónomo.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior d9dcf712411031403a3a753705d6d53d2291b1b9; blob resultante 93c3c6810ac1d50a60e3d544c80dfb92fbf8cadc; commit f2f9f0cfce25cc0845ebef8d96c9c2d120e4bc29; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior df5ec04605ea3dd34bb7209af966d48cffe3a1ff; blob resultante 19eb23748328e62117b923d07d622d03266b85bf; commit 2a2670fc933203609e98a7c231b12d7346563e25; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; decisión narrativa, sin modificación permanente de reglas. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: búsquedas generales devolvieron cronología y geografía pertinentes; una búsqueda específica sin resultado y find sobre Fandom/wiki.gg inaccesible. No se atribuyen a esas operaciones datos no recuperados. Escrituras verificadas.
