@@ -2552,3 +2552,63 @@ Esa noche, después de cerrar la escuela, se arrodilló ante el dibujo.
 La voz de Mariel llegó al Santuario de la Transformación, acompañada de su alegría por el progreso de la escuela y de una incertidumbre sincera.
 
 Por primera vez se presentaba una oportunidad concreta de establecer una segunda comunidad de fieles fuera de Backlund.
+
+
+---
+
+## Turno 34 — Los cimientos de una nueva iglesia
+*24–29 de septiembre de 1349. Bayam, archipiélago de Rorsted.*
+
+### La revelación
+
+Aquella noche, mientras Mariel dormía en su propia casa, Ifyum respondió a su plegaria. No trasladó su espíritu al Santuario de la Transformación; se comunicó con ella a través de un sueño.
+
+Mariel se encontró contemplando una ladera cubierta de vegetación en las afueras de Bayam. Reconoció el paisaje de la isla donde había vivido toda su vida. En la visión, descendió hasta una antigua cavidad rocosa, donde aparecieron fragmentos de oro natural.
+
+La voz de Ifyum resonó con claridad.
+
+**Ifyum:** —Ve a ese lugar con tu familia. Lo que encontréis allí os permitirá comprar un terreno donde construir mi iglesia.
+
+También le reveló el nombre de la Iglesia de la Transformación y los seis principios que ya había transmitido a Edmund. Mariel comprendió que no era la única creyente y que existía una congregación en Backlund.
+
+Cuando despertó, anotó cuanto recordaba y fue a buscar a su madre.
+
+**Mariel:** —Madre, necesito que me acompañes. He vuelto a soñar con él.
+
+### El hallazgo
+
+El día siguiente, las dos mujeres reconocieron el lugar que Ifyum le había mostrado. Recogieron una cantidad limitada de oro que afloraba en aquel paraje. Mariel se quedó contemplando el metal, todavía incapaz de creer que sus circunstancias pudieran cambiar de semejante manera.
+
+**Madre de Mariel:** —¿Todo esto estaba aquí?
+
+**Mariel:** —Sí. Y no habría sabido dónde buscarlo sin su ayuda.
+
+Durante los días siguientes, Mariel comprobó que podía disponer legítimamente de lo encontrado y negoció su venta con un comerciante de metales. Obtuvo ciento veinte libras. Reservó veinte para la estabilidad económica de su hogar y destinó las cien restantes al proyecto de construcción de la iglesia, conforme a la finalidad de la revelación.
+
+El 28 de septiembre encontró una parcela de las afueras de Bayam, cerca de un barrio habitado por trabajadores portuarios. La compró por sesenta y cinco libras y quedó a su nombre, destinada al futuro templo de Ifyum. Pagó otras cinco libras para los primeros servicios de medición y preparación del terreno.
+
+Todavía no había un edificio, pero por primera vez la congregación contaba con tierra propia destinada a una iglesia.
+
+Mariel presentó el proyecto a las familias que acudían a su escuela. Su madre, después de acompañarla durante el hallazgo, decidió unirse a sus plegarias. Tres adultos más adoptaron voluntariamente la fe.
+
+### Backlund
+
+Edmund continuó celebrando las reuniones y utilizando el don curativo que Ifyum le había concedido. Cuatro nuevos creyentes se incorporaron a la congregación. Las aportaciones de aquella semana ascendieron a tres libras y seis soli; Gideon gastó seis soli en renovar la sala.
+
+Ajeno al descubrimiento de oro en Bayam, Klein Moretti continuó trabajando como Sherlock Moriarty. A finales de septiembre sus investigaciones seguían desarrollándose en Backlund, en el curso de los primeros acontecimientos del volumen Faceless.
+
+### 29 de septiembre — La futura iglesia de Bayam
+
+Al terminar sus clases, Mariel llevó a su madre a contemplar la parcela. Habían encargado una primera estimación del coste de levantar un edificio sencillo, con una sala para la congregación y un espacio para enseñar a leer.
+
+**Madre de Mariel:** —¿Y quién se encargará de la iglesia cuando esté construida? Tú tienes que seguir trabajando.
+
+**Mariel:** —Por ahora puedo transmitir las enseñanzas. Pero nunca he ejercido como sacerdotisa.
+
+Aquella noche, Mariel dio gracias a Ifyum y le informó del terreno adquirido, el dinero restante y la pequeña comunidad de cinco creyentes que comenzaba a reunirse.
+
+**Mariel:** —Mi señor, ya tenemos dónde construir vuestra iglesia. Enseñaré vuestros principios a quienes vengan. Si deseáis que también me prepare para ejercer el sacerdocio, estoy dispuesta a aprender.
+
+La plegaria llegó al Santuario. La congregación de Bayam había comenzado a existir por iniciativa de Mariel y su familia; la construcción física del templo era ya un proyecto financiado en parte, y no un simple deseo.
+
+Por ahora, Edmund seguía siendo el único sacerdote de la Iglesia de la Transformación.
