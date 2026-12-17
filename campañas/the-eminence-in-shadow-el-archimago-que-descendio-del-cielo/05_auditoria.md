@@ -1833,3 +1833,37 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 69852dfdbf36f24361902eb68ebc060b00f758de; blob resultante 10dab40302ce3edd2da7c3a3389fba4d43d8fb5c; commit 4ce05036140a19860809508c63270c5cfb826b90; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 108 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general leída de archivo local de fuentes de proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 2d99e2db03ecd64ba340f84484a54c1836b221a1
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 10dab40302ce3edd2da7c3a3389fba4d43d8fb5c
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 46b6dca982aba44aa2ff11d93e80fde1f6338386
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados prompt original, disciplinas de percepción, purificación y curación, superioridad mágica sin omnisciencia, historial turno 24 (explicación de sobrecarga), turnos 106–107 y estado correspondiente; modificaciones vigentes.
+
+Búsqueda web efectiva:
+- The Eminence in Shadow demon possession magic overload cured by Cid Alpha magic control stabilization possession wiki novel. «Possession», https://the-eminence-in-shadow.fandom.com/wiki/Possession (página wiki marcada no verificada; contrastada), identifica sobrecarga mágica; «Alpha - Chronology», https://the-eminence-in-shadow.fandom.com/wiki/Alpha/Chronology y «Shadow», https://isekai.fandom.com/wiki/Shadow_Garden-0, respaldan curación mediante control de magia y antecedente de Alpha. 
+- The Eminence in Shadow episode 2 Cid cures Alpha magical overload review; site:shadow-garden.jp story 第2話 魔力 暴走 アルファ 陰の実力者になりたくて. «The Eminence in Shadow Episode 2 Recap: Shadow Garden Is Born», https://thecinemaholic.com/the-eminence-in-shadow-episode-2-recap-and-ending-explained/, y «The Eminence in Shadow – 02 – Toiling in Obscurity», https://rabujoi.wordpress.com/2022/10/12/the-eminence-in-shadow-02-toiling-in-obscurity/, referencias complementarias del episodio. El personaje curado por Ifyum no es Alpha; el método propio de Ifyum y su manifestación dorada son originales de la campaña, coherentes con sus capacidades.
+
+GATE A: APROBADO. Consulta normativa, contexto y búsqueda nueva realizadas. Se respeta la instrucción explícita del jugador: resolución por conocimientos propios y no imitación observada; éxito mágico de una persona adulta sin cambios de custodia, afiliación o afecto. Sin tratamientos reales, procedimientos médicos ni determinación de reservas cuantificadas.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 2d99e2db03ecd64ba340f84484a54c1836b221a1; blob resultante ff9edcb80ed91ad5c6c0e850cc17cf96687a6f24; commit b811b868987536c21e0db6b592e833c369044bb0; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 10dab40302ce3edd2da7c3a3389fba4d43d8fb5c; blob resultante a49b3cba28449445fb3004afa173788505d3b204; commit 7c0f8d4677c6f454856116ca3ba38fed38ac2ce0; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
