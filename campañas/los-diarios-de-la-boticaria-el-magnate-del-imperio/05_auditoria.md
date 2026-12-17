@@ -32,3 +32,31 @@ Escrituras verificadas:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 8798d7bc0b6fc4278ac2f5d38e0e812e5d5e7c74; commit 8116f39eec12457ca59e8b0f6ea5d0f3d9461a64; blob db929afd07120da090fdb6104431f66789ab05cb; relectura coincide.
 - 04: inicialización, no modificaciones autorizadas.
 Persistencia de narración: VERIFICADO. Esta auditoría se verificará por relectura tras creación.
+
+
+## Turno 2 — 2026-12-17 (America/Santiago)
+Campaña: los-diarios-de-la-boticaria-el-magnate-del-imperio. Cronología: inicio del episodio 13, residencia de Jinshi y corredores del Palacio Exterior. El jugador aclara que quiere avanzar cuando Maomao trabaja bajo contrato; se interpreta como su regreso voluntario por contrato con Jinshi, no su promoción previa a catadora.
+Normativas enumeradas y leídas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a (texto completo recuperado)
+- 01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6 (texto completo recuperado)
+- 02_historial_narrativo.md: db929afd07120da090fdb6104431f66789ab05cb (texto completo recuperado)
+- 03_estado_continuidad.md: a358cc9908e36ab838d827aa3a87dc2580452721 (texto completo recuperado)
+- 04_modificaciones.md: e9ea20b08337fc67744f0e498da8046de07f22a1 (texto completo recuperado)
+- 05_auditoria.md: c8978dcbdd5691cff625e1302af2759742a2a084 (texto completo recuperado)
+Búsqueda web: consultas The Apothecary Diaries Maomao two year contract three months palace kidnapped servant episode 1 light novel; Apothecary Diaries Maomao contract palace Jinshi hired after dismissal episode 12 13; site:kusuriyanohitorigoto.jp/season1/episodes/13.html 猫猫 壬氏 外廷 身請け; site:kusuriyanohitorigoto.jp/season1/episodes/12.html 猫猫 壬氏.
+- https://kusuriyanohitorigoto.jp/season1/episodes/12.html — despido por consecuencias del caso Fengming y regreso a Casa Verdigris.
+- https://kusuriyanohitorigoto.jp/season1/episodes/13.html — Jinshi adquiere contrato, Maomao vuelve voluntariamente, residencia en Palacio Exterior y examen de doncella.
+- https://oricon-group.com/news/2371/6/ — confirmación de asignación a residencia de Jinshi en episodio 13.
+- https://www.anime.com/shows/the-apothecary-diaries/episode-summaries/13-serving-in-the-outer-court — corroboración secundaria.
+Coherencia: salto temporal pedido, conservados negocios autónomos, familia activa, invitación imperial atendida, sin nuevos contratos ni compromisos importantes. Encuentro y diálogo originales. No se conoce duración exacta canónica ni se realiza liquidación financiera ficticia sin fijarla. GATE A: APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior db929afd07120da090fdb6104431f66789ab05cb; SHA nuevo 821092fe1bcdcef894cfd1537d5ef491775dfce6; commit a07b4a6e1d37022cd970c352cefa4bca17ec9264; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior a358cc9908e36ab838d827aa3a87dc2580452721; SHA nuevo 48cf7c9e9733c88c054f9f151d1fd8f81063563e; commit d30b60ae7817aa9fa457b1b3371115663ef197ea; relectura coincide.
+04: No aplica; no se modificaron reglas.
+Persistencia: VERIFICADO. Auditoría pendiente de relectura tras escritura.
