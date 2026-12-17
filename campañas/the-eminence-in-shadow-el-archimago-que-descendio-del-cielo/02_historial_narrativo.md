@@ -4390,3 +4390,35 @@ La masa se estremeció ligeramente. Lutheran levantó la mirada hacia su maestro
 **Lutheran:** —Recordando vuestra primera lección sobre la sobrecarga de maná, me pregunto si vuestra magia de purificación podría revertir un caso tan avanzado.
 
 Ifyum tenía ante sí a una de las personas afectadas por la posesión demoníaca. Todavía no había aplicado ningún hechizo.
+
+## Turno 108
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Sí, puedo arreglar sus cuerpos.
+
+El archimago extendió una mano sobre la figura amorfa y examinó su maná mediante su percepción mágica.
+
+Reconoció el problema que había explicado a sus discípulos semanas atrás: una cantidad de energía que el organismo era incapaz de regular. La deformación era una consecuencia de aquella sobrecarga, no la presencia de un demonio ocupando su cuerpo.
+
+Ifyum no necesitaba conocer la técnica de Shadow. Con sus propios conocimientos sobre la circulación y el control del maná, comprendía qué debía corregir.
+
+Una luz dorada envolvió a la elfa. Bajo la influencia de su magia, la energía descontrolada comenzó a estabilizarse. La forma amorfa se desvaneció gradualmente hasta recuperar la apariencia de una mujer adulta de cabello plateado y orejas puntiagudas.
+
+Lutheran abrió los ojos.
+
+**Lutheran:** —¡La transformación se está revirtiendo!
+
+La luz terminó por apagarse. La elfa respiró profundamente y abrió los ojos, desorientada. Un asistente le acercó una manta.
+
+**Lutheran:** —Extraordinario. Durante años hemos estudiado esta condición, y vos acabáis de revertir uno de nuestros casos más avanzados.
+
+El antiguo investigador observó el maná de la mujer. Sus reservas mágicas seguían siendo considerables, pero la sobrecarga había cesado.
+
+**Lutheran:** —No habéis eliminado su poder mágico. Habéis restaurado el equilibrio que había perdido.
+
+La elfa contempló sus manos durante unos instantes. Después levantó la mirada hacia Ifyum.
+
+**Elfa:** —¿Quién… sois?
+
+Todavía parecía tener dificultades para creer que había recuperado su cuerpo. Lutheran aguardó junto al archimago, consciente de que los demás afectados podrían beneficiarse de aquel mismo descubrimiento.
