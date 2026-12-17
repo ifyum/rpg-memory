@@ -319,3 +319,38 @@ Se acomodó frente a él y sirvió dos tazas de té.
 Lo miró directamente a los ojos, con una expresión juguetona pero sincera.
 
 **Pairin:** —Decidme, ¿os gustaría tener hijos algún día?
+
+
+### Una familia para Pairin
+
+Ifyum dejó la taza sobre la mesa.
+
+**Jin Ifyum:** —Tengo treinta y seis años y no tengo esposa. Sí, deseo tener hijos. Si queréis ser la madre de mis hijos, no tengo problema.
+
+Pairin abrió los ojos un poco más de lo habitual. Después soltó una carcajada y se cubrió los labios con la manga.
+
+**Pairin:** —¡Qué hombre tan directo! Ni siquiera hemos terminado nuestra primera taza de té y ya estamos hablando de nuestros futuros hijos.
+
+La anciana administradora carraspeó desde su asiento. Pairin le dirigió una mirada divertida.
+
+**Pairin:** —No me desagradaría la idea, excelencia. Confieso que alguna vez he imaginado cómo sería tener una casa y una familia propias.
+
+Su sonrisa se hizo más tranquila.
+
+**Pairin:** —Aunque, tratándose del patriarca de una familia tan distinguida, me gustaría conocer vuestra residencia antes de decidir mi futuro.
+
+**Administradora:** —¡Pairin! ¿Tan pronto estás pensando en marcharte?
+
+**Pairin:** —Oh, abuela, ¿no habéis sido vos quien me ha enseñado a reconocer las buenas oportunidades?
+
+La anciana resopló. Pairin volvió a mirar a Ifyum.
+
+**Pairin:** —Permitidme visitar vuestra casa mañana. Quiero conoceros un poco mejor y ver dónde viviría. Si nos entendemos tan bien como parece, estaré encantada de considerar vuestra propuesta.
+
+La administradora cruzó los brazos. Resultaba evidente que aquella conversación había dejado de ser una simple visita de cortesía.
+
+**Administradora:** —Entonces tendremos que hablar de las condiciones para que Pairin concluya su contrato con nuestra casa.
+
+**Pairin:** —Eso podéis discutirlo después. Por ahora, me interesa conocer al caballero.
+
+Y, con toda naturalidad, acercó la tetera para servirle otra taza.
