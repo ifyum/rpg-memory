@@ -2718,7 +2718,7 @@ Gabriel levantó lentamente la cabeza.
 
 La visión se desvaneció. Durante la mañana siguiente, el antiguo sacerdote visitó la parcela y habló con la madre de Mariel. Todo cuanto había visto coincidía con la realidad. Escuchó también a los otros creyentes y conoció su pequeña escuela.
 
-Dos noches después, volvió a orar. Esta vez no dirigió sus palabras a una deidad desconocida.
+La noche del 13 de octubre, volvió a orar. Esta vez no dirigió sus palabras a una deidad desconocida.
 
 **Gabriel:** —Señor Ifyum, acepto. Consagraré mi vida a vuestra iglesia.
 
@@ -2760,7 +2760,7 @@ Edmund, Isabel y Mariel visitaron el lugar: una construcción de piedra, con un 
 
 Mariel contempló el espacio con una sonrisa.
 
-**Mariel:** —Cuando regrese a Bayam, Gabriel tendrá mucho que aprender de lo que habéis conseguido aquí.
+**Mariel:** —Cuando regrese a Bayam, nuestra comunidad tendrá mucho que aprender de lo que habéis conseguido aquí.
 
 **Edmund:** —Y nosotros de lo que estáis construyendo allí.
 
