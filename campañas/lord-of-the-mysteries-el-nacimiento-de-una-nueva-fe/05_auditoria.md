@@ -972,3 +972,42 @@ GATE A: APROBADO. Normativa enumerada y recuperada, índice, prompt, historial, 
 - 04_modificaciones.md: no aplica; autorización puntual, no modificación permanente. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: sin incidencias de persistencia.
+
+
+## Turno 26 — Una nueva religión entre las antiguas
+- Campaña: Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; 26–29/08/1349, Santuario y Backlund.
+
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5; índice y campaña confirmados.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534; prompt original vigente: credo, designación de representantes y sacerdotes, conflictos y perspectivas.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: e42a37f9024d72d957d96386d59e371a6d61a94b; historial vigente, origen de Eleanor como Vidente, visita e interrogación del 26/08.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: d7e2721ea7a0c20e5a1bef86bdd18a96e12ee932; estado vigente, registro de creyentes, recursos, investigaciones y plegarias.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: c33d02a30fe015577aecbefac6e322834af7f267; modificaciones autorizadas; enseñanza reservada, indicaciones y ritmo.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: ff43caf1cca69ecd1092197d4917a285c484ea1e; auditoría vigente.
+- Carpeta enumerada; no existe 00_documento_origen.md.
+
+### Búsqueda web efectiva
+- Lord of the Mysteries wild Beyonders official churches recruit imprison monitored wild Beyonders church official Beyonders
+- Lord of the Mysteries Klein wild Beyonders treatment official Beyonders register arrest recruit church wild Beyonders choice
+- Lord of the Mysteries orthodox churches new religion non orthodox god cult prohibited Loen kingdom
+- Lord of the Mysteries chapter Daxter Guderian informant Nighthawks illegal Beyonder Klein report church captured cooperation
+- Lord of the Mysteries chapter wild Beyonders "captured" "church" choice official Beyonder informant Klein
+- Lord of the Mysteries novel chapter 18 19 Dunn Smith offer become Nighthawk choice civilian staff confidentiality
+- site:webnovel.com "Contact" "Daxter" "registered" Lord of Mysteries chapter 117
+- "every Beyonder" "registered and monitored" "Daxter" Lord of Mysteries chapter 117
+Fuentes recuperadas: https://lordofmysteries.wiki.gg/wiki/Beyonder y https://lordofthemysteries.fandom.com/wiki/Beyonders (Beyonders independientes evitan captura; colaboración e informantes posibles); https://lordofmysteries.wiki.gg/wiki/Loen_Kingdom (tres religiones principales en 1349); https://lordofmysteries.wiki.gg/wiki/Daxter_Guderian (precedente de informante de los Nighthawks); https://lotm-wiki-psi.vercel.app/chapters/117 y https://wuxiaworld.site/novel/lord-of-mysteries-llc/chapter-117/ (texto capítulo 117, Klein defiende registro y supervisión de Beyonders no administrados y ofrece cooperación limitada a Daxter); https://www.wuxiaworld.eu/novel/lord-of-the-mysteries/spoilers/111-120 (Dunn aprueba la cooperación); https://www.wuxiaworld.eu/novel/lord-of-the-mysteries/spoilers/11-20 (incorporación de Klein, contrato y confidencialidad). No se confirma regla universal de reclutamiento forzoso ni un procedimiento único para todos los Beyonders; evaluación concreta y oferta de Eleanor son adaptación original coherente, no declaración de un procedimiento canónico obligatorio.
+
+### Coherencia
+GATE A: APROBADO. Fuentes vigentes, índice, prompt, historial, continuidad, modificaciones y auditoría recuperados; búsquedas reales antes de redactar. Se integra respuesta expresa «Expandir mi religión». Se corrige alcance de vigilancia y reclutamiento sin alterar acontecimientos anteriores: Eleanor registra secuencia y acepta evaluación pero rechaza empleo formal y no acepta aún cooperación externa. La evaluación no equivale a inmunidad ni permiso universal. No se designa sacerdote ni se impone doctrina. Sin modificaciones económicas, nuevas conversiones o cambio de acontecimientos canónicos.
+
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior e42a37f9024d72d957d96386d59e371a6d61a94b; blob resultante 6044502cc32d0fd6dfe5fc47cb929ba552c115b2; commit d8606c5492fe2d2be3b1a83b7d7e776c6aaa6007; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior d7e2721ea7a0c20e5a1bef86bdd18a96e12ee932; blob resultante 1e83bebb157ab81180a3535784d4289fcbe68b79; commit c472f255cbb2c43fea9438bf8f9e089ded92a3cc; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; respuesta particular y aplicación de canon existente. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: sin incidencias de persistencia.
