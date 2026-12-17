@@ -2266,3 +2266,20 @@ El hombre asintió.
 Aquella noche, Eleanor comunicó a Ifyum que había encontrado al hombre de su visión. Edmund tenía trabajo temporal y estaba dispuesto a conocer la nueva religión, aunque todavía no había aceptado convertirse ni asumir ningún cargo.
 
 Ifyum había encontrado un candidato para su sacerdocio. Y ahora aquel sacerdote deseaba comprender a qué clase de dios podría llegar a servir.
+
+
+---
+
+## Turno 28 — Una plegaria en busca de respuestas
+
+*1 de septiembre de 1349. Backlund.*
+
+Tras finalizar su primera jornada de trabajo con Beatrice, Edmund regresó a la Iglesia de la Transformación. Eleanor le dejó unos momentos de intimidad frente al emblema del dragón.
+
+El antiguo sacerdote juntó las manos e inclinó la cabeza.
+
+**Edmund:** —Ifyum Hicaruz, dios de la Transformación. Os agradezco la oportunidad que he recibido. Decidme, ¿qué enseñáis a quienes desean seguir vuestro camino? ¿En qué consistiría servir a vuestra iglesia?
+
+Su plegaria llegó al Santuario de la Transformación.
+
+Ifyum podía responder directamente. Edmund aguardó, sin haber pronunciado todavía ningún voto de fidelidad.
