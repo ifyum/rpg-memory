@@ -365,3 +365,28 @@ La anciana administradora fue directamente al asunto.
 **Pairin:** —Por mí, podemos hablar seriamente de mi retiro.
 
 La anciana esperó la respuesta del gran duque.
+
+
+### Una oferta extraordinaria
+
+**Jin Ifyum:** —Os doy cien mil taeles de plata por cada una de las tres princesas.
+
+La anciana se quedó inmóvil.
+
+**Administradora:** —¿Trescientos mil taeles?
+
+Pairin miró a Ifyum, atónita. La administradora, en cambio, recuperó rápidamente la compostura.
+
+**Administradora:** —Acepto vuestra oferta para dar por concluidos los tres contratos, excelencia. Prepararé los documentos.
+
+**Pairin:** —¡Las tres! Veo que no habéis cambiado de parecer.
+
+La anciana hizo llamar a Meimei y a Joka para comunicarles la noticia. Mientras tanto, Ifyum dispuso que Qiao Wen preparara las cuentas necesarias para afrontar el desembolso.
+
+Poco después, ambas cortesanas llegaron al salón. Meimei saludó al aristócrata con elegancia, mientras Joka contemplaba con evidente curiosidad a la anciana.
+
+**Administradora:** —El gran duque ha ofrecido financiar vuestro retiro de la Casa Verdigris. Una vez satisfecho el importe, quedaréis libres de vuestros contratos.
+
+Meimei se volvió hacia Ifyum, sorprendida.
+
+**Meimei:** —Excelencia, confieso que no esperaba recibir semejante noticia esta tarde.
