@@ -4478,3 +4478,31 @@ Se examinó las manos y soltó una breve carcajada de incredulidad.
 Lutheran asintió en dirección a Ifyum.
 
 **Lutheran:** —Dos casos avanzados revertidos, maestro. Y aún quedan otros afectados en la instalación.
+
+## Turno 111
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Sí, yo soy tu amo y maestro.
+
+Las orejas de Maelis se irguieron. La mujer intentó ponerse en pie, aunque todavía le costaba mantener el equilibrio después de tanto tiempo en aquel estado.
+
+**Maelis:** —¿Maestro? Entonces… ¿sois un hechicero?
+
+Seriel regresó vestida con su nueva túnica y, al ver a Maelis, se acercó a ella.
+
+**Seriel:** —También me ha curado a mí. Dice que puede enseñarnos magia.
+
+**Maelis:** —Eso me habría venido bien hace tiempo.
+
+La mujer de orejas lupinas sonrió fugazmente. Después miró a Lutheran.
+
+**Maelis:** —Tengo una hermana. Nos separaron cuando me trajeron aquí. ¿Sabéis algo de ella?
+
+Lutheran abrió el registro de la instalación.
+
+**Lutheran:** —Podría comprobarlo. Necesitaría su nombre.
+
+**Maelis:** —Neris. Se llama Neris.
+
+Seriel acercó una silla a Maelis mientras Lutheran anotaba el nombre.
