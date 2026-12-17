@@ -1045,3 +1045,32 @@ GATE A: APROBADO. Se enumeraron y recuperaron fuentes normativas, índice, promp
 - 04_modificaciones.md: no aplica; acción narrativa puntual. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: sin incidencias de persistencia.
+
+
+## Turno 28 — Una plegaria en busca de respuestas
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; fecha narrativa 01/09/1349.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: d587caa90a78bb69dbab200f2622251888612ffa
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 354439b66ecaebaaa51a8dacf6fc886dc0694232
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: c33d02a30fe015577aecbefac6e322834af7f267
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 272cfc0879a6077ac4fe793dcccb09d117e7cbea
+- Carpeta enumerada; no existe 00_documento_origen.md.
+### Búsqueda web efectiva
+- Lord of the Mysteries Beyonder acting method loss of control corruption knowledge forbidden spirituality
+- Lord of Mysteries ritualistic magic prayer deity believer honorable name corruption magic
+- https://lordofmysteries.wiki.gg/wiki/Beyonder: las facultades Beyonder entrañan riesgos de corrupción y pérdida de control; distingue neutralidad moral propuesta por el jugador de la seguridad de su uso.
+### Coherencia
+GATE A: APROBADO. Normativa, prompt, historial, continuidad y modificaciones consultados. Integra la petición explícita de que Edmund ore. No se presupone conversión ni ordenación, y la súplica dirigida a Ifyum se recibe sin interceptar plegarias de otras deidades. Ideas doctrinales nuevas como sugerencias extradiegeticas pendientes de decisión del jugador; no hay contradicción con la reserva de instrucción mágica al sacerdocio.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior d587caa90a78bb69dbab200f2622251888612ffa; blob resultante 0194524f993cf13a70709f218cf223c1aef420e8; commit 0f3b2d9f89b958c851134747b5a1b343810e2cfd; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 354439b66ecaebaaa51a8dacf6fc886dc0694232; blob resultante b90d884293f81205be73024639c6bcdd3bcfbd11; commit 9cf254f1b67facae134b930c9c2692229b9e6cf0; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; sugerencias pendientes de aprobación. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: sin incidencias de persistencia.
