@@ -4446,3 +4446,35 @@ Seriel dirigió una mirada inquieta al antiguo investigador antes de volver a fi
 **Seriel:** —Cuando decís que sois mi amo… ¿qué esperáis de mí?
 
 Su voz era débil, pero cada palabra resultaba más clara que la anterior. Por primera vez desde que había recuperado la conciencia, podía mantener una conversación.
+
+## Turno 110
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Os voy a instruir. Magia, poder, vida eterna… Lo podréis tener. Dadle ropa. Vamos con la siguiente.
+
+**Seriel:** —¿Me enseñaréis a controlar mi propia magia?
+
+La elfa parecía especialmente interesada en aquella posibilidad. Durante mucho tiempo, su propio maná había sido una fuente de sufrimiento.
+
+Una asistente le entregó una túnica limpia y la acompañó para que pudiera vestirse.
+
+Lutheran condujo a Ifyum hasta otra de las personas afectadas por la posesión.
+
+**Lutheran:** —Esta mujer pertenece a la raza de los hombres bestia. Su condición también está muy avanzada.
+
+El archimago examinó su energía y repitió la purificación que había empleado con Seriel. Una luz dorada iluminó la estancia mientras el maná de la segunda paciente recuperaba su equilibrio.
+
+Cuando el resplandor desapareció, ante ellos había una mujer adulta de cabello castaño oscuro y orejas de lobo. La asistente le ofreció una manta.
+
+La mujer abrió los ojos y se incorporó lentamente.
+
+**Mujer:** —¿Estoy… curada?
+
+Se examinó las manos y soltó una breve carcajada de incredulidad.
+
+**Mujer:** —Me llamo Maelis. ¿Sois vos quien ha hecho esto?
+
+Lutheran asintió en dirección a Ifyum.
+
+**Lutheran:** —Dos casos avanzados revertidos, maestro. Y aún quedan otros afectados en la instalación.
