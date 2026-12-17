@@ -1103,3 +1103,33 @@ GATE A: APROBADO. Fuentes y archivos recuperados en este turno; búsqueda actual
 - 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración, continuidad y modificación autorizada. Auditoría comprobable por relectura posterior.
 - Incidencias: el primer intento de enumerar la carpeta con barra final no devolvió contenido; reintento sin barra final exitoso. Sin incidencias de persistencia.
+
+
+## Turno 30 — Primer sacerdote
+- Campaña Lord of the Mysteries — El nacimiento de una nueva fe; ejecución 16/12/2026; narrativa 01–04/09/1349, Santuario de la Transformación y Backlund.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 02829c67ec8635a9e005c4bf35baedebe54d1ac5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 8fb5487c632e1fb9e6f6b5ede8ed387322471241
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 2d2bb878d1b0137620e2d46e2b89d6f9a3416aff
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: fa94dba8a699bbbef94baa5494d23f019f3e283d
+- Carpeta enumerada, no existe 00_documento_origen.md; continuidad relevante turnos 24, 27–29; reglas del prompt 12–16, 34–39, 45–50.
+### Búsqueda web efectiva
+- Lord of the Mysteries Circle of Inevitability boons bestowed gods pathway without potions restrictions corruption
+- Lord of Mysteries blessing deity ritual magic boon non beyonder holy priest granted power
+- https://lordofmysteries.wiki.gg/wiki/Boon — Boon System: dioses y ángeles pueden otorgar poderes sin pociones ni características, a través de conexión; la concesión puede implicar influencia física y mental, ser revocable y exigir recursos al benefactor.
+- https://lordofmysteries.wiki.gg/wiki/Talisman_Bestowal_System — Talisman Bestowal System: sistema estructurado de dones ligados a roles y títulos religiosos en el Continente Occidental. Se explica como precedente canónico, no como sistema ya implantado por Ifyum.
+### Coherencia
+GATE A: APROBADO. Consulta normativa y contexto nuevo recuperados; búsqueda web del turno ejecutada. Se integra el diálogo y designación expresamente autorizados; Edmund acepta y organiza reunión por iniciativa propia, sin imponer conversión automática a visitantes ni nuevos poderes. Costes y estado de la iglesia preservados. Consulta fuera de rol distingue dones canónicos de facultades originales autorizadas por prompt, sin inventar nueva vía ni conceder poder todavía.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 8fb5487c632e1fb9e6f6b5ede8ed387322471241; blob resultante 9be00117cf2635777d43ca39ce0f8fc32a61b944; commit 7d945dae2f1717ab9f8da119720c0f6cc347a8dd; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 2d2bb878d1b0137620e2d46e2b89d6f9a3416aff; blob resultante ef192c95128cec391e8dde94f3ce9f0bbee1d1a1; commit a5ddabf2072d08dc13c7df00ff5bfda879b66e7c; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; designación narrativa y consulta informativa, sin nueva regla. 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
