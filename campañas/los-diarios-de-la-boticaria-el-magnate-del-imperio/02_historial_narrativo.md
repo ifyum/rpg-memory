@@ -124,3 +124,71 @@ Por una vez, no había crisis alguna que exigiera su atención inmediata. Dispon
 La señora Shen volvió a mirar al gran duque.
 
 **Shen:** —¿Desea que disponga el salón de recepción para el artesano extranjero cuando llegue, excelencia?
+
+---
+
+## Capítulo II — Una nueva sirvienta en el Palacio Exterior
+
+*Varios meses después. Inicio del episodio 13 de la primera temporada.*
+
+Durante los meses siguientes, la Casa Jin continuó prosperando bajo la administración de Ifyum y sus empleados. El artesano occidental mostró sus muestras de vidrio, que fueron examinadas sin que se formalizara todavía un contrato de exclusividad ni la construcción de un taller.
+
+El gran duque visitó al emperador, compartió algunas partidas de go con él y asistió al banquete familiar. Lin Meihua aprovechó la ocasión para presentarle a la hija mayor de los Liang, aunque no se estableció ningún compromiso.
+
+Mientras tanto, en el Palacio Interior, una joven boticaria había salvado a la hija de Gyokuyou, se había convertido en su catadora y había intervenido en varios incidentes. Finalmente, las consecuencias del caso de Fengming alcanzaron a la casa comercial que la había vendido al palacio.
+
+Maomao fue despedida y regresó a la Casa Verdigris.
+
+Sin embargo, Jinshi decidió adquirir su contrato y ella aceptó regresar a la corte, esta vez por voluntad propia.
+
+Su nuevo destino era la residencia de Jinshi, en el Palacio Exterior.
+
+---
+
+### Palacio Exterior
+
+La mañana de su incorporación, Maomao observó con curiosidad su nuevo lugar de trabajo. Ya no tendría que servir a una consorte imperial, y las obligaciones que le aguardaban todavía eran inciertas.
+
+Gaoshun la recibió mientras organizaba otros asuntos de la residencia.
+
+**Gaoshun:** —El señor Jinshi espera que te presentes al examen para convertirte en doncella de la corte.
+
+**Maomao:** —¿También tendré que estudiar etiqueta?
+
+**Gaoshun:** —Entre otras cosas.
+
+La boticaria suspiró. Preferiría dedicar aquel tiempo a sus plantas medicinales.
+
+En ese preciso momento, un funcionario anunció la llegada de un visitante al Palacio Exterior.
+
+---
+
+### Una visita imperial
+
+Jin Ifyum había acudido a la corte para visitar al emperador. Un sirviente lo acompañaba por uno de los corredores cuando divisó a un joven de extraordinaria belleza, vestido con elegantes túnicas.
+
+Jinshi se encontraba revisando unos documentos junto a Gaoshun. Al reconocer al aristócrata, interrumpió su conversación y lo saludó.
+
+**Jinshi:** —Gran duque Jin. Es un placer encontraros por aquí.
+
+**Jin Ifyum:** —Jinshi. Veo que el trabajo sigue sin daros tregua.
+
+**Jinshi:** —Me temo que no todos podemos permitirnos dedicarnos a negocios e investigaciones científicas.
+
+Ifyum sonrió ligeramente. Entonces reparó en una muchacha de baja estatura que sostenía una cesta con varios objetos de uso doméstico.
+
+Jinshi siguió su mirada.
+
+**Jinshi:** —Ah, permitidme presentaros a Maomao. Acaba de incorporarse a mi residencia. Tiene unos conocimientos medicinales bastante peculiares.
+
+Maomao hizo una reverencia correctamente, sin mostrar especial entusiasmo por encontrarse frente a uno de los aristócratas más ricos del imperio.
+
+**Maomao:** —Es un honor, excelencia.
+
+Gaoshun recordó entonces algo que había oído acerca de los negocios del clan Jin.
+
+**Gaoshun:** —Vuestra casa importa plantas y mercancías medicinales de regiones extranjeras, ¿no es así, excelencia?
+
+Maomao levantó discretamente la mirada.
+
+Por primera vez desde que había comenzado aquella conversación, parecía genuinamente interesada.
