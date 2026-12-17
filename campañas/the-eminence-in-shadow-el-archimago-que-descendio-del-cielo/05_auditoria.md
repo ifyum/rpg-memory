@@ -1800,3 +1800,36 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 557865c3aacbd3e023a19607fbc8fea8caea8e01; blob resultante 69852dfdbf36f24361902eb68ebc060b00f758de; commit 575c5080ded504fc177897a3a2816f3c951524a9; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 107 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, Valdrec y antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general leída de archivo local de fuentes de proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 93598c7a61f1e05a95edaaa6fc0afed8e40013e5
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 69852dfdbf36f24361902eb68ebc060b00f758de
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 8cb3cb971d976b2ccc581af6c047de4162c40866
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados historial y estado pertinentes, en especial turnos 20–24, 55, 93, 103–106; prompt original, capacidades de percepción, curación y purificación, y modificaciones vigentes.
+
+Búsqueda web efectiva:
+- The Eminence in Shadow demon possession Alpha blob cursed magic first episode Cid healed possessed anime. «Possession», https://the-eminence-in-shadow.fandom.com/wiki/Possession, documenta el deterioro y deformación asociados a la posesión en la ficción; «The Eminence in Shadow – 02 – Toiling in Obscurity», https://rabujoi.wordpress.com/2022/10/12/the-eminence-in-shadow-02-toiling-in-obscurity/, confirma la forma amorfa inicial de Alpha y su recuperación mágica. Referencia complementaria «Project #554: The Eminence in Shadow Part 1», https://projectnitsuj.com/project-554-the-eminence-in-shadow-part-1/. La persona observada, el lugar genérico y diálogo de Lutheran son originales de campaña, no se confunden con Alpha ni se afirma éxito curativo.
+
+GATE A: APROBADO. Consulta normativa, contexto y búsqueda nueva realizadas. Se integra el permiso adicional del jugador a Fenrir antes de la visita; comunicación todavía pendiente. Los experimentos siguen suspendidos, se describe únicamente observación no gráfica de afección fantástica, sin aplicación de magia, procedimientos nuevos o resultados imposibles de confirmar.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 93598c7a61f1e05a95edaaa6fc0afed8e40013e5; blob resultante 2d99e2db03ecd64ba340f84484a54c1836b221a1; commit 115bda144212c8d166baab2243f2093876dfd9b4; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 69852dfdbf36f24361902eb68ebc060b00f758de; blob resultante 10dab40302ce3edd2da7c3a3389fba4d43d8fb5c; commit 4ce05036140a19860809508c63270c5cfb826b90; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
