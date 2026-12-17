@@ -419,3 +419,30 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 62fa394f4cfc04d9369a13021927e641286ee931; blob 0bfccffb2ab862f1a8cac855092a8392c802d909; commit af9d539c66a4f0bc7f2388ea2d0a8a5ed07c2072; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 802649c473781f4f8067b0b087a36747a06add7f; blob ddf49ef92d1cbcd816fb128f3c2aaf2047723fc7; commit 753f8c85bf48dcf3acd88f7ca4994795bd759fcb; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Registro 17 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Corrección de caracterización del cierre de turno 16; sin avance temporal.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 0bfccffb2ab862f1a8cac855092a8392c802d909
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: ddf49ef92d1cbcd816fb128f3c2aaf2047723fc7
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: da7a6573aed3f6de0c4145258353ed128dee2d85
+Búsquedas efectivas: The Apothecary Diaries Meimei personality Go shogi Lakan courtesan hobbies character Meimei; site:j-novel.club The Apothecary Diaries Meimei Go game Meimei courtesan.
+- https://daddyjim.com/apothecary-diaries/character/Meimei — ficha secundaria confirma habilidad en go y shogi, aprendidos de Fengxian.
+- https://anibase.net/en/character/1J9Xm/Meimei — ficha secundaria corrobora canto, go y shogi.
+- https://j-novel.club/series/the-apothecary-diaries — ficha editorial, confirma universo, no confirma detalles personales de Meimei en resultados consultados.
+Coherencia: se retira iniciativa de alfabetización cuestionada por el jugador y se reemplaza por invitación basada en habilidad establecida; no se presume que la invitación específica sea un suceso canónico. Resto de escena conservado, sin avance temporal. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 0bfccffb2ab862f1a8cac855092a8392c802d909; blob 29eff133f65d90a4196ce2eb811da6a5bd4fd78e; commit a6030e938973bd89591ef931c4fcac9a6415aff4; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ddf49ef92d1cbcd816fb128f3c2aaf2047723fc7; blob 13da442640d7033d26c8c924839512fa428706d6; commit c03f5d42326cf1a065af97b7b0a3767e120e843f; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de; blob f5bcb2dfb10c3fa1a309ab31e1be322879072d2c; commit 37e5c23fcdb3cf0660d0c047981a1381df71de2c; relectura coincide.
+Persistencia VERIFICADA.
