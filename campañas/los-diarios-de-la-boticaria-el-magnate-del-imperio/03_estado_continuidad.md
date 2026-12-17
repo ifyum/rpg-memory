@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 19
+# Estado de continuidad — Turno 20
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -47,3 +47,5 @@
 - Turno 18: Ifyum confirma que Jin Wei le enseñó go y acepta partida con Meimei. Se juega una partida completa, Ifyum negras y Meimei blancas; Meimei gana por margen estrecho, razonable por talento canónico y experiencia recreativa de Ifyum. Pairin y Joka observan y bromean. Meimei manifiesta disfrute y propone hacer de las partidas una costumbre y jugar con Jin Wei si vuelve. Ninguna promesa nueva del jugador aún. Misma noche después de cena, sin cambio patrimonial. No se formaliza relación nueva.
 
 - Turno 19: Ifyum acepta partidas de go por gusto mutuo y expresa que no requiere complacencia. Permite a las tres visitar el Barrio Rojo con escolta; Meimei aprecia poder mantener vínculos, Joka solicita discreción y Pairin se alegra. A la mañana siguiente Meimei y Pairin visitan Casa Verdigris con guardias de Jin, Joka permanece en residencia. Meimei ve a Fengxian, antigua maestra, en perspectiva secundaria; Ifyum no recibe información de esa visita particular ni conoce identidad familiar de Fengxian. Pairin conversa con antiguas conocidas; ambas regresan primera hora de tarde. Ningún contrato restaurado, gasto extraordinario ni nueva relación formal. Cronología: tarde del día posterior a la visita de Maomao y cena con Jin Wei.
+
+- Turno 20: Ifyum solicita mimos a Joka. Ella responde con ironía reservada, acepta voluntariamente compañía tranquila y le acaricia el cabello, gesto afectuoso limitado; bromea sobre Pairin. Desarrollo original gradual, no hay intimidad sexual, compromiso formal ni cambio abrupto de personalidad. Misma tarde en pabellón oriental. Sin cambios patrimoniales.
