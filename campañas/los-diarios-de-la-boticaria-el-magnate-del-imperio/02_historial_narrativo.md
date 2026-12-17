@@ -717,3 +717,32 @@ Después de la cena, el padre se despidió de todos. Meimei permaneció junto a 
 La propuesta de alfabetizar al servicio queda anulada por corrección del jugador; no ocurrió en la continuidad. Se sustituye únicamente aquella intervención final de Meimei por:
 
 **Meimei:** —Ifyum, ¿jugáis al go? Hace días que no disputo una buena partida. Me gustaría jugar con vos.
+
+
+### Una partida de go
+
+**Jin Ifyum:** —Sí, solía jugar con mi padre. Él me enseñó. ¿Queréis que juguemos?
+
+**Meimei:** —Con mucho gusto.
+
+Poco después, ambos se acomodaron frente a un tablero de madera. Meimei tomó las piedras blancas e Ifyum las negras.
+
+Al principio, la partida transcurrió entre pequeñas conversaciones. Sin embargo, conforme el tablero se llenaba, Meimei fue prestando cada vez más atención a las jugadas de Ifyum.
+
+**Meimei:** —Vuestro padre debió de ser un buen maestro.
+
+Pairin se acercó a observarlos, apoyándose en el respaldo del asiento de Meimei.
+
+**Pairin:** —¿Quién va ganando?
+
+**Joka:** —Si te quedas callada, quizá lo averigüemos antes del amanecer.
+
+Tras una partida bastante disputada, Meimei consiguió imponerse por un margen estrecho. Contempló el tablero con satisfacción.
+
+**Meimei:** —Hacía tiempo que no disfrutaba tanto de una partida.
+
+En la Casa Verdigris, el go había formado parte de su oficio. Aquella noche, en cambio, no tenía que preocuparse por complacer a un cliente.
+
+Recogió las piedras con una sonrisa.
+
+**Meimei:** —¿Sabéis? Me gustaría que convirtiéramos esto en una costumbre. Y, si vuestro padre vuelve a visitarnos, también quisiera enfrentarme a él.
