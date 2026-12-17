@@ -1332,3 +1332,34 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 04_modificaciones.md: no aplica, acciones particulares del jugador no modifican reglas. 01_prompt_original.md inalterado.
 - Incidencia corregida antes de entregar: se eliminó referencia de Mariel al nombre de Gabriel, que todavía no había recibido por el tiempo de tránsito, y se precisó fecha de aceptación; ambas reescrituras verificadas.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+
+
+## Turno 37 — El origen de los dones
+- Campaña lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe; ejecución 17/12/2026; narración 18/10/1349, Bayam.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: e0e50a2a8a283838f165c653edcd5c27d1cdb7d7
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: e645904dfb9d206c41c29d6d4bc68f30a8ed3a92
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 57c44c1b8698c3c1c5b0d52604c4935c169deaa5
+- Enumeración actual de fuentes y carpeta, sin documento de origen; dirección general local consultada. Se recuperaron las reglas 21, 34–39, criterio del turno 5 y antecedentes de los dones otorgados a Edmund y Gabriel, plegaria final del turno 36.
+### Búsqueda web efectiva
+- Lord of Mysteries Boon System gods impart powers without potions mystical connection characteristics faith desire boons
+- Lord of Mysteries Volume 2 Faceless October 18 1349 Klein Quelaag Club Aaron
+- Boon System — https://lordofmysteries.wiki.gg/wiki/Boon_System: dones de entidades superiores por conexión sobrenatural sin pociones/características. La selección por fe y deseo es criterio original de Ifyum y no regla universal canónica.
+- Volume 2: Faceless — https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless: 18/10/1349 corresponde a este punto del canon; no se avanza la fecha ni se modifica un acontecimiento.
+### Coherencia
+- GATE A: APROBADO. Contexto y búsquedas efectivas antes de narrar. Se integra respuesta expresa y limita el turno a la explicación y reacción de Gabriel. No se introducen concesiones automáticas ni energía de fe; no hay cambio económico o demográfico.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior e0e50a2a8a283838f165c653edcd5c27d1cdb7d7; blob resultante ead1d5633026ff3a9245185b941e0afa6be44e5a; commit cf547955ec212e6b71219a25d97c3bc3f5db4f3d; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior e645904dfb9d206c41c29d6d4bc68f30a8ed3a92; blob resultante 521ab97e27c8e26a126d1b31a40e772a9860d162; commit 25f4f69362b11325196351988e6f33b454a8c2ac; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: blob anterior 0e64e8debe8b5fe1366f8990925fc927d5d06f2d; blob resultante 8dc22e383aed731a1e03329d1d660d024f6ea43a; commit b9cf95bdb6c4fe003fea74f41ffd37828765d756; relectura idéntica confirmada.
+- Prompt original inalterado. Modificación autorizada: criterio de dones sacerdotales.
+- Persistencia: VERIFICADO en narración, continuidad y modificaciones. Auditoría comprobable por relectura posterior.
+- Incidencias: ninguna.
