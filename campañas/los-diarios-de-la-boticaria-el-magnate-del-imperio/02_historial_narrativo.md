@@ -456,3 +456,54 @@ Maomao recibió aquella tarde una carta de la Casa Verdigris. Leyó su contenido
 **Maomao:** —¿Las tres?
 
 La boticaria recordó al gran duque que había conocido unos días antes. No había estado bromeando después de todo.
+
+
+### Trescientos mil taeles
+
+*Residencia de Jinshi, Palacio Exterior. Esa misma tarde.*
+
+Maomao volvió a leer la carta. La anciana había escrito la cantidad recibida con especial esmero.
+
+**Maomao:** —Trescientos mil taeles... Esa vieja debe de estar durmiendo sobre la plata.
+
+Jinshi, que se encontraba revisando unos documentos, levantó la cabeza.
+
+**Jinshi:** —¿Ha ocurrido algo?
+
+**Maomao:** —El gran duque Jin ha pagado para liberar a mis tres hermanas de sus contratos.
+
+Jinshi dejó el pincel.
+
+**Jinshi:** —¿Las tres? ¿De verdad lo hizo?
+
+Maomao le tendió la carta y Jinshi examinó la cifra. Su expresión de sorpresa dio paso a una carcajada.
+
+**Jinshi:** —¡Ifyum! Creí que simplemente estaba presumiendo aquel día.
+
+**Gaoshun:** —Es una suma extraordinaria incluso para una familia acomodada.
+
+**Maomao:** —Sobre todo considerando que habría podido conseguirlo por bastante menos.
+
+Jinshi observó a la boticaria.
+
+**Jinshi:** —¿Y qué opinas?
+
+Maomao reflexionó unos instantes.
+
+**Maomao:** —Pairin siempre ha tenido debilidad por los hombres de buena constitución. Eso puedo entenderlo. Lo que me sorprende es que Joka también haya decidido marcharse.
+
+**Jinshi:** —¿No estás contenta por ellas?
+
+**Maomao:** —Claro que sí. Ahora podrán descansar y decidir qué hacer con sus vidas. Pero no conozco lo suficiente al gran duque como para saber qué clase de vida tendrán.
+
+Guardó cuidadosamente la carta.
+
+**Maomao:** —¿Podría disponer de un día libre próximamente? Me gustaría visitarlas en su nueva residencia.
+
+Jinshi sonrió.
+
+**Jinshi:** —Se lo preguntaré a Ifyum. Aunque sospecho que no tendrá inconveniente.
+
+**Maomao:** —Gracias.
+
+La boticaria regresó a sus tareas. Por un momento, sin embargo, se preguntó qué clase de hombre entregaría una fortuna semejante sin siquiera intentar regatear.
