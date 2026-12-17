@@ -2803,3 +2803,46 @@ Gabriel abrió los ojos lentamente. Aquella respuesta aclaraba una cuestión que
 El sacerdote tomó su cuaderno y anotó las palabras de Ifyum para recordarlas. No pidió otra facultad. Por ahora, tenía suficientes motivos para aprender a ejercer la que había recibido.
 
 La Iglesia de la Transformación comenzaba así a distinguir la vocación individual de sus sacerdotes del ejercicio de un poder uniforme.
+
+
+---
+
+## Turno 38 — Una visita sobre la niebla gris
+
+*18 de octubre de 1349, Backlund.*
+
+Aquella noche, Ifyum decidió visitar a Klein Moretti. Buscó deliberadamente su presencia espiritual y le hizo llegar una breve invitación; no intentó apoderarse del espacio misterioso al que estaba vinculado.
+
+Klein reconoció el nombre de Ifyum. Meses atrás, Dunn Smith le había hablado de aquella existencia desconocida que respondía a plegarias de civiles. Lo inquietó mucho más la alusión a su identidad de Klein Moretti.
+
+Tras examinar cuidadosamente la comunicación, consideró la posibilidad de mantener una conversación desde el lugar en que se sentía mejor protegido. Aceptó que únicamente una manifestación limitada de su interlocutor se hiciera visible, sin entregar acceso libre a su refugio.
+
+### Sobre la niebla gris
+
+Un palacio de columnas monumentales se erigía sobre una extensión inabarcable de niebla gris. En la cabecera de una larga mesa de bronce estaba sentado Klein, envuelto en aquella bruma que ocultaba sus facciones.
+
+Ante él apareció Ifyum Hicaruz, con su aspecto humano: cabello oscuro, barba y vestiduras borgoña ornamentadas. Era una proyección de su presencia, no su esencia divina completa. La niebla que protegía aquel lugar permanecía intacta.
+
+Klein observó al visitante en silencio, manteniendo su habitual compostura como el Loco.
+
+**Klein:** —¿A qué debo vuestra visita?
+
+**Ifyum:** —Me interesa vuestra naturaleza, Klein Moretti. No sois originario de este mundo. Yo tampoco pertenezco a él. Decidme, ¿por qué vinisteis?
+
+Bajo el velo de niebla, Klein se quedó inmóvil.
+
+*¿Cómo sabe eso?*
+
+Su primera reacción fue desconfiar. Aquella existencia conocía su identidad y parecía saber que había llegado desde otro lugar. Sin embargo, la posibilidad de que hubiese encontrado a alguien capaz de comprender lo que le había sucedido era demasiado importante para ignorarla.
+
+**Klein:** —No fue una decisión mía. En el mundo del que procedo encontré un antiguo libro que contenía un ritual destinado, supuestamente, a mejorar la suerte. Lo realicé y después desperté aquí.
+
+Hizo una pausa. No ofreció el nombre de su vida anterior ni los detalles completos del ritual.
+
+**Klein:** —Desde entonces he intentado descubrir por qué me sucedió aquello y si existe una manera de regresar. En cuanto al lugar en el que nos encontramos… todavía hay muchas cosas sobre él que no comprendo.
+
+Klein entrelazó los dedos sobre la mesa.
+
+**Klein:** —Habéis dicho que tampoco pertenecéis a este mundo. ¿Acaso venís del mismo lugar que yo? ¿O fue vuestra llegada completamente distinta?
+
+Por primera vez, ambos se encontraban frente a frente, separados únicamente por una mesa de bronce y las preguntas que ninguno de los dos había resuelto aún.
