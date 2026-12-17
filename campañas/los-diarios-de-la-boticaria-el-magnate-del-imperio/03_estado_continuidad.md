@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 21
+# Estado de continuidad — Turno 22
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -51,3 +51,5 @@
 - Turno 20: Ifyum solicita mimos a Joka. Ella responde con ironía reservada, acepta voluntariamente compañía tranquila y le acaricia el cabello, gesto afectuoso limitado; bromea sobre Pairin. Desarrollo original gradual, no hay intimidad sexual, compromiso formal ni cambio abrupto de personalidad. Misma tarde en pabellón oriental. Sin cambios patrimoniales.
 
 - Turno 21: Ifyum descansa con la cabeza en el regazo de Joka y pregunta por sus deseos y ausencia de la visita. Ella explica que prefirió quedarse y expresa admiración por la independencia de la administradora de Casa Verdigris; solicita aprender administración general de los empleados de la Casa Jin para gestionar sus propios asuntos. Aspiración original adaptada a su trayectoria canónica posterior como aprendiz de administradora y rechazo de depender del matrimonio; no se le atribuye petición textual canónica. Ifyum aún no acepta ni rechaza. No se formaliza relación, puesto, gasto ni compromiso. Misma tarde en pabellón oriental.
+
+- Turno 22: Ifyum observa reserva de Joka hacia hombres y recuerda la rescisión de cien mil por contrato; acepta que reciba clases de administración y promete futura aportación modesta sin monto definido para un negocio propio, menciona posibilidad de comprar negocio de anciana sin decisión ni operación. Joka agradece la oportunidad, no presupone venta de Casa Verdigris, se propone aprender de Qiao Wen. Acepta voluntariamente compañía y lectura de poesía después de cenar como gesto afectuoso independiente, no obligación íntima ni pago por clases. Qiao prepara una primera lección de contabilidad general para mañana; Joka comparte noticia con Meimei. Misma tarde, no hay inversión desembolsada, compraventa, contrato nuevo ni intimidad sexual. Escena original, continuidad de reserva canónica de Joka.
