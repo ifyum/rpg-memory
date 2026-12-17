@@ -265,3 +265,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 51ef02510faf7047193a398f9ee7c1c829051725; blob 114d0d023f4fd31a39ea19fc8b584e5703ba03c0; commit 16ad489732982b20e402bb9acdab0c4f371b46a0; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior fd239a6df3c2561aee7be10313bc616f025e1c15; blob 4eb050d2c3fb0bc0b56f96e1d2ac09c9c0c3e00e; commit 920f11b086f316ca58286f56d76444558f08ebf0; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 11 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Perspectiva secundaria, misma tarde de turno 10, residencia exterior Jinshi.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 114d0d023f4fd31a39ea19fc8b584e5703ba03c0
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 4eb050d2c3fb0bc0b56f96e1d2ac09c9c0c3e00e
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 1326352bdd2d009d35bdc4c35ef65dbca4cbbe62
+Búsqueda efectiva: Maomao Jinshi Gaoshun three princesses adoptive sisters personality Apothecary Diaries Crunchyroll episode 21 buy out contract Lihaku Maomao price.
+- https://www.crunchyroll.com/watch/GX9UQW0ZV/how-to-buy-out-a-contract — episodio 21, sinopsis oficial contextualiza rumor.
+- https://www.anime.com/shows/the-apothecary-diaries/episode-summaries/21-how-to-buy-out-a-contract — resumen secundario confirma trato de Maomao con Lihaku respecto a rescisión.
+- https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_episodes — resumen secundario indica consideración por preferencias de Pairin.
+Coherencia: acontecimientos originales, carta comunica suma, personajes presentes conocen noticia por Maomao, protagonista no conoce la conversación. Sin adelantar sucesos de episodio 21. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 114d0d023f4fd31a39ea19fc8b584e5703ba03c0; blob f201e170ad98885c70b9e0cdcc76b74ee5d0a6b9; commit 01e644302c790332b53c1eb5991754a0b7978eac; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 4eb050d2c3fb0bc0b56f96e1d2ac09c9c0c3e00e; blob b406395b29be1546615db3a9392f0cf579d9038c; commit a2510c86acc35043b34226f6b8f092075746426e; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
