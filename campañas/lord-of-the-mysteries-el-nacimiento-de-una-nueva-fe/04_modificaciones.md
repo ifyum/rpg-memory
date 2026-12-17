@@ -56,3 +56,6 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 5. La voluntad propia: una bendición divina es una oportunidad, no un sustituto del esfuerzo personal.
 6. La superación del miedo: lo desconocido no debe ser condenado por ignorancia, sino estudiado con prudencia.
 - La difusión de los principios no equivale a enseñanza de fórmulas ni técnicas mágicas. Se mantiene la reserva de instrucción mágica al sacerdocio (turno 24). No se ratifica lema ni se designa sacerdote por este acto.
+
+## 17/12/2026 — Turno 37
+- Criterio de Ifyum para la naturaleza de sus dones sacerdotales, expresamente comunicado a Gabriel: depende de dos factores, la fe del destinatario y su propio deseo. Edmund quiso sanar a su esposa Isabel; Gabriel quiso ayudar a los enfermos; por eso ambos recibieron la facultad de sanar. No se establece que todos los sacerdotes deban recibir curación, ni que la fe o el deseo otorguen poderes automáticamente o sustituyan la decisión de Ifyum. Se conserva el alcance de sus autoridades, costes y límites (reglas 16, 21 y 34–39 del prompt); no se introduce recurso de fe como energía ni altera la corrección del turno 5. No se crea una vía, rango, sistema de grados ni lista definitiva de dones. El jugador indica que se limite por ahora a esta explicación.
