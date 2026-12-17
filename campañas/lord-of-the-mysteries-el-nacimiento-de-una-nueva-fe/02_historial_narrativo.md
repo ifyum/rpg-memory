@@ -2171,3 +2171,98 @@ Esa noche, al elevar su plegaria, Eleanor informó a Ifyum del registro, la eval
 **Eleanor:** —Señor Ifyum, si nuestra religión ha de crecer, necesitaremos a alguien que pueda representaros y encargarse de sus enseñanzas. ¿Consideráis que ha llegado el momento de designar a nuestro primer sacerdote?
 
 En Backlund, la pequeña congregación seguía abierta. Sin embargo, los Nighthawks habían pasado de investigar los milagros atribuibles a Ifyum a examinar la existencia de una religión que tenía la intención expresa de expandirse.
+
+
+---
+
+## Capítulo — El sacerdote sin congregación
+
+*29 de agosto de 1349. Santuario de la Transformación.*
+
+En lugar de elegir inmediatamente a uno de sus creyentes, Ifyum decidió prestar atención a las plegarias abiertas de los mortales. Buscaba a alguien que ya poseyera experiencia sacerdotal y que necesitara ayuda.
+
+No tuvo que esperar demasiado.
+
+---
+
+*30 de agosto. Distrito Este de Backlund.*
+
+Edmund Hale tenía cincuenta y dos años. Durante más de dos décadas había ejercido como sacerdote de la Iglesia de la Diosa de la Noche Eterna, atendiendo a los fieles y organizando la asistencia a familias necesitadas.
+
+Había abandonado voluntariamente su cargo meses atrás para cuidar de su esposa, Isabel, cuya enfermedad le había impedido continuar trabajando. Los ahorros de ambos se habían reducido y sus solicitudes de empleo no habían obtenido respuesta.
+
+Aquella tarde, Edmund regresó a casa con unas pocas monedas en el bolsillo.
+
+**Isabel:** —¿Has encontrado algo?
+
+**Edmund:** —Todavía no.
+
+La mujer conocía demasiado bien a su marido. Sabía que, además del dinero, le pesaba haber perdido el trabajo que había dado sentido a buena parte de su vida.
+
+**Isabel:** —No tienes que resolverlo todo tú solo.
+
+Edmund sonrió cansadamente. Después de cenar, se sentó junto a la ventana.
+
+Había orado durante meses. Aquella noche, en su desesperación, formuló una súplica sin dedicarla exclusivamente a ninguna deidad.
+
+**Edmund:** —Si algún dios está dispuesto a escucharme, os pido una oportunidad. Necesito sostener a mi esposa, pero también quisiera volver a servir a quienes necesitan ayuda. No sé qué camino tomar.
+
+---
+
+*Santuario de la Transformación.*
+
+La plegaria llegó hasta Ifyum.
+
+Percibió el cansancio de Edmund, su preocupación por Isabel y la tristeza que sentía al haber dejado el sacerdocio. Era precisamente el tipo de persona que había decidido buscar.
+
+Ifyum atendió su petición y, simultáneamente, extendió una visión hacia Eleanor.
+
+---
+
+*Esa noche. Residencia Whitmore.*
+
+Eleanor soñó con un hombre de cabello gris, rostro cansado y manos entrelazadas en oración. Lo vio guardar unas monedas en el bolsillo de su abrigo y detenerse frente a un escaparate en el que se anunciaba trabajo.
+
+La última imagen mostró al mismo hombre entrando en la pequeña Iglesia de la Transformación.
+
+Al despertar, Eleanor comprendió que su señor le había mostrado a alguien a quien debía conocer.
+
+---
+
+*31 de agosto. Backlund.*
+
+Eleanor reconoció al hombre de su sueño cerca de aquel escaparate. Después de presentarse, conversó con él y descubrió que buscaba empleo.
+
+**Eleanor:** —Conozco a dos comerciantes que quizá puedan ayudaros. Y también pertenezco a una pequeña congregación que necesita el consejo de alguien con experiencia religiosa.
+
+**Edmund:** —¿A qué iglesia pertenecéis?
+
+**Eleanor:** —A la Iglesia de la Transformación. Veneramos a Ifyum Hicaruz.
+
+Edmund nunca había oído aquel nombre. La coincidencia entre su súplica de la noche anterior y el encuentro despertó su curiosidad, aunque todavía conservaba muchas dudas.
+
+Eleanor lo presentó a Beatrice, quien le ofreció unos días de trabajo remunerado ayudándola a clasificar sus registros e inventarios. Su negocio había prosperado y tenía tareas pendientes. No le exigió que se convirtiera a cambio del empleo.
+
+Edmund aceptó.
+
+---
+
+*Esa tarde. Iglesia de la Transformación.*
+
+El antiguo sacerdote visitó la sala de reuniones. Escuchó los testimonios de Eleanor, Gideon y Thomas, y contempló el emblema del dragón sobre la pared.
+
+**Edmund:** —Ayer pedí una oportunidad. Hoy una desconocida me ha encontrado y me ha ofrecido precisamente aquello que necesitaba.
+
+Volvió la mirada hacia el símbolo.
+
+**Edmund:** —Comprenderéis que, después de tantos años de sacerdocio, no puedo entregar mi fe a una divinidad de la que apenas conozco el nombre.
+
+**Eleanor:** —Por supuesto. Podéis conocernos primero.
+
+El hombre asintió.
+
+**Edmund:** —Me gustaría saber qué enseñanzas tiene vuestro dios y qué espera de quienes lo sirven.
+
+Aquella noche, Eleanor comunicó a Ifyum que había encontrado al hombre de su visión. Edmund tenía trabajo temporal y estaba dispuesto a conocer la nueva religión, aunque todavía no había aceptado convertirse ni asumir ningún cargo.
+
+Ifyum había encontrado un candidato para su sacerdocio. Y ahora aquel sacerdote deseaba comprender a qué clase de dios podría llegar a servir.
