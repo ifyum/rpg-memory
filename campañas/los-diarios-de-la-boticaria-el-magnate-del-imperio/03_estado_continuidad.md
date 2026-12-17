@@ -1,0 +1,15 @@
+# Estado de continuidad — Turno 1
+
+- Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
+- Cronología: inicio de temporada 1; primeras semanas de Maomao como sirvienta del Palacio Interior, antes de su promoción. Día 1 de la campaña, mañana avanzada.
+- Protagonista: 36 años, humano, soltero, aristócrata, gran duque (título original), erudito, patriarca Jin; amistad antigua con el emperador; sin cargo permanente; no conoce los secretos de Jinshi ni a Maomao.
+- Familia original: Jin Wei, anterior patriarca, sociable y tranquilo; Lin Meihua, administradora aristocrática, activa y preocupada por el matrimonio de su hijo. Ambos presentes en residencia.
+- Personal original: Shen, unos 50 años, jefa de servicio doméstico veterana, franca y leal; Qiao Wen, 48 años, administrador general durante más de 20 años, meticuloso, resolutivo y con humor discreto.
+- Familia Liang (original): hija mayor adulta, 29 años, administra parte de propiedades de su padre, recién regresada a capital; no hay compromiso ni relación.
+- Finanzas (marco original inicial de administración, no canon ni estadísticas RPG): patrimonio familiar estimado 1.200.000 taeles de plata equivalentes; reserva líquida familiar 180.000 taeles; patrimonio personal incluido pero separado contablemente: 120.000 taeles (liquidez personal 30.000). Ingreso comercial mensual ordinario estimado 32.000 taeles, beneficio neto mensual esperado 5.800 tras salarios, transporte, insumos e impuestos. Cifras orientativas iniciales, no se han confirmado transacciones nuevas; no sumar patrimonio personal al familiar como si fueran independientes. Monedas de cobre para gastos cotidianos. Establecimientos, talleres, propiedades agrícolas, embarcaciones, caravanas, almacenes, residencias y laboratorio ya existentes según prompt. Sin préstamos nuevos establecidos. No se han firmado contratos.
+- Investigación: dos muestras de vidrio y una lente irregular disponibles; sin descubrimientos nuevos. Artesano occidental solicita taller propio y autonomía, llegará por la tarde; semillas y tratados extranjeros anunciados; trabajadores del jardín medicinal esperan instrucciones.
+- Comercio: mes favorables según Qiao; producción textil prevista vendida, embarcaciones del sur regresaron sin pérdidas. Administración autónoma intacta.
+- Pendientes: invitación personal del emperador mañana por la tarde en áreas autorizadas; sin respuesta ni compromiso. Banquete familiar en cinco días organizado por madre; sin compromiso del protagonista. Decisión inmediata sobre recepción del artesano.
+- Maomao: sirvienta sin prestigio, no conoce al protagonista; escena paralela solo conocimiento del lector. Su historia sigue autónoma. No se ha revelado ningún secreto canónico.
+- Lenguas: lengua de Li, conocimientos extranjeros procedentes de viajes; nombres concretos se fijarán al introducir regiones verificadas.
+- Sin modificaciones autorizadas del prompt. No mezclar otras campañas; imágenes adjuntas no se incorporan como vestuario moderno ni poderes.
