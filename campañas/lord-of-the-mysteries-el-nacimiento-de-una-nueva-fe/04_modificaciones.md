@@ -45,3 +45,14 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 24
 - Decisión expresa del jugador: la Iglesia de la Transformación no enseñará magia indiscriminadamente; la instrucción mágica de la iglesia queda reservada al sacerdocio. No implica designación automática de Eleanor u otro fundador, restricción de asistencia al culto ni concesión de nuevas capacidades. Para esta respuesta, Ifyum comunica su voluntad por señales simbólicas recibidas mediante la adivinación de Eleanor, no mediante palabras depositadas en su mente. Refuerza preferencia previa del turno 16 sin eliminar facultades del protagonista.
+
+
+## 16/12/2026 — Turno 29
+- El jugador aprueba expresamente los **seis principios de la Transformación** como fundamentos de la Iglesia de la Transformación y ordena revelárselos a Edmund Hale en el Santuario de la Transformación.
+1. La transformación: ningún ser está condenado a permanecer como nació. Todo individuo tiene la capacidad de superarse.
+2. La naturaleza de la magia: la magia no es buena ni mala. Son las decisiones de quien la emplea las que determinan su naturaleza moral.
+3. La búsqueda del conocimiento: cuestionar, investigar y aprender son actos de devoción.
+4. La responsabilidad del poder: cuanto mayor sea el poder adquirido, mayor será la responsabilidad de quien lo posee.
+5. La voluntad propia: una bendición divina es una oportunidad, no un sustituto del esfuerzo personal.
+6. La superación del miedo: lo desconocido no debe ser condenado por ignorancia, sino estudiado con prudencia.
+- La difusión de los principios no equivale a enseñanza de fórmulas ni técnicas mágicas. Se mantiene la reserva de instrucción mágica al sacerdocio (turno 24). No se ratifica lema ni se designa sacerdote por este acto.
