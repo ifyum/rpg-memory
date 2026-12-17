@@ -2612,3 +2612,83 @@ Aquella noche, Mariel dio gracias a Ifyum y le informó del terreno adquirido, e
 La plegaria llegó al Santuario. La congregación de Bayam había comenzado a existir por iniciativa de Mariel y su familia; la construcción física del templo era ya un proyecto financiado en parte, y no un simple deseo.
 
 Por ahora, Edmund seguía siendo el único sacerdote de la Iglesia de la Transformación.
+
+
+---
+
+## Turno 35 — Dos congregaciones, una misma fe
+
+*30 de septiembre–11 de octubre de 1349, Quinta Época.*
+
+### Bayam — Un mensajero inesperado
+
+Ifyum decidió buscar a otro sacerdote para encargarse de la futura iglesia de Bayam. Mariel, entretanto, debía conocer a los miembros de la congregación de Backlund.
+
+Aquella noche, Noel, uno de los niños que aprendían a leer en la escuela de Mariel, tuvo un sueño. Un hombre de vestiduras borgoña se presentó ante él con el emblema del dragón.
+
+**Ifyum:** —Dile a Mariel que debe viajar a Backlund de visita. Allí encontrará a Edmund Hale, mi sacerdote. Que pregunte por él en la tienda de antigüedades de Gideon Ashcombe, en la calle de los Caldereros.
+
+A la mañana siguiente, el muchacho se acercó a Mariel antes de comenzar las clases.
+
+**Noel:** —Señorita, soñé con un hombre. Llevaba el mismo dragón que tiene usted dibujado. Me pidió que le dijera algo.
+
+Mariel dejó la tiza sobre la mesa. Escuchó atentamente el mensaje y anotó los nombres.
+
+**Mariel:** —Muchas gracias, Noel. ¿Recuerdas algo más?
+
+**Noel:** —No. ¿Backlund queda muy lejos?
+
+**Mariel:** —Bastante. Tendré que viajar en barco.
+
+Durante los siguientes días solicitó permiso en la casa comercial donde trabajaba, organizó la continuidad de las clases con ayuda de los padres y dejó a su madre al cuidado de los asuntos de la parcela. Pagó el pasaje con sus recursos personales, sin utilizar las treinta libras reservadas para el templo.
+
+El 3 de octubre embarcó rumbo al continente.
+
+### Bayam — La búsqueda de un sacerdote
+
+Mientras Mariel viajaba, Ifyum prestó atención a las súplicas abiertas procedentes de la ciudad portuaria.
+
+Entre ellas destacó la de Gabriel Voss, un hombre de cuarenta y ocho años que anteriormente había ejercido como sacerdote de la Iglesia del Señor de las Tormentas. Había abandonado el cargo tras desacuerdos con sus superiores acerca de la atención a las familias pobres del puerto. Desde entonces se ganaba la vida redactando cartas y documentos para quienes no sabían leer.
+
+Uno de sus conocidos le habló de la pequeña congregación de Mariel y de la parcela adquirida para construir una iglesia. Gabriel escuchó con curiosidad, pero no se convirtió de inmediato.
+
+Esa noche, sentado junto a una lámpara de aceite, elevó una plegaria sin dirigirla a ninguna deidad concreta.
+
+**Gabriel:** —Si existe algún dios dispuesto a escucharme, mostradme si todavía tengo un lugar en este mundo como sacerdote. No deseo volver a ocupar un púlpito únicamente para repetir palabras en las que ya no creo.
+
+Su voz alcanzó el Santuario de la Transformación. Ifyum percibió su deseo de recuperar una vocación y la incertidumbre que lo acompañaba.
+
+### 11 de octubre — Backlund
+
+Tras la travesía y el desplazamiento desde el puerto, Mariel llegó finalmente a la capital. Las chimeneas industriales y la niebla de Backlund contrastaban con el paisaje tropical de su isla.
+
+Gideon la recibió en su establecimiento y, al escuchar su historia, la acompañó hasta la sala de reuniones.
+
+**Edmund:** —¿De Bayam? ¿Nuestro señor también tiene creyentes en las islas?
+
+**Mariel:** —Así es. Ya hemos comprado el terreno para construir una iglesia.
+
+Edmund permaneció en silencio unos instantes.
+
+**Edmund:** —Entonces vuestra comunidad posee algo que nosotros todavía no tenemos: un terreno propio.
+
+Isabel sonrió y ofreció a la visitante una taza de té. Durante los días siguientes, Mariel tendría ocasión de conocer la organización de la congregación y aprender de Edmund, sin necesidad de abandonar su hogar en Bayam.
+
+Entretanto, cuatro nuevos fieles se habían incorporado en Backlund y otros dos en Bayam. Las reuniones continuaban, así como los donativos y la ayuda a las familias.
+
+En paralelo, Klein Moretti seguía ejerciendo como Sherlock Moriarty y celebrando las reuniones del Club del Tarot. La historia de ambos había avanzado hasta las primeras semanas de octubre del segundo volumen, *Faceless*.
+
+### Santuario de la Transformación
+
+Ifyum recibió la plegaria de agradecimiento de Mariel por haber llegado a destino. También tenía ante sí la súplica del antiguo sacerdote de Bayam.
+
+Gabriel todavía no había sido ordenado en la Iglesia de la Transformación. Sin embargo, era el primer candidato local con experiencia sacerdotal que se presentaba ante Ifyum.
+
+**Estado de la Iglesia de la Transformación**
+
+- Creyentes: 37 (30 vinculados a Backlund y 7 a Bayam, incluida Mariel, actualmente de visita).
+- Sacerdotes: Edmund Hale.
+- Candidato al sacerdocio en Bayam: Gabriel Voss.
+- Tesorería de Backlund: 23 libras y 10 soli.
+- Fondo de construcción de Bayam: 30 libras, además del terreno adquirido.
+- Influencia espiritual: creciente mediante la consolidación de nuevas anclas.
