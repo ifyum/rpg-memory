@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 16
+# Estado de continuidad — Turno 18
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -43,3 +43,5 @@
 - Turno 16: Ifyum explica privadamente a padre que encuentra hermosas y talentosas a las tres adultas y prefiere mujeres de busto grande. Jin Wei se ríe y aconseja en broma mencionar talento a Lin; no divulga razón privada durante cena. Jin Wei conoce personalmente a las tres residentes en cena cordial y se despide. Meimei toma iniciativa de proponer dedicar parte del día a alfabetizar voluntariamente a trabajadores interesados de residencia; propuesta original aún no aprobada. Misma jornada, noche. No hay matrimonio, embarazo ni gasto nuevo confirmado. Meimei conserva intereses propios.
 
 - Corrección del turno 16 (registro 17): el jugador rechaza la iniciativa de alfabetizar al servicio por no ajustarse al carácter de Meimei. Se anula esa propuesta (no ocurrió) y se sustituye por una invitación a jugar go con Ifyum, acorde con las habilidades canónicas de Meimei. El resto de la cena permanece intacto. Sin avance temporal, ni decisión del protagonista sobre la partida.
+
+- Turno 18: Ifyum confirma que Jin Wei le enseñó go y acepta partida con Meimei. Se juega una partida completa, Ifyum negras y Meimei blancas; Meimei gana por margen estrecho, razonable por talento canónico y experiencia recreativa de Ifyum. Pairin y Joka observan y bromean. Meimei manifiesta disfrute y propone hacer de las partidas una costumbre y jugar con Jin Wei si vuelve. Ninguna promesa nueva del jugador aún. Misma noche después de cena, sin cambio patrimonial. No se formaliza relación nueva.
