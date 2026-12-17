@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 6
+# Estado de continuidad — Turno 7
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -21,3 +21,5 @@
 - Turno 5: visita al emperador realizada, té y conversación comercial sin compromisos nuevos. Por la tarde Ifyum acude a Casa Verdigris, anuncia interés por Pairin, conoce a administradora y a Pairin personalmente, y le propone voluntariamente retirarse y ser su concubina con vida acomodada. No se acuerda pago, cifra, matrimonio ni relación íntima; Pairin muestra interés inicial y pregunta por hijos, en coherencia con su deseo de una familia como interpretación de personaje. Administradora observa; no hay contrato ni aceptación definitiva. Meimei y Joka no han sido abordadas. Pairin conoce título, aspecto, intención y propuesta de Ifyum. Ubicación actual salón de Casa Verdigris.
 
 - Turno 6: Ifyum confirma que tiene 36 años, no tiene esposa, desea descendencia y está abierto a que Pairin sea madre de sus hijos. Pairin responde con humor, manifiesta interés personal preliminar y solicita visitar la residencia Jin mañana para conocerlo mejor y ver dónde viviría antes de decidir. La administradora menciona que deberá tratarse la conclusión del contrato de Pairin con Casa Verdigris; no se acuerdan cifras ni condiciones, no se paga nada. Pairin no ha aceptado definitivamente concubinato, matrimonio ni maternidad. Visita solicitada, aún no confirmada por Ifyum. Meimei y Joka siguen sin recibir propuesta. Misma tarde, mismo salón privado. El deseo explícito de familia y diálogos son desarrollo original, no cita canónica; precedente materno y posición de Pairin verificados.
+
+- Turno 7: a petición del jugador se abrevia la negociación y se comunica importe de rescisión del contrato de Pairin: 10.000 taeles de plata, adaptación de la cifra indicada en fuentes de la obra (10.000 unidades de plata, sin equivalencia exacta verificada). Las tres siguen en Casa Verdigris; Meimei y Joka pueden recibir propuestas. Pairin está dispuesta a considerar su retiro; aún no se ha pagado ni formalizado compromiso. No se exige la visita previa como requisito de negociación.
