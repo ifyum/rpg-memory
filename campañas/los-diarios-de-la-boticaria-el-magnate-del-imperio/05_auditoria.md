@@ -498,3 +498,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 0096400f50b6fe108a54285e13f280d899c94191; blob c81478304fc773ed314d3026abb891593caf833a; commit 85aa1479b9bbc96b0ae9e55fffffe93590a5b4c6; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 1451e9e2446654040b2876abeed5b65af4c81e32; blob f879da2ebe6ca0b893c983824bebeb73ed999ab5; commit 55a95432f0089e4373ba4423aaef30b0617399c2; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 20 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Residencia Jin, pabellón oriental, tarde.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: c81478304fc773ed314d3026abb891593caf833a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: f879da2ebe6ca0b893c983824bebeb73ed999ab5
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: f5bcb2dfb10c3fa1a309ab31e1be322879072d2c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 4dabe21d7ffe176549db70c1053304c23e3450ab
+Directorio comprobado, no existe 00_documento_origen.md.
+Búsqueda efectiva: The Apothecary Diaries Joka courtesan personality reserved dislikes men poetry youngest three princesses character.
+- https://anihk.com/en/character/joka-the-apothecary-diaries — confirma reserva y desconfianza hacia hombres.
+- https://daddyjim.com/apothecary-diaries/character/Joka — confirma especialización en poesía y relación cercana con Maomao.
+Coherencia: respuesta original moderada; Joka conserva reserva, acepta un gesto afectuoso limitado de forma voluntaria, no presupone relación íntima por alojamiento. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior c81478304fc773ed314d3026abb891593caf833a; blob 8e8b32a16047915b421ab08977f8ba2247240926; commit 00d71e04d94e521131eb3dea3e8d861de0413d1f; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior f879da2ebe6ca0b893c983824bebeb73ed999ab5; blob 69509420e1bf1e1f82ebdc67a32ebe83b046a6d2; commit 2fdf112b31a55d964a03f231af74f43bde93303c; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
