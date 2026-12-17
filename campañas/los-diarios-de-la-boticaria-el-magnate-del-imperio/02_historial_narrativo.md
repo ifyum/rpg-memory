@@ -507,3 +507,48 @@ Jinshi sonrió.
 **Maomao:** —Gracias.
 
 La boticaria regresó a sus tareas. Por un momento, sin embargo, se preguntó qué clase de hombre entregaría una fortuna semejante sin siquiera intentar regatear.
+
+
+### Una visita familiar
+
+Aquella tarde llegó un mensajero de Jinshi con la solicitud de Maomao. Ifyum respondió favorablemente, dejando la visita para dentro de dos días, de modo que las tres mujeres tuvieran tiempo de instalarse.
+
+Shen se encargó de proporcionarles cuanto necesitaran y el resto de la jornada transcurrió sin contratiempos.
+
+---
+
+*Al día siguiente, residencia Jin.*
+
+Lin Meihua llegó poco antes del almuerzo, acompañada por dos sirvientas. Apenas vio a su hijo, alzó las cejas con una expresión de fingida severidad.
+
+**Lin Meihua:** —Treinta y seis años intentando que te intereses por alguna mujer y, cuando finalmente lo haces, resulta que son tres. ¿Tenía que enterarme por otras personas?
+
+Ifyum la recibió con afecto y la condujo al salón donde esperaban las antiguas princesas de la Casa Verdigris.
+
+**Jin Ifyum:** —Madre, os presento a Pairin, Meimei y Joka. A partir de ahora vivirán en mi residencia.
+
+Las tres saludaron a la gran dama con la elegancia adquirida durante sus años de trato con la aristocracia.
+
+**Meimei:** —Es un honor conoceros, señora Lin.
+
+**Pairin:** —Vuestro hijo nos ha recibido con mucha generosidad.
+
+**Joka:** —Os agradecemos vuestra bienvenida.
+
+Meihua las miró atentamente. Reconocía sus nombres y su reputación, pero aquella era la primera ocasión en que trataba personalmente con ellas.
+
+**Lin Meihua:** —Bienvenidas a la casa de mi hijo. Espero que Shen haya dispuesto todo cuanto necesitáis.
+
+**Pairin:** —No podría haberlo hecho mejor. Los jardines son preciosos.
+
+**Lin Meihua:** —Entonces debéis conocer también el jardín de mi residencia. Mi esposo y yo llevamos años cultivando peonías.
+
+La conversación se volvió más distendida durante el almuerzo. Meimei intercambió con Meihua algunas observaciones sobre poesía y juegos de estrategia, mientras Pairin, mucho más espontánea, contó una anécdota de sus años en la Casa Verdigris. Joka intervino con discreción y no tardó en demostrar que poseía excelentes modales.
+
+Al término de la comida, Meihua pidió a Ifyum que la acompañara a pasear junto al estanque.
+
+**Lin Meihua:** —Son mujeres agradables, hijo. Y veo que has sabido escoger compañía de buen trato.
+
+Le lanzó una mirada de reojo.
+
+**Lin Meihua:** —Aunque debo confesarte que, después de esperar tanto tiempo, tu padre y yo no habíamos imaginado precisamente esto. ¿Tienes pensado formar una familia con ellas?
