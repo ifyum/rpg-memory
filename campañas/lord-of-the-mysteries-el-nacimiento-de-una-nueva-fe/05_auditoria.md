@@ -1257,3 +1257,41 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 04_modificaciones.md: no aplica; decisión narrativa, sin modificación permanente de reglas. 01_prompt_original.md inalterado.
 - Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
 - Incidencias: búsquedas generales devolvieron cronología y geografía pertinentes; una búsqueda específica sin resultado y find sobre Fandom/wiki.gg inaccesible. No se atribuyen a esas operaciones datos no recuperados. Escrituras verificadas.
+
+
+## Turno 35 — Dos congregaciones, una misma fe
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe; ejecución 17/12/2026; narración 30/09–11/10/1349, Bayam, Backlund, Santuario de la Transformación.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 93c3c6810ac1d50a60e3d544c80dfb92fbf8cadc
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 19eb23748328e62117b923d07d622d03266b85bf
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 0e64e8debe8b5fe1366f8990925fc927d5d06f2d
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 79dcc118db963a76d7533d06c6ae7eed42cdbe2c
+- Índice y carpeta enumerados; sin 00_documento_origen.md. Contexto recuperado: antecedentes del turno 34, cronología del volumen 2, dirección de Gideon, dos tesorerías, poderes/anclas, modificaciones de plegarias/narración y doctrina.
+### Búsqueda web efectiva
+- Lord of Mysteries Bayam Rorsted Church Lord of Storms priests former clergy Loen colonial Bayam
+- Lord of Mysteries Volume 2 Faceless October 1 1349 October 8 Tarot Club timeline Klein Backlund
+- Lord of Mysteries Bayam Pritz Harbor ship travel days Backlund
+- Lord of Mysteries Bayam Rorsted Archipelago Cathedral of Waves Church Storms Bayam port Blue Mountain Island Loen
+- Lord of Mysteries Klein Pritz Harbor Bayam voyage White Agate days travel ship
+- "October 1, 1349" "October 8" "Klein" Lord of Mysteries Tarot Club Faceless
+- Volume 2: Faceless — https://lordofmysteries.wiki.gg/wiki/Volume_2%3A_Faceless y https://lordofthemysteries.fandom.com/wiki/Volume_2%3A_Faceless: cronología de septiembre a enero, Klein como detective Sherlock Moriarty en Backlund.
+- Lord of Mysteries (Novel) — https://lordofmysteries.wiki.gg/wiki/Lord_of_Mysteries_%28Novel%29: volumen 2, capítulos 214–482, desde 16/09/1349.
+- Tarot Club/Gathering — https://lordofmysteries.wiki.gg/wiki/Tarot_Club/Gathering: reuniones semanales durante 1349–1352.
+- Bayam — https://lordofmysteries.wiki.gg/wiki/Bayam y Rorsted Archipelago — https://lordofmysteries.wiki.gg/wiki/Rorsted_Archipelago: Bayam capital portuaria en Blue Mountain Island, dominio de Loen en 1349, Iglesia del Señor de las Tormentas presente.
+- Volume 3: Traveler — https://lordofmysteries.wiki.gg/wiki/Volume_3%3A_Traveler: trayecto de White Agate del 5 al 12 de enero de 1350, referencia temporal aproximada para viaje original de Mariel (no es viaje de Klein ni acontecimiento canónico).
+- Intentos de localizar entradas exactas del 1 y 8 de octubre en las dos fuentes de Faceless mediante find devolvieron páginas inaccesibles; búsqueda adicional sí confirmó cronología general, por lo que no se atribuyen hechos diarios específicos no verificados.
+### Coherencia
+- GATE A: APROBADO: lecturas y búsqueda pertinentes realizadas antes de redactar; verificados los elementos geográficos, religiosos y cronológicos empleados. Noel, Gabriel, viaje y desarrollo de congregaciones son originales; no hay nuevo decreto, ordenación, conversión de candidato ni magia enseñada a laicos. Mariel visita temporalmente Backlund sin usar caja religiosa. Canon independiente preservado.
+### Escrituras verificadas
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: blob anterior 93c3c6810ac1d50a60e3d544c80dfb92fbf8cadc; blob resultante 0b1221dc9d0e208b99090b4278024f41ca3d91b7; commit ca276ae4aef5f23a75fe1e3e0a3f8155670f1666; relectura idéntica confirmada.
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: blob anterior 19eb23748328e62117b923d07d622d03266b85bf; blob resultante daf50540a0d8a8f92b7031ab61693e1e22edbcca; commit dfae2ee40d39293b1f7f61590e12515d6b08434c; relectura idéntica confirmada.
+- 04_modificaciones.md: no aplica; 01_prompt_original.md inalterado.
+- Persistencia: VERIFICADO para narración y continuidad. Auditoría comprobable por relectura posterior.
+- Incidencias: páginas de cronología inaccesibles vía find; se emplearon resultados efectivos de búsquedas y no se inventaron hitos precisos.
