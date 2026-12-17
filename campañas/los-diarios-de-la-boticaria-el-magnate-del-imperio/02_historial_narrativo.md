@@ -595,3 +595,28 @@ La boticaria apenas había cruzado el patio cuando su hermana mayor la estrechó
 **Maomao:** —Me alegra comprobar que no habéis cambiado.
 
 Meimei y Joka acudieron poco después para reunirse con ella.
+
+
+### Una visita de la boticaria
+
+**Jin Ifyum:** —Hola, boticaria. ¿Me venís a visitar? No creo que a vuestro maestro le guste eso.
+
+Maomao inclinó respetuosamente la cabeza.
+
+**Maomao:** —En realidad, excelencia, he venido a visitar a mis hermanas. Y el señor Jinshi me ha concedido el día libre.
+
+Pairin soltó una carcajada.
+
+**Pairin:** —¡Vamos, Maomao! Podrías ser un poco más amable con nuestro anfitrión.
+
+**Maomao:** —¿He dicho algo incorrecto?
+
+Meimei se cubrió la sonrisa con la manga, mientras Joka negaba con la cabeza, divertida.
+
+Durante el paseo por el jardín, Maomao se detuvo de repente ante un grupo de plantas cultivadas en macetas de cerámica. Se agachó para observarlas, olvidándose momentáneamente de la conversación.
+
+**Maomao:** —Qué curioso... Nunca había visto estas variedades en la capital.
+
+Levantó la mirada hacia Ifyum, ahora con un interés mucho más evidente que al saludarlo.
+
+**Maomao:** —¿También importáis plantas medicinales, excelencia? ¿Podría conocer vuestro jardín?
