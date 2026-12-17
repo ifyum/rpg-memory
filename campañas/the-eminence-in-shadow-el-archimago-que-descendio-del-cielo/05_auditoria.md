@@ -1904,3 +1904,39 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior a49b3cba28449445fb3004afa173788505d3b204; blob resultante e331a19288f4a392252c4b0abc1281f3c1ca097a; commit e75c86c35c1239e1eacc2fffb9bcd11fca8d1f23; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 110 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general local consultada mediante lectura del archivo del proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — a85f2d85ff6293a7bcabfaffc16eb993ec2cb17e
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — e331a19288f4a392252c4b0abc1281f3c1ca097a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 0b603b16a538dc770642fc8956a11760ef46bb5a
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados turnos 107–109, estado (incluido contexto de inmortalidad), modificaciones y prompt original.
+
+Búsqueda web efectiva:
+- Consulta: The Eminence in Shadow demon possession magic overload healing former possessed using magic control Lambda light novel.
+- Possession, https://the-eminence-in-shadow.fandom.com/wiki/Possession — el resumen recuperado identifica la posesión con sobrecarga mágica y señala variaciones entre razas.
+- Se usa este contexto fantástico y la curación previa ya establecida en la campaña; no se introduce una técnica canónica nueva. La fuente es una wiki de fans; Maelis y su encuentro son originales.
+
+Coherencia: se mantiene el método mágico de Ifyum, no aprendido de Shadow; la orden de ofrecer ropa se cumple y se pasa a tratar a la siguiente mujer adulta. La posibilidad de inmortalidad se expresa como oferta futura sin impartir su secreto ni concederla en este turno. Las dos recuperaciones son individuales, los demás casos quedan pendientes. Se mantienen voluntad y motivaciones independientes de las pacientes, así como los conflictos externos pendientes.
+GATE A: APROBADO. Lecturas y búsqueda efectivas, campaña y continuidad identificadas.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior a85f2d85ff6293a7bcabfaffc16eb993ec2cb17e; blob resultante 48fcee87584852846f93dafbfb18c1681ec7668b; commit 0b621a6c8ee509502aec3a99b9beb9f14dd4d5c6; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior e331a19288f4a392252c4b0abc1281f3c1ca097a; blob resultante 79809871cd416f22df714a9e4e8878cd1750ebcf; commit 718ffe45c292ed5a156f0ce48c16c4f1077bb7eb; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
