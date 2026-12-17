@@ -60,3 +60,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior a358cc9908e36ab838d827aa3a87dc2580452721; SHA nuevo 48cf7c9e9733c88c054f9f151d1fd8f81063563e; commit d30b60ae7817aa9fa457b1b3371115663ef197ea; relectura coincide.
 04: No aplica; no se modificaron reglas.
 Persistencia: VERIFICADO. Auditoría pendiente de relectura tras escritura.
+
+## Turno 3 — 2026-12-17 (America/Santiago)
+Misma mañana en Palacio Exterior, episodio 13. Se incorporan diálogos del jugador, con corrección ortográfica, y preguntas sobre Maomao y las tres princesas.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto leído:
+- README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- 01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- 02_historial_narrativo.md: 821092fe1bcdcef894cfd1537d5ef491775dfce6
+- 03_estado_continuidad.md: 48cf7c9e9733c88c054f9f151d1fd8f81063563e
+- 04_modificaciones.md: e9ea20b08337fc67744f0e498da8046de07f22a1
+- 05_auditoria.md: 491453e6479d093940491723bd2bdbe9d8a68187
+Búsqueda nueva: site:kusuriyanohitorigoto.jp 三姫 白鈴 梅梅 女華 キャラクター; The Apothecary Diaries three princesses Verdigris House Meimei Pairin Joka personality buy contract courtesans Maomao light novel.
+- https://kusuriyanohitorigoto.jp/news/2630/ — referencia visual oficial e identificación de Pairin, Meimei y Joka.
+- https://www.crunchyroll.com/id/news/guides/2025/6/4/the-apothecary-diaries-characters — las tres son figuras principales de Casa Verdigris, mayores adoptivas de Maomao.
+- https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters — caracterización y talentos, secundarios.
+La conversación y reacciones son originales, sin compra ni compromiso; se preserva autonomía. GATE A: APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 821092fe1bcdcef894cfd1537d5ef491775dfce6; blob 28c87a60b948fc04c6b13598e211ea74e1dd35d7; commit 22978650738a0a56173f89e9547845a5d67ba5bc; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 48cf7c9e9733c88c054f9f151d1fd8f81063563e; blob 576a2d2861301e4ef664d15620f544ac380014c5; commit 22d154dfc3fefb5ad38633b60c7d5458cbefbe50; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
