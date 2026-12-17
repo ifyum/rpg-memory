@@ -107,7 +107,7 @@ Ifyum abrió el mensaje imperial.
 
 La carta, breve y escrita con la familiaridad que existía entre ambos hombres, no contenía una orden ni una convocatoria oficial.
 
-*«Hace demasiado tiempo que no compartimos una buena partida. Si tus innumerables negocios te lo permiten, ven a verme mañana por la tarde. Tengo un presente que sospecho despertarás más interés por estudiar que por admirar.»*
+*«Hace demasiado tiempo que no compartimos una buena partida. Si tus innumerables negocios te lo permiten, ven a verme mañana por la tarde. Tengo un presente que sospecho te interesará más estudiar que admirar.»*
 
 Jin Wei levantó una ceja al observar el sello.
 
