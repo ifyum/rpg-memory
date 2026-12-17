@@ -1867,3 +1867,40 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 10dab40302ce3edd2da7c3a3389fba4d43d8fb5c; blob resultante a49b3cba28449445fb3004afa173788505d3b204; commit 7c0f8d4677c6f454856116ca3ba38fed38ac2ce0; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 109 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general local consultada mediante lectura del archivo del proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — ff9edcb80ed91ad5c6c0e850cc17cf96687a6f24
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — a49b3cba28449445fb3004afa173788505d3b204
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 06031279451da459bf2445da3989ea86ca577902
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados turnos 107–108, estado, modificaciones y prompt original.
+
+Búsqueda web efectiva:
+- Consulta: The Eminence in Shadow Alpha chronology after curing possession elves names ostracized Cult of Diablos cured possession.
+- Alpha - Chronology, https://the-eminence-in-shadow.fandom.com/wiki/Alpha/Chronology — el resumen recuperado confirma reversión de posesión y recuperación corporal; Alpha se incorpora posteriormente a Shadow Garden.
+- Lambda - Chronology, https://the-eminence-in-shadow.fandom.com/wiki/Lambda/Chronology — el resumen recuperado confirma otro caso de recuperación corporal e incorporación posterior a Shadow Garden.
+- Las fuentes son wiki de fans y se utilizan para contrastar el fenómeno fantástico, no para identificar a la elfa original ni imponer su reacción.
+
+Coherencia: Ifyum curó a una elfa adulta mediante su propia comprensión del maná en el turno anterior. En esta escena dialoga con ella. Seriel es un nombre y personaje originales, conserva la voluntad y expresa agradecimiento sin fijar lealtad o relación. Lutheran observa estabilidad actual, no adquiere conocimientos adicionales sobre la técnica. No cambian otros acontecimientos pendientes.
+GATE A: APROBADO. Lecturas y búsqueda efectivas, campaña y continuidad identificadas.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior ff9edcb80ed91ad5c6c0e850cc17cf96687a6f24; blob resultante a85f2d85ff6293a7bcabfaffc16eb993ec2cb17e; commit 90d1a0444d841b52253942ce65b0f7524a84541f; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior a49b3cba28449445fb3004afa173788505d3b204; blob resultante e331a19288f4a392252c4b0abc1281f3c1ca097a; commit e75c86c35c1239e1eacc2fffb9bcd11fca8d1f23; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
