@@ -41,3 +41,7 @@ No existen modificaciones posteriores al prompt maestro al inicio del turno 1.
 
 ## 16/12/2026 — Turno 23
 - Nombre definitivo autorizado por jugador: **Iglesia de la Transformación**. La palabra «Transfiguración» en la petición anterior fue error de dictado corregido explícitamente antes de ejecución; no se usa como denominación alternativa ni histórica. Aplica regla 42. No implica reconocimiento estatal, ortodoxia, doctrina, nuevo título divino ni cambio del nombre del Santuario de la Transformación. 01_prompt_original.md permanece intacto.
+
+
+## 16/12/2026 — Turno 24
+- Decisión expresa del jugador: la Iglesia de la Transformación no enseñará magia indiscriminadamente; la instrucción mágica de la iglesia queda reservada al sacerdocio. No implica designación automática de Eleanor u otro fundador, restricción de asistencia al culto ni concesión de nuevas capacidades. Para esta respuesta, Ifyum comunica su voluntad por señales simbólicas recibidas mediante la adivinación de Eleanor, no mediante palabras depositadas en su mente. Refuerza preferencia previa del turno 16 sin eliminar facultades del protagonista.
