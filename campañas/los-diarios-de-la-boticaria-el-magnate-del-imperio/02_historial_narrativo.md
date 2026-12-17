@@ -552,3 +552,46 @@ Al término de la comida, Meihua pidió a Ifyum que la acompañara a pasear junt
 Le lanzó una mirada de reojo.
 
 **Lin Meihua:** —Aunque debo confesarte que, después de esperar tanto tiempo, tu padre y yo no habíamos imaginado precisamente esto. ¿Tienes pensado formar una familia con ellas?
+
+
+### La primera en tomar la iniciativa
+
+**Jin Ifyum:** —Cuando ellas quieran, madre. Podemos empezar a tener hijos en cuanto se sientan preparadas.
+
+Lin Meihua sonrió con visible satisfacción.
+
+**Lin Meihua:** —¡Por fin! Empiezo a albergar esperanzas de conocer a mis nietos. Tendré que contarle esto a tu padre.
+
+Tras pasar un rato más con su hijo, la gran dama se despidió de las tres mujeres y regresó a su propia residencia.
+
+---
+
+*Esa noche.*
+
+Ifyum acababa de terminar su lectura cuando Pairin apareció en el pabellón, vestida con una túnica de seda de color granate.
+
+**Pairin:** —Ifyum, ¿tenéis un momento para mí?
+
+Se sentó a su lado, con aquella sonrisa desenvuelta que la caracterizaba.
+
+**Pairin:** —He estado pensando en lo que hablamos en la Casa Verdigris. Os dije que me gustaría tener una familia, ¿recordáis?
+
+Acercó su mano a la de él.
+
+**Pairin:** —Pues yo no pienso esperar a que Meimei o Joka den el primer paso.
+
+Pairin se inclinó y lo besó. Ifyum correspondió a su iniciativa, y los dos decidieron pasar el resto de la velada juntos, lejos de las miradas del servicio.
+
+---
+
+*A la mañana siguiente.*
+
+Cuando Shen anunció la llegada de Maomao, Pairin fue la primera en salir a recibirla.
+
+**Pairin:** —¡Maomao!
+
+La boticaria apenas había cruzado el patio cuando su hermana mayor la estrechó entre sus brazos.
+
+**Maomao:** —Me alegra comprobar que no habéis cambiado.
+
+Meimei y Joka acudieron poco después para reunirse con ella.
