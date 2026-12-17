@@ -136,3 +136,30 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior a1a4e37318dc352e0b0fac2dabeb6b3ec9318963; blob 808b89b80246f4dc3d3792c3e7b97021c6c9e903; commit 04ed065ec0936f740311b4e05f9a20bbc3e1917a; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 48403cf13beb153a987da60d31d1095a8c5167b4; blob 9b26f97ecb9d6dd43272c12caf5263f51f9314d1; commit 640e947f3798e599b6d1d1191d98bbf71424b482; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 6 — 2026-12-17 (America/Santiago)
+Campaña: los-diarios-de-la-boticaria-el-magnate-del-imperio. Misma tarde, salón privado de Casa Verdigris, inicio episodio 13.
+Normativas enumeradas y leídas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado (lecturas completas):
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 808b89b80246f4dc3d3792c3e7b97021c6c9e903
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 9b26f97ecb9d6dd43272c12caf5263f51f9314d1
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 49f5e238a05f76b8ddfb26a98f024df377a8f805
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 012c0859fd79531e0f8f5e1620f3a2bf4d30e135
+- Directorio de campaña enumerado: no existe 00_documento_origen.md.
+Búsqueda web efectiva: The Apothecary Diaries Pairin character Verdigris House official Pairin Maomao mother anime.
+- https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters — guía: Pairin, Meimei y Joka son las tres cortesanas de mayor rango de Verdigris.
+- https://daddyjim.com/apothecary-diaries/character/Pairin — fuente secundaria: Pairin cuidó de Maomao desde bebé.
+- https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters — fuente secundaria: carácter enérgico y posición en la casa.
+Coherencia: continuación de propuesta original; aspiración familiar de Pairin y visita propuesta son ficción de la campaña, no diálogo canónico. No se cierra contrato ni vínculo; el jugador confirma deseo de descendencia. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 808b89b80246f4dc3d3792c3e7b97021c6c9e903; blob 93b306e533b1567712684ca673a2df8796dac62d; commit 21c0a36c1634a423a41a4638a9fde13452ba0927; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 9b26f97ecb9d6dd43272c12caf5263f51f9314d1; blob dce9e4befdbd3d7547ae750fa1a319a2cdf81d6c; commit 09d6b07f41f2ae60fe253c07af840a93ddb242df; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
