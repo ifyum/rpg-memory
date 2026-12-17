@@ -111,3 +111,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 576a2d2861301e4ef664d15620f544ac380014c5; blob 48403cf13beb153a987da60d31d1095a8c5167b4; commit c092059567d7ee00cd1931748df9486439457cf5; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: SHA anterior e9ea20b08337fc67744f0e498da8046de07f22a1; blob 49f5e238a05f76b8ddfb26a98f024df377a8f805; commit 80b5d5ea5263a70ce2db7964df4c06f99c831f08; relectura coincide.
 Persistencia VERIFICADA.
+
+## Turno 5 — 2026-12-17 (America/Santiago)
+Mismo día por la tarde, Casa Verdigris, episodio 13. Ifyum desea plantear primera oferta a Pairin. Escena de presentación original y propuesta de concubinato voluntario, no compromiso cerrado.
+Normativas enumeradas y leídas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- 01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- 02_historial_narrativo.md: a1a4e37318dc352e0b0fac2dabeb6b3ec9318963
+- 03_estado_continuidad.md: 48403cf13beb153a987da60d31d1095a8c5167b4
+- 04_modificaciones.md: 49f5e238a05f76b8ddfb26a98f024df377a8f805
+- 05_auditoria.md: d42f3243eaddd252da71492020be26d046660060
+Búsqueda web: The Apothecary Diaries Pairin character dreams family Verdigris house Pairin Lihaku personality; site:kusuriyanohitorigoto.jp/season1/episodes/12.html 緑青館 白鈴.
+- https://kusuriyanohitorigoto.jp/season1/episodes/12.html — presencia de las tres princesas y relación con casa Verdigris en etapa previa.
+- https://daddyjim.com/apothecary-diaries/character/Pairin — caracterización secundaria de mujer adulta, afectuosa, preferencias y aspiración familiar interpretativa; no se fija edad exacta.
+- https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters — caracterización secundaria de Pairin y vínculo materno con Maomao.
+Coherencia: no se adelantan acontecimientos de Lihaku; interés inicial y conversación originales. Cita imperial resuelta con rutina sin compromisos; oferta sin cifra inventada ni transacción cerrada. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior a1a4e37318dc352e0b0fac2dabeb6b3ec9318963; blob 808b89b80246f4dc3d3792c3e7b97021c6c9e903; commit 04ed065ec0936f740311b4e05f9a20bbc3e1917a; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 48403cf13beb153a987da60d31d1095a8c5167b4; blob 9b26f97ecb9d6dd43272c12caf5263f51f9314d1; commit 640e947f3798e599b6d1d1191d98bbf71424b482; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
