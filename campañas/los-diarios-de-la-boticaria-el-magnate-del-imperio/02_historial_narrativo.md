@@ -823,3 +823,30 @@ Una pequeña sonrisa apareció en sus labios.
 Joka bajó la mirada hacia Ifyum.
 
 **Joka:** —No os estoy pidiendo una fortuna. Quiero saber qué puedo llegar a hacer por mí misma.
+
+
+### Una oportunidad para Joka
+
+**Jin Ifyum:** —Por vuestra mirada deduzco que odiáis a los hombres. Supongo que la administradora de Verdigris, frente a cien mil monedas, no os preguntó si lo deseabais. No soy un hombre malo.
+
+Joka dejó de acariciarle el cabello durante un instante.
+
+**Joka:** —He conocido a demasiados hombres como para confiar fácilmente en ellos. Pero vos, hasta ahora, habéis cumplido vuestra palabra.
+
+**Jin Ifyum:** —Entonces haré que os den clases y os enseñen el negocio. Luego os daré una pequeña inversión y buscaréis iniciar vuestro propio negocio. Quizás podáis comprárselo a la anciana. Si sois vos, tal vez acepte. Pero me tendréis que dar mimos, y por la noche también.
+
+Joka soltó una risita.
+
+**Joka:** —La vieja es demasiado obstinada para retirarse tan fácilmente. Pero me gusta la idea de tener algo propio.
+
+Reanudó las caricias en su cabello y ladeó la cabeza con diversión.
+
+**Joka:** —¿También por la noche? Vaya, sois más mimado de lo que aparentáis. Esta noche os haré compañía después de cenar y os leeré algo de poesía. Si os quedáis dormido, procuraré no ofenderme.
+
+Le sonrió.
+
+**Joka:** —Y mañana hablaré con vuestro administrador. No quiero desperdiciar esta oportunidad.
+
+Aquella tarde, Qiao Wen recibió el encargo de organizar las clases de administración. Preparó una primera lección para la mañana siguiente, centrada en los principios de la contabilidad comercial.
+
+Por su parte, Joka fue a buscar a Meimei para contarle la noticia. Su hermana, complacida, le ofreció celebrar aquella nueva etapa tomando té juntas.
