@@ -274,3 +274,48 @@ Jinshi apartó sus documentos y sonrió.
 **Jinshi:** —Parece que tendremos que aplazar nuestra conversación sobre las tres princesas. Dadle mis saludos a Su Majestad.
 
 Maomao volvió a sus tareas, aunque no olvidó el inesperado interés del gran duque por sus hermanas.
+
+
+## Capítulo III — La primera propuesta
+
+*Esa misma tarde, Casa Verdigris.*
+
+Después de su visita al emperador, durante la cual compartieron té y conversaron sobre el comercio de la capital, Ifyum se dirigió al Barrio Rojo.
+
+Había decidido comenzar por Pairin.
+
+La llegada del gran duque no pasó inadvertida. La anciana administradora de la Casa Verdigris reconoció el nombre del clan Jin en cuanto su empleado anunció al visitante y lo recibió personalmente.
+
+**Administradora:** —¡Excelencia! Es un honor recibir a un caballero de vuestra distinción.
+
+**Jin Ifyum:** —He venido a conocer a Pairin. Deseo hacerle una propuesta.
+
+La anciana lo estudió unos segundos, antes de ordenar que prepararan un salón privado para conversar con la cortesana.
+
+**Administradora:** —Sin duda, una de nuestras mayores joyas. Iré a avisarle.
+
+Poco después, Pairin entró. Su cabello oscuro estaba adornado con delicadas piezas ornamentales. Su sonrisa era cálida y su porte reflejaba años de experiencia tratando con funcionarios, militares y aristócratas.
+
+**Pairin:** —Así que vos sois el gran duque Jin. Había oído hablar de vuestra familia, pero nunca había tenido el placer de conoceros.
+
+Su mirada recorrió brevemente la robusta figura de Ifyum, y su sonrisa se amplió.
+
+**Pairin:** —Debo admitir que os imaginaba bastante mayor.
+
+**Jin Ifyum:** —Bien. No he venido solamente a disfrutar de vuestra compañía durante una velada. Me gustaría que os retirarais de la Casa Verdigris y os instalarais en mi residencia como concubina. Estoy dispuesto a ofreceros una vida acomodada.
+
+Pairin parpadeó, sorprendida por la franqueza del aristócrata. Después dejó escapar una risa genuina.
+
+**Pairin:** —¡Vaya! Un hombre que sabe lo que quiere.
+
+La administradora permaneció cerca de la puerta, observando con gran interés, pero Pairin tomó la iniciativa de continuar la conversación.
+
+**Pairin:** —Una residencia aristocrática, jardines propios y un hombre atractivo… Suena interesante.
+
+Se acomodó frente a él y sirvió dos tazas de té.
+
+**Pairin:** —Sin embargo, excelencia, siempre he deseado tener una familia. Una casa hermosa no sería suficiente para mí si tuviera que pasar los días sola.
+
+Lo miró directamente a los ojos, con una expresión juguetona pero sincera.
+
+**Pairin:** —Decidme, ¿os gustaría tener hijos algún día?
