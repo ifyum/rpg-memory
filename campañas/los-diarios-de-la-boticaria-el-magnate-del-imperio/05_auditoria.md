@@ -472,3 +472,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 29eff133f65d90a4196ce2eb811da6a5bd4fd78e; blob 0096400f50b6fe108a54285e13f280d899c94191; commit 6cf3cb6bfd69f855ee823d171d4d45a1e74ac283; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 13da442640d7033d26c8c924839512fa428706d6; blob 1451e9e2446654040b2876abeed5b65af4c81e32; commit 4d124032f587d61601c8b54adca53335d072ad5c; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 19 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Residencia Jin noche; Casa Verdigris al día siguiente, regreso primera hora de tarde.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 0096400f50b6fe108a54285e13f280d899c94191
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 1451e9e2446654040b2876abeed5b65af4c81e32
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: f5bcb2dfb10c3fa1a309ab31e1be322879072d2c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 4348e558d166165953ec40af5af97c0969b2e4d9
+Directorio comprobado, no existe 00_documento_origen.md.
+Búsqueda efectiva: The Apothecary Diaries Meimei attached Verdigris House Fengxian Pairin Joka Maomao Granny personality.
+- https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters — confirma estatus de las tres y permanencia de Fengxian en la casa.
+- https://kusuriya.fandom.com/wiki/Meimei — confirma vínculo de mentoría de Fengxian con Meimei, relación cuasifamiliar con las otras princesas y Maomao.
+Coherencia: libertad y escolta acordes con declaración del jugador, visita como actividad autónoma motivada por lazos previos. Perspectiva secundaria no concede al protagonista conocimientos no comunicados. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 0096400f50b6fe108a54285e13f280d899c94191; blob c81478304fc773ed314d3026abb891593caf833a; commit 85aa1479b9bbc96b0ae9e55fffffe93590a5b4c6; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 1451e9e2446654040b2876abeed5b65af4c81e32; blob f879da2ebe6ca0b893c983824bebeb73ed999ab5; commit 55a95432f0089e4373ba4423aaef30b0617399c2; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
