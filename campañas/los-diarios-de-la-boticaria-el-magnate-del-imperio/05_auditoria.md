@@ -215,3 +215,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior b22d31b9bb04e0d6b524c637fa12cbcbdcaf3022; blob 76bf2f25391de7d6581351745c2d5835c1b0d71b; commit fe3fcb28c4f4a4f7771196eff74c416076bbffc4; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 8d3ded86ba881a12a5324b3cb3e4db487e207d1d; blob ae282cdf29a71bce6fa3dffdcd2ea48201c37028; commit 37f822c6e95cc5435bf8feb6bc9c9bc69d02b37e; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 9 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Dos días después de turno 8, Casa Verdigris.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 76bf2f25391de7d6581351745c2d5835c1b0d71b
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: ae282cdf29a71bce6fa3dffdcd2ea48201c37028
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: cf5a77f9445d493b9557ee828eaa55d85ae1efdb
+Búsqueda efectiva: The Apothecary Diaries official anime episode 21 courtesan contract redemption Verdigris Pairin Joka Meimei.
+- https://www.crunchyroll.com/watch/GWDU78QWQ/how-to-buy-out-a-contract — distribuidor oficial, episodio 21 titulado How to Buy Out a Contract.
+- https://www.anime.com/shows/the-apothecary-diaries/episode-summaries/21-how-to-buy-out-a-contract — resumen secundario confirma posibilidad de cancelar contrato de Pairin.
+Coherencia: pago de 300.000 taeles y retiro conjunto originales. Salto de dos días para cobrar cuentas y movilizar patrimonio; se contabiliza gasto sin inventar saldo líquido exacto ni deuda. Visita voluntaria y carta propuesta a Maomao; no se confunden rescisión y vínculo sentimental. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 76bf2f25391de7d6581351745c2d5835c1b0d71b; blob 51ef02510faf7047193a398f9ee7c1c829051725; commit 807f593f37de1c8e4cca90c911bf4878f759e3b0; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ae282cdf29a71bce6fa3dffdcd2ea48201c37028; blob fd239a6df3c2561aee7be10313bc616f025e1c15; commit f392ae2371aa3d531fda663dbb7c469a9b63cb85; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
