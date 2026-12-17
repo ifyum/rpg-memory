@@ -367,3 +367,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior c771509276c9cb1d4f0299d353a2eb13e9bda3e8; blob 5feb3fe8cf649641f54ee8c849f55c4554ea7343; commit 501620320df80e539d56c7dea03775576264fec7; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 0a789d60254aa90f7c52ed092e01bb0d9b885ae4; blob db98d850b1a265354804d6b690b29aedd3d5cdef; commit a865d5cad1516d4362b376ffe719a0de57bc986c; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 15 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Residencia Jin, jardín medicinal y despacho, mañana a tarde de visita de Maomao.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 5feb3fe8cf649641f54ee8c849f55c4554ea7343
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: db98d850b1a265354804d6b690b29aedd3d5cdef
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 4c1fd9a4aba556b9559f368a9df1b0802b7647bb
+Directorio de campaña comprobado: no existe 00_documento_origen.md.
+Búsqueda efectiva: The Apothecary Diaries Maomao fake freckles makeup reason avoid unwanted attention episode 3 official Crunchyroll.
+- https://times.abema.tv/en/articles/-/10190774?page=1 — Anime FREAKS, confirma que las pecas son dibujadas deliberadamente para evitar atención de hombres.
+- https://weekend-anime.jp/en/the-apothecary-diaries-maomao-freckles-explained/ — Weekend Anime, explica la precaución en barrio de placer y sitúa revelación en episodio 5, no 3.
+Coherencia: explicación canónica de pecas y visita familiar; jardín autorizado expresamente; tareas rutinarias sin decisión empresarial nueva. Jin Wei visita por noticias previamente anunciadas de Lin, desarrollo familiar original. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 5feb3fe8cf649641f54ee8c849f55c4554ea7343; blob 62fa394f4cfc04d9369a13021927e641286ee931; commit a516b2e4cfe3484f3fc6c926f74626e2949d7935; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior db98d850b1a265354804d6b690b29aedd3d5cdef; blob 802649c473781f4f8067b0b087a36747a06add7f; commit ae6f3be0432d3f3b7a47c94082c5c0b1d74736ac; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
