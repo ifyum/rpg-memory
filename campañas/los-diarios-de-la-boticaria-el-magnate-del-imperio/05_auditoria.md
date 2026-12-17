@@ -342,3 +342,28 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior d555367cb7b8f35f411b1bbb0a279eb32110f871; blob c771509276c9cb1d4f0299d353a2eb13e9bda3e8; commit dae200016b4079540a0ae3012ed0308f93782294; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ac43e276f2801769e8fcd4aa53c78b202db24876; blob 0a789d60254aa90f7c52ed092e01bb0d9b885ae4; commit adf2b4a8db932fb89dfa8cafb2dbf614fe23def6; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 14 — 2026-12-17 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Visita de Maomao, residencia Jin, mañana.
+Normativas recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: c771509276c9cb1d4f0299d353a2eb13e9bda3e8
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 0a789d60254aa90f7c52ed092e01bb0d9b885ae4
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: 1bf09f1e8f6c2fa66c4433fa46c9beed4c8f89de
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 8b52f8dab891486cdea1e7bd7042194e17a53488
+Búsqueda efectiva: The Apothecary Diaries Maomao Jinshi personality apothecary curiosity medicinal plants episode 13 servant official Crunchyroll character guide.
+- https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters — guía de personajes; confirma la actitud no impresionada de Maomao ante Jinshi.
+- https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries — ficha de la serie; confirma su formación de boticaria y relación de servicio con Jinshi.
+Coherencia: fecha acordada, visita familiar y permiso previamente establecidos; curiosidad botánica coherente con profesión de Maomao y propiedades de residencia Jin en prompt maestro. Sin decisiones adicionales del jugador ni avance patrimonial. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior c771509276c9cb1d4f0299d353a2eb13e9bda3e8; blob 5feb3fe8cf649641f54ee8c849f55c4554ea7343; commit 501620320df80e539d56c7dea03775576264fec7; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 0a789d60254aa90f7c52ed092e01bb0d9b885ae4; blob db98d850b1a265354804d6b690b29aedd3d5cdef; commit a865d5cad1516d4362b376ffe719a0de57bc986c; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
