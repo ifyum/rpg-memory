@@ -2413,3 +2413,68 @@ La historia de su recuperación comenzó a circular entre sus vecinos. Dos perso
 Mientras tanto, Gideon renovó el alquiler de la sala por una semana más.
 
 La Iglesia de la Transformación contaba ahora con algo que antes no tenía: un sacerdote capaz de realizar personalmente pequeños milagros de curación en nombre de su dios.
+
+
+---
+
+## 8–15 de septiembre de 1349 — La fe empieza a extenderse
+
+Edmund organizó reuniones por las tardes y reservó varias horas de la semana para atender a los enfermos. Isabel, ya recuperada, comenzó a ayudarle a recibir a los visitantes. Eleanor continuó con su empleo en la imprenta y sus estudios de adivinación.
+
+No todos los que acudían adoptaban la nueva religión. Algunos solo buscaban ayuda, pero otros regresaron para escuchar las enseñanzas y participar en las plegarias.
+
+El día 14, Gideon renovó el alquiler por otra semana. Entre las aportaciones voluntarias y las pequeñas donaciones, la congregación había reunido dos libras y doce soli adicionales.
+
+Elias preparó unas hojas con el nombre de la iglesia, el emblema y los seis principios. Beatrice ayudó a distribuirlas entre personas que conocía por su actividad comercial.
+
+Siete nuevos creyentes se incorporaron voluntariamente durante aquellos días.
+
+---
+
+## 15–17 de septiembre de 1349 — El final de Tingen
+
+*Perspectiva canónica. Estos acontecimientos no llegan automáticamente a conocimiento de Ifyum.*
+
+La tragedia de Tingen había terminado con la vida de Dunn Smith y Klein Moretti. La familia Moretti tuvo que afrontar la pérdida de Klein mientras las iglesias investigaban lo sucedido.
+
+Sin embargo, la noche del funeral, Klein recuperó la vida. Decidió dejar atrás su antigua identidad y partir hacia la capital.
+
+El 16 de septiembre, llegó a Backlund y comenzó una nueva etapa bajo el nombre de Sherlock Moriarty, detective privado. Al día siguiente volvió a reunir al Club del Tarot; Audrey Hall avanzó a Secuencia 8, Telepatista.
+
+---
+
+## 17 de septiembre de 1349 — Distrito Este, Backlund
+
+Una joven rubia de baja estatura se detuvo ante la entrada de la Iglesia de la Transformación. Había escuchado a dos vecinos hablar de un sacerdote que podía curar enfermedades mediante una luz sobrenatural.
+
+Xio Derecha conocía bien aquella parte de la ciudad. Su trabajo como cazarrecompensas y mediadora la había puesto en contacto con muchos de sus habitantes.
+
+Entró y observó el pequeño local. Edmund conversaba con una mujer mayor mientras Isabel ordenaba los bancos.
+
+**Xio:** —Disculpad. ¿Es cierto que aquí un sacerdote puede sanar a los enfermos?
+
+**Isabel:** —Mi esposo recibió ese don. Yo misma fui la primera persona a la que ayudó.
+
+Xio prestó atención al emblema del dragón y al nombre de Ifyum. Pidió una copia de los seis principios y se marchó sin revelar que era una Beyonder.
+
+Más tarde, en su conversación con Fors Wall, dejó las hojas sobre una mesa.
+
+**Xio:** —Hay una nueva congregación en el Distrito Este. Su sacerdote parece poseer capacidades sobrenaturales.
+
+**Fors:** —¿Otra iglesia? ¿En serio?
+
+Fors leyó el primer principio y después el nombre del dios.
+
+**Fors:** —No conozco a esa deidad. Será mejor averiguar algo más antes de involucrarnos.
+
+---
+
+*Esa noche. Santuario de la Transformación.*
+
+Ifyum recibió varias plegarias de agradecimiento por las curaciones y las nuevas oportunidades de sus fieles. Entre ellas, Edmund le comunicó que la congregación crecía y que personas desconocidas comenzaban a preguntar por su religión.
+
+Mientras tanto, en otra parte de Backlund, un detective recién llegado todavía conservaba en su memoria el nombre de Ifyum Hicaruz, mencionado meses atrás en una circular de los Nighthawks de Tingen.
+
+Klein no sabía dónde se reunían sus fieles. Tampoco conocía su doctrina.
+
+Pero ahora ambos desarrollaban sus respectivos caminos en la misma ciudad.
