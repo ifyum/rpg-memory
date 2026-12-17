@@ -1,4 +1,4 @@
-# Estado de continuidad — Turno 15
+# Estado de continuidad — Turno 16
 
 - Campaña: Los diarios de la boticaria — Jin Ifyum, el magnate del imperio.
 - Cronología: varios meses después del turno 1, inicio episodio 13 de temporada 1; mañana en el Palacio Exterior. Duración exacta del salto no fijada; no inventar fecha canónica.
@@ -39,3 +39,5 @@
 - Turno 14: Ifyum saluda a Maomao y bromea sobre aprobación de Jinshi. Maomao responde con franqueza que visita a sus hermanas y dispone del día libre concedido por Jinshi. Pairin, Meimei y Joka reaccionan con humor. En paseo por el jardín de residencia Jin, Maomao observa plantas de variedades desconocidas para ella y pregunta a Ifyum si importa plantas medicinales y si puede conocer su jardín; no se concede aún acceso al área medicinal ni al laboratorio. Misma mañana, no hay cambios patrimoniales ni en relaciones formales.
 
 - Turno 15: Ifyum reconoce maquillaje de pecas de Maomao, comenta que en el extranjero algunos las consideraban bellas y pregunta por motivo. Maomao explica que buscaba pasar inadvertida en Barrio Rojo; Ifyum conoce ahora esa explicación. Autoriza inspeccionar jardín, bromea sobre propósito familiar de visita y se retira a revisar asuntos administrativos rutinarios con Qiao Wen. Maomao explora jardín medicinal con sus hermanas, confirma que están cómodas y libres, almuerzan juntas y se despide para regresar con Jinshi sin acceso al laboratorio ni extracción confirmada de plantas. Al caer tarde Jin Wei llega tras noticias de Lin Meihua y pregunta al hijo por las tres residentes, con humor; sin compromiso, embarazo ni nueva decisión patrimonial. Cronología: misma jornada de visita, tarde. Escenas familiares y visita paterna desarrollo original.
+
+- Turno 16: Ifyum explica privadamente a padre que encuentra hermosas y talentosas a las tres adultas y prefiere mujeres de busto grande. Jin Wei se ríe y aconseja en broma mencionar talento a Lin; no divulga razón privada durante cena. Jin Wei conoce personalmente a las tres residentes en cena cordial y se despide. Meimei toma iniciativa de proponer dedicar parte del día a alfabetizar voluntariamente a trabajadores interesados de residencia; propuesta original aún no aprobada. Misma jornada, noche. No hay matrimonio, embarazo ni gasto nuevo confirmado. Meimei conserva intereses propios.
