@@ -192,3 +192,56 @@ Gaoshun recordó entonces algo que había oído acerca de los negocios del clan 
 Maomao levantó discretamente la mirada.
 
 Por primera vez desde que había comenzado aquella conversación, parecía genuinamente interesada.
+
+
+### Las tres princesas
+
+Ifyum miró al joven funcionario y se encogió de hombros.
+
+**Jin Ifyum:** —Deberías decirme Ifyum. Jin y Jinshi suenan similares. Lo odio.
+
+Jinshi arqueó una ceja, divertido.
+
+**Jinshi:** —Como gustéis, Ifyum. Aunque no soy yo quien eligió la semejanza.
+
+**Jin Ifyum:** —Por cierto, he oído el rumor de que compraste el contrato de una muchacha del Barrio Rojo. ¿Podría conocerla?
+
+Jinshi dirigió inmediatamente la mirada hacia la joven que los acompañaba.
+
+**Jinshi:** —Pues ya la tenéis delante.
+
+**Maomao:** —Soy boticaria, excelencia.
+
+**Jinshi:** —Una precisión que considera muy importante, como podéis apreciar.
+
+Ifyum observó a Maomao con renovada curiosidad antes de volver a dirigirse a Jinshi.
+
+**Jin Ifyum:** —También he oído hablar de las tres princesas de la Casa Verdigris. ¿Qué sabes de ellas?
+
+**Jinshi:** —Las tres cortesanas más distinguidas del establecimiento. Pero tenemos aquí a alguien que las conoce infinitamente mejor que yo.
+
+Maomao levantó la vista al comprender que se refería a ella.
+
+**Maomao:** —Pairin, Meimei y Joka. Crecí con ellas.
+
+La joven explicó que Pairin era una bailarina de notable talento y temperamento enérgico; Meimei destacaba por su educación, su poesía y su habilidad en los juegos de estrategia; y Joka tenía un carácter mucho más reservado, además de un gran talento musical.
+
+**Jin Ifyum:** —¿Y si yo quisiera comprarlas a las tres?
+
+Gaoshun interrumpió el movimiento de su pincel. Jinshi, que hasta entonces mantenía una sonrisa perfectamente cortés, pareció sorprendido de verdad.
+
+**Jinshi:** —¿A las tres?
+
+Maomao miró al gran duque durante unos segundos.
+
+**Maomao:** —¿Os referís a liberar a mis hermanas de sus contratos?
+
+**Jinshi:** —La Casa Verdigris perdería a sus tres figuras más distinguidas de una sola vez. Su administradora probablemente no recibiría semejante propuesta con entusiasmo.
+
+Maomao asintió. Conocía demasiado bien a la anciana para imaginar una reacción diferente.
+
+**Maomao:** —Además, cada una tiene sus propios planes para el futuro. Pairin, Meimei y Joka son muy distintas entre sí.
+
+Jinshi se volvió hacia Ifyum, intrigado.
+
+**Jinshi:** —Confieso que tengo curiosidad. ¿Por qué las tres, precisamente? ¿Buscáis sus talentos para vuestra residencia o tenéis alguna otra intención?
