@@ -798,3 +798,28 @@ Finalmente, apartó el libro y le hizo sitio a su lado.
 Cuando Ifyum se acomodó junto a ella, Joka le pasó suavemente la mano por el cabello, con una pequeña sonrisa.
 
 **Joka:** —Pero no se lo contéis a Pairin. No me dejaría en paz durante una semana.
+
+
+### Los deseos de Joka
+
+Ifyum apoyó la cabeza en el regazo de Joka. Ella acomodó el libro a un lado y continuó acariciándole el cabello.
+
+**Jin Ifyum:** —No salisteis con vuestras hermanas. Tampoco me habéis dicho si deseáis algo. ¿No vais a pedirme nada?
+
+**Joka:** —No tenía ganas de salir esta mañana. Visitaré a la vieja cuando me apetezca.
+
+Guardó silencio unos instantes.
+
+**Joka:** —Aunque, ahora que lo mencionáis, sí hay algo que me interesa.
+
+Miró hacia el jardín.
+
+**Joka:** —Siempre he admirado la independencia de la vieja. Jamás necesitó casarse para salir adelante. Y, cuando dejó de trabajar como cortesana, supo encontrar otra ocupación.
+
+Una pequeña sonrisa apareció en sus labios.
+
+**Joka:** —Me gustaría aprender a administrar mis propios asuntos. Vos tenéis una de las casas comerciales más importantes del imperio y unos administradores excelentes. ¿Os importaría que aprendiese de ellos?
+
+Joka bajó la mirada hacia Ifyum.
+
+**Joka:** —No os estoy pidiendo una fortuna. Quiero saber qué puedo llegar a hacer por mí misma.
