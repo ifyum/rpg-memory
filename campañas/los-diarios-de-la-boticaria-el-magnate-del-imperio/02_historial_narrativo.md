@@ -620,3 +620,56 @@ Durante el paseo por el jardín, Maomao se detuvo de repente ante un grupo de pl
 Levantó la mirada hacia Ifyum, ahora con un interés mucho más evidente que al saludarlo.
 
 **Maomao:** —¿También importáis plantas medicinales, excelencia? ¿Podría conocer vuestro jardín?
+
+
+### Las pecas de Maomao
+
+Ifyum reparó en las pequeñas manchas que la boticaria llevaba sobre las mejillas.
+
+**Jin Ifyum:** —¿Por qué te haces pecas con maquillaje? Cuando estudié en el extranjero, para algunos eso era bello.
+
+Maomao se tocó una mejilla, ligeramente sorprendida de que hubiera reparado en ello.
+
+**Maomao:** —Me resultaba más conveniente pasar inadvertida cuando recorría el Barrio Rojo. Evitaba así atraer ciertas miradas.
+
+**Jin Ifyum:** —Ah, cierto. Sí, examina el jardín, pero pensé que venías a ver a tus hermanas. Yo iré a mis tareas. Disfrutad.
+
+**Pairin:** —¡Ja, ja, ja! La conocéis desde hace poco y ya habéis descubierto su debilidad.
+
+Maomao hizo una reverencia de agradecimiento antes de seguir a sus hermanas.
+
+Ifyum regresó a su despacho, donde dedicó la mañana a revisar correspondencia comercial y asuntos administrativos con Qiao Wen.
+
+---
+
+*Mientras tanto, en el jardín medicinal.*
+
+Maomao iba de un bancal a otro con una alegría que difícilmente habría mostrado ante una exhibición de joyas.
+
+**Meimei:** —Maomao, ¿no querías preguntarnos cómo estábamos?
+
+La boticaria se enderezó inmediatamente.
+
+**Maomao:** —Cierto. ¿Estáis bien aquí?
+
+**Joka:** —Tenemos habitaciones propias y podemos salir cuando queramos. Hasta ahora, no tengo ninguna queja.
+
+**Pairin:** —¡Y hoy no tenemos que atender a ningún cliente! Ven, pequeña, almorzaremos juntas.
+
+Las cuatro pasaron el resto de la visita entre conversaciones, recuerdos de la Casa Verdigris y los descubrimientos botánicos de Maomao. Antes de regresar a sus obligaciones con Jinshi, la boticaria se despidió de sus hermanas.
+
+---
+
+*Al caer la tarde, en el despacho de Ifyum.*
+
+Shen apareció en la puerta.
+
+**Shen:** —Excelencia, vuestro padre ha venido a visitaros.
+
+Jin Wei entró poco después, con una sonrisa de oreja a oreja.
+
+**Jin Wei:** —Hijo mío, tu madre me ha contado unas noticias bastante sorprendentes. ¿Cómo es que has pasado de vivir soltero durante años a tener tres invitadas permanentes en tu residencia?
+
+Se acomodó frente a su hijo.
+
+**Jin Wei:** —No te preocupes, no he venido a reprenderte. ¡Quería enterarme por ti antes de que tu madre empiece a encargar cunas!
