@@ -2013,3 +2013,40 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 514f914bcdaee5d0ebd4eb77fd29d8a6aa30bbb5; blob resultante 8cd72f89623de215ddc01aada3712e79259a0710; commit a128ddd237f0af3d1c3bf4da4d5372b6dfa890a5; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 113 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general local consultada mediante lectura del archivo del proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — eb7c8d012b9d57085a9eb7e14e17d276ed81fa7b
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 8cd72f89623de215ddc01aada3712e79259a0710
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — c2855d5801d2d0140ab2bfaf103bd06e906aafc3
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados turnos 110–112, estado, modificaciones y prompt original.
+
+Búsqueda web efectiva:
+- Consulta: The Eminence in Shadow demon possession Claire symptoms family sister brother magic cured possession story.
+- Claire Kagenou - Relationships, https://the-eminence-in-shadow.fandom.com/wiki/Claire_Kagenou/Relationships — el resumen relaciona la experiencia de posesión y la posibilidad de curación con el vínculo entre Claire y su hermano. Contexto secundario de fans, sin introducir a Claire o Cid en la escena.
+- Possession, https://the-eminence-in-shadow.fandom.com/wiki/Possession — resumen sobre el desarrollo de la condición fantástica y su variabilidad. No se utiliza para introducir síntomas nuevos.
+
+Coherencia: Maelis y Neris, hermanas adultas y personajes originales, se reconocieron en el turno previo. Ahora se abrazan y Maelis solicita la curación de Neris. Se respeta la instrucción expresa de no ejecutar automáticamente el hechizo, registrada también en modificaciones. Neris continúa sin curar.
+GATE A: APROBADO. Lecturas y búsqueda efectivas, campaña y continuidad identificadas.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior eb7c8d012b9d57085a9eb7e14e17d276ed81fa7b; blob resultante a4e9b5c6ad4602718286012c6c23a90547545895; commit 6f4abad101023fa3da2791a281980d13184a4ad9; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 8cd72f89623de215ddc01aada3712e79259a0710; blob resultante 864824dd34a4a7c098cc39963533d04f6052f793; commit 5c6973a7c69db2257bf1aed5b81f351b6d6ddb1e; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2; blob resultante 80f3995476136b5dd28819e7fc0f81d6c436d680; commit 3be68aaa6f1296227eb8d852f2c4076a16436074; relectura exacta positiva.
+01_prompt_original.md intacto.
+Persistencia de narración, estado y modificación: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
