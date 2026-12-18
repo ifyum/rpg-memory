@@ -1977,3 +1977,39 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 79809871cd416f22df714a9e4e8878cd1750ebcf; blob resultante 514f914bcdaee5d0ebd4eb77fd29d8a6aa30bbb5; commit 240f0557234f9f70a837b57e989c26387de881a3; relectura exacta positiva.
 04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
 Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Turno 112 — 17/12/2026
+
+Campaña the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto en Midgar.
+
+Normativa recuperada (main):
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 (vacío)
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general local consultada mediante lectura del archivo del proyecto.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 8880c0fb9fe98ef9bedff8360bc589395b7d0d0b
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 514f914bcdaee5d0ebd4eb77fd29d8a6aa30bbb5
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 86c9c7821461aff1df648b1e8f0ee4668ef1340a
+Enumerados fuentes/, campañas/ y carpeta identificada; no hay 00_documento_origen.md. Revisados turnos 108–111, estado, modificaciones y facultades de percepción del prompt original.
+
+Búsqueda web efectiva:
+- Consulta: The Eminence in Shadow demon possession inherited Diablos blood descendants beastkin magic overload.
+- Possession, https://the-eminence-in-shadow.fandom.com/wiki/Possession — el resumen recuperado caracteriza la posesión como hereditaria y relacionada con sobrecarga mágica. Fuente secundaria de fans, utilizada para contextualizar el elemento fantástico.
+- El escaneo mágico de similitud hereditaria es una aplicación original de las capacidades del protagonista solicitada por el jugador, no una técnica canónica de la obra ni un método genético real.
+
+Coherencia: se integra la intervención y se realiza la búsqueda mágica en la instalación, con verificación documental de Lutheran. Neris y Maelis son personajes originales. Se confirma su parentesco y reunión; la condición de Neris no se revierte todavía. Los conflictos y demás casos permanecen pendientes.
+GATE A: APROBADO. Lecturas y búsqueda efectivas, campaña y continuidad identificadas.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 8880c0fb9fe98ef9bedff8360bc589395b7d0d0b; blob resultante eb7c8d012b9d57085a9eb7e14e17d276ed81fa7b; commit 50d9f07ff6a98914c68bfbc522ff245330b57fe3; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 514f914bcdaee5d0ebd4eb77fd29d8a6aa30bbb5; blob resultante 8cd72f89623de215ddc01aada3712e79259a0710; commit a128ddd237f0af3d1c3bf4da4d5372b6dfa890a5; relectura exacta positiva.
+04_modificaciones.md: no aplica. 01_prompt_original.md intacto.
+Persistencia de narración y estado: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
