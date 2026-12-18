@@ -2050,3 +2050,12 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior b4d5e4c3bb8421b99689706fb4ba17e1ee4549d2; blob resultante 80f3995476136b5dd28819e7fc0f81d6c436d680; commit 3be68aaa6f1296227eb8d852f2c4076a16436074; relectura exacta positiva.
 01_prompt_original.md intacto.
 Persistencia de narración, estado y modificación: VERIFICADA. Auditoría verificable mediante escritura y relectura posterior.
+
+## Aclaración administrativa posterior al turno 113 — 17/12/2026
+
+Sin turno narrativo nuevo. El jugador aclara su negativa a curar a Neris; se mantiene el estado de la escena previa. Se recuperaron el índice, la carpeta de campaña, los documentos normativos y los cinco archivos actuales. No se planteó información canónica nueva ni se requirió búsqueda externa para verificar una decisión del jugador.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 864824dd34a4a7c098cc39963533d04f6052f793; blob b0eb2876035423821e9ea6ddf1e996df871d372a; commit 9808553e2ae13caf68067321091f994a33f26d2f; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 80f3995476136b5dd28819e7fc0f81d6c436d680; blob eb9ee90f5293adfb16dba6718da186a3551ba1ba; commit 8983c44ca2b44626162d28dff3651d6e1adc4e39; relectura exacta positiva.
+Historial y prompt original intactos.
