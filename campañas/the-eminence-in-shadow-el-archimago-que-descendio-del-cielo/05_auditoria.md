@@ -2059,3 +2059,12 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 864824dd34a4a7c098cc39963533d04f6052f793; blob b0eb2876035423821e9ea6ddf1e996df871d372a; commit 9808553e2ae13caf68067321091f994a33f26d2f; relectura exacta positiva.
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 80f3995476136b5dd28819e7fc0f81d6c436d680; blob eb9ee90f5293adfb16dba6718da186a3551ba1ba; commit 8983c44ca2b44626162d28dff3651d6e1adc4e39; relectura exacta positiva.
 Historial y prompt original intactos.
+
+## Segunda aclaración posterior al turno 113 — 17/12/2026
+
+El jugador aclara que la negativa era condicional al comportamiento de Maelis, y pide volver al momento de su abrazo. Se reproduce la escena ya registrada sin duplicar acontecimientos ni avanzar la cronología. No se autoriza ni se ejecuta curación. Se recuperaron índice, carpeta, archivos normativos y archivos de campaña vigentes; dirección general local leída. Búsqueda web efectiva de contexto: The Eminence in Shadow demonic possession progressive physical transformation cured Alpha lore; https://the-eminence-in-shadow.fandom.com/wiki/Possession indica la progresión de la condición fantástica (fuente secundaria). No se incorpora información canónica nueva a la escena.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior b0eb2876035423821e9ea6ddf1e996df871d372a; blob 6ed18cf2a7934ae7f6eb789f0876a03a07ac2003; commit 4e3c2f51ba1974af48393cf43b01d1f91d1ca9f3; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior eb9ee90f5293adfb16dba6718da186a3551ba1ba; blob 5ce273a960a249e32191482af087714888f4c364; commit 9d19aee09bbf1538c28e210fe5b59592a34c9ca5; relectura exacta positiva.
+Historial y prompt original intactos.
