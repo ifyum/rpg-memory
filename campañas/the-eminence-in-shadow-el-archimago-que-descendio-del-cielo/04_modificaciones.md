@@ -52,3 +52,6 @@ El jugador especifica que, en el encuentro con Neris, Ifyum espera a que se le s
 
 ## 2026-12-17 — Aclaración posterior al turno 113: negativa expresa de curar a Neris
 El jugador corrige la interpretación de la decisión de Ifyum: no tiene intención de curar a Neris, incluso ante la petición de Maelis. No tratar esa negativa como una simple demora ni asumir que cambiará de opinión. El jugador controla cualquier cambio posterior de su decisión. No se modifica la escena ya narrada ni se avanza la cronología.
+
+## 2026-12-17 — Segunda aclaración posterior al turno 113: condición y agencia del jugador
+Esta aclaración sustituye la interpretación de negativa definitiva del apartado inmediatamente anterior. Ifyum quería comprobar si Maelis abrazaba a Neris pese a su condición. La negativa era condicional al hecho de que no lo hiciera. Maelis sí la abrazó por su propia voluntad; no conoce el criterio privado de Ifyum. No inferir de ello una autorización para curar. La respuesta y cualquier decisión de curación corresponden exclusivamente al jugador. No avanzar la escena más allá de la petición ya narrada.
