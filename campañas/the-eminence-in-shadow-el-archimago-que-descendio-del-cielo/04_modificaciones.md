@@ -46,3 +46,6 @@ El jugador establece gólems, esqueletos mineros y esqueletos magos operativos e
 
 ## 2026-12-16 — Turno 99: cierre de la conversación de origen y dirección de la campaña
 El jugador pide dar por cerrada la conversación sobre la desaparición del mundo de Ifyum y avanzar a la negociación comercial. Respetar lo ya establecido sin exigir que desarrolle el trasfondo, sin reabrirlo de oficio ni imponer detalles o una investigación al protagonista. Conforme a la dirección expresa del jugador, Iris ya se integra en Light Garden sin interferir en sus planes. Mantiene sus responsabilidades y criterio personal. Conservar el compromiso de Alexia con Zenon sin promover su cancelación por esta vía. No equivale a celebrar la boda ni a fijar sentimientos. Se aplica a la continuidad de los turnos 95 a 98 y al ritmo de las escenas posteriores. No se modifica el prompt maestro.
+
+## 2026-12-17 — Turno 113: decisión del protagonista sobre nuevas curaciones
+El jugador especifica que, en el encuentro con Neris, Ifyum espera a que se le solicite la curación y no la ejecuta automáticamente cuando recibe la petición. Reservar expresamente al jugador la decisión sobre nuevas curaciones individuales en esta secuencia; una petición de otro personaje no constituye autorización para actuar por Ifyum. Esta precisión no modifica las curaciones ya narradas ni sus facultades mágicas.
