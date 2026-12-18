@@ -49,3 +49,6 @@ El jugador pide dar por cerrada la conversación sobre la desaparición del mund
 
 ## 2026-12-17 — Turno 113: decisión del protagonista sobre nuevas curaciones
 El jugador especifica que, en el encuentro con Neris, Ifyum espera a que se le solicite la curación y no la ejecuta automáticamente cuando recibe la petición. Reservar expresamente al jugador la decisión sobre nuevas curaciones individuales en esta secuencia; una petición de otro personaje no constituye autorización para actuar por Ifyum. Esta precisión no modifica las curaciones ya narradas ni sus facultades mágicas.
+
+## 2026-12-17 — Aclaración posterior al turno 113: negativa expresa de curar a Neris
+El jugador corrige la interpretación de la decisión de Ifyum: no tiene intención de curar a Neris, incluso ante la petición de Maelis. No tratar esa negativa como una simple demora ni asumir que cambiará de opinión. El jugador controla cualquier cambio posterior de su decisión. No se modifica la escena ya narrada ni se avanza la cronología.
