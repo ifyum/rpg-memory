@@ -4540,3 +4540,29 @@ Maelis se llevó una mano a la boca, visiblemente emocionada.
 **Maelis:** —¡Neris!
 
 Ifyum tenía ante sí un tercer caso de posesión, esta vez en una fase menos avanzada que los dos anteriores.
+
+## Turno 113
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Ahí está tu hermana. ¿No vas a abrazarla?
+
+Maelis se acercó a Neris y la rodeó con los brazos. Su hermana tardó un instante en corresponderle, sorprendida al verla completamente recuperada.
+
+**Neris:** —Tus orejas… Tu rostro… ¡Estás bien!
+
+**Maelis:** —Sí, hermana. Creí que nunca volvería a verte.
+
+Las dos permanecieron abrazadas durante unos instantes. Neris respiró hondo, intentando contener las lágrimas.
+
+**Neris:** —¿Cómo lo conseguiste?
+
+Maelis se separó ligeramente de ella y señaló a Ifyum.
+
+**Maelis:** —Él me curó. Es capaz de revertir la posesión.
+
+Neris miró al archimago con sorpresa. Maelis se volvió hacia él.
+
+**Maelis:** —Maestro… ¿Podríais curar también a mi hermana, por favor?
+
+Ifyum permaneció en silencio, sin activar su magia.
