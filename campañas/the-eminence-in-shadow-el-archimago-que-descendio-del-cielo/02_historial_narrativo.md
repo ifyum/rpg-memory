@@ -4506,3 +4506,37 @@ Lutheran abrió el registro de la instalación.
 **Maelis:** —Neris. Se llama Neris.
 
 Seriel acercó una silla a Maelis mientras Lutheran anotaba el nombre.
+
+## Turno 112
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —¿Os preocupa vuestra hermana?
+
+**Maelis:** —Sí. Es mi hermana mayor. No sé cuánto tiempo ha pasado desde la última vez que la vi.
+
+Ifyum extendió su percepción mágica. En lugar de limitarse a reconocer la presencia o la cantidad de maná de quienes se encontraban en la instalación, examinó las características hereditarias de Maelis y las comparó con las de las demás personas presentes.
+
+Entre las numerosas presencias que detectó, una destacó por su estrecho parentesco con la mujer de orejas lupinas.
+
+**La coincidencia era la de una pariente de primer grado. Estaba viva y se encontraba en la propia instalación.**
+
+Lutheran consultó los registros de la sección correspondiente al resultado de la búsqueda.
+
+**Lutheran:** —Neris. Aquí está, maestro. Sigue entre los afectados por la posesión.
+
+Maelis se levantó de la silla, apoyándose en Seriel.
+
+**Maelis:** —¿Está aquí? ¿De verdad?
+
+Lutheran los acompañó hasta la estancia donde permanecía Neris. La mujer todavía conservaba parte de su apariencia original, aunque su maná estaba profundamente alterado.
+
+Al escuchar la voz de Maelis, abrió los ojos.
+
+**Neris:** —¿Hermana…?
+
+Maelis se llevó una mano a la boca, visiblemente emocionada.
+
+**Maelis:** —¡Neris!
+
+Ifyum tenía ante sí un tercer caso de posesión, esta vez en una fase menos avanzada que los dos anteriores.
