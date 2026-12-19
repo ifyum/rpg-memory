@@ -2068,3 +2068,42 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior b0eb2876035423821e9ea6ddf1e996df871d372a; blob 6ed18cf2a7934ae7f6eb789f0876a03a07ac2003; commit 4e3c2f51ba1974af48393cf43b01d1f91d1ca9f3; relectura exacta positiva.
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior eb9ee90f5293adfb16dba6718da186a3551ba1ba; blob 5ce273a960a249e32191482af087714888f4c364; commit 9d19aee09bbf1538c28e210fe5b59592a34c9ca5; relectura exacta positiva.
 Historial y prompt original intactos.
+
+## Revisión del turno 113 — 19/12/2026
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto, Midgar. Corrección de escena por el jugador, sin nuevo acontecimiento ni avance temporal.
+
+Normativa enumerada y recuperada en este turno: 
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general de proyecto consultada en copia local disponible.
+
+Contexto recuperado:
+- campañas/README.md — 5f90d11cea5bbfa420707b4fc018b1cadefe796a.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — a4e9b5c6ad4602718286012c6c23a90547545895
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 6ed18cf2a7934ae7f6eb789f0876a03a07ac2003
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — 5ce273a960a249e32191482af087714888f4c364
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 320d99c2ee6926c9a58c185f4270dcb8fc4db309
+Se contrastaron especialmente los turnos 109–113 y las dos aclaraciones posteriores. No se modifica el prompt original.
+
+Búsqueda web efectiva y relevante:
+- Consulta: The Eminence in Shadow episode 2 Alpha lump of flesh speak possessed blob dialogue alpha. Subtitle Cat, transcripción del episodio 2: https://www.subtitlecat.com/subs/1702/Eminence%20in%20Shadow%20-%20E02%20%5BDual%5D%20480p%20%40AnimeCosmos6.html — Cid reconoce una masa viva como víctima de la posesión; Alpha dialoga tras su recuperación.
+- Consulta: The Eminence in Shadow light novel volume 1 possessed lump of flesh Alpha spoke talked voice mass Cid. The Eminence in Shadow Volume 1, fragmento indexado: https://anyflip.com/pllja/hlfq/basic/ — descripción de una masa de carne viva afectada por la posesión. La apertura directa no estuvo accesible; no se atribuye al texto una prueba de habla en esta fase.
+- Consulta: site:shadow-garden.jp episode 2 Alpha possession anime shadow garden 2 あらすじ. Sitio oficial del anime: https://shadow-garden.jp/1st/story/ — confirma que Cid rescata a una elfa afectada por la posesión.
+- Consulta: The Eminence in Shadow possessed Millia speaks Alexia monster voice episode Alpha possessed speaking. Fragmentos indexados del volumen 6, pp. 170 y 172: se menciona a Millia vocalizando y recuperando la voz durante la transformación inversa. No demuestra habla conservada universalmente en una fase completamente amorfa.
+
+Coherencia: la representación corporal amorfa se apoya en el canon verificado. La capacidad específica de Neris de hablar en esa condición es una precisión autorizada de la campaña, sin declararla regla universal del canon. Se preservan parentesco, ubicación, personajes presentes y dos curaciones previas. Maelis abraza a Neris espontáneamente después de la pregunta de Ifyum, desconociendo su criterio privado. La petición no autoriza curar; la escena se detiene antes de toda respuesta o decisión del protagonista.
+
+GATE A: APROBADO. Fuentes, contexto vigente y búsqueda web recuperados; incertidumbre canónica explicitada.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior a4e9b5c6ad4602718286012c6c23a90547545895; blob resultante 374fc14c27bd2cdda2322629a02199679fe59988; commit 67bd111ba897ba3cce383bec250a4a10b55440c5; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 6ed18cf2a7934ae7f6eb789f0876a03a07ac2003; blob resultante 7fd66a0493c50e9b098850c3b43411b7500b7988; commit a330edb49d0c1f6f05eb52b5f47929f35889f169; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 5ce273a960a249e32191482af087714888f4c364; blob resultante 9464f1a7f0bda3d8b87829e13b818e2dc18c54f2; commit f016724bce480d447a0698f7a73ca111012516cf; relectura exacta positiva.
+01_prompt_original.md intacto.
+Persistencia de narración, continuidad y modificación: VERIFICADA. Se comprueba además la escritura de esta auditoría mediante relectura posterior.
