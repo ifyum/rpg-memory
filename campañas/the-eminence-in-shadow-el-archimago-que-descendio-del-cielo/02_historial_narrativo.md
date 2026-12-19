@@ -4566,3 +4566,41 @@ Neris miró al archimago con sorpresa. Maelis se volvió hacia él.
 **Maelis:** —Maestro… ¿Podríais curar también a mi hermana, por favor?
 
 Ifyum permaneció en silencio, sin activar su magia.
+
+## Turno 113 — versión corregida (19/12/2026)
+
+*Esta versión sustituye la representación corporal de Neris del turno 112 y el reencuentro del turno 113; no representa un segundo acontecimiento.*
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+Sobre el lecho de piedra descansaba una masa oscura y amorfa. La posesión había deformado a Neris hasta hacerla irreconocible. No conservaba un rostro ni extremidades distinguibles, pero seguía viva y consciente.
+
+De aquella masa surgió una voz apenas audible.
+
+**Neris:** —¿Maelis…? ¿Eres tú?
+
+Maelis se quedó paralizada al reconocer la voz de su hermana.
+
+**Ifyum:** —Ahí está tu hermana. ¿No vas a abrazarla?
+
+La mujer de orejas lupinas se acercó al lecho. Se arrodilló junto a Neris y, con los ojos llenos de lágrimas, la rodeó con sus brazos.
+
+**Maelis:** —Soy yo, hermana. Estoy aquí.
+
+Un ligero estremecimiento recorrió la masa. Neris ya no tenía brazos con los que corresponder al abrazo.
+
+**Neris:** —Creí… que te habían matado.
+
+**Maelis:** —No. Me han curado. Ya no estoy poseída.
+
+**Neris:** —¿Curado…? ¿De verdad?
+
+**Maelis:** —Sí. El hombre que está conmigo lo consiguió.
+
+Maelis permaneció abrazada a su hermana unos instantes más. Seriel contempló el reencuentro desde un lado de la estancia, mientras Lutheran guardaba silencio.
+
+Finalmente, Maelis levantó la mirada hacia el archimago, sin apartarse de Neris.
+
+**Maelis:** —Maestro… ¿Podríais curar también a mi hermana, por favor?
+
+Neris permanecía consciente, todavía convertida en aquella masa amorfa. La petición de Maelis quedó en espera de la respuesta de Ifyum.
