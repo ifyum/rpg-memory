@@ -4604,3 +4604,43 @@ Finalmente, Maelis levantó la mirada hacia el archimago, sin apartarse de Neris
 **Maelis:** —Maestro… ¿Podríais curar también a mi hermana, por favor?
 
 Neris permanecía consciente, todavía convertida en aquella masa amorfa. La petición de Maelis quedó en espera de la respuesta de Ifyum.
+
+## Turno 114
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —¿Puede hablar? Qué inusual… Nadie más ha podido nunca.
+
+Lutheran volvió a observar a Neris con renovada curiosidad.
+
+**Lutheran:** —En efecto, maestro. Nunca había conocido un caso tan avanzado en el que la afectada pudiera mantener una conversación.
+
+Ifyum alzó el dedo índice y trazó varias runas luminosas en el aire. Los símbolos quedaron suspendidos sobre Neris antes de envolverla en un resplandor dorado.
+
+Su maná recuperó el equilibrio y, bajo aquella luz, su cuerpo comenzó a recobrar su forma original.
+
+Maelis retrocedió apenas lo necesario para contemplar la transformación. Cuando el resplandor se extinguió, sobre el lecho descansaba una mujer adulta de cabello castaño y orejas de lobo. Seriel le acercó una manta.
+
+Neris abrió los ojos, levantó sus manos y las observó con incredulidad.
+
+**Neris:** —Mis manos…
+
+**Maelis:** —¡Hermana!
+
+Maelis volvió a abrazarla. Esta vez, Neris pudo rodearla con sus propios brazos. Ambas permanecieron así, llorando de alegría.
+
+Lutheran examinó su energía mágica.
+
+**Lutheran:** —Su maná se ha estabilizado por completo. Es la tercera recuperación, maestro.
+
+Neris se secó las lágrimas y miró a Ifyum.
+
+**Neris:** —Gracias. No sé cuánto tiempo llevaba esperando recuperar mi cuerpo… Mi hermana me ha dicho que vos también la salvasteis.
+
+Maelis asintió, todavía aferrada a la mano de Neris.
+
+**Maelis:** —Nuestro maestro me ha ofrecido enseñarme magia. Quiero aprender, Neris.
+
+La mayor de las hermanas volvió su atención hacia el archimago.
+
+**Neris:** —¿Podría aprender con ella? No quiero que volvamos a separarnos.
