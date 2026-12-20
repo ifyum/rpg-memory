@@ -2,3 +2,65 @@
 
 Registro acumulativo conforme a PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt.
 
+
+## Turno 1
+- **Fecha real:** 19 de diciembre de 2026.
+- **Fecha/ubicación narrativa:** Miami, 2006; comienzo de la temporada 1, episodio 1.
+- **Campaña:** `dexter-el-asesino-al-otro-lado-del-espejo`.
+
+### Normativa consultada
+- `fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt` — SHA `fb33c797a388f1e0e717201473137d78d3b5c592`.
+- `fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt` — SHA `a57c089bc4d8f87d36b6845a139b885d1d700456`.
+- `fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt` — SHA `430ea9e06742f88696ad3ebe8ad75d3116e92b89`.
+- `fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt` — SHA `7f14ffe359d4c20efa7121a12594cd0d979314e7`.
+- `fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt` — SHA `d7debaa959b993dfa4f42ee8d78336fc1bdccb72`.
+
+### Contexto recuperado
+- `campañas/README.md` — SHA posterior al registro de la campaña: `35b85027d7816f547b73145ea4b558bf394f9e63`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/01_prompt_original.md` — SHA `e635dd191c4b4aab3f4c14020d0d5b69117a48a7`; comparación con el archivo aportado por el jugador: COINCIDENCIA ÍNTEGRA.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/02_historial_narrativo.md` — SHA previo al turno `92f41c3a8bec9c7dd0133a5e0d91d22b13cc92c2`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/03_estado_continuidad.md` — SHA previo al turno `1b3018fee6e0c57d4695cd3e1798d38a1111e6b3`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/04_modificaciones.md` — SHA `7044ed269ccef30f21430d63c380e07a2fc5973b`; sin modificaciones autorizadas posteriores al prompt.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/05_auditoria.md` — SHA previo `b3f203a86a315c9c52d52545b8ca961a4db6a4fe`.
+
+### Búsqueda web efectiva del turno
+Consultas realizadas:
+- `Dexter season 1 Debra Morgan vice official Paramount season 1`
+- `Dexter season 1 episode 1 synopsis Miami Metro Debra Morgan vice`
+- `Debra Morgan season 1 vice squad Dexter pilot`
+- `Dexter pilot Debra vice refrigerator truck idea episode 1 synopsis`
+- `Dexter pilot empty swimming pool no blood victim scene`
+
+Fuentes públicas recuperadas:
+- Paramount+, **Dexter — Temporada 1, Episodio 1**: https://www.intl.paramountplus.com/cl/shows/video/_1ssUsDXSuoUUyItv1b5sLDoihEEC6v0/
+- Paramount+, **Dexter — guía de la serie/temporada 1**: https://www.paramountplus.com/shows/dexter/
+- Wikipedia, **Dexter season 1**: https://en.wikipedia.org/wiki/Dexter_season_1
+- Wikipedia, **Debra Morgan**: https://en.wikipedia.org/wiki/Debra_Morgan
+- Wikipedia, **Dexter (Dexter episode)**: https://en.wikipedia.org/wiki/Dexter_%28Dexter_episode%29
+
+Hechos comprobados para la escena:
+- El piloto corresponde al inicio de la temporada 1 y presenta a Dexter como analista forense de Miami Metro con una doble vida.
+- Al comienzo del piloto, Debra está destinada a Vice y busca pasar a Homicidios.
+- El caso inicial incluye víctimas mutiladas sin sangre, elemento que despierta el interés de Dexter.
+- Los acontecimientos de episodios posteriores no fueron adelantados.
+
+### Coherencia
+- La escena se mantiene exclusivamente con Dexter y Miami Metro.
+- No se narró ninguna acción, pensamiento ni rutina de Ifyum.
+- No se atribuyó a Ifyum ningún crimen ni se activó todavía el caso central de miembros de pandillas.
+- El diálogo concreto del turno es creación original compatible con las circunstancias canónicas; no reproduce el guion de la serie.
+
+### GATE A
+- **APROBADO.** Se enumeró `fuentes/`, se leyeron todos los documentos normativos vigentes, se consultó el índice, se creó e identificó la campaña nueva, se recuperaron sus archivos iniciales y se realizó búsqueda web pertinente antes de redactar.
+
+### Escrituras
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/01_prompt_original.md`: creado antes de la narración; prompt original conservado íntegramente. Commit de creación `f5a70f7bdb542ff2add184b04138bfd7d917e3e4`; blob verificado `e635dd191c4b4aab3f4c14020d0d5b69117a48a7`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/02_historial_narrativo.md`: SHA anterior `92f41c3a8bec9c7dd0133a5e0d91d22b13cc92c2`; commit `158bf04ba4a286335abc99463f29290f89dc9879`; blob resultante/verificado `d067dcb2e59280cdaac092b05f2e4e140f481cd9`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/03_estado_continuidad.md`: SHA anterior `1b3018fee6e0c57d4695cd3e1798d38a1111e6b3`; commit `30199afb22460b5584236ca77d6d7524ed65f2db`; blob resultante/verificado `300f92f080609cbfbdc9d4ccb3ac0424365f82e3`.
+- `campañas/dexter-el-asesino-al-otro-lado-del-espejo/04_modificaciones.md`: no aplica en este turno; no hubo cambio de reglas autorizado.
+- `campañas/README.md`: campaña registrada; commit `d96ed1ad27530ca0e74bf0e21584aa5bf1ba1b92`; blob `35b85027d7816f547b73145ea4b558bf394f9e63`.
+
+### Estado de persistencia
+- Narración e información de continuidad: **VERIFICADAS**.
+- Auditoría: pendiente de su propia escritura y verificación en esta operación.
+- Incidencias: ninguna.
