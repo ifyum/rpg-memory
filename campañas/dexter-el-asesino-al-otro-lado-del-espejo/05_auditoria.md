@@ -120,3 +120,26 @@ Hechos comprobados para la escena:
 - 04_modificaciones.md: SHA previo 7044ed269ccef30f21430d63c380e07a2fc5973b, commit e6e4a1305a4a5078251cb402d07aba7fd00201de, blob 65145d17923cfd876ca263d11716d7e577f0c5cc, VERIFICADO.
 - Persistencia narrativa: VERIFICADA.
 - Auditoría: se verifica por relectura posterior a su escritura.
+
+## Turno 4 — El informe pericial
+- Fecha real: 20 de diciembre de 2026; fecha narrativa: Miami, 2006, misma jornada. Campaña dexter-el-asesino-al-otro-lado-del-espejo.
+### Consultas
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63; carpeta confirmada.
+- 01_prompt_original.md: e635dd191c4b4aab3f4c14020d0d5b69117a48a7
+- 02_historial_narrativo.md: a5c3df6bf2e3ba70aa7242180337ac7cab90e798
+- 03_estado_continuidad.md: 590bd9b2ac96c3b5d3057e3d977f617321b33deb
+- 04_modificaciones.md: 65145d17923cfd876ca263d11716d7e577f0c5cc
+- 05_auditoria.md: e76e2b97729c3b0907b0852a43bfef0c58df7f8b
+- Búsqueda web: Dexter Showtime James Doakes detective Vince Masuka forensic analyst Dexter Morgan cast season 1 Paramount.
+- Paramount Press Express, Cast and production credits for DEXTER: https://www.paramountpressexpress.com/cbs-entertainment/releases/?view=17741. Paramount Global Content, Dexter: https://paramountglobalcontent.com/title/dexter. Verificación de funciones de Dexter, Doakes y reparto. La escena de investigación es original.
+- GATE A: consultas completadas. Continuación sin rectificación. Se mantiene el análisis dramático general y se distingue lo observado de las conclusiones pendientes.
+### Escrituras
+- 02_historial_narrativo.md: SHA previo a5c3df6bf2e3ba70aa7242180337ac7cab90e798, commit 63757bf6d53e6c3bae95a2de4e098e94f1e1560f, blob 01068cf8dbc0bab23d63af828d8931a84f0c6d24, VERIFICADO.
+- 03_estado_continuidad.md: SHA previo 590bd9b2ac96c3b5d3057e3d977f617321b33deb, commit 6d9ff9fcf9fbeb7db6d4ec0fc7a2c563a28e116c, blob 1ccb5110e27ba450bd41b869803a715f8db8166d, VERIFICADO.
+- No hay modificación de reglas; 01 y 04 conservados.
+- Persistencia narrativa: VERIFICADA.
