@@ -93,3 +93,30 @@ Hechos comprobados para la escena:
 - campañas/dexter-el-asesino-al-otro-lado-del-espejo/referencias/emblema.webp: blob 559c4eef8ecb9181b819b664ae70651e15bb9c9b; VERIFICADO.
 - 04_modificaciones.md: sin cambios de reglas; 01_prompt_original.md conservado.
 - Persistencia de la escena corregida y referencias: VERIFICADA.
+
+## Turno 3 — Continuación del capítulo 2
+- Fecha real: 20 de diciembre de 2026. Fecha narrativa: Miami, 2006, misma mañana.
+- Campaña: dexter-el-asesino-al-otro-lado-del-espejo.
+
+### Normativa y contexto recuperados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63; carpeta confirmada.
+- 01_prompt_original.md: e635dd191c4b4aab3f4c14020d0d5b69117a48a7
+- 02_historial_narrativo.md: 90b91d5de5fc9d103af5094a15814a4abe050299
+- 03_estado_continuidad.md: 40591c52ef7a937f38c12338b6cf7c99d2cb8c2e
+- 04_modificaciones.md: 7044ed269ccef30f21430d63c380e07a2fc5973b
+- 05_auditoria.md: 468495f62800ffdcfbb5fa3db89a962fae7d2119
+- Búsqueda web efectiva: site:paramountplus.com Dexter season 1 Dexter Morgan Harry code blood spatter analyst Debra vice season 1.
+- Paramount+, Watch Dexter Streaming Online, https://www.paramountplus.com/shows/dexter/; confirma el estreno en 2006, la función forense y doble vida de Dexter en el piloto. La investigación adicional y sus conversaciones son creación original.
+- GATE A: consultas de normativa, contexto, carpeta y búsqueda web completadas. Se conservó la escena anterior y se añadió su continuación.
+
+### Escrituras verificadas
+- 02_historial_narrativo.md: SHA previo 90b91d5de5fc9d103af5094a15814a4abe050299, commit a1e78526872b7cd3fb97e4c86fc026ad00fea9ce, blob a5c3df6bf2e3ba70aa7242180337ac7cab90e798, VERIFICADO.
+- 03_estado_continuidad.md: SHA previo 40591c52ef7a937f38c12338b6cf7c99d2cb8c2e, commit 011302686dab9c6427d817fc8f3f551b6a70ea9f, blob 590bd9b2ac96c3b5d3057e3d977f617321b33deb, VERIFICADO.
+- 04_modificaciones.md: SHA previo 7044ed269ccef30f21430d63c380e07a2fc5973b, commit e6e4a1305a4a5078251cb402d07aba7fd00201de, blob 65145d17923cfd876ca263d11716d7e577f0c5cc, VERIFICADO.
+- Persistencia narrativa: VERIFICADA.
+- Auditoría: se verifica por relectura posterior a su escritura.
