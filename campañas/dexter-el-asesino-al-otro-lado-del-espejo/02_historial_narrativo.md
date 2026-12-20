@@ -270,3 +270,182 @@ Debra le dio un pequeño golpe en el hombro.
 **Debra:** Vamos, Dex. Aún tenemos trabajo.
 
 Dexter tomó su café y salió con ella, aunque el símbolo rojo continuaba ocupando un lugar en sus pensamientos.
+
+## Turno 3 — Capítulo 2 (continuación): Al otro lado de la pantalla
+*Miami Metro — La misma mañana, 2006.*
+
+Dexter apenas había avanzado unos pasos por el pasillo cuando oyó la voz de LaGuerta.
+
+**LaGuerta:** Dexter, espera. Quiero tu opinión sobre algo.
+
+Debra se detuvo también.
+
+La teniente regresó a la sala. Batista seguía allí, sentado ante el monitor, con el teléfono apoyado junto a una pila de documentos. Doakes se había acercado a la pizarra.
+
+**LaGuerta:** Hemos hablado de los muertos y de quiénes podrían ser, pero todavía no hemos hablado de lo que significa esto.
+
+Señaló la imagen del emblema.
+
+**LaGuerta:** ¿Qué opinas?
+
+Dexter dejó el café sobre la mesa y observó de nuevo la imagen.
+
+**Dexter:** Hay un detalle que considero importante. Las grabaciones no muestran simplemente que hay un símbolo pintado en la pared. También documentan que el hombre enmascarado lo pintó.
+
+**Batista:** Eso deja bastante clara su relación con el símbolo.
+
+**Dexter:** Sí. Y es el mismo diseño que lleva en el pecho. No lo consideraría una decoración casual de la escena.
+
+Batista abrió el expediente y anotó la observación. Debra se acercó al monitor.
+
+**Debra:** Es decir, quería que lo viéramos.
+
+Dexter contempló la pantalla durante unos segundos.
+
+**Dexter:** Esa es una interpretación razonable. Las cámaras permanecieron activas y el dibujo fue realizado a la vista de ellas. Tenemos motivos para considerar que la imagen era deliberada. Pero hay una diferencia entre reconocer que existe un mensaje y saber qué significa.
+
+**LaGuerta:** ¿Una reivindicación?
+
+**Dexter:** Posiblemente. La grabación establece la relación entre la figura y la marca, pero no contiene una explicación de sus motivos.
+
+**Doakes:** Entonces, hasta que tenga nombre y apellido, es un sospechoso de homicidio. No un símbolo, no un justiciero y no un personaje de historieta.
+
+Debra le dedicó una mirada.
+
+**Debra:** Nadie ha dicho que sea un justiciero.
+
+**Doakes:** Todavía.
+
+El silencio que siguió fue incómodo.
+
+Dexter volvió la mirada hacia el monitor. La máscara oscura de aquel desconocido era lo que primero llamaba la atención de los demás. A él, en cambio, le interesaba la contradicción que planteaba la imagen: alguien había convertido su presencia en parte visible de un caso de homicidio.
+
+**Dexter — pensamiento:** La gente suele necesitar una historia para explicar las cosas que hace. Los periódicos, los jueces, incluso Harry. Yo tengo una. No sé cuál es la de este hombre.
+
+**Batista:** Hay otra cuestión. Que se trate de una organización criminal no nos dice por sí solo por qué murieron esas personas.
+
+**Debra:** En Vice conocemos a algunos de ellos. Hay de todo en esas carpetas. Denuncias por extorsión, peleas, sospechas de delitos graves. Pero nunca conseguimos que todos esos asuntos acabaran en una condena.
+
+**Doakes:** Y ahora tampoco podrán declarar.
+
+LaGuerta se volvió hacia Dexter.
+
+**LaGuerta:** ¿Crees que estamos ante un asesino que se considera autorizado a castigar criminales?
+
+Dexter tomó asiento. No era una pregunta que quisiera contestar con tanta gente mirando.
+
+**Dexter:** Podría ser. Aunque una disputa criminal también podría producir víctimas vinculadas al mismo entorno. No tenemos una declaración del responsable. No me gustaría convertir una posibilidad en un hecho del informe.
+
+**Debra:** Pero supongamos que realmente se trata de alguien que odia a los pandilleros.
+
+**Dexter:** Entonces todavía nos faltaría saber qué entiende él por culpabilidad. Es una pregunta diferente.
+
+Doakes entrecerró los ojos.
+
+**Doakes:** ¿Y desde cuándo eres filósofo, Morgan?
+
+**Dexter:** Desde que me preguntaron por una imagen en lugar de por las muestras del laboratorio.
+
+Masuka soltó una pequeña carcajada. LaGuerta no sonrió.
+
+**LaGuerta:** Vince, Dexter, necesito que las conclusiones del informe estén claramente separadas de las hipótesis. Angel, quiero que cada familia tenga un interlocutor. Doakes, encárgate de coordinar el caso con Homicidios. Debra, deja aquí la información que tengas de Vice.
+
+Debra abrió la boca para protestar, pero Batista le entregó una silla.
+
+**Batista:** Siéntate un momento. Cuéntame qué sabes de estas personas.
+
+La joven se acomodó con visible satisfacción. No era una transferencia, pero al menos no la habían enviado directamente de regreso a su unidad.
+
+---
+
+### El laboratorio
+
+Dexter encontró a Masuka organizando las carpetas del otro caso, el de las víctimas sin sangre.
+
+**Masuka:** Dos investigaciones extrañas al mismo tiempo. Alguien debería avisarle al departamento de turismo.
+
+**Dexter:** Quizá ya tienen suficientes folletos.
+
+Masuka señaló una fotografía del símbolo rojo que habían llevado desde la sala de reuniones.
+
+**Masuka:** ¿En serio piensas que quería que lo viéramos?
+
+**Dexter:** Pienso que debemos tomar en serio el hecho de que la imagen exista y que la marca se repita. No sabemos a quién estaba destinada.
+
+**Masuka:** ¿La policía? ¿Los de la pandilla? ¿Todo Miami?
+
+**Dexter:** No lo sabemos.
+
+Masuka hizo girar su silla hacia su escritorio.
+
+**Masuka:** Bueno, cuando tengamos un diccionario de símbolos siniestros, me avisas.
+
+Dexter sonrió. No tardó en recuperar la expresión neutra de siempre.
+
+Abrió una carpeta con información sobre las víctimas. Los documentos todavía eran preliminares y no contaban toda la historia de ninguna de aquellas personas. Algunos nombres estaban asociados a investigaciones graves; en otros casos, apenas había referencias a su entorno.
+
+**Dexter — pensamiento:** Harry insistía en distinguir entre lo que sospechaba y lo que sabía. Una distinción bastante importante cuando uno dedica la vida a hacer cosas imposibles de deshacer. Y ahora tengo delante una lista de muertos cuya historia todavía no conozco.
+
+Su atención se desplazó hacia una fotografía familiar incorporada a uno de los expedientes. Un hombre sonreía junto a una mujer y un niño. La imagen no demostraba que fuese inocente. Tampoco demostraba que fuera culpable.
+
+Dexter pensó en Rita, en Astor, en Cody.
+
+La comparación le resultó extraña. Apartó la foto con una delicadeza que no pasó inadvertida para él mismo.
+
+**Dexter — pensamiento:** Siempre me ha parecido curioso que una persona pueda ocupar papeles completamente distintos en la vida de otros. Supongo que soy un buen ejemplo.
+
+---
+
+### Despacho de LaGuerta
+
+Mientras Dexter trabajaba, el teléfono de la teniente comenzó a sonar con insistencia.
+
+Una emisora local había recibido noticias del hallazgo. Su redactora solicitaba confirmación de que las muertes estaban relacionadas con una pandilla y preguntaba si la policía investigaba a un supuesto vigilante.
+
+LaGuerta lo negó como conclusión confirmada.
+
+**LaGuerta:** Estamos investigando homicidios. No hay una identidad establecida ni una motivación que podamos anunciar públicamente.
+
+Colgó y buscó a Batista con la mirada.
+
+**LaGuerta:** Ya están haciendo preguntas sobre un justiciero.
+
+Batista frunció el ceño.
+
+**Batista:** Una de las madres que atendimos esta mañana preguntó si su hijo había sido ejecutado por pertenecer a la pandilla. No supe qué responderle.
+
+**LaGuerta:** Dile que aún estamos investigando. Es la verdad.
+
+Doakes, que acababa de entrar, oyó las últimas palabras.
+
+**Doakes:** Lo que me preocupa es que la gente empiece a decidir quién merece un funeral y quién merece otro asesinato.
+
+LaGuerta asintió lentamente.
+
+**LaGuerta:** Por eso no voy a permitir que el departamento adopte ese lenguaje.
+
+---
+
+Dexter regresó a su escritorio. Tenía dos expedientes abiertos frente a él: el caso que había atraído su atención desde el día anterior y la nueva investigación.
+
+No había razón para confundirlos. Sin embargo, cada uno planteaba preguntas distintas sobre las personas que decidían matar.
+
+El símbolo rojo no le ofrecía una respuesta.
+
+Le ofrecía un problema.
+
+**Dexter — pensamiento:** No sé si este hombre cree que está haciendo justicia. Ni siquiera sé si la justicia le importa. Pero quiero entender esa diferencia antes de decidir qué pienso de él.
+
+Cerró la carpeta cuando Debra apareció nuevamente por la puerta, esta vez con una expresión de triunfo.
+
+**Debra:** LaGuerta me deja colaborar con Angel en la identificación de las víctimas. No es Homicidios oficialmente, pero es algo.
+
+**Dexter:** Felicidades. Intenta no recordárselo cada cinco minutos.
+
+**Debra:** No prometo nada.
+
+Ella se marchó casi inmediatamente.
+
+Dexter se quedó mirando la puerta, divertido. Después volvió al expediente.
+
+El desconocido había dejado una imagen. Miami Metro tenía ahora la obligación de distinguir lo que realmente decía de todo lo que otros comenzarían a atribuirle.
