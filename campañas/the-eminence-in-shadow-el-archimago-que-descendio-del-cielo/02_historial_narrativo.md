@@ -4676,3 +4676,57 @@ Lutheran cerró lentamente el registro que sostenía. Las tres mujeres acababan 
 Neris asintió con determinación.
 
 **Neris:** —No me importa lo difícil que sea. Quiero aprender junto a mi hermana.
+
+## Turno 116
+
+### Día 42 — Instalaciones secretas de Light Garden, Valdrec
+
+**Ifyum:** —Por supuesto.
+
+Tras entregar ropa limpia a Neris, Ifyum condujo a las tres mujeres hasta el recinto de entrenamiento de Light Garden.
+
+Allí les explicó los fundamentos de la circulación del maná y les mostró cómo formar una pequeña esfera de luz entre las manos. El ejercicio consistía en mantenerla estable sin aumentar su tamaño.
+
+Seriel consiguió producir una luz tenue con bastante rapidez. Maelis, en cambio, creaba destellos demasiado intensos que desaparecían casi inmediatamente.
+
+**Maelis:** —¡Otra vez!
+
+**Neris:** —Hermana, no se trata de hacerla más grande.
+
+**Maelis:** —¡Ya lo sé!
+
+Ifyum las dejó practicando aquel ejercicio y volvió a reunirse con Lutheran.
+
+**Ifyum:** —¿Quedan más prisioneros que necesiten que restaure sus cuerpos?
+
+Lutheran había revisado los registros de las instalaciones que estaban bajo la autoridad de Light Garden.
+
+**Lutheran:** —Cinco afectadas más, maestro. Dos han perdido por completo su forma original y las otras tres presentan deformaciones de distinta gravedad. También quedan dieciocho adultos cautivos que todavía conservan su forma original y esperaban ser sometidos a los experimentos.
+
+### Durante la tarde
+
+Ifyum dedicó las siguientes horas a restaurar a las cinco afectadas. Una tras otra recuperaron su aspecto original y el equilibrio de su maná. Recibieron ropa, comida y un lugar donde descansar antes de incorporarse a las clases.
+
+A propuesta de Ifyum, las cinco aceptaron convertirse en sus discípulas. Junto a Seriel, Maelis y Neris, constituirían el nuevo grupo de discípulas principales procedentes de las víctimas de la posesión.
+
+Los dieciocho cautivos restantes fueron informados de lo ocurrido y de la posibilidad de incorporarse a Light Garden. Aceptaron la oferta de ingresar como soldados de infantería. Su formación ordinaria comenzaría después de recuperar fuerzas.
+
+### Al anochecer — Valdrec
+
+Cuando Ifyum regresó al recinto de entrenamiento, encontró a Seriel manteniendo una esfera luminosa durante varios segundos. Neris había logrado una manifestación más pequeña, pero estable. Maelis levantó ambas manos, orgullosa de su primer éxito.
+
+**Maelis:** —¡Maestro! ¡Mirad! ¡Ya puedo mantenerla!
+
+La esfera se desvaneció justo cuando terminó de hablar.
+
+**Maelis:** —Oh…
+
+Neris soltó una carcajada.
+
+Lutheran llegó poco después con el balance de la jornada.
+
+**Lutheran:** —Las ocho mujeres recuperadas están ya alojadas en nuestras instalaciones, maestro. Los dieciocho nuevos soldados también. No quedan pacientes esperando la restauración en las dependencias que hemos revisado.
+
+Aquel día Light Garden había incorporado un nuevo grupo de aprendices y una pequeña unidad de infantería.
+
+Antes de retirarse, Lutheran le informó de otra novedad: Fenrir había comunicado su ruptura con la Mesa Redonda. Todavía no había recibido respuesta.
