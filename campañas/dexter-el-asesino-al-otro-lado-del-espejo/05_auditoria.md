@@ -64,3 +64,32 @@ Hechos comprobados para la escena:
 - Narración e información de continuidad: **VERIFICADAS**.
 - Auditoría: pendiente de su propia escritura y verificación en esta operación.
 - Incidencias: ninguna.
+
+## Turno 2 — revisión de escena
+- Fecha real: 20 de diciembre de 2026. Fecha narrativa: Miami, 2006, comienzo de temporada 1, día siguiente.
+- Campaña: dexter-el-asesino-al-otro-lado-del-espejo.
+
+### Consultas
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63, carpeta confirmada.
+- 01_prompt_original.md: e635dd191c4b4aab3f4c14020d0d5b69117a48a7
+- 02_historial_narrativo.md: d067dcb2e59280cdaac092b05f2e4e140f481cd9
+- 03_estado_continuidad.md: 300f92f080609cbfbdc9d4ccb3ac0424365f82e3
+- 04_modificaciones.md: 7044ed269ccef30f21430d63c380e07a2fc5973b
+- 05_auditoria.md: 863a700fed67bce899403564b8cb3e55302ae011.
+- Búsqueda web: Dexter season one Showtime cast Dexter Morgan Debra Morgan Angel Batista Maria LaGuerta Vince Masuka James Doakes Miami Metro police.
+- Fuentes recuperadas: Paramount Press Express, Cast and production credits for DEXTER, https://www.paramountpressexpress.com/cbs-entertainment/releases/?view=17741; Showtime, Dexter | Season 1 Premiere, https://www.youtube.com/watch?v=Bs7m-epIKCQ. Se contrastaron las posiciones de Dexter, Debra, Doakes y LaGuerta. La investigación nueva es ficción original.
+- GATE A: consultas completadas; la versión previa no sincronizada del turno 2 no está disponible íntegramente en GitHub. Se conserva esta escena corregida sin reconstruir texto faltante ni atribuir detalles no establecidos.
+
+### Escrituras
+- Commit de narración, estado y referencias visuales: 5f8f6566e2a8cf16b765ec5f5668288672a5bdd1.
+- campañas/dexter-el-asesino-al-otro-lado-del-espejo/02_historial_narrativo.md: blob 90b91d5de5fc9d103af5094a15814a4abe050299; VERIFICADO.
+- campañas/dexter-el-asesino-al-otro-lado-del-espejo/03_estado_continuidad.md: blob 40591c52ef7a937f38c12338b6cf7c99d2cb8c2e; VERIFICADO.
+- campañas/dexter-el-asesino-al-otro-lado-del-espejo/referencias/apariencia-enmascarada.webp: blob 2ead3999f53f3d78739c783a420b711489198876; VERIFICADO.
+- campañas/dexter-el-asesino-al-otro-lado-del-espejo/referencias/emblema.webp: blob 559c4eef8ecb9181b819b664ae70651e15bb9c9b; VERIFICADO.
+- 04_modificaciones.md: sin cambios de reglas; 01_prompt_original.md conservado.
+- Persistencia de la escena corregida y referencias: VERIFICADA.
