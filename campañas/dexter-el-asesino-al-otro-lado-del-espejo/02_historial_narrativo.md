@@ -198,3 +198,75 @@ Ifyum Hicaruz todavía no formaba parte de ningún expediente, ninguna conversac
 
 Esa historia aún no había comenzado.
 
+## Turno 2 — Capítulo 2: El símbolo rojo
+**Miami, 2006 — Al día siguiente.**
+
+La sala de reuniones de Homicidios estaba a oscuras. Sobre el escritorio de LaGuerta descansaba un expediente correspondiente a otra guarida de una organización criminal. Batista se encontraba junto al monitor, mientras Doakes permanecía de pie con los brazos cruzados.
+
+**Batista:** Tenemos las grabaciones. Las cámaras siguieron funcionando.
+
+Dexter apartó su vaso de café.
+
+En una de las imágenes se distinguía una figura completamente vestida de negro. Llevaba un casco con dos prominencias puntiagudas, una visera oscura y una capa de interior rojo. Sobre el pecho aparecía una pequeña marca carmesí.
+
+Masuka dejó de sonreír.
+
+**Masuka:** Vaya. Eso no es precisamente lo que esperaba encontrar en el vídeo.
+
+El material documentaba un homicidio múltiple. El vigilante encargado de observar las cámaras había sido la primera víctima. Los investigadores disponían de las imágenes del incidente, y las comunicaciones del grupo habían quedado interrumpidas.
+
+Batista detuvo la reproducción en una imagen de la pared. Sobre el hormigón destacaba un símbolo de trazos negros y contornos rojos. Era el mismo diseño que aparecía en la vestimenta de la figura.
+
+**LaGuerta:** ¿Alguno reconoce esa marca?
+
+**Doakes:** No. Y no pienso tratar esto como si fuera una película de superhéroes.
+
+**Batista:** Las víctimas están vinculadas a la delincuencia organizada. Todavía estamos comprobando los antecedentes individuales.
+
+Dexter observó el emblema.
+
+**Dexter — pensamiento:** Una cosa es que alguien tenga una razón para odiar a esos hombres. Otra muy distinta es que todos ellos merezcan morir. Me resulta incómodo reconocer lo familiar que me parece esa distinción.
+
+La puerta se abrió. Debra apareció con una carpeta de Vice bajo el brazo.
+
+**Debra:** Me dijeron que necesitaban información sobre la pandilla.
+
+LaGuerta señaló una silla.
+
+**LaGuerta:** Si tienes información, adelante.
+
+Debra dejó la carpeta y miró el monitor.
+
+**Debra:** ¿Ese es el responsable? ¿En serio?
+
+**Batista:** Es la figura que aparece en la grabación.
+
+**Debra:** Dios mío.
+
+Doakes volvió a dirigir la mirada hacia el emblema.
+
+**Doakes:** Tenemos personas muertas. La ropa y el dibujo no cambian eso.
+
+**Debra:** No estoy diciendo que lo cambien.
+
+**LaGuerta:** Nada de apodos en los informes. Y quiero que se trate este caso por separado del otro asesino que estamos investigando, hasta que haya pruebas de una relación.
+
+Dexter asintió. Era una distinción razonable. El caso de las víctimas sin sangre seguía abierto, y ahora la ciudad tenía otra investigación que reclamaría la atención de Homicidios.
+
+Entonces sonó el teléfono de Batista. Escuchó durante unos instantes y su expresión se volvió más seria.
+
+**Batista:** Hay familiares de las víctimas esperando noticias.
+
+LaGuerta se levantó.
+
+**LaGuerta:** Asegúrate de que reciban información confirmada antes de que se enteren por la televisión.
+
+Mientras los demás recogían sus carpetas, Dexter permaneció frente a la imagen congelada del desconocido.
+
+**Dexter — pensamiento:** ¿Criminales? Quizá. ¿Asesinos? Todavía no lo sabemos. Resulta sorprendente lo fácil que es confundir ambas palabras cuando conviene.
+
+Debra le dio un pequeño golpe en el hombro.
+
+**Debra:** Vamos, Dex. Aún tenemos trabajo.
+
+Dexter tomó su café y salió con ella, aunque el símbolo rojo continuaba ocupando un lugar en sus pensamientos.

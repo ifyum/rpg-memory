@@ -5,7 +5,7 @@
 - Universo: serie televisiva original de Dexter.
 - Modalidad: novela interactiva narrativa, sin dados ni estadísticas.
 - Perspectiva: Dexter Morgan / Miami Metro. Ifyum Hicaruz permanece fuera de escena salvo modificación expresa del jugador.
-- Estado: campaña activa; Turno 1 completado.
+- Estado: campaña activa; Turno 2 completado (escena corregida).
 
 ## Punto cronológico actual
 - Miami, 2006; comienzo de la temporada 1, episodio 1.
@@ -25,7 +25,7 @@
 - El jugador conoce la identidad y antecedentes de Ifyum.
 - Miami Metro no conoce todavía a Ifyum ni posee motivo establecido para vincularlo con investigación alguna.
 - Dexter no conoce todavía a Ifyum.
-- No existe todavía un primer acontecimiento criminal atribuido por el jugador a Ifyum.
+- La segunda escena trata otro homicidio múltiple de personas vinculadas a la delincuencia organizada. Miami Metro dispone de grabaciones y conoce una figura enmascarada y un emblema negro y rojo; la identidad del responsable no está establecida en la investigación.
 
 ## Personajes y situación
 - Dexter: interesado por el nuevo caso, sin información alguna sobre Ifyum.
@@ -36,5 +36,7 @@
 - Masuka: participa como forense con su humor habitual.
 
 ## Acontecimientos pendientes
-- El primer hecho fuera de escena relacionado con Ifyum será establecido por el jugador.
+- La investigación de la nueva escena permanece abierta, separada del caso canónico de las víctimas sin sangre mientras no haya pruebas de relación.
+- Las cámaras permanecieron funcionando. Se investiga el homicidio múltiple y se atiende a los familiares.
+- Referencias visuales autorizadas: `referencias/apariencia-enmascarada.webp` y `referencias/emblema.webp`. Las referencias son material de la ficción, no información biográfica adicional del personaje.
 - La cronología canónica del inicio de la temporada 1 continúa activa mientras no sea alterada por la campaña.
