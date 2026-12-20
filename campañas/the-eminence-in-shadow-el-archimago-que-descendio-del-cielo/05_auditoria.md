@@ -2107,3 +2107,37 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 5ce273a960a249e32191482af087714888f4c364; blob resultante 9464f1a7f0bda3d8b87829e13b818e2dc18c54f2; commit f016724bce480d447a0698f7a73ca111012516cf; relectura exacta positiva.
 01_prompt_original.md intacto.
 Persistencia de narración, continuidad y modificación: VERIFICADA. Se comprueba además la escritura de esta auditoría mediante relectura posterior.
+
+## Turno 114 — 20/12/2026
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto, Midgar.
+
+Normativa vigente enumerada y recuperada:
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general del proyecto recuperada desde su copia local.
+
+Contexto recuperado:
+- campañas/README.md — 35b85027d7816f547b73145ea4b558bf394f9e63.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 374fc14c27bd2cdda2322629a02199679fe59988
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — 7fd66a0493c50e9b098850c3b43411b7500b7988
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — 9464f1a7f0bda3d8b87829e13b818e2dc18c54f2
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — 071c7256e8ac44cd4a00c59c164965a08f3abd62
+Se contrastan especialmente los turnos 107–113 y la revisión de 113.
+
+Búsqueda web efectiva: The Eminence in Shadow Alpha demon possession cure magic overload episode 2 possessed original form light novel.
+- Subtitle Cat, subtítulos del episodio 2: https://www.subtitlecat.com/subs/1702/Eminence%20in%20Shadow%20-%20E02%20%5BDual%5D%20480p%20%40AnimeCosmos6.html — Cid reconoce sobrecarga mágica y logra revertir la deformación de Alpha.
+- Otaku Sinh, reseña del episodio 2: https://otakusinh.com/2022/10/14/cid-kagenous-backstory-the-eminence-in-shadow-episode-2-review/ — corroboración secundaria de recuperación de forma original. No acredita que hablar en forma amorfa sea normal.
+Coherencia: Ifyum usa sus facultades fantásticas ya establecidas con runas por orden explícita del jugador. El habla de Neris se mantiene como excepción de la campaña conocida por los presentes; no se atribuye al canon una imposibilidad universal. Se conserva agencia del protagonista en decisión de aceptar o no su petición de instrucción.
+GATE A: APROBADO.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 374fc14c27bd2cdda2322629a02199679fe59988; blob 4b54343d22693ddfd6b77c7fa8652bbf6c75be88; commit a3503d52b13a9f2bb24cd59365e754b105d639c0; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 7fd66a0493c50e9b098850c3b43411b7500b7988; blob cb4750c3732ae78c6d80c0fda18ea661222804db; commit fa677792660df30ae5059822cf5c51a2d1c66b70; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 9464f1a7f0bda3d8b87829e13b818e2dc18c54f2; blob e592b1b2926b6835414b261df4626c206aed5e7b; commit 499cc3d1cb0fd0329ea68990b4b9911ffb6950ac; relectura exacta positiva.
+Prompt original intacto. Persistencia de narración, estado y modificaciones: VERIFICADA. Auditoría sometida a relectura posterior.
