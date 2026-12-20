@@ -5,7 +5,7 @@
 - Universo: serie televisiva original de Dexter.
 - Modalidad: novela interactiva narrativa, sin dados ni estadísticas.
 - Perspectiva: Dexter Morgan / Miami Metro. Ifyum Hicaruz permanece fuera de escena salvo modificación expresa del jugador.
-- Estado: campaña activa; Turno 2 completado (escena corregida).
+- Estado: campaña activa; Turno 3 completado; continuación del capítulo 2, sin salto de día.
 
 ## Punto cronológico actual
 - Miami, 2006; comienzo de la temporada 1, episodio 1.
@@ -28,8 +28,8 @@
 - La segunda escena trata otro homicidio múltiple de personas vinculadas a la delincuencia organizada. Miami Metro dispone de grabaciones y conoce una figura enmascarada y un emblema negro y rojo; la identidad del responsable no está establecida en la investigación.
 
 ## Personajes y situación
-- Dexter: interesado por el nuevo caso, sin información alguna sobre Ifyum.
-- Debra: en Vice; frustrada por su posición y buscando oportunidades para demostrar que puede trabajar en Homicidios.
+- Dexter: interpreta que el emblema pintado ante las cámaras activas no es casual; distingue imagen deliberada de motivación desconocida. El caso le despierta preguntas sobre la culpabilidad individual y su propia doble vida. No conoce a Ifyum.
+- Debra: sigue en Vice; LaGuerta autorizó colaboración limitada con Batista para identificar a las víctimas.
 - LaGuerta: mantiene la autoridad sobre la investigación y limita la intervención de Debra.
 - Batista: dispuesto a valorar información útil de Debra.
 - Doakes: mantiene su trato desconfiado y directo hacia Dexter, sin conocimiento de su secreto.
@@ -37,6 +37,7 @@
 
 ## Acontecimientos pendientes
 - La investigación de la nueva escena permanece abierta, separada del caso canónico de las víctimas sin sangre mientras no haya pruebas de relación.
-- Las cámaras permanecieron funcionando. Se investiga el homicidio múltiple y se atiende a los familiares.
+- Las cámaras permanecieron funcionando; las imágenes documentan que la figura pintó el emblema deliberadamente a su vista. El motivo y destinatario específico del mensaje no están confirmados para la policía. Se investiga el homicidio múltiple y se atiende a los familiares.
+- Una emisora local pregunta por la hipótesis de un vigilante; LaGuerta evita presentar hipótesis como hechos.
 - Referencias visuales autorizadas: `referencias/apariencia-enmascarada.webp` y `referencias/emblema.webp`. Las referencias son material de la ficción, no información biográfica adicional del personaje.
 - La cronología canónica del inicio de la temporada 1 continúa activa mientras no sea alterada por la campaña.
