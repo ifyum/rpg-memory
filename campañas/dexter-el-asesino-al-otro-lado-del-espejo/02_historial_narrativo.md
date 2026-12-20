@@ -449,3 +449,100 @@ Ella se marchó casi inmediatamente.
 Dexter se quedó mirando la puerta, divertido. Después volvió al expediente.
 
 El desconocido había dejado una imagen. Miami Metro tenía ahora la obligación de distinguir lo que realmente decía de todo lo que otros comenzarían a atribuirle.
+
+## Turno 4 — Capítulo 2 (continuación): El informe pericial
+*Miami Metro — Esa misma jornada.*
+
+Doakes dejó una carpeta frente a Dexter. El ruido seco del cartón hizo que Masuka levantara la cabeza.
+
+**Doakes:** De acuerdo, Morgan. Ya hemos hablado bastante del dibujo. Quiero escuchar a los forenses.
+
+**Dexter:** ¿Sobre las imágenes o sobre los hallazgos de la escena?
+
+**Doakes:** Sobre ambos. Tenemos a una persona enmascarada, armas de fuego y varios homicidios. Necesitamos determinar qué podemos afirmar sobre todo eso.
+
+Masuka se acercó con los documentos preliminares del laboratorio.
+
+**Masuka:** La parte de balística está todavía en revisión. El calibre y la identificación de las armas deben constar en un informe especializado. No tenemos conclusiones definitivas autorizadas.
+
+**Doakes:** ¿Y el vídeo?
+
+**Masuka:** Es material de investigación, no sustituye el examen de las pruebas físicas.
+
+Dexter abrió la carpeta. La naturaleza de aquel caso era considerablemente distinta de la investigación de los cuerpos sin sangre. Allí tenía que analizar una escena con múltiples víctimas, además de contrastar los hallazgos médicos con las grabaciones disponibles.
+
+**Dexter:** Mi especialidad es la interpretación de los rastros de sangre. Puedo colaborar en la reconstrucción forense general y señalar qué observaciones están respaldadas por las pruebas, pero no voy a firmar conclusiones de balística que corresponden a otro especialista.
+
+**Doakes:** Bien. Al menos sabes dónde acaba tu trabajo.
+
+**Dexter:** Es una de mis numerosas virtudes.
+
+Doakes no encontró la respuesta divertida.
+
+Batista apareció en el laboratorio acompañado por Debra. Llevaba otra copia de la imagen de la figura enmascarada.
+
+**Batista:** También necesitamos una descripción para el expediente. Separada de las interpretaciones.
+
+Debra miró la fotografía.
+
+**Debra:** Con esa apariencia, todo el mundo va a pensar que tiene entrenamiento militar.
+
+**Doakes:** Todo el mundo puede pensar lo que quiera. Una vestimenta no es un historial de servicio.
+
+**Debra:** No hablo únicamente de lo que lleva puesto. Hablo de su comportamiento en la grabación.
+
+**Doakes:** Lo que vemos merece ser examinado. Pero una impresión sobre sus movimientos no nos dice automáticamente dónde aprendió, si recibió entrenamiento formal o cuál es su profesión. No voy a llenar el informe de afirmaciones que no podemos respaldar.
+
+Dexter asintió.
+
+**Dexter:** Estoy de acuerdo. Podemos considerar la conducta en las imágenes como parte del caso sin convertirla en una biografía. Además, las grabaciones muestran acciones, no sus motivos.
+
+Doakes lo miró con visible fastidio, como si coincidir con Dexter fuese una experiencia particularmente desagradable.
+
+**Masuka:** ¿Quiere alguien añadir algo sobre química antes de que Doakes y Dexter descubran que pueden ser amigos?
+
+**Doakes:** Trabaja, Masuka.
+
+### La apreciación de Dexter
+
+Dexter extendió dos fotografías sobre su mesa: una del hombre enmascarado y otra del símbolo pintado.
+
+**Dexter:** Hay hechos que sí podemos relacionar con bastante claridad. Tenemos un homicidio múltiple, una figura armada registrada por el sistema de vigilancia y una marca que esa misma figura dejó en la escena. La documentación médica y pericial permitirá establecer las causas individuales de muerte.
+
+**Batista:** ¿Y qué te sugiere el conjunto?
+
+**Dexter:** Que debemos investigar tanto la violencia como el significado de la marca. No son necesariamente la misma pregunta. El símbolo parece una decisión deliberada; todavía no sabemos qué representa para el responsable.
+
+**Debra:** ¿Y si pretende que lo reconozcamos como alguien que castiga delincuentes?
+
+**Dexter:** Entonces tendremos que comprobar si los hechos respaldan esa interpretación. Por ahora, la selección de víctimas es compatible con más de una explicación.
+
+Dexter hizo una pequeña pausa.
+
+**Dexter:** Tampoco podemos utilizar la pertenencia a una pandilla como sustituto de las pruebas sobre cada persona.
+
+Doakes lo observó con una expresión difícil de descifrar.
+
+**Doakes:** No esperaba que tuvieras tanto interés en los antecedentes de los muertos.
+
+**Dexter:** Son parte de la investigación, sargento.
+
+**Dexter — pensamiento:** Y también son la parte que me resulta más incómoda. Los demás quieren saber quién cometió los homicidios. Yo sigo preguntándome qué diferencia cree que existe entre sus víctimas y cualquier otra persona.
+
+Batista cerró la carpeta.
+
+**Batista:** Entonces el informe será provisional. No vamos a anunciar resultados que aún no existen.
+
+**Debra:** ¿Y si la prensa insiste?
+
+**Batista:** Que hable con LaGuerta.
+
+**Masuka:** Eso debería enseñarles a no insistir.
+
+La conversación se dispersó. Doakes regresó a Homicidios y Debra siguió a Batista para revisar la información de las víctimas.
+
+Dexter se quedó frente a los dos expedientes. El contraste entre ambos seguía perturbando su curiosidad profesional y personal. Había preguntas que correspondían al laboratorio, otras a los detectives y otras que, por mucho que quisiera, no podía formular delante de sus compañeros.
+
+**Dexter — pensamiento:** El resultado de un examen puede decirme qué ocurrió con un cuerpo. No puede decirme por qué alguien creyó que tenía derecho a decidir su destino. Para eso, voy a necesitar algo más que una fotografía.
+
+El informe preliminar quedó abierto, a la espera de las conclusiones de balística y medicina forense. La investigación no se reducía ya al símbolo rojo: el equipo debía construir un caso completo sin convertir sus primeras impresiones en certezas.
