@@ -4644,3 +4644,35 @@ Maelis asintió, todavía aferrada a la mano de Neris.
 La mayor de las hermanas volvió su atención hacia el archimago.
 
 **Neris:** —¿Podría aprender con ella? No quiero que volvamos a separarnos.
+
+## Turno 115
+
+### Día 42 — Antigua instalación del Culto, Midgar
+
+**Ifyum:** —Por supuesto. Aprenderéis de mí y ahora sois parte de Light Garden. Y a esa organización de Diablos vamos a exterminarla. Es la organización que os hizo esto. Los que quedan rehusaron unirse a Light Garden, así que acabaremos con sus vidas.
+
+La expresión de Maelis cambió súbitamente. Sus orejas se inclinaron hacia atrás y apretó los puños.
+
+**Maelis:** —¿El Culto de Diablos? ¡Así que ese era su nombre!
+
+Neris dejó de sonreír. Miró las paredes de piedra de la estancia, aquel lugar en el que había permanecido durante tanto tiempo.
+
+**Neris:** —Nos separaron como si fuéramos animales. Durante todo ese tiempo escuché voces al otro lado de la puerta, pero nadie vino a ayudarnos.
+
+Volvió a mirar a Ifyum.
+
+**Neris:** —Acepto. Quiero formar parte de Light Garden. Quiero ver caer al Culto.
+
+**Maelis:** —¡Yo también! No quiero volver a sentirme tan indefensa. Enseñadme, maestro.
+
+Seriel, que hasta entonces había observado a las hermanas en silencio, dio un paso hacia ellas.
+
+**Seriel:** —Contad conmigo. Durante demasiado tiempo solo pude soportar lo que me hacían. Ahora quiero recuperar mi vida y enfrentarme a quienes me la arrebataron.
+
+Lutheran cerró lentamente el registro que sostenía. Las tres mujeres acababan de recuperar sus cuerpos, pero el recuerdo de su cautiverio seguía intacto.
+
+**Maelis:** —¿Podemos empezar a aprender magia hoy mismo?
+
+Neris asintió con determinación.
+
+**Neris:** —No me importa lo difícil que sea. Quiero aprender junto a mi hermana.
