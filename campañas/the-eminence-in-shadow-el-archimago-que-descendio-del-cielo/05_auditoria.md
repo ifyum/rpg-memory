@@ -2175,3 +2175,37 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior cb4750c3732ae78c6d80c0fda18ea661222804db; blob d5aa2feb0511302c2ef783860b2c22fb70424c7c; commit 7f5c33520a1ee4492643d903511334914f53d800; relectura exacta positiva.
 04_modificaciones.md: no aplica; la dirección narrativa particular de este turno queda recogida en estado e historial, sin cambio de regla general. Prompt original intacto.
 Persistencia de narración y continuidad: VERIFICADA. Auditoría sometida a relectura posterior.
+
+## Turno 116 — 20/12/2026
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42 hasta el anochecer, antigua instalación del Culto y recinto secreto de Light Garden, Valdrec.
+
+Normativa vigente enumerada y recuperada:
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general del proyecto leída en copia local.
+
+Contexto recuperado:
+- campañas/README.md — 35b85027d7816f547b73145ea4b558bf394f9e63.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — dedb87b0a1a7a6276c4e01dab6df6fc532d418f6
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — d5aa2feb0511302c2ef783860b2c22fb70424c7c
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — e592b1b2926b6835414b261df4626c206aed5e7b
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — ef526ec74ca7639c9a928889c620ce9f9b326f7a
+Contrastados turnos 86, 93–98, 103–115; estado de instrucción, instalaciones y afiliaciones.
+
+Búsqueda web efectiva: The Eminence in Shadow Shadow Garden members demon possession high magic power cured Alpha light novel magical power control.
+- List of The Eminence in Shadow characters: https://en.wikipedia.org/wiki/List_of_The_Eminence_in_Shadow_characters — confirma como resumen secundario la curación de Alpha y formación de las primeras integrantes.
+- The Eminence in Shadow, vol. 2, fragmento indexado: https://server.elscione.com/Officially%20Translated%20Light%20Novels/The%20Eminence%20in%20Shadow/The%20Eminence%20in%20Shadow%20-%20Volume%2002%20%5BYen%20Press%5D%5BKobo_LNWNCentral%5D.pdf#page=72 — Alpha manifiesta considerable poder mágico. No permite cuantificar el poder de las discípulas originales.
+Coherencia: ejercicio elemental de luz basado en entrenamiento previo de Iris y control fantástico de maná; cantidades de pacientes y voluntarios son decisiones creativas de campaña. Ocho restauradas y dieciocho incorporaciones de infantería; no es recuento global del Culto. Se avanza la jornada y la notificación pendiente de Fenrir, no se establece respuesta de la Mesa Redonda. Sin combate ni instrucciones prácticas.
+GATE A: APROBADO.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior dedb87b0a1a7a6276c4e01dab6df6fc532d418f6; blob 1c705dfb3887ac6e4cf6bc20aa240a384fcf3e4e; commit 6b06155fb98db138a97ce902ffa6bb28151da598; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior d5aa2feb0511302c2ef783860b2c22fb70424c7c; blob 533dd4b5353e9ed76d84def87b935193d758f5fe; commit 71dbb5063e0384d4d4a4759b387de342e0ea9561; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior e592b1b2926b6835414b261df4626c206aed5e7b; blob f97d814c06041805aefea71112cfaf28f4b30be3; commit 9bfcd3a7ec5a8b4f8cad26aea6ca11c1d384a3ea; relectura exacta positiva.
+Prompt original intacto. Persistencia de narración, estado y modificaciones: VERIFICADA. Auditoría sometida a relectura posterior.
