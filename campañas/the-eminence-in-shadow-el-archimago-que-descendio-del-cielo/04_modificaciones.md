@@ -61,3 +61,6 @@ El jugador exige que Neris sea una masa amorfa consciente capaz de hablar, no un
 
 ## 2026-12-20 — Turno 114: habla excepcional de Neris
 La reacción expresa de Ifyum establece que la capacidad de Neris de hablar durante la posesión amorfa es inusual y no debe extenderse a todos los afectados. Lutheran nunca había conocido otro caso semejante. No se establece que sea imposible en todo el universo ni se inventa una causa. Por autorización expresa del jugador, Ifyum cura a Neris trazando runas con el dedo índice; es la tercera curación confirmada. No se modifica el prompt original.
+
+## 2026-12-20 — Turno 116: organización del grupo de nuevos integrantes
+El jugador establece que las personas recuperadas de la posesión y restauradas por Ifyum sean sus discípulas principales de este nuevo grupo, con instrucción mágica personal; las personas que conservaban su cuerpo y se incorporan como soldados integrarán la infantería ordinaria. Esta distinción no sustituye la jerarquía anterior de Light Garden ni concede poderes/rangos automáticamente. La afiliación de los adultos incorporados se establece mediante aceptación expresa. Cantidades propias de la campaña en este turno: ocho restauradas (tres anteriores y cinco adicionales); dieciocho nuevos integrantes de infantería. No se modifica el prompt original.
