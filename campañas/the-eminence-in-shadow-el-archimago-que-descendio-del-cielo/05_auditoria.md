@@ -2141,3 +2141,37 @@ Escrituras verificadas:
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior 7fd66a0493c50e9b098850c3b43411b7500b7988; blob cb4750c3732ae78c6d80c0fda18ea661222804db; commit fa677792660df30ae5059822cf5c51a2d1c66b70; relectura exacta positiva.
 - campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — SHA anterior 9464f1a7f0bda3d8b87829e13b818e2dc18c54f2; blob e592b1b2926b6835414b261df4626c206aed5e7b; commit 499cc3d1cb0fd0329ea68990b4b9911ffb6950ac; relectura exacta positiva.
 Prompt original intacto. Persistencia de narración, estado y modificaciones: VERIFICADA. Auditoría sometida a relectura posterior.
+
+## Turno 115 — 20/12/2026
+
+Campaña: the-eminence-in-shadow-el-archimago-que-descendio-del-cielo. Día 42, antigua instalación del Culto, Midgar.
+
+Normativa vigente enumerada y recuperada:
+- fuentes/.gitkeep — e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Dirección general del proyecto consultada en copia local.
+
+Contexto recuperado:
+- campañas/README.md — 35b85027d7816f547b73145ea4b558bf394f9e63.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/01_prompt_original.md — 83e26879489ce8fb4324e87755e0d13c641cf06a
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — 4b54343d22693ddfd6b77c7fa8652bbf6c75be88
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — cb4750c3732ae78c6d80c0fda18ea661222804db
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/04_modificaciones.md — e592b1b2926b6835414b261df4626c206aed5e7b
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/05_auditoria.md — f5b12f208b9505471af8c92a64a9638108ac9cb3
+Se contrastan especialmente turnos 105–107 y 109–114.
+
+Búsqueda web efectiva: The Eminence in Shadow Epsilon demon possession resentment rescued Shadow Epsilon backstory volume 2 Cult of Diablos.
+- The Eminence in Shadow, Vol. 2, fragmento indexado: https://anyflip.com/pllja/suqu/basic/51-100 — el pasado de Epsilon muestra que una afectada por la posesión puede buscar poder por resentimiento hacia quienes la abandonaron. Es un precedente de caracterización, no una reacción universal.
+- The Eminence in Shadow, Vol. 2, fragmento indexado p. 72 — https://server.elscione.com/Officially%20Translated%20Light%20Novels/The%20Eminence%20in%20Shadow/The%20Eminence%20in%20Shadow%20-%20Volume%2002%20%5BYen%20Press%5D%5BKobo_LNWNCentral%5D.pdf#page=72 — conflicto entre el Culto y Shadow Garden.
+Coherencia: reacciones originales de las tres mujeres adultas ajustadas a sus experiencias previas y a la dirección expresa del jugador. Se mantiene diferenciación entre Light Garden y Shadow Garden. Se integra declaración ficticia de Ifyum, sin concretar acciones de combate. No se decide por el protagonista cuándo empezar a enseñar.
+GATE A: APROBADO.
+
+Escrituras verificadas:
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/02_historial_narrativo.md — SHA anterior 4b54343d22693ddfd6b77c7fa8652bbf6c75be88; blob dedb87b0a1a7a6276c4e01dab6df6fc532d418f6; commit 9d5d50ba24a0c2c1760f7ba4e3cabe855694cc57; relectura exacta positiva.
+- campañas/the-eminence-in-shadow-el-archimago-que-descendio-del-cielo/03_estado_continuidad.md — SHA anterior cb4750c3732ae78c6d80c0fda18ea661222804db; blob d5aa2feb0511302c2ef783860b2c22fb70424c7c; commit 7f5c33520a1ee4492643d903511334914f53d800; relectura exacta positiva.
+04_modificaciones.md: no aplica; la dirección narrativa particular de este turno queda recogida en estado e historial, sin cambio de regla general. Prompt original intacto.
+Persistencia de narración y continuidad: VERIFICADA. Auditoría sometida a relectura posterior.
