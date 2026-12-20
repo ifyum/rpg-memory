@@ -5,7 +5,7 @@
 - Universo: serie televisiva original de Dexter.
 - Modalidad: novela interactiva narrativa, sin dados ni estadísticas.
 - Perspectiva: Dexter Morgan / Miami Metro. Ifyum Hicaruz permanece fuera de escena salvo modificación expresa del jugador.
-- Estado: campaña activa; Turno 3 completado; continuación del capítulo 2, sin salto de día.
+- Estado: campaña activa; Turno 4 completado; continuación del capítulo 2, sin salto de día.
 
 ## Punto cronológico actual
 - Miami, 2006; comienzo de la temporada 1, episodio 1.
@@ -33,11 +33,12 @@
 - LaGuerta: mantiene la autoridad sobre la investigación y limita la intervención de Debra.
 - Batista: dispuesto a valorar información útil de Debra.
 - Doakes: mantiene su trato desconfiado y directo hacia Dexter, sin conocimiento de su secreto.
-- Masuka: participa como forense con su humor habitual.
+- Masuka: participa como forense con su humor habitual y confirma que las conclusiones especializadas de balística están pendientes en la ficción.
 
 ## Acontecimientos pendientes
 - La investigación de la nueva escena permanece abierta, separada del caso canónico de las víctimas sin sangre mientras no haya pruebas de relación.
 - Las cámaras permanecieron funcionando; las imágenes documentan que la figura pintó el emblema deliberadamente a su vista. El motivo y destinatario específico del mensaje no están confirmados para la policía. Se investiga el homicidio múltiple y se atiende a los familiares.
 - Una emisora local pregunta por la hipótesis de un vigilante; LaGuerta evita presentar hipótesis como hechos.
+- El equipo amplió la discusión al informe médico-forense, las grabaciones y la valoración general de la conducta observada. Calibre, identificación específica del armamento y antecedentes de entrenamiento no están establecidos. El informe sigue siendo provisional.
 - Referencias visuales autorizadas: `referencias/apariencia-enmascarada.webp` y `referencias/emblema.webp`. Las referencias son material de la ficción, no información biográfica adicional del personaje.
 - La cronología canónica del inicio de la temporada 1 continúa activa mientras no sea alterada por la campaña.
