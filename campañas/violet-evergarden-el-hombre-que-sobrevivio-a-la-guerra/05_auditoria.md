@@ -52,3 +52,27 @@ GATE A: APROBADO.
 - 01 inalterado. 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa 719004e56517770b2caec6596a5407f0bcb1b0ac; actualización se verifica después.
 Incidencias: ninguna.
+
+## Turno 3 — 2026-12-21 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma jornada; tarde y anochecer, Leiden y Rosenbrück; T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto leído: índice campañas/README.md 79a37c8f24bf56a66b517fb688c240e7c92f0712; carpeta de campaña enumerada sin 00_documento_origen; 01_prompt_original.md 244e60515aa3a69de435e21cddde96be59b21486; 02_historial_narrativo.md ea8e435943c831e4f942ca22dfbb148124053874; 03_estado_continuidad.md 5af05ae54ec44d356a8e19064a7ef8f5747ba721; 04_modificaciones.md 478d821f28817356f7dbd97c2c00f858de9023c8; 05_auditoria.md 49f6b7321b46d1dd42df9a67f673640114794731. Sin cambios autorizados.
+Búsquedas nuevas:
+- «Violet Evergarden anime episode 1 Leiden Hodgins postal company Violet episode 2 Not Coming Back official story»: https://www.crunchyroll.com/news/features/2017/7/8/a-look-at-the-world-premiere-of-the-lovely-violet-evergarden confirma transición inicial de Violet y empleo postal.
+- «World War I railway station hospital wounded soldiers railways rehabilitation museum postwar»: https://exhibitions.bristolmuseums.org.uk/moved-by-conflict/dying-surviving/ documenta vínculo ferroviario y atención de convalecientes de guerra como contexto histórico; no canon.
+- «site:tv.violet-evergarden.jp/story/ ヴァイオレット エヴァーガーデン ライデン 第1話»: https://tv.violet-evergarden.jp/story/?ep=1 confirma llegada con Hodgins a Leiden y nueva profesión.
+- «site:tv.apple.com Violet Evergarden season 1 episode 2 Not Coming Back»: https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0 confirma título y premisa E2. Consulta de imágenes históricas ferroviarias, sin resultado utilizable en esta búsqueda; referencia visual genérica podrá acompañar escena, no imagen canónica.
+Coherencia: viaje autorizado por jugador, Clara acompaña conforme a solicitud previa tras comparecencia. Encuentro y supervivencia confirmados dentro de ficción; se distingue reclamación, inconsistencias alegadas y prueba pendiente. Rosenbrück, Otto, Marta, Falk y Voss originales; ninguna divergencia canónica mayor. 
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior ea8e435943c831e4f942ca22dfbb148124053874, blob nuevo e91671c3c5bfc34ddebce9176f7f17c95704fab8, commit 8f1bdc202ae3ef0eb8ce8b4ff35cb77b09eceac7, relectura coincidente.
+- 03_estado_continuidad.md: blob anterior 5af05ae54ec44d356a8e19064a7ef8f5747ba721, blob nuevo b95e55d8bd30c8022b63ad7c66fd29e4be98c876, commit 37916376290d5378bb13ae63e6985bae04cfbabb, relectura coincidente.
+- 01 inalterado. 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa 49f6b7321b46d1dd42df9a67f673640114794731; actualización se verifica después.
+Incidencias: ninguna de persistencia.
