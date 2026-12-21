@@ -25,3 +25,12 @@
 
 ## Turno 4 — Complemento de la revisión del emblema
 - Corrección expresa del jugador: el emblema es un monograma formado por I, F, Y, U y M, letras que pueden distinguirse mientras la figura pinta en la grabación ficticia. Jane las reconoce y las compara con el diseño final. Desde esta escena el CBI conoce el alias IFYUM; reemplaza el estado anterior de alias desconocido. Identidad civil, motivación, profesión, nacionalidad y origen del alias se mantienen desconocidos para el equipo. No se modifica la cronología.
+
+## Turno 5 — Comienzos de abril de 2009
+- Salto temporal elegido por el narrador: aproximadamente dos meses y medio desde enero; se conservan los episodios canónicos T1E13–T1E18, incluyendo la pérdida temporal de visión de Jane y el caso de hipnosis. Episodio original 3 «El nombre que falta» entre T1E18 «Russet Potatoes» y T1E19 «A Dozen Red Roses».
+- Tercer caso: homicidio múltiple relacionado con otra organización criminal, incluyendo personal de seguridad entre los fallecidos; reaparece el monograma rojo IFYUM. No se establece cifra de víctimas. Investigación desde las consecuencias, violencia fuera de escena.
+- Personajes originales: Richard Bellamy, representante de empresarios locales, y Thomas Hale, uno de los fallecidos. Jane detecta contradicción entre la negación de relación con Salazar y el conocimiento personal que Bellamy manifiesta sobre Salazar y Hale. Cho confirma que los tres nombres figuran juntos en documentación de una antigua asociación comercial: vínculo social verificable, no complicidad criminal demostrada.
+- Nueva línea de investigación: comprobar si existe relación entre Bellamy y la declaración previa de Rosa Álvarez; no se confirma que sea el empresario aludido ni que Ifyum conociera esa relación. Lisbon ordena verificación independiente. Elena rechaza entrevista periodística; Bellamy cancela reunión con sus socios.
+- El CBI conoce el alias IFYUM, no la identidad civil, nacionalidad, profesión o motivos definitivos. Jane distingue identidad simbólica, atribución pública y verdad aún desconocida. Red John continúa siendo una investigación separada.
+- Regla permanente reforzada sobre iniciativa deductiva de Jane; ver modificaciones autorizadas, turno 5.
+- Siguiente episodio canónico T1E19 «A Dozen Red Roses».
