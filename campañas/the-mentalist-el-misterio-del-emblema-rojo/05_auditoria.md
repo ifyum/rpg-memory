@@ -79,3 +79,27 @@
 - `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 239a5b86df80c296879c0f7583c58dcb82d81956; commit 6ba49b84c2e7cb16722762ff5dc0c2bac66e9592; blob 60809c3429a8f28b951b725a9214dd53f6ca7ee6; relectura idéntica: sí.
 - Prompt original preservado. Persistencia narrativa: VERIFICADO, relectura comparativa. Auditoría a verificar tras escritura.
 - Incidencias: documento de reglas universales sigue terminando en frase incompleta, ya registrado; no se inventó su continuación.
+
+## Turno 4 — 2026-12-21
+- Campaña: the-mentalist-el-misterio-del-emblema-rojo; episodio original 2, enero de 2009, misma tarde del segundo caso.
+- Normativa enumerada y recuperada en main:
+- `fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt`: blob fb33c797a388f1e0e717201473137d78d3b5c592
+- `fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt`: blob a57c089bc4d8f87d36b6845a139b885d1d700456
+- `fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt`: blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- `fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- `fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Contexto: índice blob c61e4984d504ededec205106475fd2fed3984e88, campaña identificada. Archivos recuperados:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/01_prompt_original.md`: blob 3868395a91793c365c94f4b0621a543af7c0f952, recuperado.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: blob 699bf2b37d4f84f2d89d175091c1d4817d540952, recuperado.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: blob 9d0ef894840cb6f79c27ec05f1f7792995c6e511, recuperado.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: blob 60809c3429a8f28b951b725a9214dd53f6ca7ee6, recuperado.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/05_auditoria.md`: blob 676f13c805f4c153b131a7d1c180776b6cf4ea05, recuperado.
+- Búsqueda web efectiva: «The Mentalist Patrick Jane season 1 observation former psychic consultant CBS character Red Rum Paint It Red episode». https://www.youtube.com/watch?v=3iNb8c8V8vA (descripción del piloto publicada por la serie; observación de Jane, pasado de médium y dinámica del CBI); https://en.wikipedia.org/wiki/The_Mentalist_season_1 (contexto y personajes de la primera temporada).
+- Coherencia: aclaración expresa del jugador sobre las letras del emblema en la grabación ficticia; Jane identifica el alias, no la identidad civil. La cronología y las motivaciones permanecen sin cambios. Escena no reconstruye el acto violento.
+- GATE A: APROBADO; lectura y búsqueda efectivas.
+- Escrituras:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: anterior 699bf2b37d4f84f2d89d175091c1d4817d540952; commit 0847651fc2a73da4559f0d9c7c44f57339a70069; blob 37034d0537961b5a43745c9eb7e3e7099db0ddd4; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: anterior 9d0ef894840cb6f79c27ec05f1f7792995c6e511; commit 74791ff683ecd893c171b99d844b1e091e3e431a; blob fdbc8ded2784d76ae01beb2367f8bf74226f8907; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 60809c3429a8f28b951b725a9214dd53f6ca7ee6; commit c610802a69d338cb51eaaf1d5be1492961d02d34; blob 96667617a89bff9ba18eb543f44ad022c940c66d; relectura idéntica: sí.
+- Prompt original preservado; persistencia narrativa VERIFICADA por relectura comparativa. Auditoría a verificar tras escritura.
+- Incidencias: documento de reglas universales sigue terminando en frase incompleta, ya registrado; no se inventó su continuación.
