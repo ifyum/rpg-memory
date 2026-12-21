@@ -22,3 +22,6 @@
 
 ## Turno 3 — Complemento del episodio original 2, misma tarde
 - Jane desarrolla perfil psicológico hipotético: emblema como expresión de identidad personal (posible monograma/alias/idea); figura asociada a una identidad construida; hipótesis preferida de convicción rígida de justicia, agravio o autoridad autoatribuida, sin concluir motivación definitiva. Reconocimiento y resentimiento son posibilidades, no diagnóstico. Cho mantiene hipótesis criminal alternativa, Lisbon distingue hechos de inferencias. No se confirma edad, profesión, nacionalidad, identidad, alias, entrenamiento ni conexión con Red John. Se conserva la cronología anterior.
+
+## Turno 4 — Complemento de la revisión del emblema
+- Corrección expresa del jugador: el emblema es un monograma formado por I, F, Y, U y M, letras que pueden distinguirse mientras la figura pinta en la grabación ficticia. Jane las reconoce y las compara con el diseño final. Desde esta escena el CBI conoce el alias IFYUM; reemplaza el estado anterior de alias desconocido. Identidad civil, motivación, profesión, nacionalidad y origen del alias se mantienen desconocidos para el equipo. No se modifica la cronología.
