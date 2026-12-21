@@ -167,3 +167,26 @@ Hechos comprobados para la escena:
 - 04_modificaciones.md: SHA previo 65145d17923cfd876ca263d11716d7e577f0c5cc, commit 85cc67a0b01fa6a74e91f2b00bcfd3f641a2ca88, blob 7da08301abd2706557a74826eec9cbea4bf17732, VERIFICADO.
 - 01 conservado.
 - Persistencia narrativa: VERIFICADA.
+
+## Turno 6 — Episodio La segunda firma
+- Fecha real: 21 de diciembre de 2026; fecha narrativa: Miami, 2006, jornada posterior al primer episodio. Campaña dexter-el-asesino-al-otro-lado-del-espejo.
+### Consultas
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 79a37c8f24bf56a66b517fb688c240e7c92f0712; carpeta confirmada.
+- 01_prompt_original.md: e635dd191c4b4aab3f4c14020d0d5b69117a48a7
+- 02_historial_narrativo.md: ba91931daa8165a460f82efa90eda49eaa634194
+- 03_estado_continuidad.md: eb2a61a5a21b2d17e33d51c8efd0544f24eea2ec
+- 04_modificaciones.md: 7da08301abd2706557a74826eec9cbea4bf17732
+- 05_auditoria.md: 5cf7406351de831130bdd901f9d4e821e0b07e2c
+- Búsqueda efectiva: Dexter season one 2006 Showtime Debra Morgan Vice detective Ice Truck Killer LaGuerta Dexter pilot official.
+- Apple TV, Season 1 - Dexter, https://tv.apple.com/us/season/season-1/umc.cmc.3t0hm0mx3uvo8vtj0czqu8nc6?showId=umc.cmc.2w8cp3aur89y8id4cfk2engfu; Wikipedia, Dexter season 1, https://en.wikipedia.org/wiki/Dexter_season_1. Consultadas para el marco del piloto, la doble vida de Dexter, puesto inicial de Debra y continuidad del otro caso. La investigación del emblema y sus diálogos son originales.
+- GATE A: consultas completadas. Continúa la trama desde las consecuencias de un nuevo homicidio múltiple; se conserva la perspectiva policial. No se reconstruye operativamente el ataque ni se atribuyen nuevos actos específicos al jugador.
+### Escrituras
+- 02_historial_narrativo.md: SHA previo ba91931daa8165a460f82efa90eda49eaa634194, commit d6aad6a7d21507be17ecbaad688c0efa70edd57d, blob b54883b1927b1c66c37b26e36ec76c71bfe59b29, VERIFICADO.
+- 03_estado_continuidad.md: SHA previo eb2a61a5a21b2d17e33d51c8efd0544f24eea2ec, commit 95e70828c4dc56773b54f6a4a4b353e06ec76074, blob 7793944242892bfa0f3eb9e257d91347e6f3d4c7, VERIFICADO.
+- 01 y 04 conservados.
+- Persistencia narrativa: VERIFICADA.
