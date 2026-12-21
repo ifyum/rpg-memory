@@ -934,3 +934,38 @@ Maomao ignoró el comentario.
 La joven inclinó la cabeza con sinceridad.
 
 **Maomao:** —Os agradezco que las tratéis bien.
+
+
+### Corrección de la escena anterior — La opinión de Maomao
+
+**Jin Ifyum:** —Venía a ver a Maomao. Ya que pidió visitar a sus hermanas… ¿Os preocupabais? Pensabais que iba a torturarlas, ¿no? Soy consciente de que eso les sucede a muchas cortesanas cuyos contratos son comprados.
+
+**Maomao:** —No tenía forma de saberlo, señor. Tres cortesanas compradas por el mismo hombre no es algo que se vea todos los días.
+
+**Jin Ifyum:** —Venía solo para saber qué opinabais de mí, Maomao.
+
+La boticaria parpadeó.
+
+**Maomao:** —¿De vos?
+
+Miró brevemente a Jinshi, como si esperara que él encontrara alguna explicación a semejante pregunta.
+
+**Maomao:** —Que tenéis demasiado dinero.
+
+Jinshi soltó una carcajada. Gaoshun bajó la mirada hacia su taza.
+
+**Jinshi:** —Maomao...
+
+**Maomao:** —¿Qué? Trescientas mil monedas. La vieja habría aceptado incluso si le hubieseis ofrecido bastante menos.
+
+Volvió la vista hacia Ifyum.
+
+**Maomao:** —Pairin parecía bastante satisfecha. Meimei estaba tranquila y Joka no tenía ese gesto que suele poner cuando un hombre le resulta insoportable. Supongo que eso cuenta a vuestro favor.
+
+Se encogió ligeramente de hombros.
+
+**Maomao:** —No parece que seáis un mal hombre. Un tanto excéntrico, quizás.
+
+Jinshi sonrió ampliamente.
+
+**Maomao:** —Aunque sigo sin entender por qué un gran duque necesita saber qué piensa de él una simple boticaria.
