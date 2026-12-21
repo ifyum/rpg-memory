@@ -895,3 +895,42 @@ La joven aprovechó aquel momento para acercarse a Ifyum.
 Jinshi tomó su taza y observó al gran duque con evidente curiosidad.
 
 **Jinshi:** —Ahora que lo menciona, yo también tengo curiosidad. Aunque imagino que no habéis venido hasta palacio únicamente para ponernos al corriente de vuestra vida doméstica.
+
+
+### La opinión de Maomao
+
+**Jin Ifyum:** —Venía a ver a Maomao. Ya que pidió visitar a sus hermanas… ¿Os preocupabais? Pensabais que iba a torturarlas, ¿no? Soy consciente de que eso les sucede a muchas cortesanas cuyos contratos son comprados.
+
+La expresión de Maomao se volvió seria. Dejó los rollos de papel sobre la mesa.
+
+**Maomao:** —No sabía qué clase de hombre erais. Mis hermanas me cuidaron desde que era pequeña, así que quería comprobar personalmente que estaban bien.
+
+**Jin Ifyum:** —Venía solo para saber qué opinabais de mí, Maomao.
+
+Jinshi levantó las cejas, sorprendido por la sencillez del motivo de aquella visita.
+
+**Jinshi:** —¿Habéis venido hasta aquí para conocer la opinión de Maomao?
+
+La boticaria se llevó una mano al mentón.
+
+**Maomao:** —Sois un hombre bastante peculiar, señor Ifyum.
+
+Jinshi se tapó la boca con la manga para disimular una sonrisa.
+
+**Maomao:** —Gastasteis una fortuna en liberar a mis tres hermanas. Durante mi visita vi que Pairin estaba contenta, Meimei parecía tranquila y Joka no daba señales de querer marcharse. Eso último me sorprendió especialmente.
+
+Hizo una pausa antes de continuar.
+
+**Maomao:** —También me permitisteis recorrer vuestro jardín sin poner objeciones. Y tenéis plantas medicinales que nunca había visto.
+
+Sus ojos se iluminaron ligeramente al recordar aquellas variedades.
+
+**Jinshi:** —Naturalmente. No podían faltar las plantas medicinales.
+
+Maomao ignoró el comentario.
+
+**Maomao:** —Hasta el momento, mi impresión de vos es favorable. No os conozco lo suficiente para juzgar todo vuestro carácter, pero mis hermanas parecen estar bien. Para mí, eso es lo importante.
+
+La joven inclinó la cabeza con sinceridad.
+
+**Maomao:** —Os agradezco que las tratéis bien.
