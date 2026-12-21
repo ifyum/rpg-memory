@@ -492,3 +492,51 @@ El desconocido seguía siendo un misterio, pero Jane había comenzado a construi
 ---
 
 **Seguimiento del canon:** T1E12 concluido; episodio original 2, «Las dos versiones», ampliado sin salto temporal. Próximo canónico: T1E13, «Paint It Red». Próximo original: 3, «El nombre que falta». El nuevo perfil constituye una hipótesis de Jane; la identidad y las motivaciones verdaderas de Ifyum siguen bajo control del jugador.
+
+---
+
+### Escena complementaria — Cinco letras
+
+*Oficinas del CBI. Continuación de la revisión de la grabación.*
+
+Jane volvió a mirar el dibujo y el fragmento en el que la figura pintaba el emblema. De pronto, se inclinó hacia el monitor.
+
+Jane: —Un momento.
+
+Lisbon: —¿Qué ocurre?
+
+Jane tomó una hoja de papel y escribió cinco letras.
+
+**I — F — Y — U — M**
+
+Van Pelt: —¿Ifyum?
+
+Jane: —Exactamente. No es un símbolo abstracto. Es un monograma: las cinco letras están entrelazadas. En la grabación se distinguen al escribirlas, y al compararlas con la imagen terminada adquieren sentido.
+
+Cho: —Entonces tenemos un nombre.
+
+Jane: —Un nombre elegido, posiblemente. No sabemos si es el suyo verdadero.
+
+Rigsby: —¿Y qué significa?
+
+Jane: —Eso es lo interesante. No parece una palabra inglesa corriente. Podría ser un nombre inventado, una referencia personal o simplemente un alias. No hay motivos suficientes para decidir todavía.
+
+Lisbon contempló la hoja.
+
+Lisbon: —Grace, registra esa lectura en los dos expedientes.
+
+Van Pelt: —Ifyum.
+
+Jane: —Al menos ya podemos referirnos al desconocido sin llamarlo «el hombre del emblema».
+
+Cho: —Me conformaría con saber quién es.
+
+Jane: —Yo también, Cho.
+
+Grace añadió las cinco letras a la pizarra, junto a las fotografías.
+
+Por primera vez, el equipo del CBI disponía de una denominación concreta para la persona asociada al símbolo. Su identidad civil, sus motivos y el origen del alias seguían sin esclarecerse.
+
+---
+
+**Seguimiento del canon:** misma tarde, episodio original 2 «Las dos versiones», entre T1E12 y T1E13. El CBI ha descifrado el monograma como IFYUM; se conoce el alias, no la identidad verdadera. Próximo canónico: T1E13, «Paint It Red».
