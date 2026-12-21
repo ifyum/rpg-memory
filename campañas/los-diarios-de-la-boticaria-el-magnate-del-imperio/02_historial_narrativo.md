@@ -850,3 +850,48 @@ Le sonrió.
 Aquella tarde, Qiao Wen recibió el encargo de organizar las clases de administración. Preparó una primera lección para la mañana siguiente, centrada en los principios de la contabilidad comercial.
 
 Por su parte, Joka fue a buscar a Meimei para contarle la noticia. Su hermana, complacida, le ofreció celebrar aquella nueva etapa tomando té juntas.
+
+
+### Una visita al Palacio Exterior
+
+*A la mañana siguiente.*
+
+Mientras Joka se instalaba en el despacho de Qiao Wen para recibir su primera lección de administración, Jin Ifyum abandonó la residencia y se dirigió al Palacio Exterior con la intención de visitar a Jinshi y Maomao.
+
+Tras anunciar su llegada, Gaoshun salió personalmente a recibirlo y lo acompañó hasta las dependencias de Jinshi.
+
+En el interior, el joven funcionario revisaba varios documentos. Maomao, a unos pasos de distancia, ordenaba unos rollos de papel. Al reconocer al gran duque, hizo una reverencia.
+
+**Jin Ifyum:** —Buenos días, Jinshi. Boticaria.
+
+**Jinshi:** —¡Ifyum! Qué visita tan inesperada.
+
+Dejó el pincel sobre su mesa y señaló un asiento frente a él.
+
+**Jinshi:** —Confieso que, desde vuestra última visita, me han llegado rumores bastante interesantes. Parece que habéis conseguido convertiros en el tema de conversación favorito del Barrio Rojo.
+
+Maomao alzó discretamente la vista.
+
+**Maomao:** —No es sorprendente. La vieja todavía debe de estar contando la plata.
+
+Gaoshun disimuló una sonrisa mientras disponía el servicio de té. Jinshi miró a la boticaria con fingida indignación.
+
+**Jinshi:** —Maomao, ¿es necesario expresarlo de esa manera delante de nuestro invitado?
+
+**Maomao:** —¿He dicho algo incorrecto?
+
+Jinshi suspiró y volvió su atención hacia Ifyum.
+
+**Jinshi:** —Por cierto, ha llegado una nueva consorte de alto rango al Palacio Interior, lady Loulan. Parece que pronto tendremos que solicitar nuevamente los servicios de nuestra boticaria.
+
+**Maomao:** —Preferiría dedicar ese tiempo a preparar medicamentos.
+
+**Gaoshun:** —Todavía podéis hacerlo, Maomao. La solicitud no exige vuestra presencia hasta más tarde.
+
+La joven aprovechó aquel momento para acercarse a Ifyum.
+
+**Maomao:** —Señor Ifyum, ¿cómo están mis hermanas? Especialmente Joka. Me sorprendió que decidiera instalarse en vuestra residencia.
+
+Jinshi tomó su taza y observó al gran duque con evidente curiosidad.
+
+**Jinshi:** —Ahora que lo menciona, yo también tengo curiosidad. Aunque imagino que no habéis venido hasta palacio únicamente para ponernos al corriente de vuestra vida doméstica.
