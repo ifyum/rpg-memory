@@ -5,7 +5,7 @@
 - Universo: serie televisiva original de Dexter.
 - Modalidad: novela interactiva narrativa, sin dados ni estadísticas.
 - Perspectiva: Dexter Morgan / Miami Metro. Ifyum Hicaruz permanece fuera de escena salvo modificación expresa del jugador.
-- Estado: campaña activa; Turno 4 completado; continuación del capítulo 2, sin salto de día.
+- Estado: campaña activa; Turno 5 completado; episodio de una jornada hasta la mañana siguiente al informe preliminar.
 
 ## Punto cronológico actual
 - Miami, 2006; comienzo de la temporada 1, episodio 1.
@@ -28,7 +28,7 @@
 - La segunda escena trata otro homicidio múltiple de personas vinculadas a la delincuencia organizada. Miami Metro dispone de grabaciones y conoce una figura enmascarada y un emblema negro y rojo; la identidad del responsable no está establecida en la investigación.
 
 ## Personajes y situación
-- Dexter: interpreta que el emblema pintado ante las cámaras activas no es casual; distingue imagen deliberada de motivación desconocida. El caso le despierta preguntas sobre la culpabilidad individual y su propia doble vida. No conoce a Ifyum.
+- Dexter: sigue interesado en las contradicciones entre el caso del emblema y su propia doble vida; trabaja simultáneamente en el expediente canónico de las víctimas sin sangre. Visitó a Rita y sus hijos. No conoce a Ifyum.
 - Debra: sigue en Vice; LaGuerta autorizó colaboración limitada con Batista para identificar a las víctimas.
 - LaGuerta: mantiene la autoridad sobre la investigación y limita la intervención de Debra.
 - Batista: dispuesto a valorar información útil de Debra.
@@ -42,3 +42,7 @@
 - El equipo amplió la discusión al informe médico-forense, las grabaciones y la valoración general de la conducta observada. Calibre, identificación específica del armamento y antecedentes de entrenamiento no están establecidos. El informe sigue siendo provisional.
 - Referencias visuales autorizadas: `referencias/apariencia-enmascarada.webp` y `referencias/emblema.webp`. Las referencias son material de la ficción, no información biográfica adicional del personaje.
 - La cronología canónica del inicio de la temporada 1 continúa activa mientras no sea alterada por la campaña.
+- Medicina forense confirmó lesiones mortales por armas de fuego de forma general. No se fijan especificaciones del armamento.
+- Personajes originales: Gabriel Salas (fallecido, investigado por extorsión y por la muerte de un comerciante, sin condena en ese caso); Elena Salas (madre de Gabriel, atendida por Batista y Debra, preocupada por su nieta); Lucía Mendoza (viuda del comerciante, solicita reabrir el caso anterior).
+- Matthews encargó a LaGuerta mantener los expedientes separados e impedir que se descuide el caso canónico. LaGuerta dispone atención a la comunidad; Doakes coordina revisión de casos anteriores con fiscalía. La atención de Lucía por Batista y Debra abre la próxima escena.
+- Rita, Astor y Cody continúan su vida cotidiana y desconocen el secreto de Dexter.
