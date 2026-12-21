@@ -891,3 +891,302 @@ Dexter observó cómo se cerraba la puerta. El caso del emblema había dejado de
 Y Miami Metro tendría que responder por las dos.
 
 *Fin del episodio.*
+
+## Turno 6 — Episodio: La segunda firma
+*Miami, 2006.*
+
+### I. Interrupción
+
+Lucía Mendoza todavía estaba sentada frente a Batista cuando el teléfono del detective comenzó a sonar.
+
+**Batista:** Disculpe, señora Mendoza.
+
+Debra observó cómo su compañero escuchaba. En cuestión de segundos había desaparecido de su rostro la expresión paciente con la que llevaba toda la mañana atendiendo a la mujer.
+
+**Batista:** ¿Están seguros?
+
+Debra dejó de escribir.
+
+**Batista:** Entendido. Vamos para allá.
+
+Colgó y se volvió hacia Lucía.
+
+**Batista:** Tenemos que atender una emergencia. Su declaración ya está registrada y continuaremos hablando con usted.
+
+**Lucía:** ¿Tiene que ver con los hombres que encontraron muertos?
+
+Batista no respondió hasta levantarse.
+
+**Batista:** Aún no puedo decírselo.
+
+En el pasillo, Debra lo alcanzó.
+
+**Debra:** ¿Qué demonios pasó?
+
+**Batista:** Otro homicidio múltiple. Encontraron el mismo dibujo.
+
+Debra se quedó inmóvil.
+
+**Debra:** ¿Otra vez?
+
+Batista asintió.
+
+Al otro extremo del pasillo, Dexter estaba hablando con Masuka sobre un informe cuando LaGuerta apareció.
+
+**LaGuerta:** Dexter, Vince. Tenemos otra escena.
+
+Masuka miró la rosquilla que acababa de sacar de la caja.
+
+**Masuka:** Definitivamente voy a necesitar más azúcar.
+
+Dexter cerró la carpeta que sostenía.
+
+**Dexter — pensamiento:** Una coincidencia era una posibilidad. Una repetición era algo que merecía una pregunta diferente.
+
+---
+
+### II. La nueva escena
+
+El calor de Miami contrastaba con el ambiente silencioso del lugar acordonado. Los investigadores llegaron cuando los servicios de emergencia ya habían atendido el aviso.
+
+Doakes supervisaba el trabajo de los policías presentes.
+
+En el interior, sobre una pared de color claro, destacaba nuevamente el emblema rojo y negro. La escena había sido utilizada por otro grupo vinculado a la delincuencia organizada.
+
+Dexter reconoció la forma antes de que Batista señalara la pared.
+
+**Batista:** Es el mismo.
+
+**Dexter:** Sí. El diseño coincide con el del expediente anterior.
+
+Masuka comenzó a ocuparse del registro de los indicios. Dexter permaneció observando la escena en silencio.
+
+**Doakes:** Quiero que esto se documente como corresponde. No me interesa que mañana un periodista nos diga que ya sabe quién es el responsable.
+
+Batista se acercó.
+
+**Batista:** Las grabaciones están disponibles.
+
+LaGuerta, que acababa de llegar, los reunió brevemente.
+
+**LaGuerta:** Ahora sí tenemos una conexión visual entre dos investigaciones. No quiero que confundamos esa conexión con una identificación definitiva.
+
+**Doakes:** La prioridad es averiguar quién está detrás de esto y evitar que haya más muertos.
+
+Dexter se quitó las gafas de sol y miró por última vez la marca.
+
+**Dexter — pensamiento:** Ayer había un símbolo que no comprendía. Hoy tenía dos escenas relacionadas con él. Lo más interesante no era lo que ese dibujo afirmaba, sino todo lo que todavía no podía responder.
+
+---
+
+### III. Dos grabaciones, un mismo emblema
+
+De regreso en Miami Metro, las imágenes de ambas investigaciones ocuparon el monitor de la sala de reuniones.
+
+En las dos aparecía una figura enmascarada de vestimenta negra y detalles rojos. Los investigadores constataron que las cámaras habían permanecido activas y que el emblema había sido pintado deliberadamente ante ellas.
+
+LaGuerta pidió que se detuviera la reproducción en las imágenes del dibujo.
+
+**LaGuerta:** Dexter, ¿qué cambia respecto de tu informe anterior?
+
+Dexter se inclinó hacia delante.
+
+**Dexter:** La primera vez solo podíamos hablar de una posible firma. Ahora tenemos una repetición del mismo elemento visual en otra escena. Eso permite estudiar ambos hechos como posiblemente relacionados.
+
+**Doakes:** ¿Posiblemente?
+
+**Dexter:** Podemos afirmar que existe una similitud relevante. La responsabilidad y la participación individual tienen que establecerse mediante el conjunto de las pruebas.
+
+Masuka levantó una carpeta.
+
+**Masuka:** Y vamos a comparar las conclusiones de los dos expedientes forenses. Todavía no debemos confundir semejanza con identidad.
+
+Debra señaló una fotografía.
+
+**Debra:** Lo que no entiendo es por qué insiste en aparecer en las grabaciones.
+
+**Dexter:** Lo que observamos es una presentación deliberada de la figura y del símbolo. Su significado no ha sido explicado. Si intentamos interpretarlo, debemos recordar que nuestra interpretación puede ser distinta de la intención del responsable.
+
+**Batista:** Pero los dos lugares están vinculados con organizaciones criminales.
+
+**Dexter:** Exacto. Esa relación merece investigarse. Hay que saber si existe algún vínculo entre las víctimas más allá de su entorno delictivo.
+
+Doakes se cruzó de brazos.
+
+**Doakes:** No confundamos una posible motivación con una autorización. Hay personas muertas y alguien tendrá que responder por ello.
+
+LaGuerta asintió.
+
+**LaGuerta:** Voy a solicitar una revisión conjunta de los dos expedientes. Angel, mantén la atención a las familias. James, coordina el trabajo con las unidades que investigaban a estos grupos. Vince y Dexter, necesito sus conclusiones periciales por escrito.
+
+Debra levantó una mano.
+
+**Debra:** Puedo aportar los expedientes de Vice.
+
+**LaGuerta:** Ya lo estás haciendo. Continúa.
+
+La joven parecía haberse preparado para una discusión que, por una vez, no tuvo lugar.
+
+---
+
+### IV. Un problema para el capitán
+
+Matthews recibió a LaGuerta con la puerta cerrada.
+
+Sobre su escritorio había una edición del periódico local y varios mensajes telefónicos.
+
+**Matthews:** ¿Cuándo pensabas decirme que habíamos pasado de un caso a dos?
+
+**LaGuerta:** Acabo de recibir la confirmación del segundo hallazgo.
+
+**Matthews:** La alcaldía quiere una explicación. La prensa quiere un nombre. Y yo quiero saber si disponemos de personal suficiente para mantener las investigaciones abiertas.
+
+María dejó el informe delante de él.
+
+**LaGuerta:** El emblema establece una conexión que merece investigarse. Por el momento, no anunciaría una teoría definitiva sobre el móvil.
+
+**Matthews:** Bien. No quiero especulaciones transmitidas como información oficial. Pero también necesito que los vecinos sepan a quién acudir si están preocupados.
+
+**LaGuerta:** Podemos organizar una atención específica para las personas afectadas y coordinar con las demás unidades.
+
+Matthews observó la carpeta.
+
+**Matthews:** Hazlo. Y no olvides el caso de las víctimas sin sangre.
+
+**LaGuerta:** No lo he olvidado.
+
+**Matthews:** Me alegra escucharlo.
+
+Cuando salió, María permaneció unos instantes en silencio. Luego llamó a Batista.
+
+---
+
+### V. La conversación que Debra esperaba
+
+Dexter encontró a su hermana tomando café junto a una máquina expendedora.
+
+**Debra:** Ahora tenemos dos asesinos que están volviendo loco al departamento.
+
+**Dexter:** Al menos no tenemos que preocuparnos por la falta de trabajo.
+
+Ella no sonrió.
+
+**Debra:** ¿Nunca te enfadas con todo esto?
+
+Dexter miró su vaso.
+
+**Dexter:** ¿Con los casos?
+
+**Debra:** Con la gente que mata. Con la gente que queda libre. Con la gente que pretende que sabe cómo solucionar todo.
+
+Dexter tardó un poco en responder.
+
+**Dexter:** Supongo que me concentro en entender lo que tengo delante.
+
+Debra suspiró.
+
+**Debra:** Papá siempre decía que, cuando alguien entraba en una sala de entrevistas, nuestra obligación era escucharlo. Incluso si habíamos escuchado la misma historia cien veces.
+
+Dexter recordó a Harry sentado a su lado en la casa familiar. Recordó sus enseñanzas, la disciplina que había marcado su infancia y la particular moralidad bajo la que había construido su vida.
+
+**Dexter — pensamiento:** Mi hermana había heredado de Harry la vocación de policía. Yo había heredado algo bastante más difícil de explicar en una comida familiar.
+
+**Debra:** ¿Crees que algún día entenderemos al del símbolo?
+
+**Dexter:** Puede que entendamos algunas de sus decisiones. Eso no significa que vayamos a entender a la persona.
+
+Debra lo contempló durante unos segundos.
+
+**Debra:** Es una respuesta muy tuya.
+
+**Dexter:** Espero que sea un cumplido.
+
+**Debra:** No te emociones.
+
+Se marchó antes de que él pudiera replicar.
+
+---
+
+### VI. La historia de Lucía
+
+Mientras gran parte del departamento estaba pendiente de la nueva escena, Batista volvió a llamar a Lucía Mendoza para retomar su declaración.
+
+La mujer regresó con la carpeta que había llevado anteriormente.
+
+**Lucía:** No sé nada del hombre de la máscara. Si es eso lo que quieren preguntarme, no puedo ayudarlos.
+
+**Batista:** No hemos supuesto que lo conozca. Queremos entender lo que ocurrió con su marido.
+
+Lucía abrió la carpeta.
+
+Había conservado cartas, fotografías y copias de las denuncias que había presentado. Entre ellas se encontraba una declaración antigua cuya situación administrativa no le habían explicado.
+
+**Lucía:** Me dijeron que el caso estaba cerrado. Después me dijeron que podía reabrirse. Nadie me llamó otra vez.
+
+Debra examinó el documento.
+
+**Debra:** Vamos a solicitar el expediente completo y comprobar qué ocurrió con sus declaraciones.
+
+Lucía los miró alternativamente.
+
+**Lucía:** ¿La muerte de Salas significa que ya no habrá una respuesta?
+
+**Batista:** No necesariamente. Todavía podemos investigar lo que sucedió y determinar qué información está respaldada.
+
+La mujer se llevó una mano al rostro.
+
+**Lucía:** Eso es todo lo que quería saber.
+
+Antes de acompañarla a la salida, Debra le entregó la información de contacto del departamento.
+
+Aquella tarde llegaron otras consultas de vecinos y familiares. Algunos querían información sobre los homicidios recientes; otros necesitaban hablar de delitos anteriores. Las dos investigaciones coincidían cada vez más en la preocupación pública, aunque eso no demostraba que todos los casos estuvieran relacionados.
+
+---
+
+### VII. Dos formas de verse
+
+Dexter seguía trabajando cuando el ruido de los teléfonos comenzó a disminuir.
+
+Frente a él estaban las fotografías de ambos emblemas y los expedientes de las víctimas. En otra carpeta descansaban los documentos correspondientes a la investigación de los cuerpos sin sangre.
+
+Era curioso que dos casos tan distintos pudieran exigirle tanta atención por razones personales.
+
+Durante unos momentos pensó en el hombre enmascarado. No conocía su rostro, sus motivos ni su historia. Tampoco tenía razones suficientes para atribuirle el mismo código que Harry le había enseñado.
+
+**Dexter — pensamiento:** Una máscara resulta mucho más fácil de describir que una persona. La mía no está hecha de metal. A veces es una sonrisa, una caja de rosquillas, una cena con Rita. Y nadie, ni siquiera Debra, conoce todo lo que hay detrás.
+
+Doakes apareció junto al escritorio.
+
+**Doakes:** Morgan.
+
+**Dexter:** Sargento.
+
+**Doakes:** LaGuerta quiere el informe.
+
+Dexter le entregó la carpeta.
+
+**Doakes:** ¿Algo que quieras añadir?
+
+**Dexter:** Los dos casos vinculados al emblema merecen una investigación conjunta. El otro expediente sigue siendo independiente.
+
+Doakes abrió la carpeta y pasó una página.
+
+**Doakes:** Bien. Ahora tendremos que averiguar qué significan todos esos documentos.
+
+Dexter le ofreció una sonrisa.
+
+**Dexter:** Para eso están los detectives.
+
+Doakes se marchó.
+
+Al recoger sus cosas, Dexter vio que Debra había dejado una nota junto a su escritorio. Le pedía ayuda al día siguiente con varias preguntas sobre el caso de las víctimas sin sangre.
+
+La guardó en el bolsillo.
+
+Miami Metro había asumido oficialmente que el emblema era un elemento común a dos investigaciones, y LaGuerta tendría que mantener la atención sobre ambas sin abandonar los demás casos.
+
+Dexter apagó la lámpara de su mesa.
+
+**Dexter — pensamiento:** Dos historias nuevas se habían abierto paso en mi vida. Una me obligaba a pensar en lo que Harry me enseñó. La otra seguía esperando una respuesta que aún no había encontrado. Por alguna razón, empezaba a sospechar que no iba a disponer de mucho tiempo para descansar.
+
+*Fin del episodio.*
