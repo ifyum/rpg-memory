@@ -41,3 +41,29 @@
 - 05_auditoria.md: nueva, contiene esta entrada. Verificar escritura y relectura externamente; no incluir su propio commit dentro del texto.
 - Persistencia de escena y estado: VERIFICADO. GATE B queda condicionado a verificación externa de la escritura de esta auditoría.
 - Incidencias: fetch_file no enumera directorios; dos intentos fallaron. Se recuperó la enumeración completa con github_fetch de Contents API, tras comprobar que la sesión del navegador no accedía al repositorio privado. Operaciones de escritura y verificación de escena completadas. No se afirma medición fiable de 60 segundos de procesamiento activo. No se utilizó Drive.
+
+## Turno 2 — 2026-12-21 (Chile)
+
+- ID: grand-blue-una-nueva-vida-en-izu. Capítulo I. Primavera japonesa, mañana del día inicial, Grand Blue, Izu.
+- Normativa enumerada mediante Contents API y leída íntegramente:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — SHA fb33c797a388f1e0e717201473137d78d3b5c592; 59 líneas, lectura íntegra.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — SHA a57c089bc4d8f87d36b6845a139b885d1d700456; 96 líneas, lectura íntegra.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — SHA 430ea9e06742f88696ad3ebe8ad75d3116e92b89; 64 líneas, lectura íntegra.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — SHA 7f14ffe359d4c20efa7121a12594cd0d979314e7; 168 líneas, lectura íntegra.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — SHA d7debaa959b993dfa4f42ee8d78336fc1bdccb72; 254 líneas, lectura íntegra.
+- Contexto recuperado de main:
+- campañas/README.md — SHA c61e4984d504ededec205106475fd2fed3984e88; líneas 1–65, lectura íntegra.
+- campañas/grand-blue-una-nueva-vida-en-izu/01_prompt_original.md — SHA c72de3ba9984efa06c778dde195dea07676f79c9; líneas 1–775, lectura íntegra.
+- campañas/grand-blue-una-nueva-vida-en-izu/02_historial_narrativo.md — SHA dfcec3c77cfa4eb69c2ebb0a7f7124610471d125; líneas 1–147, lectura íntegra.
+- campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md — SHA d14b9d0534485efcb900ae7d58acdb18640659ed; líneas 1–16, lectura íntegra.
+- campañas/grand-blue-una-nueva-vida-en-izu/04_modificaciones.md — SHA e29d5f8b31009b64c817f520266060b7e5428208; líneas 1–4, lectura íntegra.
+- campañas/grand-blue-una-nueva-vida-en-izu/05_auditoria.md — SHA 9df32ada185b9b58b70bcaa6f2abcc41fb05802c; líneas 1–44, lectura íntegra.
+- La enumeración de la carpeta de campaña confirmó los cinco documentos y ausencia de 00_documento_origen.md.
+- Búsqueda web nueva ejecutada: site:grandblue-anime.com/01/character/ Grand Blue Nanaka Kotegawa Chisa Kotegawa instructor diving anime.
+- Fuentes abiertas: sitio oficial del anime, CHARACTER Nanaka Kotegawa (https://www.grandblue-anime.com/01/character/nanaka.html, líneas 5–11): instructora de Grand Blue de trato amable y especialmente apegada a su hermana; CHARACTER Chisa Kotegawa (https://www.grandblue-anime.com/character/chisa.html, líneas 5–11): estudiante universitaria, prima de Iori, apasionada por el mar y aspirante a instructora. Ambas incluyen referencias visuales oficiales. Publicación oficial de visuales y reparto (https://grandblue-anime.com/01/news/index00080000.html), recuperada por búsqueda y abierta; confirma funciones de personajes, parentescos y contexto inicial. No se establece edad exacta nueva.
+- GATE A: APROBADO. Índice, normas, contexto y web recuperados; cronología y conocimientos individuales contrastados. Elementos originales: diálogo, regreso de Chisa de compras, discusión de los miembros del club y dos propuestas de actividad. El jugador declara que se mudó por estrés para relajarse; se conserva intención literal. Iori aún no llega. No se cambian condiciones del prompt, no se contraen obligaciones ni relaciones.
+- Escrituras y verificación:
+- campañas/grand-blue-una-nueva-vida-en-izu/02_historial_narrativo.md: blob anterior dfcec3c77cfa4eb69c2ebb0a7f7124610471d125; commit bb8667648463c620d6a1f3675ac9f62e23866ed1; blob resultante 52c2d4884e0aee9692f80be7671a765ebc40394b; relectura comparativa idéntica.
+- campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md: blob anterior d14b9d0534485efcb900ae7d58acdb18640659ed; commit 29334f9028d046f038461de19f666bc34458aef1; blob resultante 788037fe2768b24c68ca2f3492a78ef18ffbbce9; relectura comparativa idéntica.
+- 01_prompt_original.md y 04_modificaciones.md: sin cambios; no aplica modificación. 05_auditoria.md: append sobre blob anterior 9df32ada185b9b58b70bcaa6f2abcc41fb05802c, verificación externa posterior a escritura.
+- Persistencia de escena y estado VERIFICADO. GATE B condicionado a verificación externa de esta entrada. Incidencias: ninguna operación fallida. No existe medición fiable del mínimo de procesamiento activo, por lo que no se certifica una duración específica.
