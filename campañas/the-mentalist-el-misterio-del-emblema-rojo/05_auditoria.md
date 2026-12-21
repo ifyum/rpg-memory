@@ -103,3 +103,21 @@
 - `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 60809c3429a8f28b951b725a9214dd53f6ca7ee6; commit c610802a69d338cb51eaaf1d5be1492961d02d34; blob 96667617a89bff9ba18eb543f44ad022c940c66d; relectura idéntica: sí.
 - Prompt original preservado; persistencia narrativa VERIFICADA por relectura comparativa. Auditoría a verificar tras escritura.
 - Incidencias: documento de reglas universales sigue terminando en frase incompleta, ya registrado; no se inventó su continuación.
+
+## Turno 5 — 2026-12-21 — Tercera investigación y autonomía de Jane
+- Se consultó el directorio normativo, índice de campañas y documentos vigentes de la campaña activa; prompt original conservado íntegro (blob 3868395a91793c365c94f4b0621a543af7c0f952).
+- `fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt`: blob fb33c797a388f1e0e717201473137d78d3b5c592
+- `fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt`: blob a57c089bc4d8f87d36b6845a139b885d1d700456
+- `fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt`: blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- `fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- `fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Referencias visuales consultadas directamente: emblema de ifyum 007 copia copy.jpg y file_0000000049b8820e97ed4161e45707ac.png. Se mantiene el monograma de cinco letras.
+- Canon verificado mediante búsquedas: https://en.wikipedia.org/wiki/The_Mentalist_season_1 ; https://tv.apple.com/cl/show/the-mentalist/umc.cmc.r8e7ox039l08fc5qvy4bud07?l=en ; https://tv.apple.com/us/episode/russet-potatoes/umc.cmc.3ok3yvnmbjh329nsq7wb8mzf9?l=es&showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 ; https://tv.apple.com/us/episode/a-dozen-red-roses/umc.cmc.6137ch75lsf2nern9ylsdjllv?l=es&showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 . T1E18 emitido el 31/03/2009 y T1E19 el 07/04/2009; fechas de emisión usadas como referencia de ubicación narrativa aproximada, no fechas internas verificadas.
+- Coherencia: se aplica petición de avance temporal y refuerzo de la capacidad deductiva autónoma de Jane. Se elige relato original entre T1E18 y T1E19, con Bellamy y Hale como personajes originales y conexión social comprobada en la ficción. Identidad privada y motivación definitiva de Ifyum no se revelan. Violencia fuera de escena; no se reconstruye el ataque.
+- GATE A: APROBADO; consulta efectiva de fuentes y canon.
+- Escrituras:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 96667617a89bff9ba18eb543f44ad022c940c66d; commit 12441e7e6af54e967871190b0ee368869032e787; blob 97e25e22cedf8815b6233579e62a54931e4f5c77; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: anterior 37034d0537961b5a43745c9eb7e3e7099db0ddd4; commit eb77263f0360e4a810410b012ba02523ade0c59f; blob d9f4529b42b92949204394d24447966562aeb43e; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: anterior fdbc8ded2784d76ae01beb2367f8bf74226f8907; commit 9f9d69603138e1ab80b8be35b4f916ebcd5b1404; blob a8260bd79b5599009990c4d2738a881d5af4f293; relectura idéntica: sí.
+- Prompt original preservado. Persistencia de modificaciones, historial y continuidad VERIFICADA por relectura comparativa. Auditoría a verificar tras escritura.
+- Incidencia preexistente: documento de reglas universales termina con frase incompleta; no se inventó su continuación.
