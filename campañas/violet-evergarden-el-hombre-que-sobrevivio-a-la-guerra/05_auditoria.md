@@ -1,0 +1,30 @@
+# Auditoría por turno — Violet Evergarden
+
+## Turno 1 — 2026-12-20 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa aproximada: primeros meses de posguerra; mañana, residencia privada Hicaruz, Leiden; T1E1.
+
+### GATE A
+Fuentes normativas enumeradas en main y leídas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — blob fb33c797a388f1e0e717201473137d78d3b5c592.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — blob a57c089bc4d8f87d36b6845a139b885d1d700456.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — blob 7f14ffe359d4c20efa7121a12594cd0d979314e7.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72.
+También leído archivo de proyecto DIRECCIÓN-GENERAL-DEL-PROYECTO.txt. Índice recuperado: campañas/README.md blob 35b85027d7816f547b73145ea4b558bf394f9e63; listado de campañas consultado, sin entrada/carpeta Violet Evergarden. Campaña nueva, no hay historial, estado ni modificaciones anteriores. Prompt maestro suministrado en este turno, creado y releído íntegro en campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md, blob 244e60515aa3a69de435e21cddde96be59b21486. Comparación exacta con texto transcrito: coincidente. No se usa Drive: dirección general vigente y normativa designan GitHub.
+Búsquedas web efectivamente ejecutadas:
+- «Violet Evergarden official anime episode 1 2 Violet Hodgins Leiden Kyoto Animation story episode 2 title»; Netflix oficial (https://www.netflix.com/vg/title/80182123), Apple TV temporada (https://tv.apple.com/us/season/season-1/umc.cmc.2xd1xbftm7xvnek056orpsrg), Crunchyroll (https://www.crunchyroll.com/news/features/2017/7/8/a-look-at-the-world-premiere-of-the-lovely-violet-evergarden).
+- «site:violet-evergarden.jp story episode 1 2 ヴァイオレット エヴァーガーデン 第2話»; sinopsis oficial anime, episodio 1 (https://tv.violet-evergarden.jp/story/?ep=1): Violet con prótesis, Hodgins ex teniente coronel la recoge, destino Leiden capital portuaria, encuentra profesión de escritura epistolar.
+- «Violet Evergarden official character Claudia Hodgins Violet site:tv.violet-evergarden.jp character» y «Violet Evergarden episode 2 Not Coming Back official title ep 2 戻って来ない»; Apple TV https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0 confirma título y resumen de episodio 2. Apertura directa de la página oficial del segundo episodio no accesible; título confirmado en Apple TV.
+- Búsquedas de imágenes: «Violet Evergarden anime official episode 1 Violet Hodgins Leiden Kyoto Animation», «Violet Evergarden Leiden anime city port landscape episode 1 screenshot», «Claudia Hodgins Violet Evergarden first episode hospital Kyoto Animation screenshot Hodgins». Resultados recuperados: https://ameblo.jp/moody0523/entry-12344859538.html (captura hospital); https://www.pinterest.com/pin/a-scenery-in-violet-evergarden--305048574754804466/ (paisaje de referencia); https://www.myshinytoyrobots.com/2018/04/violet-evergarden-anime-review.html (captura Hodgins).
+Coherencia: etapa inicial del episodio 1; Violet y Hodgins siguen línea canónica; sin encuentro ni divergencia. Fecha interna no confirmada, no inventar calendario. Ifyum, familiares, residencia, correspondencia, Weiss y Voss son originales. Sin apuestas ni decisiones trascendentes tomadas por el protagonista. Protagonista activo en conversación cotidiana.
+GATE A: APROBADO.
+
+### GATE B — Escrituras y comprobaciones
+- 01_prompt_original.md: nuevo; blob 244e60515aa3a69de435e21cddde96be59b21486; commit c106c41efa8e052ac3b79dd0e5b208190f847fef; relectura exacta.
+- 02_historial_narrativo.md: nuevo; blob 02fa2b9c6fc866389639d87d05f3b4efc473be57; commit 653a81abbd1c7c1b8d5b9ef7f26f76fcdf648ff8; relectura comparativa coincide.
+- 03_estado_continuidad.md: nuevo; blob 80cd9e5d3f9423a0c16881df7ac6bfbd7bf173f2; commit 2b9c4f1b7e9e86de6a5a55baaf4dfe1e48690388; relectura comparativa coincide.
+- 04_modificaciones.md: nuevo; blob 478d821f28817356f7dbd97c2c00f858de9023c8; commit ba4da638d71f99a0324177363db65c8ebe2e2f84; relectura comparativa coincide.
+- campañas/README.md: blob anterior 35b85027d7816f547b73145ea4b558bf394f9e63; nuevo 79a37c8f24bf56a66b517fb688c240e7c92f0712; commit fb5a4c9427789e7eef0e717c5f136e3d5bef30b2; relectura comparativa coincide.
+- 04: sin modificaciones autorizadas; inicialización únicamente.
+Persistencia de narración: VERIFICADO. Auditoría inicial se verifica por relectura tras escritura; no incluir SHA autorreferencial de auditoría.
+Incidencias: página oficial episodio 2 no abrió directamente; se corroboró con Apple TV. Sin fallos de persistencia de la narración.
