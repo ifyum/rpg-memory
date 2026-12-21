@@ -1,0 +1,13 @@
+# Estado de continuidad — The Mentalist: El misterio del emblema rojo
+
+- Turno 1; California, 2008; tramo final de T1E1 «Pilot» (ubicación narrativa original).
+- Campaña exclusivamente narrativa; delitos de Ifyum fuera de escena. El jugador controla a Ifyum. No se narraron acciones ni diálogos directos del protagonista en este turno.
+- Caso original «El emblema rojo»: cuatro fallecidos, Eduardo Salazar, Martin Keller, Víctor Reyes y Daniel Mercer. Salazar estaba vinculado a una investigación por extorsión; Keller y Reyes relacionados con sus negocios; los detalles de la relación de Mercer siguen sin confirmar.
+- Emblema: diseño angular entrelazado, contorno negro y resplandor rojo, curva inferior y diagonales cruzadas; referencia original emblema de ifyum 007 copia copy.jpg. Apariencia estética de Ifyum en file_0000000049b8820e97ed4161e45707ac.png, no conocida por el CBI.
+- CBI: Lisbon dirige; Jane asesora y rechaza asumir una relación con Red John; Cho, Rigsby y Van Pelt intervienen. Van Pelt es nueva en el equipo. Desconocen nombre real, alias, edad, nacionalidad y profesión de Ifyum. No se ha confirmado el significado del símbolo.
+- Elena Mercer, hermana de Daniel, afirma que trabajaba para Salazar y quería rehacer su vida; Daniel tenía una hija de seis años. Elena teme el estigma sobre su familia.
+- Rosa Álvarez, denunciante anterior, declara que otro empresario respetado habría ejercido presión sobre denunciantes; investigación separada y pendiente de verificar. Solicita protección para su familia.
+- Opinión pública dividida; rumor de supuesto justiciero, no confirmado. Prensa local interesada.
+- Red John continúa siendo un caso independiente de Jane, con continuidad canónica intacta.
+- Siguiente episodio canónico T1E2 «Red Hair and Silver Tape»; siguiente episodio original 2 «Las dos versiones».
+- No hay modificaciones autorizadas posteriores al prompt.
