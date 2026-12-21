@@ -236,3 +236,163 @@ El expediente acababa de abrirse.
 - Cambios respecto del canon: incorporación de esta investigación original; los sucesos canónicos del piloto se mantienen.
 - Próximo episodio canónico: T1E2, «Red Hair and Silver Tape», investigación de una muerte en Napa Valley.
 - Próximo episodio original 2: «Las dos versiones». La declaración de Rosa abre una investigación paralela y el CBI tendrá que distinguir entre hechos, rumores y acusaciones.
+
+---
+
+## Temporada 1 · Episodio original 2: Las dos versiones
+
+*California, enero de 2009. Entre los episodios canónicos 12 y 13.*
+
+### I. Cuatro meses después
+
+Durante el otoño, el equipo de Teresa Lisbon había atendido numerosas investigaciones. Grace Van Pelt ya conocía mejor las peculiaridades de sus compañeros. Rigsby seguía buscando pequeños pretextos para conversar con ella, y Cho seguía fingiendo no darse cuenta.
+
+Patrick Jane, por su parte, había llegado incluso a renunciar temporalmente al CBI para perseguir una posible pista relacionada con Red John. Tras aquella investigación y el caso de Cody Elkins, había vuelto a sus actividades habituales con el equipo.
+
+El expediente de Eduardo Salazar permanecía abierto. La declaración de Rosa Álvarez había permitido avanzar en una investigación por extorsión, aunque su relación con los cuatro homicidios iniciales continuaba sin esclarecerse.
+
+Una mañana, Lisbon recibió una llamada urgente.
+
+Un nuevo caso con múltiples fallecidos, relacionado con una organización criminal de mayor alcance, acababa de ser remitido al CBI.
+
+Y había reaparecido el emblema.
+
+### II. El regreso del símbolo
+
+En el lugar, los investigadores locales recibieron a Lisbon con una noticia especialmente grave: el balance provisional ascendía a once fallecidos.
+
+Cho examinó la documentación que le entregaron.
+
+Cho: —Algunos de estos nombres aparecen en investigaciones de delincuencia organizada. También hay empleados de seguridad entre los fallecidos.
+
+Rigsby: —Esto es considerablemente más grave que lo de Salazar.
+
+Lisbon: —¿Han comenzado las notificaciones a las familias?
+
+Detective Collins: —Sí. Estamos trabajando con las autoridades locales.
+
+Jane permaneció frente a una fotografía del emblema. Reconoció los ángulos entrelazados, la curva inferior y el rojo que enmarcaba los trazos oscuros.
+
+Jane: —Es el mismo diseño.
+
+Lisbon: —¿Una imitación?
+
+Jane: —Es posible. Antes teníamos un dibujo. Ahora tenemos dos. Lo que no tenemos todavía es una explicación.
+
+Collins: —En realidad, esta vez tenemos algo más. Hay una grabación.
+
+Jane se volvió hacia él.
+
+### III. La grabación
+
+De regreso en el CBI, el equipo se reunió ante un monitor. Las imágenes del incidente formaban parte de la investigación, pero Lisbon pidió que revisaran únicamente el fragmento que mostraba el emblema.
+
+Una figura de indumentaria oscura aparecía junto al símbolo, pintándolo. Su rostro no era reconocible. El contraste entre las líneas oscuras y el rojo del dibujo resultaba inconfundible.
+
+Van Pelt: —Entonces tenemos la primera imagen de la persona relacionada con el símbolo.
+
+Cho: —De la persona que lo pintó. Todavía necesitamos establecer todo lo demás.
+
+Rigsby: —¿Creen que podría tener entrenamiento profesional?
+
+Lisbon: —Es una posibilidad, no un hecho.
+
+Jane observó la imagen detenida.
+
+Jane: —Lo interesante es que, por primera vez, el símbolo viene acompañado de una figura humana.
+
+Van Pelt: —¿Cree que pretendía transmitir un mensaje?
+
+Jane: —Es una interpretación razonable. Pero no sabemos cuál sería ese mensaje, ni a quién estaría dirigido.
+
+Lisbon: —¿Una amenaza contra otras organizaciones?
+
+Jane: —Quizá. También podría estar reivindicando algo, o podría ser un símbolo cuyo significado desconocemos por completo.
+
+Cho: —No sabemos si es la misma persona del primer caso.
+
+Jane: —Exactamente.
+
+Rigsby dejó una carpeta sobre la mesa.
+
+Rigsby: —Son dos incidentes separados por meses. Las organizaciones no son la misma. Eso complica bastante la hipótesis de una disputa interna.
+
+Lisbon: —Y no nos permite descartar las disputas entre grupos. Investigaremos ambas cosas.
+
+Jane se recostó en su silla.
+
+Jane: —Es curioso. Todo el mundo quiere que el dibujo nos diga quién es esa persona. A mí me gustaría averiguar primero qué tienen en común las personas afectadas.
+
+### IV. Una cuestión de prioridades
+
+La noticia de los homicidios llegó a la dirección del CBI. Virgil Minelli convocó a Lisbon a su despacho.
+
+Minelli: —Necesito que coordines esto con las autoridades correspondientes. No quiero declaraciones especulativas ni una competencia entre departamentos.
+
+Lisbon: —Entendido.
+
+Minelli: —¿Jane está relacionándolo con Red John?
+
+Lisbon: —No. Por ahora, son investigaciones independientes.
+
+Minelli: —Que sigan así hasta que haya razones para pensar lo contrario.
+
+Al regresar, Lisbon encontró a Jane preparando té.
+
+Lisbon: —Minelli está preocupado.
+
+Jane: —Minelli siempre está preocupado. Es parte de su encanto.
+
+Lisbon: —Tiene motivos. Hubo once muertos.
+
+Jane dejó la tetera sobre la mesa.
+
+Jane: —Lo sé.
+
+Durante un instante, su expresión perdió el habitual aire burlón.
+
+Jane: —¿Sabes qué me preocupa de todo esto, Teresa? Que la gente empiece a discutir si las personas fallecidas merecían morir antes de saber siquiera quiénes eran.
+
+Lisbon asintió.
+
+### V. El caso que no termina
+
+Las solicitudes de información de los medios de comunicación se multiplicaron. Rosa Álvarez, al enterarse de la noticia, telefoneó al CBI: temía que alguien confundiera su colaboración con las autoridades con lo ocurrido.
+
+Grace atendió su llamada y se ocupó de que recibiera asistencia.
+
+Mientras tanto, Cho y Rigsby comenzaron a contrastar los antecedentes de ambos grupos criminales. No existía todavía una relación demostrada entre las dos organizaciones.
+
+Jane, sentado en el sofá de la oficina, contempló las dos fotografías del emblema colocadas juntas en la pizarra.
+
+Lisbon: —¿Algo nuevo?
+
+Jane: —Una diferencia importante.
+
+Lisbon: —¿Cuál?
+
+Jane señaló la carpeta del segundo caso.
+
+Jane: —Ahora sabemos que hay una persona asociada al dibujo. No quién es, ni por qué lo hace. Eso ya es una diferencia.
+
+Lisbon: —Entonces averiguaremos lo demás.
+
+Jane volvió a su taza.
+
+Jane: —Sí. Por ahora, tenemos trabajo.
+
+El expediente que durante meses había permanecido en segundo plano ocupaba nuevamente un lugar en la agenda del CBI. La identidad del desconocido seguía sin establecerse.
+
+Y los demás casos no podían esperar.
+
+---
+
+**Seguimiento del canon**
+
+- Temporada 1. Episodio de referencia: 12, «Red Rum», concluido.
+- Episodio original 2: «Las dos versiones». Segundo caso abierto, de mayor magnitud; mismo emblema y una imagen de una figura oscura asociada al símbolo.
+- Ifyum: identidad, alias y motivación desconocidos por el CBI. La hipótesis de una preparación profesional no está confirmada.
+- Investigación anterior: continúa abierta y en paralelo; Rosa Álvarez mantiene su colaboración con las autoridades.
+- Red John: investigación independiente, sin vínculo establecido con el emblema.
+- Próximo episodio canónico: T1E13, «Paint It Red», acerca de un homicidio relacionado con una valiosa pintura.
+- Próximo episodio original 3: «El nombre que falta». Las autoridades examinarán las conexiones entre los dos expedientes mientras prosiguen las demás investigaciones.
