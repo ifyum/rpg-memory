@@ -546,3 +546,348 @@ Dexter se quedó frente a los dos expedientes. El contraste entre ambos seguía 
 **Dexter — pensamiento:** El resultado de un examen puede decirme qué ocurrió con un cuerpo. No puede decirme por qué alguien creyó que tenía derecho a decidir su destino. Para eso, voy a necesitar algo más que una fotografía.
 
 El informe preliminar quedó abierto, a la espera de las conclusiones de balística y medicina forense. La investigación no se reducía ya al símbolo rojo: el equipo debía construir un caso completo sin convertir sus primeras impresiones en certezas.
+
+## Turno 5 — Episodio: Una justicia sin nombre
+*Miami, 2006. Continuación de la jornada.*
+
+### I. Los otros expedientes
+
+Dexter había empezado a preguntarse si el departamento de policía no poseía una extraordinaria capacidad para multiplicar el papel. Cada vez que alguien moría en Miami, una parte de su vida terminaba convertida en carpetas, formularios, fotografías y firmas. Cuando morían varias personas, parecía que el edificio entero se llenaba de ellas.
+
+Masuka depositó otro conjunto de documentos sobre la mesa.
+
+**Masuka:** Medicina forense ha confirmado lesiones mortales por arma de fuego en el caso de la guarida. Ya tenemos las conclusiones generales de los exámenes preliminares.
+
+**Dexter:** ¿Y la documentación de las víctimas?
+
+**Masuka:** Eso es para los detectives. A mí me corresponden las muestras. Por alguna razón, también me corresponde la impresora que lleva toda la mañana atascándose.
+
+Dexter le acercó un bolígrafo.
+
+**Dexter:** Puedes utilizar este impresionante avance tecnológico.
+
+**Masuka:** Un día te vas a despertar y descubrirás que te he sustituido por una calculadora.
+
+En ese momento, Batista apareció con Debra.
+
+**Batista:** Tenemos identificaciones confirmadas. Quiero que veas algo.
+
+Dispuso varios expedientes sobre la mesa. Entre ellos había antecedentes de investigaciones por extorsión, agresiones y delitos más graves.
+
+Debra abrió uno.
+
+**Debra:** Gabriel Salas. Lo conozco. Vice había recibido información sobre su participación en una red de extorsión.
+
+**Batista:** Y estuvo investigado por la muerte de un comerciante. El caso no prosperó.
+
+**Debra:** La viuda sigue viviendo en Miami.
+
+Dexter dejó de mirar las fotografías del emblema. El nombre del fallecido produjo en él una clase de interés distinta.
+
+**Dexter:** ¿Habían investigado también a los demás por aquel homicidio?
+
+**Batista:** No a todos. Y todavía estamos solicitando los documentos completos.
+
+Debra pasó una página, frustrada.
+
+**Debra:** Esto es lo que me enfurece. Nos pasamos meses escuchando a personas que tienen miedo de denunciar y cuando por fin hablan, los casos terminan archivados.
+
+**Batista:** Lo sé, Deb.
+
+**Debra:** Y ahora aparece este tipo.
+
+Batista la miró con seriedad.
+
+**Batista:** Precisamente por eso necesitamos saber qué ocurrió. No podemos dar por resueltos los casos anteriores porque sus sospechosos estén muertos.
+
+Dexter guardó silencio. Aquella frase se había instalado, inesperadamente, en un lugar incómodo de su mente.
+
+**Dexter — pensamiento:** Para Angel, un caso sin resolver es una promesa incumplida. Para mí, a veces había significado algo muy diferente. Curioso cómo dos personas pueden leer exactamente el mismo expediente y llegar a conclusiones opuestas.
+
+Batista apartó la carpeta de Salas.
+
+**Batista:** Su madre está aquí. Voy a hablar con ella.
+
+### II. La señora Salas
+
+Elena Salas tendría alrededor de sesenta años. Llevaba un bolso marrón sobre las rodillas y sujetaba una fotografía de su hijo que había sacado de una pequeña cartera de plástico.
+
+Batista se sentó frente a ella.
+
+**Batista:** Señora Salas, lamento mucho lo ocurrido.
+
+Ella no respondió inmediatamente.
+
+**Elena:** ¿Es cierto lo que están diciendo en la radio?
+
+**Batista:** ¿Qué ha escuchado?
+
+**Elena:** Que alguien mató a mi hijo porque pertenecía a una pandilla. Que están buscando a un hombre que mata delincuentes.
+
+Batista depositó las manos sobre la mesa.
+
+**Batista:** Todavía no hemos establecido el motivo de los homicidios.
+
+**Elena:** Gabriel no era un santo, detective. No he venido a decirle eso. Hubo veces en que tuve miedo de mi propio hijo.
+
+Debra, que acompañaba a Batista, levantó lentamente la mirada.
+
+**Elena:** Pero tenía una hija. ¿Entiende? Una niña que todavía cree que su padre va a llevarla al parque el sábado.
+
+La mujer apretó la fotografía.
+
+**Elena:** ¿Qué se supone que debo decirle?
+
+Batista no improvisó una explicación.
+
+**Batista:** Podemos ayudarla a contactar con las personas que atienden a las familias en estas circunstancias. No tiene por qué enfrentarse sola a todo esto.
+
+Elena asintió, aunque parecía no haber escuchado completamente la respuesta.
+
+Al terminar la entrevista, Debra salió al pasillo con los ojos brillantes de rabia.
+
+**Debra:** Maldita sea.
+
+**Batista:** ¿Qué ocurre?
+
+**Debra:** Esa mujer tiene razón. Y la viuda del comerciante también tenía razón cuando pidió que encerráramos a su hijo. Las dos tienen razón y ninguna recuperará a nadie.
+
+Batista le dio unos segundos.
+
+**Batista:** Bienvenida a Homicidios.
+
+**Debra:** Todavía no estoy en Homicidios.
+
+**Batista:** No se lo digas a María.
+
+Debra soltó una breve risa.
+
+### III. Una noticia que crece
+
+En el despacho de LaGuerta, el capitán Tom Matthews contemplaba una televisión pequeña. Una presentadora hablaba del hallazgo y de los rumores que circulaban acerca de un posible asesino de pandilleros.
+
+**Matthews:** Quiero saber cuánto de esto hemos confirmado nosotros.
+
+**LaGuerta:** La existencia de la investigación. Nada sobre la motivación.
+
+**Matthews:** Pues alguien tiene mucha imaginación.
+
+María apagó el televisor.
+
+**LaGuerta:** Estamos recibiendo llamadas de personas que quieren felicitarnos por algo que no hemos hecho. Y otras que creen que la policía ha perdido el control de la situación.
+
+**Matthews:** ¿Hay indicios de que esto esté relacionado con el asesino de las víctimas sin sangre?
+
+**LaGuerta:** No tenemos pruebas de una relación. Son investigaciones distintas.
+
+**Matthews:** Entonces mantenlas así. No quiero que pierdas de vista el otro caso porque este le resulte más atractivo a la televisión.
+
+LaGuerta asintió.
+
+Cuando Matthews se marchó, Doakes entró sin llamar.
+
+**Doakes:** Tenemos que hablar sobre la situación en el barrio.
+
+**LaGuerta:** Adelante.
+
+**Doakes:** Hay vecinos que han cerrado sus negocios. Otros están celebrando. Nadie sabe si habrá más violencia, pero todos tienen una teoría.
+
+**LaGuerta:** Pediré apoyo para atender a la comunidad. Quiero a la gente hablando con nosotros, no buscando respuestas en los rumores.
+
+Doakes dejó un documento sobre el escritorio.
+
+**Doakes:** Y quiero que los fiscales revisen los casos anteriores asociados a esos nombres. No voy a permitir que se archiven automáticamente con la muerte de los sospechosos.
+
+María lo observó un momento.
+
+**LaGuerta:** Hazlo.
+
+### IV. Dexter y Debra
+
+A media tarde, Dexter y Debra se sentaron a comer fuera del edificio. El calor de Miami convertía cualquier sombra en un pequeño lujo.
+
+Debra había comprado un sándwich que parecía tener más mostaza que contenido.
+
+**Debra:** ¿Puedo preguntarte algo sin que pongas esa cara de psicólogo barato?
+
+**Dexter:** No sabía que tenía una.
+
+**Debra:** Tienes varias. ¿Qué piensas de ese tipo, de verdad?
+
+Dexter dejó su tenedor.
+
+**Dexter:** ¿Del enmascarado?
+
+**Debra:** Sí. No del informe, ni de lo que LaGuerta quiere escuchar. De él.
+
+Dexter miró a su hermana.
+
+**Dexter:** Me intriga. Principalmente porque no sé cómo explica lo que ha hecho.
+
+**Debra:** ¿Y si su explicación es que está cansado de ver delincuentes salirse con la suya?
+
+**Dexter:** Eso explicaría una parte. No necesariamente todas sus decisiones.
+
+Debra mordió el sándwich.
+
+**Debra:** Papá detestaba que los malos quedaran libres.
+
+La mención de Harry hizo que Dexter interrumpiera lo que estaba haciendo.
+
+**Dexter:** Lo recuerdo.
+
+**Debra:** A veces llegaba a casa tan cabreado que no quería hablar con nadie. Pero al día siguiente volvía a trabajar.
+
+Dexter sonrió apenas.
+
+**Dexter — pensamiento:** Debra conocía a un Harry distinto del mío. Una persona podía tener más de una versión incluso después de morir.
+
+**Debra:** ¿Sabes qué es lo peor? Que entiendo que haya gente satisfecha. No digo que tenga razón. Digo que entiendo cómo puede llegar a sentirse así.
+
+**Dexter:** No creo que seas la única.
+
+Debra lo miró de reojo.
+
+**Debra:** Eso ha sonado sorprendentemente humano para venir de ti.
+
+**Dexter:** Gracias. Practico todos los días.
+
+Ella le lanzó una servilleta.
+
+### V. Dos vidas simultáneas
+
+Al regresar al laboratorio, Dexter encontró los documentos del otro expediente, el de los homicidios sin sangre. La jornada no se había detenido para acomodar el nuevo caso.
+
+Masuka le recordó que LaGuerta esperaba el informe anterior.
+
+**Masuka:** Creo que la teniente concede menos tiempo para entregar documentos del que concede Dios para arrepentirse.
+
+**Dexter:** Esa es una comparación muy específica.
+
+**Masuka:** Soy un hombre profundamente espiritual.
+
+Dexter retomó el trabajo.
+
+Hasta entonces había pensado mucho más de lo habitual en el desconocido del símbolo rojo. No era únicamente porque las víctimas estuvieran vinculadas a la delincuencia. Era porque las preguntas que despertaba el caso le resultaban demasiado personales.
+
+Abrió el expediente de Gabriel Salas. Leyó lo que constaba del comerciante fallecido y se encontró con una historia inconclusa. No podía resolverla mediante una intuición ni una preferencia.
+
+En el escritorio contiguo, Masuka discutía por teléfono sobre documentos extraviados.
+
+**Dexter — pensamiento:** Tenía la tentación de decidir inmediatamente qué clase de persona era aquel desconocido. Pero todavía no tenía una respuesta. Y, para ser sincero, tampoco estaba especialmente interesado en escuchar lo que dirían otros sobre alguien como yo.
+
+El teléfono de Dexter vibró.
+
+Era Rita.
+
+**Rita:** Hola. ¿Sigues trabajando?
+
+**Dexter:** Mis compañeros han decidido que el crimen no debería respetar mis horarios.
+
+**Rita:** Astor quiere saber si vienes a cenar. Cody insiste en que le prometiste ayudarle con un rompecabezas.
+
+**Dexter:** Creo que eso suena como una investigación bastante importante.
+
+**Rita:** Muchísimo más que las de la policía.
+
+Dexter sonrió de forma espontánea.
+
+**Dexter:** Estaré allí.
+
+### VI. Una cena normal
+
+En casa de Rita olía a comida recién preparada. Cody recibió a Dexter con un rompecabezas debajo del brazo y Astor le enseñó una hoja de ejercicios de la escuela.
+
+Durante una parte de la cena no existieron expedientes ni discusiones sobre la justicia. Solo hubo platos, vasos derramados, una protesta sobre las verduras y una conversación interminable acerca de un compañero de clase.
+
+Rita terminó por apagar el televisor que había quedado encendido en la sala.
+
+**Rita:** Han hablado todo el día de ese asunto de las pandillas.
+
+Dexter la miró.
+
+**Dexter:** Sí. Está por todas partes.
+
+**Rita:** Una de las mujeres del trabajo estaba asustada. Su hermano vive en esa zona.
+
+Cody levantó la cabeza.
+
+**Cody:** ¿Hay personas malas allí?
+
+Rita se inclinó hacia él.
+
+**Rita:** Hay toda clase de personas, cariño. Como en cualquier lugar.
+
+El niño pareció satisfecho y regresó a su plato.
+
+Dexter observó a Rita.
+
+**Dexter — pensamiento:** Acababa de recibir una respuesta sorprendentemente sensata a una pregunta que había ocupado gran parte de mi jornada. La versión infantil era mucho más sencilla.
+
+Más tarde, mientras los niños recogían sus juguetes, Rita se sentó junto a Dexter.
+
+**Rita:** ¿Te afecta mucho lo que ves en tu trabajo?
+
+**Dexter:** A veces me quedo pensando en los casos.
+
+**Rita:** Debe ser difícil llevarte todo eso a casa.
+
+Dexter buscó algo adecuado que decir.
+
+**Dexter:** Es agradable venir aquí.
+
+Rita sonrió.
+
+**Rita:** Para nosotros también es agradable que vengas.
+
+No añadió nada más. Apoyó la cabeza en su hombro y continuaron viendo la televisión.
+
+Dexter permaneció quieto.
+
+Por una vez, la ausencia de conversación no le pareció un problema.
+
+### VII. Una historia pendiente
+
+La mañana siguiente comenzó con una caja de rosquillas.
+
+Dexter la colocó sobre la mesa central de Miami Metro y observó cómo desaparecían las primeras piezas con sorprendente rapidez.
+
+Debra apareció con una carpeta bajo el brazo.
+
+**Debra:** Tenemos una mujer esperando en recepción.
+
+**Dexter:** ¿Una testigo?
+
+**Debra:** Es la viuda del comerciante del expediente de Salas. Se llama Lucía Mendoza. Vino después de enterarse de que Gabriel estaba muerto.
+
+Batista se acercó.
+
+**Batista:** Quiere reabrir la denuncia por la muerte de su marido. Dice que nunca le explicaron por qué quedó sin resolver.
+
+Debra contempló el despacho de LaGuerta.
+
+**Debra:** Voy a pedirle que me deje estar presente.
+
+La teniente salió antes de que pudiera acercarse.
+
+**LaGuerta:** Morgan, Batista, a la sala de entrevistas. Dexter, después necesitaré tu informe del otro caso.
+
+Debra sonrió, sorprendida de no tener que discutir.
+
+**Debra:** Sí, teniente.
+
+Dexter tomó una de las rosquillas restantes.
+
+**Dexter — pensamiento:** Una mujer había perdido a su marido tiempo atrás. Otra había perdido a su hijo ayer. Y ahora ambas historias habían desembocado en el mismo edificio.
+
+Desde el pasillo vio a Batista acompañar a Lucía a la sala de entrevistas. La mujer traía una carpeta con documentos que había conservado durante años.
+
+No había venido a hablar del hombre enmascarado.
+
+Había venido a exigir una respuesta sobre su marido.
+
+Dexter observó cómo se cerraba la puerta. El caso del emblema había dejado de ser únicamente una colección de imágenes desconcertantes. Ahora también había puesto en movimiento una investigación que llevaba demasiado tiempo sin avanzar.
+
+Y Miami Metro tendría que responder por las dos.
+
+*Fin del episodio.*
