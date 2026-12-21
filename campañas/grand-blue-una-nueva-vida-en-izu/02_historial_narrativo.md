@@ -144,3 +144,79 @@ Hizo una pausa y apoyó los antebrazos sobre el mostrador.
 Nanaka: —Aunque me has despertado la curiosidad, Ifyum. ¿Qué te trajo hasta Izu? No es precisamente el destino más habitual para alguien que viene desde tan lejos.
 
 <!-- Continuidad: primer encuentro con Nanaka y Shinji; interés en buceo, sin contratación ni compromiso; invitación informativa y pregunta pendientes. -->
+
+<!-- Turno 2 | Capítulo I | primavera japonesa, día inicial, mañana | Grand Blue, Izu -->
+
+Ifyum se encogió ligeramente de hombros.
+
+Ifyum: —Estrés. Vine aquí para estar más relajado.
+
+La sonrisa de Nanaka se suavizó. Cerró el catálogo por un momento y miró hacia el océano, visible desde el escaparate.
+
+Nanaka: —Entonces entiendo por qué elegiste Izu. Es agradable poder terminar de trabajar y salir a caminar junto al mar.
+
+Desde la trastienda se escuchó una nueva discusión.
+
+Shinji: —¡¿Quién ha escrito mi nombre en la lista de limpieza?!
+
+Kotobuki: —¡Tú mismo, ayer!
+
+Nanaka volvió lentamente la mirada hacia Ifyum.
+
+Nanaka: —Aunque quizá deberías evitar este establecimiento si buscas silencio absoluto.
+
+La campanilla de la entrada volvió a sonar. Una joven de cabello castaño entró con una bolsa de compras y se detuvo al encontrar la mesa plegable atravesada en el pasillo.
+
+Chisa: —¿Por qué está esto aquí?
+
+Nanaka: —¡Chisa! ¡Bienvenida!
+
+El entusiasmo con el que Nanaka recibió a su hermana contrastaba considerablemente con la expresión inexpresiva de la recién llegada.
+
+Chisa: —He salido veinte minutos, no veinte años.
+
+Nanaka tomó la bolsa de sus manos.
+
+Nanaka: —Este es Ifyum. Acaba de mudarse a Izu y está interesado en aprender a bucear. Ifyum, ella es mi hermana menor, Chisa.
+
+Chisa inclinó educadamente la cabeza.
+
+Chisa: —Mucho gusto.
+
+Ifyum: —Igualmente.
+
+Al descubrir que el catálogo seguía abierto sobre el mostrador, Chisa observó la fotografía submarina.
+
+Chisa: —Esa es una de mis zonas favoritas.
+
+Nanaka: —A Chisa le encanta el mar. Si le preguntas por un sitio donde bucear, podría hablarte durante horas.
+
+Chisa: —No durante horas.
+
+Nanaka: —Recuerdo perfectamente lo que ocurrió la última vez que te pregunté por los nudibranquios.
+
+Chisa: —Eso era distinto.
+
+La joven apartó la mirada, ligeramente avergonzada, y se llevó la bolsa vacía hacia la cocina.
+
+Nanaka volvió a centrarse en su cliente y extrajo una pequeña tarjeta con los datos de contacto del establecimiento.
+
+Nanaka: —Si te apetece, este fin de semana podemos organizar una primera visita informativa junto a la costa. Sin obligación de contratar ningún curso. Así conocerás un poco mejor el lugar.
+
+Entonces asomó Shinji desde el pasillo.
+
+Shinji: —¡Y esta tarde tenemos una reunión! Puedes venir a conocer gente si quieres relajarte.
+
+Nanaka: —Shinji, ¿qué clase de reunión?
+
+Shinji: —Una reunión cultural.
+
+Chisa, desde la cocina: —Ha comprado tres cajas de cerveza.
+
+Shinji: —¡La cultura es muy diversa!
+
+Nanaka soltó un suspiro y deslizó la tarjeta hacia Ifyum.
+
+Nanaka: —Tú decides con cuál de las dos actividades prefieres empezar.
+
+<!-- Continuidad: Ifyum revela a Nanaka el motivo de su mudanza (estrés y vida más relajada). Primer encuentro cordial con Chisa. Sin compromisos; ofertas de visita informativa costera de fin de semana y reunión social esta tarde pendientes. -->
