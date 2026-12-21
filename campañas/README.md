@@ -60,3 +60,5 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 - [Violet Evergarden — El hombre que sobrevivió a la guerra](violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/): novela narrativa sin dados; Ifyum Hicaruz, aristócrata y veterano, inicio de T1E1 en Leiden.
 
 - [Grand Blue Dreaming — Una nueva vida en Izu](grand-blue-una-nueva-vida-en-izu/): novela narrativa sin dados; Ifyum, desarrollador chileno residente en Izu, comienzo de la primera temporada.
+
+- [The Mentalist — El misterio del emblema rojo](the-mentalist-el-misterio-del-emblema-rojo/): thriller policial narrativo, caso original paralelo a T1E1, perspectiva del CBI.
