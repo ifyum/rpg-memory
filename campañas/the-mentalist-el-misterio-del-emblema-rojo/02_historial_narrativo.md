@@ -540,3 +540,133 @@ Por primera vez, el equipo del CBI disponía de una denominación concreta para 
 ---
 
 **Seguimiento del canon:** misma tarde, episodio original 2 «Las dos versiones», entre T1E12 y T1E13. El CBI ha descifrado el monograma como IFYUM; se conoce el alias, no la identidad verdadera. Próximo canónico: T1E13, «Paint It Red».
+
+---
+
+## Temporada 1 · Episodio original 3: El nombre que falta
+*California, comienzos de abril de 2009. Han transcurrido aproximadamente dos meses y medio desde el segundo caso.*
+
+### I. El regreso de Ifyum
+
+En aquellas semanas, el equipo de Lisbon había resuelto otros homicidios. Jane había pasado por una pérdida temporal de la visión y, más recientemente, había intervenido en un caso relacionado con la hipnosis. Su búsqueda de Red John tampoco se había detenido.
+
+El expediente Ifyum, sin embargo, permanecía abierto.
+
+Un nuevo homicidio múltiple vinculado a una organización criminal conocida en la región puso fin a aquella pausa. Entre los fallecidos había integrantes de la organización y personal de seguridad.
+
+En una de las fotografías volvía a distinguirse el monograma: trazos negros rodeados de rojo, líneas angulares entrelazadas y la característica curva inferior.
+
+Van Pelt: —Es el mismo emblema.
+
+Rigsby: —Tres casos. Tres organizaciones.
+
+Cho: —No sabemos todavía si son tres organizaciones independientes.
+
+Lisbon: —¿Tenemos identificados a todos?
+
+Cho: —Aún no.
+
+Jane dejó su taza sobre la mesa y contempló las fotografías.
+
+Jane: —Grace, ¿cómo han descrito las víctimas los periódicos?
+
+Van Pelt: —Como miembros de la mafia.
+
+Jane: —¿Y la policía?
+
+Van Pelt: —Personas vinculadas a una organización investigada.
+
+Jane: —Ah. Dos afirmaciones que parecen iguales y no lo son.
+
+Rigsby: —¿Otra vez con la selección de las víctimas?
+
+Jane: —Sí. Si queremos comprender a Ifyum, debemos distinguir lo que aquellas personas eran de lo que otros creían que eran. Son cosas muy diferentes.
+
+Lisbon: —¿Crees que alguien está utilizando al responsable para resolver sus propios problemas?
+
+Jane: —Todavía no. Pero alguien ya está utilizando su nombre para contar una historia conveniente.
+
+### II. El empresario
+
+Aquella tarde, un representante de empresarios locales, Richard Bellamy, solicitó hablar con el CBI. Dijo que conocía superficialmente a uno de los fallecidos, Thomas Hale, y que estaba preocupado por la reputación de la comunidad empresarial.
+
+Bellamy: —Thomas era un conocido. Es terrible lo que ha sucedido. Supongo que estaba involucrado en cosas que ninguno de nosotros imaginaba.
+
+Jane: —¿Y Eduardo Salazar?
+
+Bellamy: —Nunca traté con él.
+
+Jane cambió de tema y preguntó por las festividades de la asociación comercial. Bellamy se relajó, hablando de subvenciones y proyectos comunitarios.
+
+Jane: —Qué curioso. Hale y Salazar debían de detestarse.
+
+Bellamy: —No, en realidad Eddie siempre tuvo mucho aprecio por Thomas.
+
+Jane sonrió ligeramente.
+
+Lisbon: —¿Eddie?
+
+Bellamy guardó silencio.
+
+Jane: —Eduardo Salazar. El hombre con el que nunca trató.
+
+Bellamy: —Todo el mundo lo llamaba así.
+
+Jane: —Usted no se limitó a conocer su apodo. Acaba de corregirme sobre una relación personal entre dos hombres que, según su propia declaración, apenas conocía.
+
+Bellamy: —Los conocía socialmente. Eso no es ilegal.
+
+Lisbon: —Entonces empecemos de nuevo.
+
+Cuando terminó la entrevista, Cho confirmó que los tres nombres aparecían juntos en documentación de una antigua asociación comercial. No demostraba participación en los homicidios, pero sí desmentía la versión inicial de Bellamy.
+
+Jane: —¿Recuerdas a Rosa Álvarez?
+
+Lisbon: —La denunciante del primer expediente.
+
+Jane: —Hablaba de un empresario respetable. No sabemos si era Bellamy, pero ahora tenemos una razón para investigar la relación entre aquellos hombres.
+
+Lisbon pidió que se verificara esa información de forma independiente.
+
+### III. Una discusión sobre Ifyum
+
+De regreso a Sacramento, Grace colocó juntas las fotografías de los tres emblemas.
+
+Van Pelt: —¿Crees que intenta castigar a una organización en particular?
+
+Jane: —No descartaría una motivación personal. Pero antes nos preguntábamos si las víctimas tenían algo en común. Ahora sabemos que al menos dos grupos comparten un vínculo social. Eso cambia nuestra pregunta.
+
+Cho: —No demuestra que Ifyum conociera a Bellamy.
+
+Jane: —Correcto. Podría ser una coincidencia. Y tampoco sabemos si Bellamy tiene algo que ver con la denuncia de Rosa.
+
+Rigsby: —¿Y qué piensas de su personalidad?
+
+Jane observó el monograma.
+
+Jane: —El nombre y el símbolo parecen formar una sola identidad. No necesito suponer que sea su nombre verdadero. Lo interesante es la diferencia entre una persona y el papel que representa ante los demás. Puede que el emblema exprese una convicción personal. Puede que otras personas le atribuyan una que jamás tuvo.
+
+Van Pelt: —¿Una especie de personaje?
+
+Jane: —Es una posibilidad. Un nombre elegido puede adquirir significados que otros le imponen. No sabemos cuál es el suyo.
+
+Lisbon: —Bien. No quiero que la prensa convierta esto en una leyenda y que nosotros acabemos investigando la leyenda en vez de los homicidios.
+
+Jane: —Por una vez, estamos completamente de acuerdo.
+
+### IV. El expediente sigue abierto
+
+Fuera del CBI, Elena Mercer recibió una llamada de una periodista que preparaba un reportaje sobre el emblema. Se negó a concederle una entrevista.
+
+En la asociación comercial, Bellamy canceló una reunión con sus socios. Mientras tanto, Lisbon dispuso que se retomara la declaración de Rosa, respetando las medidas de protección que había solicitado.
+
+Jane, ya solo en la oficina, contempló por un instante una carpeta de Red John. Después volvió al expediente Ifyum y escribió a un lado del nombre de Bellamy:
+
+**Relación entre Salazar y Hale. Confirmada. Significado, desconocido.**
+
+La identidad civil de Ifyum continuaba siendo un misterio.
+
+Sin embargo, por primera vez, la investigación había descubierto una relación verificable entre personas pertenecientes a dos de los expedientes.
+
+---
+**Seguimiento del canon:** Temporada 1, episodio original 3 «El nombre que falta», situado tras T1E18 «Russet Potatoes» y antes de T1E19 «A Dozen Red Roses». El expediente Ifyum continúa abierto. Se confirma un vínculo previo entre Salazar y Hale y la contradicción de Bellamy; no se establece su culpabilidad ni el motivo de Ifyum. Red John permanece como investigación independiente. El próximo caso canónico llevará al equipo a Hollywood a investigar la muerte de un productor cinematográfico.
