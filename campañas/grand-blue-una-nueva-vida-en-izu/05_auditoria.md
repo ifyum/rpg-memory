@@ -1,0 +1,43 @@
+# Auditoría acumulativa — Grand Blue Dreaming
+
+## Turno 1 — 2026-12-21, fecha real de ejecución (Chile)
+
+- ID: grand-blue-una-nueva-vida-en-izu.
+- Fecha narrativa: primavera japonesa, día inicial de la campaña, mañana. Residencia privada en Izu y tienda Grand Blue.
+- Normativa vigente enumerada mediante GET /repos/ifyum/rpg-memory/contents/fuentes?ref=main (5 documentos; .gitkeep vacío excluido). Fuente de proyecto DIRECCIÓN-GENERAL-DEL-PROYECTO.txt leída desde copia de proyecto. Se compararon los SHA de la enumeración con los de la lectura por archivo.
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592; lectura íntegra, 59 líneas.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456; lectura íntegra, 96 líneas.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89; lectura íntegra, 64 líneas.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7; lectura íntegra, 168 líneas.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72; lectura íntegra, 254 líneas.
+
+### Contexto recuperado
+- Índice original campañas/README.md: 79a37c8f24bf56a66b517fb688c240e7c92f0712; leído íntegro. La enumeración de campañas/ confirmó que no existía carpeta de Grand Blue. Los seis archivos candidatos nuevos (incluido 00_documento_origen.md) devolvieron 404 antes de la inicialización.
+- Índice actualizado y releído: d6c34058264dcbf285b58d3d291b9972ce05b998, completo.
+- campañas/grand-blue-una-nueva-vida-en-izu/01_prompt_original.md: c72de3ba9984efa06c778dde195dea07676f79c9, 775 líneas, lectura íntegra, coincidencia con texto maestro transcrito y guardado.
+- campañas/grand-blue-una-nueva-vida-en-izu/02_historial_narrativo.md: bb3cd44931200e5dd1e3bacc4466dcc3c63781c1, 5 líneas, historial inicial vacío.
+- campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md: 66e71c210b4b619846fead16c6266f27a8c04502, 4 líneas, leído íntegro.
+- campañas/grand-blue-una-nueva-vida-en-izu/04_modificaciones.md: e29d5f8b31009b64c817f520266060b7e5428208, 4 líneas, ninguna modificación.
+- 05_auditoria.md: inexistente antes del turno. 00_documento_origen.md: no existe; campaña nueva.
+
+### Investigación web realizada
+- Consulta: Grand Blue Dreaming anime official episode 1 story opening Iori Kotegawa Nanaka Chisa diving shop Peek a Boo official.
+- Consulta: site:grandblue-anime.com character Nanaka Kotegawa Chisa Tokita Grand Blue anime character 2018 ぐらんぶる 古手川 奈々華.
+- Sitio oficial NBCUniversal Anime, ficha de 2018: https://nbcuni.co.jp/anime/lineup/2018/index00190000.html?lang=ja — abierta, líneas 90–99. Iori se muda a la tienda de su tío en Izu por su ingreso a la universidad; Tokita preside Peek a Boo y Kotobuki participa; ambos son estudiantes avanzados.
+- Grand Blue, sitio oficial, publicación de visuales y reparto: https://grandblue-anime.com/01/news/index00080000.html — abierta; confirma rasgos y vínculos de Iori, Chisa, Nanaka, Shinji, Kotobuki y restantes personajes, con imágenes oficiales. Nanaka es instructora y especialmente apegada a su hermana.
+- Grand Blue, ficha oficial de Nanaka: https://www.grandblue-anime.com/01/character/nanaka.html — abierta, líneas 5–11, referencia visual y descripción del personaje.
+- Apple TV, Grand Blue Dreaming: https://tv.apple.com/us/show/grand-blue-dreaming/umc.cmc.5z6n23jn8wdjecd0xv20jl7ck?l=es — resultado recuperado, sinopsis del episodio 1 confirma contexto. No se establece fecha exacta ni edad exacta de los personajes canónicos sin verificarlas.
+
+### Coherencia y control previo
+- Divergencia autorizada: incorporación de Ifyum. Canon inicial preservado: Iori se instalará en Grand Blue, no interviene todavía. Nanaka y Shinji conservan funciones; Kotobuki se oye sin ser presentado. Elementos originales: vivienda, mensaje materno, visita, reunión de bienvenida y diálogo. No se fijan relaciones románticas, compras, certificaciones, dinero exacto ni afiliación.
+- GATE A: APROBADO. Directorio normativo enumerado, cinco textos completos consultados, campaña identificada e iniciada con prompt maestro verificado, contexto inicial leído, dos búsquedas web realizadas y tres fuentes oficiales abiertas. No se han utilizado datos privados como términos de búsqueda. Evaluación narrativa completada; no se publica planificación privada.
+
+### Escrituras y verificaciones
+- 01_prompt_original.md: nuevo; commit ea4e7ae1d37a79f1d90a1f0f9bd222188f030b14; blob c72de3ba9984efa06c778dde195dea07676f79c9; relectura comparativa idéntica.
+- 02_historial_narrativo.md: inicialización commit 86e2aa3e186923cc84f4bead58b9276be15643b7, blob inicial bb3cd44931200e5dd1e3bacc4466dcc3c63781c1; escena completa anexada, commit 1dfc59a4685037268d1b360f8df6479de4287aa1, blob resultante dfcec3c77cfa4eb69c2ebb0a7f7124610471d125; relectura idéntica.
+- 03_estado_continuidad.md: inicialización commit ed37037f997c0c388d47c23752222178ebc7c51a, blob inicial 66e71c210b4b619846fead16c6266f27a8c04502; actualización turno 1, commit cf1953ab638cfd4eab26be3df67a80c898fa77cd, blob resultante d14b9d0534485efcb900ae7d58acdb18640659ed; relectura idéntica.
+- 04_modificaciones.md: inicialización commit 615ed5181e2a9681f1c839c55d759df9fc39ee1d, blob e29d5f8b31009b64c817f520266060b7e5428208; relectura idéntica, ninguna modificación adicional aplicable.
+- campañas/README.md: SHA anterior 79a37c8f24bf56a66b517fb688c240e7c92f0712; commit 7d2155afb888000873b35b021d0c2061b484367d; SHA nuevo d6c34058264dcbf285b58d3d291b9972ce05b998; relectura comparativa idéntica.
+- 05_auditoria.md: nueva, contiene esta entrada. Verificar escritura y relectura externamente; no incluir su propio commit dentro del texto.
+- Persistencia de escena y estado: VERIFICADO. GATE B queda condicionado a verificación externa de la escritura de esta auditoría.
+- Incidencias: fetch_file no enumera directorios; dos intentos fallaron. Se recuperó la enumeración completa con github_fetch de Contents API, tras comprobar que la sesión del navegador no accedía al repositorio privado. Operaciones de escritura y verificación de escena completadas. No se afirma medición fiable de 60 segundos de procesamiento activo. No se utilizó Drive.
