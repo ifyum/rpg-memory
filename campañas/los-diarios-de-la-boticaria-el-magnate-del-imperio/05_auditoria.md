@@ -577,3 +577,30 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 46956354afff2cf1317f464a608b581927bcdf38; blob 08d8dd25084ff1222c3d4b06910730bafc18c9fe; commit ffb1801769cd8478aa0cf13978154343cf1da51f; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior dd60bd24ac55ea33d13b804d1158664f71c6e28f; blob ac7a45a46a791a0f53483c7ef4bf90171e762f81; commit 63ff89dc5630fc8440b561c54bfdc8bc5e8e7df2; relectura coincide.
 04 no aplica (decisiones de escena, no cambio permanente de reglas). Persistencia VERIFICADA.
+
+
+## Turno 23 — 2026-12-20 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Palacio Exterior, mañana siguiente al turno 22.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: 08d8dd25084ff1222c3d4b06910730bafc18c9fe
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: ac7a45a46a791a0f53483c7ef4bf90171e762f81
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: f5bcb2dfb10c3fa1a309ab31e1be322879072d2c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: c65178ea2eb39bab78f1830d3a818e56b6a09e26
+Directorio comprobado, no existe 00_documento_origen.md.
+Búsquedas efectivas: The Apothecary Diaries episode 14 15 16 Maomao Jinshi Gaoshun outer court exam warehouse fire metalworker official episode synopsis; site:kusuriyanohitorigoto.jp character 壬氏 猫猫 高順 アニメ 薬屋のひとりごと; site:kusuriyanohitorigoto.jp 第14話 新しい淑妃 物語 薬屋のひとりごと.
+- https://www.oricon-group.com/news/2371/6/ — resumen indexado episodios 13 y 14, residencia exterior de Jinshi, llegada de Loulan.
+- https://www.tvmaze.com/seasons/148877/the-apothecary-diaries-season-1/episodeguide — confirma secuencia de episodios y servicio exterior.
+- https://kusuriyanohitorigoto.jp/season2/character/index2.php — referencia oficial de Jinshi; https://kusuriyanohitorigoto.jp/season2/character/index3.php — Gaoshun, asistente prudente; https://kusuriyanohitorigoto.jp/season2/character/index.php/index.php — Maomao, boticaria interesada en medicina. Extractos indexados, sin introducir revelaciones posteriores.
+Coherencia: transición al episodio 14, visita original autorizada, primera clase de Joka ocurre en paralelo, conserva identidad secreta de Jinshi. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 08d8dd25084ff1222c3d4b06910730bafc18c9fe; blob e4e53f5ab9d023a6316cd0a7a9802d2ce80f0b74; commit aaf4767bc573464984ef92b553a5ed37d09a47a3; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ac7a45a46a791a0f53483c7ef4bf90171e762f81; blob 80d8cf222fcf2e63c01db3165c9b463e8a0ba6a2; commit b6d642f77986975318a87e70daca905b86186e03; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
