@@ -163,3 +163,117 @@ Por ahora, sus historias permanecían separadas.
 - **Siguiente episodio original:** 2 — *Not Coming Back* («No regresará»). Violet empezará a enfrentarse a las dificultades del trabajo de una Auto Memory Doll y de la mecanografía.
 - **Diferencias:** la familia Hicaruz, Clara y Adrian Weiss, Edmund Keller, el señor Voss y la investigación son elementos originales. La trama de Ifyum todavía no ha cruzado la de Violet.
 
+
+---
+
+### Capítulo I — Una fecha imposible
+
+*Leiden. La misma mañana.*
+
+Ifyum acercó ambos documentos y los dispuso uno junto al otro.
+
+**Ifyum:** —Bueno, si le preocupa, podemos comparar la fecha del certificado de defunción con la del otro documento y solicitar que lo anulen.
+
+Clara levantó la mirada, sorprendida por la naturalidad con que había planteado una solución.
+
+**Ifyum:** —Veamos desde dónde se envió esta carta. Empezaré por allí.
+
+**Clara:** —¿Cree que eso bastará para que dejen de considerarlo muerto?
+
+**Ifyum:** —Bastará para exigir que revisen el expediente. Si encontramos a su hermano, no tendrán mucho margen para discutir si está vivo o no.
+
+La mujer dejó escapar una risa breve, la primera desde su llegada.
+
+Ifyum examinó la notificación militar. A Adrian se le había dado por fallecido hacía casi cuatro meses. Su muerte figuraba como ocurrida durante las últimas semanas de la guerra, pero la notificación no indicaba que se hubiera recuperado el cuerpo.
+
+La carta, en cambio, estaba fechada doce días atrás. No solamente contenía la petición de buscar a Hicaruz: Adrian también preguntaba por un reloj de bolsillo de su padre que había dejado en casa de Clara antes de partir.
+
+**Clara:** —Es su letra. Puedo reconocerla. Y nadie ajeno a mi familia tendría motivos para mencionar ese reloj.
+
+**Ifyum:** —¿Conserva el sobre?
+
+Clara lo extrajo de la cartera. A diferencia de la carta que ella misma había entregado aquella mañana, este llevaba dos marcas postales. Una correspondía a Leiden y la otra estaba parcialmente desvanecida.
+
+**Ifyum:** —Rosenbrück.
+
+Era una pequeña localidad ferroviaria del interior de Leidenschaftlich, a varias horas de la capital.
+
+**Elena:** —¿No había allí un hospital durante la guerra?
+
+**Ifyum:** —Hay instalaciones ferroviarias. Lo del hospital tendremos que comprobarlo.
+
+Clara se inclinó sobre la mesa.
+
+**Clara:** —Fui a preguntar a la oficina postal ayer, pero me dijeron que las marcas pertenecían a distintas compañías.
+
+Ifyum observó el emblema impreso en la parte posterior del sobre.
+
+**Ifyum:** —Entonces preguntaremos a la compañía que la entregó.
+
+Edmund recibió el encargo de contactar al abogado de la familia para preparar una solicitud de revisión del expediente de Adrian. Clara aceptó que la acompañara un representante durante la comparecencia de aquella tarde, mientras los documentos originales quedaban bajo su propia custodia.
+
+Elena, por su parte, recogió la carpeta del dispensario.
+
+**Elena:** —Voy a comprobar si alguna de mis pacientes ha recibido correspondencia desde Rosenbrück. Si encontramos otra, te avisaré.
+
+**Ifyum:** —Bien. Y dile a madre que sigo vivo, antes de que presente una reclamación semejante por mí.
+
+**Elena:** —Se lo diré. No prometo que eso te libre del almuerzo del domingo.
+
+---
+
+### Compañía Postal CH
+
+Poco después, un automóvil de la residencia Hicaruz se detuvo frente a un edificio de ladrillo, cuyas puertas permanecían abiertas para recibir a los clientes y a los carteros que regresaban de sus recorridos.
+
+En su interior, el ambiente distaba considerablemente de la solemnidad de una oficina gubernamental. Se oían máquinas de escribir, conversaciones cruzadas y el golpeteo de los paquetes depositados sobre los mostradores.
+
+Un joven rubio, con tirantes y un calzado poco convencional para su profesión, acababa de descargar una bolsa de correspondencia.
+
+**Benedict:** —Si viene a enviar algo, el mostrador está allí. Si viene a quejarse, el presidente no está.
+
+**Ifyum:** —Por suerte, no vengo a hacer ninguna de las dos cosas.
+
+Ifyum explicó el asunto de la correspondencia. Clara presentó voluntariamente el sobre y Benedict observó sus marcas, apoyando un codo sobre el mostrador.
+
+**Benedict:** —Esta sí es nuestra. Rosenbrück, sin embargo, pertenece a otra compañía. Nosotros recibimos las sacas que llegan a Leiden.
+
+El cartero se ausentó brevemente para consultar con una compañera encargada de la recepción. Al regresar, señaló una anotación de tránsito.
+
+**Benedict:** —La correspondencia llegó por ferrocarril. A juzgar por lo que consta aquí, se incorporó al correo de Rosenbrück desde una dependencia de las instalaciones ferroviarias. No puedo decirle quién la escribió ni garantizar que esa persona siga allí.
+
+**Clara:** —Pero entonces alguien la envió realmente desde allí.
+
+**Benedict:** —Eso parece, señora. Más de lo que podría decirle sobre las cartas que aparecen después de meses en almacenes militares.
+
+Ifyum observó nuevamente la notificación de defunción.
+
+**Ifyum:** —Interesante. Un ingeniero ferroviario declarado muerto y una carta que aparece en una instalación ferroviaria.
+
+**Benedict:** —Si va a Rosenbrück, le recomendaría preguntar por la administración civil de la estación. Ellos sabrán qué dependencias siguen funcionando después de la guerra.
+
+Clara apretó el bolso entre las manos. Por primera vez disponía de un lugar concreto al que acudir.
+
+**Clara:** —El tren sale esta tarde. No puedo viajar antes de comparecer en la oficina.
+
+Benedict le devolvió el sobre.
+
+**Benedict:** —Espero que encuentre a su hermano.
+
+En aquel momento, desde la entrada llegó la voz de uno de los empleados preguntando por el señor Hodgins. El presidente todavía estaba ocupado atendiendo asuntos relacionados con una antigua responsabilidad militar: la joven a la que debía ayudar a comenzar una nueva vida.
+
+Ifyum y Clara, entretanto, tenían ya una primera pista verificable. Afuera, la ciudad continuaba con su actividad, indiferente a la posibilidad de que un hombre al que todos creían muerto pudiera seguir esperando regresar a casa.
+
+**Clara:** —Señor Hicaruz, si va a investigar Rosenbrück, me gustaría acompañarlo. Una vez termine mi comparecencia, naturalmente.
+
+No estaba pidiendo que resolviera el misterio por ella. Quería estar presente cuando llegara el momento de descubrir la verdad.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada:** 1.
+- **Episodio actual:** 1 — *«I Love You» and the Auto Memory Doll*.
+- **Estado:** Hodgins atiende la transición de Violet a la vida civil. Ifyum ha conocido a Benedict Blue en la Compañía Postal CH, sin alterar los acontecimientos principales.
+- **Próximo episodio:** 2 — *Not Coming Back* («No regresará»). Violet comienza a aprender mecanografía y a desenvolverse como escritora de cartas.
+- **Diferencias:** Rosenbrück, la correspondencia y la solicitud de revisión son elementos originales de la campaña. El paradero de Adrian todavía no está confirmado.
