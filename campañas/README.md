@@ -56,3 +56,5 @@ En Drive solo se encontró un documento por campaña. Se conserva como `00_docum
 - [Los diarios de la boticaria — Jin Ifyum, el magnate del imperio](los-diarios-de-la-boticaria-el-magnate-del-imperio/): novela narrativa sin dados; inicio de la primera temporada, clan Jin original.
 
 - [Dexter — El asesino al otro lado del espejo](dexter-el-asesino-al-otro-lado-del-espejo/): novela de thriller psicológico y drama policial; Ifyum Hicaruz actúa fuera de escena y la cámara permanece con Dexter y Miami Metro; inicio de temporada 1.
+
+- [Violet Evergarden — El hombre que sobrevivió a la guerra](violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/): novela narrativa sin dados; Ifyum Hicaruz, aristócrata y veterano, inicio de T1E1 en Leiden.
