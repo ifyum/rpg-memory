@@ -277,3 +277,131 @@ No estaba pidiendo que resolviera el misterio por ella. Quería estar presente c
 - **Estado:** Hodgins atiende la transición de Violet a la vida civil. Ifyum ha conocido a Benedict Blue en la Compañía Postal CH, sin alterar los acontecimientos principales.
 - **Próximo episodio:** 2 — *Not Coming Back* («No regresará»). Violet comienza a aprender mecanografía y a desenvolverse como escritora de cartas.
 - **Diferencias:** Rosenbrück, la correspondencia y la solicitud de revisión son elementos originales de la campaña. El paradero de Adrian todavía no está confirmado.
+
+---
+
+### Capítulo II — Los nombres de los ausentes
+
+*Rosenbrück, al anochecer.*
+
+Ifyum decidió seguir la pista personalmente. Aguardó a que Clara terminara su comparecencia y ambos tomaron el tren de la tarde. El abogado había conseguido que la oficina dejara constancia de la impugnación de la defunción de Adrian; no la habían anulado, pero tampoco habían confiscado los originales.
+
+Durante el viaje, Clara apenas apartó la vista de la ventana.
+
+**Clara:** —Durante cuatro meses he tenido que aprender a vivir sin él. Ahora resulta que quizá todo aquello no era necesario.
+
+**Ifyum:** —Primero averigüemos qué sucedió. Ya habrá tiempo para discutir con quienes se equivocaron.
+
+Al llegar, encontraron una localidad rodeada por colinas y campos de cultivo. En la estación todavía se conservaban los carteles de los servicios de evacuación de la guerra, aunque ahora los andenes estaban ocupados por civiles y trabajadores.
+
+El jefe de estación, un hombre de barba gris llamado Otto Brenner, escuchó sus preguntas sobre la correspondencia.
+
+**Otto:** —¿Adrian Weiss? Sí, conozco ese nombre. Es uno de los ingenieros que nos ayudaron a recuperar el servicio ferroviario después de la guerra.
+
+Clara dejó de respirar por un instante.
+
+**Clara:** —¿Lo ha visto?
+
+**Otto:** —Esta misma semana. Vive en la antigua residencia de empleados que acondicionaron para los convalecientes. Todavía tiene problemas con una pierna.
+
+**Ifyum:** —¿Podría indicarnos dónde está?
+
+Otto les explicó cómo llegar y añadió que Adrian había entregado personalmente correspondencia en la oficina de la estación.
+
+Clara se llevó una mano a la boca. Ya no era únicamente una carta y una fecha contradictoria. Alguien afirmaba haber visto a su hermano.
+
+---
+
+La residencia de convalecientes era un edificio modesto, con ventanas altas y un jardín donde varios veteranos conversaban sentados en bancos. Una enfermera llamada Marta, tras consultar con Adrian y obtener su consentimiento, condujo a los visitantes hasta una sala de lectura.
+
+Un hombre delgado estaba sentado junto a la ventana, con un bastón apoyado en el brazo de la silla. Tenía el cabello rubio oscuro y una cicatriz que le atravesaba una ceja.
+
+Levantó la mirada al escuchar la puerta.
+
+**Adrian:** —¿Clara?
+
+La mujer dejó caer su cartera.
+
+**Clara:** —¡Adrian!
+
+Atravesó la habitación y lo abrazó antes de que pudiera ponerse de pie. Él cerró los ojos, estrechándola con ambos brazos. Clara comenzó a llorar, y durante un largo momento ninguno fue capaz de pronunciar otra palabra.
+
+Finalmente, Adrian advirtió la presencia del hombre que los acompañaba.
+
+**Adrian:** —Hicaruz... No esperaba que vinieras tú mismo.
+
+**Ifyum:** —Teniendo en cuenta que oficialmente estás muerto, comprenderás que tenía curiosidad por comprobar cuánto hablaban los difuntos.
+
+Adrian soltó una carcajada que terminó en una mueca de dolor.
+
+**Clara:** —¿Por qué no me escribiste antes? ¡Me hicieron creer que habías muerto!
+
+La alegría desapareció de su rostro.
+
+**Adrian:** —Estuve hospitalizado durante semanas. Cuando empecé a recuperarme y solicité mis documentos, descubrí que constaba como fallecido. Pedí que corrigieran el error, pero la administración militar rechazó mi solicitud. Después recibí una visita.
+
+Ifyum tomó asiento frente a él.
+
+**Ifyum:** —¿La misma persona que está intentando recuperar tu carta?
+
+**Adrian:** —No lo sé. A mí me visitó un antiguo inspector de suministros, un tal Ernst Falk. Me ofreció arreglar mis documentos y pagarme una indemnización, siempre que firmara una declaración en la que avalaba el inventario de mercancías de los últimos meses de la guerra.
+
+Clara frunció el ceño.
+
+**Clara:** —¿Y qué tenía de malo ese inventario?
+
+**Adrian:** —Que las cantidades no coincidían. Había envíos de material ferroviario y suministros sanitarios que constaban como recibidos por hospitales y talleres, pero que nunca llegaron. Yo dejé constancia de ello antes de resultar herido.
+
+Adrian dirigió la mirada hacia Ifyum.
+
+**Adrian:** —Tu compañía participó en algunos de aquellos suministros. Los registros originales de expedición podrían demostrar las inconsistencias.
+
+**Ifyum:** —Podríamos comprobarlo. ¿Tienes alguna prueba de lo que dices?
+
+Adrian sacó de un cajón una carpeta, visiblemente desgastada.
+
+**Adrian:** —Conservo copias de las reclamaciones que presenté durante la guerra y una declaración de otro ingeniero. No son suficientes por sí solas, pero deberían permitir comparar los registros.
+
+Clara secó sus lágrimas con un pañuelo.
+
+**Clara:** —Lo demás puede esperar. Vas a regresar conmigo a Leiden.
+
+Adrian permaneció en silencio unos segundos.
+
+**Adrian:** —Sí. Creo que ya es hora de volver a casa.
+
+---
+
+### Mientras tanto, en Leiden
+
+Elena había descubierto que una de las familias atendidas por su dispensario conservaba correspondencia procedente de Rosenbrück. Envió noticia de ello a la residencia de su hermano y explicó a Angélica el motivo del viaje.
+
+**Angélica:** —¿Se ha marchado de la ciudad sin venir a vernos?
+
+**Elena:** —Está buscando a un hombre que podría seguir vivo, madre.
+
+**Angélica:** —Entonces procuraré no molestarlo. Pero cuando regrese, quiero que venga a cenar.
+
+En la Compañía Postal CH, Hodgins continuaba ocupándose de la llegada de Violet a Leiden y de su incorporación a una vida ajena al ejército. Sus propios asuntos seguían un curso distinto al de la familia Hicaruz.
+
+---
+
+### De regreso en Rosenbrück
+
+La enfermera Marta les informó que Adrian podía viajar a la mañana siguiente, aunque todavía necesitaría reposo y asistencia durante su recuperación.
+
+Clara se encargó de preparar las pertenencias de su hermano. Ifyum tenía ante sí la carpeta y la posibilidad de contrastar los documentos con los archivos de sus empresas.
+
+**Adrian:** —Hay algo más, Hicaruz. Uno de los contratos que cuestioné llevaba la firma de un representante de la compañía comercial Voss. No sé quién autorizó los cambios ni si su propietario estaba al corriente.
+
+El apellido coincidía con el del hombre que había solicitado reunirse con Ifyum aquella misma mañana.
+
+**Adrian:** —Si averiguas algo, te agradecería que me lo comunicaras. Estoy dispuesto a declarar. No quiero pasar el resto de mi vida figurando como un muerto.
+
+### Seguimiento del canon
+
+- **Temporada:** 1.
+- **Episodio actual:** 1 — *«I Love You» and the Auto Memory Doll*.
+- **Estado:** Violet continúa su transición a la vida civil en Leiden. La historia principal mantiene su curso.
+- **Próximo episodio:** 2 — *Not Coming Back*. Violet se enfrenta a las dificultades del oficio de escritora de cartas.
+- **Diferencias:** Ifyum ha encontrado vivo a Adrian Weiss. Surge una posible irregularidad en los contratos de suministros de guerra, independiente del canon.
