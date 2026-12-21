@@ -11,3 +11,11 @@
 - Red John continúa siendo un caso independiente de Jane, con continuidad canónica intacta.
 - Siguiente episodio canónico T1E2 «Red Hair and Silver Tape»; siguiente episodio original 2 «Las dos versiones».
 - No hay modificaciones autorizadas posteriores al prompt.
+
+## Turno 2 — Enero de 2009
+- Salto autorizado hasta el intervalo entre T1E12 «Red Rum» y T1E13 «Paint It Red»; acontecimientos canónicos intermedios mantenidos, incluida renuncia temporal de Jane en T1E11 y regreso a su actividad con el equipo.
+- El caso del emblema sigue siendo una trama paralela, no sustituye los casos canónicos. El expediente Salazar continúa abierto; la colaboración de Rosa Álvarez permitió avances en una investigación por extorsión, sin relación demostrada con los homicidios.
+- Segundo caso: once fallecidos provisionalmente; organización criminal de mayor alcance y empleados de seguridad afectados. El emblema reaparece. Existe una grabación que muestra una figura oscura pintando el símbolo, sin identidad reconocible. Violencia mantenida fuera de escena.
+- Conocimientos del CBI: conocen ambos casos, diseño recurrente y figura asociada al emblema. No conocen alias, nombre real, motivación, nacionalidad, profesión. Entrenamiento profesional y autoría común continúan como hipótesis, no hechos establecidos.
+- Minelli exige coordinación y mantener separada la investigación de Red John sin pruebas de conexión. Cho y Rigsby contrastan antecedentes; no hay vínculo probado entre organizaciones. Van Pelt atiende la preocupación de Rosa.
+- Próximo original 3 «El nombre que falta»; próximo canónico T1E13 «Paint It Red».
