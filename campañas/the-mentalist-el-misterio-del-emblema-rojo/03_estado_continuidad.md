@@ -19,3 +19,6 @@
 - Conocimientos del CBI: conocen ambos casos, diseño recurrente y figura asociada al emblema. No conocen alias, nombre real, motivación, nacionalidad, profesión. Entrenamiento profesional y autoría común continúan como hipótesis, no hechos establecidos.
 - Minelli exige coordinación y mantener separada la investigación de Red John sin pruebas de conexión. Cho y Rigsby contrastan antecedentes; no hay vínculo probado entre organizaciones. Van Pelt atiende la preocupación de Rosa.
 - Próximo original 3 «El nombre que falta»; próximo canónico T1E13 «Paint It Red».
+
+## Turno 3 — Complemento del episodio original 2, misma tarde
+- Jane desarrolla perfil psicológico hipotético: emblema como expresión de identidad personal (posible monograma/alias/idea); figura asociada a una identidad construida; hipótesis preferida de convicción rígida de justicia, agravio o autoridad autoatribuida, sin concluir motivación definitiva. Reconocimiento y resentimiento son posibilidades, no diagnóstico. Cho mantiene hipótesis criminal alternativa, Lisbon distingue hechos de inferencias. No se confirma edad, profesión, nacionalidad, identidad, alias, entrenamiento ni conexión con Red John. Se conserva la cronología anterior.
