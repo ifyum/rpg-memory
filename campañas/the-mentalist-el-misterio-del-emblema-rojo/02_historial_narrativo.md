@@ -396,3 +396,99 @@ Y los demás casos no podían esperar.
 - Red John: investigación independiente, sin vínculo establecido con el emblema.
 - Próximo episodio canónico: T1E13, «Paint It Red», acerca de un homicidio relacionado con una valiosa pintura.
 - Próximo episodio original 3: «El nombre que falta». Las autoridades examinarán las conexiones entre los dos expedientes mientras prosiguen las demás investigaciones.
+
+---
+
+### Escena complementaria — El perfil de Jane
+
+*Oficinas del CBI. La misma tarde del segundo caso, enero de 2009.*
+
+Patrick Jane se levantó del sofá, tomó la fotografía del emblema y la sostuvo frente a los demás.
+
+Jane: —Grace, ¿qué ves?
+
+Van Pelt: —Un símbolo. Tal vez las iniciales de alguien.
+
+Jane: —Bien. Wayne.
+
+Rigsby: —Una firma. Y por las imágenes, sigo pensando que podría tener formación profesional.
+
+Jane: —Cho.
+
+Cho: —Un hombre al que debemos identificar.
+
+Jane sonrió.
+
+Jane: —Tres respuestas distintas sobre la misma imagen. Grace busca un significado personal. Wayne piensa en una profesión. Cho quiere un nombre. Es curioso cómo cada uno completa lo que desconoce con lo que ya conoce.
+
+Lisbon: —Deja de analizarnos a nosotros. Háblame del hombre.
+
+Jane: —Precisamente eso estoy haciendo.
+
+Se acercó a la pizarra, donde estaban las fotografías de ambos emblemas.
+
+Jane: —Mi primera impresión es que estamos ante una identidad construida. Esta figura y el símbolo podrían representar un personaje, no necesariamente al hombre que existe detrás. Como un actor y el papel que interpreta.
+
+Rigsby: —¿Un personaje ficticio?
+
+Jane: —Una identidad que expresa algo acerca de cómo se presenta. Mira el dibujo. No es una frase ni una consigna reconocible. Tiene una composición propia, parece un monograma. Mi apuesta es que posee un significado personal para su autor.
+
+Van Pelt: —¿Su nombre?
+
+Jane: —Podría ser un alias, unas iniciales, una idea. Yo empezaría por considerarlo una expresión de identidad, no por atribuirle una organización sin pruebas.
+
+Lisbon: —¿Y su motivación?
+
+Jane tomó las dos carpetas del expediente.
+
+Jane: —Las dos investigaciones tienen un contexto común: organizaciones criminales. Pero no hemos encontrado una enemistad concreta que explique ambas. Mi hipótesis favorita es que este hombre tiene una visión muy rígida de lo que considera justicia. Puede haber una convicción personal, un agravio o una necesidad de atribuirse autoridad sobre los demás.
+
+Rigsby: —¿Un justiciero?
+
+Jane: —Esa palabra supone un motivo que aún no conocemos. Y, sobre todo, dice más sobre quien la utiliza que sobre la persona a la que describe.
+
+Van Pelt: —Pero si realmente cree que está haciendo lo correcto, ¿no sería diferente de Red John?
+
+Jane levantó la vista. Su sonrisa desapareció.
+
+Jane: —Es una posibilidad. No confundamos dos casos simplemente porque los dos contienen un símbolo rojo. En este expediente, las circunstancias sugieren una relación con el crimen organizado; en el de Red John, sabemos que existe una historia completamente distinta.
+
+Lisbon: —¿Es narcisista?
+
+Jane: —No puedo hacer un diagnóstico a partir de una imagen. Pero sí creo que su identidad simbólica tiene importancia. Si mi hipótesis es correcta, su sentido de quién es estaría muy ligado a ese papel. Eso puede coexistir con convicciones sinceras, resentimientos o una necesidad de reconocimiento. Son cuestiones distintas.
+
+Cho: —¿Y si sencillamente es otro criminal?
+
+Jane: —Entonces habremos confundido su imagen con su carácter. No sería la primera vez que alguien consigue que los demás le atribuyan una historia que no corresponde con la realidad.
+
+Lisbon se cruzó de brazos.
+
+Lisbon: —Resúmelo.
+
+Jane: —Un individuo que posiblemente ha construido una identidad propia alrededor de una convicción o un agravio. Que podría interpretar sus acciones como un juicio sobre otros. Y cuyo emblema probablemente está más relacionado con esa identidad que con una pandilla determinada. Es mi hipótesis, Teresa. No una conclusión definitiva.
+
+Lisbon: —¿Edad, nacionalidad, profesión?
+
+Jane: —No tengo una bola de cristal.
+
+Cho: —Pensé que tenías una.
+
+Jane: —La vendí cuando dejé de ser médium.
+
+Rigsby soltó una breve risa. Lisbon no.
+
+Jane dejó la fotografía en la mesa.
+
+Jane: —Pero hay algo que me parece particularmente importante. Todo el mundo está tan ocupado hablando de si es un justiciero que ha olvidado distinguir entre su posible convicción y la verdad sobre las personas que murieron. Son dos preguntas diferentes.
+
+Lisbon: —Entonces mantendremos abiertas ambas investigaciones. Y no quiero etiquetas en ningún informe oficial.
+
+Jane: —De acuerdo.
+
+En la pizarra, bajo la fotografía del emblema, Grace anotó la hipótesis de trabajo: **identidad simbólica, posible motivación de agravio o justicia autoatribuida.**
+
+El desconocido seguía siendo un misterio, pero Jane había comenzado a construir una interpretación de su personalidad, susceptible de cambiar cuando aparecieran nuevos hechos.
+
+---
+
+**Seguimiento del canon:** T1E12 concluido; episodio original 2, «Las dos versiones», ampliado sin salto temporal. Próximo canónico: T1E13, «Paint It Red». Próximo original: 3, «El nombre que falta». El nuevo perfil constituye una hipótesis de Jane; la identidad y las motivaciones verdaderas de Ifyum siguen bajo control del jugador.
