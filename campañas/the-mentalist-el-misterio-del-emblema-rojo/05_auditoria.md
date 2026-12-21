@@ -53,3 +53,29 @@
 - `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 29acc0a7e964d198907fc71667bdd5b606aabdfe; commit b43c97aac8427512b139d42ad68065f7fb275e2d; blob 239a5b86df80c296879c0f7583c58dcb82d81956; relectura idéntica: sí.
 - Prompt original no modificado. Persistencia narrativa: VERIFICADO por relectura comparativa; auditoría a verificar tras escritura.
 - Incidencias: fuente de reglas universales conserva el final incompleto ya registrado en el turno anterior; no se inventa su continuación.
+
+## Turno 3 — 2026-12-21
+- Campaña: the-mentalist-el-misterio-del-emblema-rojo; complemento del episodio original 2, enero de 2009; misma tarde, sin salto temporal.
+- Normativa enumerada y leída en main:
+- `fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt`: blob fb33c797a388f1e0e717201473137d78d3b5c592
+- `fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt`: blob a57c089bc4d8f87d36b6845a139b885d1d700456
+- `fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt`: blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- `fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- `fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt`: blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Contexto: índice blob c61e4984d504ededec205106475fd2fed3984e88, campaña identificada. Archivos recuperados:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/01_prompt_original.md`: blob 3868395a91793c365c94f4b0621a543af7c0f952, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: blob f74c05bd450d6733f4b34f2fd8bfe6bdba557e49, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: blob ee43f589c1d79231a502e3250a5de445c1bb19bf, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: blob 239a5b86df80c296879c0f7583c58dcb82d81956, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/05_auditoria.md`: blob 33889abcdfbcd27451e1f0480e2108e608872413, lectura completa.
+- Búsquedas efectivas:
+  - «The Mentalist Patrick Jane consultant observation psychological insights personality Red John season 1 Red Rum Paint It Red CBS Apple TV»: https://www.wbitvp.com/uploads/scriptedformats.pdf#page=23 (Warner Bros., perfil de Jane, observación e interacción psicológica, personalidad y relación con Red John); https://tv.apple.com/us/season/season-1/umc.cmc.120szvxjcoezt216aj1p4bdu8?showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 (Jane, Lisbon, agentes y caracterización T1).
+  - «site:tv.apple.com The Mentalist Red Rum Paint It Red season 1 episode 12 13»: https://tv.apple.com/cl/episode/red-rum/umc.cmc.1zc4qcqoohirqea328tfd66gp?showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 y https://tv.apple.com/us/episode/paint-it-red/umc.cmc.7i4wz93bzkddcqg2r7xhkxfmt?l=es&showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 (orden y títulos de episodios).
+- Coherencia: corrección solicitada del papel de Jane; hipótesis psicológicas de personaje ficticio, no hechos confirmados, sin revelar identidad ni modificar cronología. Emblema según descripción visual previa registrada. Sin reconstrucción de delitos.
+- GATE A: APROBADO. Lectura y búsqueda efectivas.
+- Escrituras:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: anterior f74c05bd450d6733f4b34f2fd8bfe6bdba557e49; commit c231bf3baf03c06ce7fafb4c249a15e411783f18; blob 699bf2b37d4f84f2d89d175091c1d4817d540952; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: anterior ee43f589c1d79231a502e3250a5de445c1bb19bf; commit 3798897186220e89199f2413b77a0bb913e5ab66; blob 9d0ef894840cb6f79c27ec05f1f7792995c6e511; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 239a5b86df80c296879c0f7583c58dcb82d81956; commit 6ba49b84c2e7cb16722762ff5dc0c2bac66e9592; blob 60809c3429a8f28b951b725a9214dd53f6ca7ee6; relectura idéntica: sí.
+- Prompt original preservado. Persistencia narrativa: VERIFICADO, relectura comparativa. Auditoría a verificar tras escritura.
+- Incidencias: documento de reglas universales sigue terminando en frase incompleta, ya registrado; no se inventó su continuación.
