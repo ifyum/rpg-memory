@@ -143,3 +143,27 @@ Hechos comprobados para la escena:
 - 03_estado_continuidad.md: SHA previo 590bd9b2ac96c3b5d3057e3d977f617321b33deb, commit 6d9ff9fcf9fbeb7db6d4ec0fc7a2c563a28e116c, blob 1ccb5110e27ba450bd41b869803a715f8db8166d, VERIFICADO.
 - No hay modificación de reglas; 01 y 04 conservados.
 - Persistencia narrativa: VERIFICADA.
+
+## Turno 5 — Episodio Una justicia sin nombre
+- Fecha real: 20 de diciembre de 2026; fecha narrativa: Miami, 2006, jornada y mañana siguiente. Campaña dexter-el-asesino-al-otro-lado-del-espejo.
+### Consultas
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63; carpeta confirmada.
+- 01_prompt_original.md: e635dd191c4b4aab3f4c14020d0d5b69117a48a7
+- 02_historial_narrativo.md: 01068cf8dbc0bab23d63af828d8931a84f0c6d24
+- 03_estado_continuidad.md: 1ccb5110e27ba450bd41b869803a715f8db8166d
+- 04_modificaciones.md: 65145d17923cfd876ca263d11716d7e577f0c5cc
+- 05_auditoria.md: a74b8c424a6849e94f134972f7166af2ad84963a
+- Búsquedas efectivas: Dexter season 1 pilot Rita Bennett Astor Cody Debra Vice Showtime episode 2006 official synopsis; site:paramountplus.com/shows/dexter Dexter season 1 pilot Rita Debra.
+- Apple TV, Pilot - Dexter, https://tv.apple.com/us/episode/pilot/umc.cmc.4kty3pojbon6q8vpqwmssse13?showId=umc.cmc.2w8cp3aur89y8id4cfk2engfu, confirma reparto y función forense, incluyendo Astor, Cody y Matthews; Paramount+, https://www.intl.paramountplus.com/cl/shows/video/_1ssUsDXSuoUUyItv1b5sLDoihEEC6v0/, confirma el marco de la temporada inicial. Conversaciones, familiares de las víctimas y trama del símbolo son originales.
+- GATE A: consultas completadas. Continuación de la jornada con subtramas independientes y consecuencias. No se atribuyen acciones nuevas a Ifyum.
+### Escrituras
+- 02_historial_narrativo.md: SHA previo 01068cf8dbc0bab23d63af828d8931a84f0c6d24, commit 84379ab373f343f2c74c4c10d580a3b55b483ecd, blob ba91931daa8165a460f82efa90eda49eaa634194, VERIFICADO.
+- 03_estado_continuidad.md: SHA previo 1ccb5110e27ba450bd41b869803a715f8db8166d, commit ee167e73c1d9d9ef66ae463025109c458e468132, blob eb2a61a5a21b2d17e33d51c8efd0544f24eea2ec, VERIFICADO.
+- 04_modificaciones.md: SHA previo 65145d17923cfd876ca263d11716d7e577f0c5cc, commit 85cc67a0b01fa6a74e91f2b00bcfd3f641a2ca88, blob 7da08301abd2706557a74826eec9cbea4bf17732, VERIFICADO.
+- 01 conservado.
+- Persistencia narrativa: VERIFICADA.
