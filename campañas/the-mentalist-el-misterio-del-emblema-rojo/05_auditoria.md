@@ -25,3 +25,31 @@
 - `campañas/README.md` — anterior: d6c34058264dcbf285b58d3d291b9972ce05b998; commit f04517f16b75df4d5c8604b9430ceb9b22595e38; blob c61e4984d504ededec205106475fd2fed3984e88; relectura idéntica: sí.
 - Persistencia narrativa: VERIFICADO por relectura íntegra de historial, continuidad, modificaciones iniciales y prompt. Auditoría a verificar tras escritura.
 - Incidencias: ninguna en las operaciones de lectura/escritura de la campaña. El documento de reglas universales fue comprobado adicionalmente en su tramo final; termina en una frase incompleta en el archivo recuperado, sin inventar su continuación.
+
+## Turno 2 — 2026-12-21
+
+- Campaña: the-mentalist-el-misterio-del-emblema-rojo; California, enero de 2009, entre T1E12 y T1E13.
+- Normativa enumerada y leída en main:
+- `fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt` — blob fb33c797a388f1e0e717201473137d78d3b5c592
+- `fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt` — blob a57c089bc4d8f87d36b6845a139b885d1d700456
+- `fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt` — blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- `fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt` — blob 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- `fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt` — blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Contexto: índice `campañas/README.md` blob c61e4984d504ededec205106475fd2fed3984e88; identificada campaña activa existente. Documentos recuperados:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/01_prompt_original.md` — blob 3868395a91793c365c94f4b0621a543af7c0f952, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md` — blob 2c51ebd69e10c6be3d83827515f258f87ca564a5, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md` — blob 260dfd63f3b002452f311d81d5217d6e97f56d81, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md` — blob 29acc0a7e964d198907fc71667bdd5b606aabdfe, lectura completa.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/05_auditoria.md` — blob 7bd1ae96daa54b56c1cd46a3f2645a60fb2a16ca, lectura completa.
+- Búsquedas web efectivas:
+  - «The Mentalist season 1 episode 11 Red John's Friends episode 12 Red Rum episode 13 Paint It Red 2009 synopsis Apple TV CBS» — https://www.hbomax.com/lc/en/show/612dfd59-5e1c-40af-bcfe-3084869f284b/s1/e11-red-johns-friends/d51c1c02-9420-4cf4-ac77-1580ed22b58d (títulos y sinopsis de E11–E13); https://www.primevideo.com/detail/0MZ27X55B8J5R468ZCH5PZ45FP?tr=cc (cronología de emisión, enero 2009; plataformas pueden variar en fecha por región).
+  - «The Mentalist Red John's Friends episode 11 Jane returns CBI Jared Renfrew Red Rum season 1 synopsis January 2009» — https://tv.apple.com/us/episode/red-johns-friends/umc.cmc.51akn04hp3acrmg3g7ewty9lw?showId=umc.cmc.r8e7ox039l08fc5qvy4bud07 (renuncia de Jane por pista de Red John; reparto Minelli); https://www.hbomax.com/ch/en/show/612dfd59-5e1c-40af-bcfe-3084869f284b/s1/e11-red-johns-friends/d51c1c02-9420-4cf4-ac77-1580ed22b58d (continuidad de investigaciones del equipo).
+  - Imagen de Minelli: búsqueda «The Mentalist Virgil Minelli Gregory Itzin season 1 CBI»; https://www.imdb.com/es/title/tt1196946/characters/nm0411857/.
+- Coherencia: salto temporal autorizado por jugador, caso paralelo recurrente, hallazgo del segundo emblema y presencia de una figura en imagen; violencia fuera de escena, sin descripción de ejecución. Nuevos sucesos originales diferenciados del canon. Sin revelación de identidad ni vínculo con Red John. Emblema según referencia visual comprobada en turno 1 y registrada en continuidad.
+- GATE A: APROBADO; lecturas y búsquedas efectivas.
+- Escrituras:
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md`: anterior 2c51ebd69e10c6be3d83827515f258f87ca564a5; commit b3f3c92bf0b5a36034e96268759fa99129370b8e; blob f74c05bd450d6733f4b34f2fd8bfe6bdba557e49; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: anterior 260dfd63f3b002452f311d81d5217d6e97f56d81; commit 6ce791155c19209149feb18dda6069875b04f66a; blob ee43f589c1d79231a502e3250a5de445c1bb19bf; relectura idéntica: sí.
+- `campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md`: anterior 29acc0a7e964d198907fc71667bdd5b606aabdfe; commit b43c97aac8427512b139d42ad68065f7fb275e2d; blob 239a5b86df80c296879c0f7583c58dcb82d81956; relectura idéntica: sí.
+- Prompt original no modificado. Persistencia narrativa: VERIFICADO por relectura comparativa; auditoría a verificar tras escritura.
+- Incidencias: fuente de reglas universales conserva el final incompleto ya registrado en el turno anterior; no se inventa su continuación.
