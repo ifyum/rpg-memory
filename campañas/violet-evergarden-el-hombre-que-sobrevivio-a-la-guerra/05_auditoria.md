@@ -28,3 +28,27 @@ GATE A: APROBADO.
 - 04: sin modificaciones autorizadas; inicialización únicamente.
 Persistencia de narración: VERIFICADO. Auditoría inicial se verifica por relectura tras escritura; no incluir SHA autorreferencial de auditoría.
 Incidencias: página oficial episodio 2 no abrió directamente; se corroboró con Apple TV. Sin fallos de persistencia de la narración.
+
+## Turno 2 — 2026-12-21 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana del primer capítulo; Leiden, residencia Hicaruz y CH; T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto leído: índice campañas/README.md 79a37c8f24bf56a66b517fb688c240e7c92f0712; 01_prompt_original.md 244e60515aa3a69de435e21cddde96be59b21486; 02_historial_narrativo.md 02fa2b9c6fc866389639d87d05f3b4efc473be57; 03_estado_continuidad.md 80cd9e5d3f9423a0c16881df7ac6bfbd7bf173f2; 04_modificaciones.md 478d821f28817356f7dbd97c2c00f858de9023c8; 05_auditoria.md 719004e56517770b2caec6596a5407f0bcb1b0ac. Sin cambios autorizados ni documento histórico.
+Búsquedas nuevas:
+- «site:tv.violet-evergarden.jp/story Violet Evergarden episode 1 Leiden postal company Hodgins hospital»: https://tv.violet-evergarden.jp/story/?ep=1 confirma transición de hospital a capital portuaria; https://tv.violet-evergarden.jp/character/ confirma a Benedict como empleado cartero de CH y Hodgins como fundador.
+- «postal history postmark post office date town cancellation 1900 letters museum»: https://about.usps.com/publications/pub186.pdf#page=12 confirma función histórica de marcas postales para señalar lugar y fecha (referencia histórica, no ley de universo).
+- «Violet Evergarden episode 2 Not Coming Back Apple TV»: https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0 confirma título y premisa E2.
+- Imagen de Benedict Blue: búsqueda «Benedict Blue Violet Evergarden anime screenshot Benedict Blue», https://violetevergarden.fandom.com/de/wiki/Benedict_Blue. Resultado de imagen auténtica del anime republicada, no material oficial de la fuente.
+Coherencia: fechas relativas, localidad Rosenbrück y correspondencia originales; no se confirma supervivencia por marcas postales; no se da por anulada defunción. Benedict empleado postal canónico, encuentro original; trama de Violet sigue en paralelo. Jugador autorizó investigar. Viaje futuro no impuesto.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior 02fa2b9c6fc866389639d87d05f3b4efc473be57, blob nuevo ea8e435943c831e4f942ca22dfbb148124053874, commit d68d016f97ef00d52043e5942eb9336ddaa55756, relectura coincidente.
+- 03_estado_continuidad.md: blob anterior 80cd9e5d3f9423a0c16881df7ac6bfbd7bf173f2, blob nuevo 5af05ae54ec44d356a8e19064a7ef8f5747ba721, commit 3540cbb822b0ab3d0584f7c77ba41f0f9ab63d48, relectura coincidente.
+- 01 inalterado. 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa 719004e56517770b2caec6596a5407f0bcb1b0ac; actualización se verifica después.
+Incidencias: ninguna.
