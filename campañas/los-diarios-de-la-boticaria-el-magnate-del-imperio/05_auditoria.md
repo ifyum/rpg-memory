@@ -604,3 +604,29 @@ Escrituras:
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior 08d8dd25084ff1222c3d4b06910730bafc18c9fe; blob e4e53f5ab9d023a6316cd0a7a9802d2ce80f0b74; commit aaf4767bc573464984ef92b553a5ed37d09a47a3; relectura coincide.
 - campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior ac7a45a46a791a0f53483c7ef4bf90171e762f81; blob 80d8cf222fcf2e63c01db3165c9b463e8a0ba6a2; commit b6d642f77986975318a87e70daca905b86186e03; relectura coincide.
 04 no aplica. Persistencia VERIFICADA.
+
+
+## Turno 24 — 2026-12-20 (America/Santiago)
+Campaña los-diarios-de-la-boticaria-el-magnate-del-imperio. Palacio Exterior, misma mañana del turno 23.
+Normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Contexto recuperado:
+- campañas/README.md: 35b85027d7816f547b73145ea4b558bf394f9e63
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/01_prompt_original.md: 74bb89e3711dcb7d0417b231fd8c060a7f3ab1f6
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: e4e53f5ab9d023a6316cd0a7a9802d2ce80f0b74
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: 80d8cf222fcf2e63c01db3165c9b463e8a0ba6a2
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/04_modificaciones.md: f5bcb2dfb10c3fa1a309ab31e1be322879072d2c
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/05_auditoria.md: 810e5efa10aa9a83fc209bdb26759f134e9f41b7
+Directorio comprobado, no existe 00_documento_origen.md.
+Búsqueda efectiva: The Apothecary Diaries Maomao three princesses Verdigris House sisters Maomao personality cautious pragmatic Jinshi official character.
+- https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters — guía de personajes, confirma el vínculo de las Tres Princesas como hermanas adoptivas y su cuidado de Maomao durante su infancia.
+- https://www.crunchyroll.com/zh-tw/news/features/2025/3/8/apothecary-diaries-explores-female-relationships — artículo sobre relaciones femeninas, confirma el vínculo fraternal.
+Coherencia: Maomao expresa opinión favorable prudente basada únicamente en lo visto durante turno 15, mantiene interés medicinal, afecto fraternal y autonomía; diálogo original, no se atribuye al canon. GATE A APROBADO.
+Escrituras:
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/02_historial_narrativo.md: SHA anterior e4e53f5ab9d023a6316cd0a7a9802d2ce80f0b74; blob fe4d4f2734cac30e5ece85a9dab68b61714bd5ff; commit 7696d2b6ce08e9f7ba6090fd72cc944cf078620e; relectura coincide.
+- campañas/los-diarios-de-la-boticaria-el-magnate-del-imperio/03_estado_continuidad.md: SHA anterior 80d8cf222fcf2e63c01db3165c9b463e8a0ba6a2; blob 944674df25d007452447b59add4ad4216ab08b51; commit f6ddc64b9f027a670839cd3721928cfac83b253a; relectura coincide.
+04 no aplica. Persistencia VERIFICADA.
