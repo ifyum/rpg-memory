@@ -189,3 +189,32 @@ GATE A: APROBADO.
 01 inalterado; 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa 073ea7fc255803cc8e50802acd53cb64d3dfe8be; posterior relectura requerida.
 Incidencias: ninguna.
+
+
+## Turno 8 — 2026-12-22 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden; T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88; carpeta enumerada, sin 00_documento_origen.md.
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: d62d0bb067764e741cca543ef12abe204cca8963
+- 03_estado_continuidad.md: 69d946882f1d00704f2753bbff984321038ebee9
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: df39852243ba17dd683443521499205a3b5a4a2f
+Consultas web de este turno:
+- «Violet Evergarden anime episode 1 Claudia Hodgins former lieutenant colonel Gilbert entrusted Violet care peaceful life Kyoto Animation»; apertura https://tv.violet-evergarden.jp/story/?ep=1 confirma transición civil.
+- «Violet Evergarden Hodgins Gilbert care Violet old friend Kyoto Animation Hodgins character official»; apertura https://tv.violet-evergarden.jp/character/ confirma amistad de Hodgins y Gilbert desde academia militar, su anterior rango y petición de cuidar de Violet.
+- «Violet Evergarden episode 2 Not Coming Back Apple TV ghostwriter»: https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0?l=es&showId=umc.cmc.6bdplgvm5joh2yzm9w6ujooqe confirma título y premisa.
+Coherencia: respuesta de Hodgins y mención de Gilbert compatibles con canon; vínculo de tutela sin interés romántico. Diálogos y clienta originales. No se revela el paradero de Gilbert ni se acuerda empleo.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior d62d0bb067764e741cca543ef12abe204cca8963, blob nuevo 95ce4ed3b2cddf9891758332eee18bc5615e5cc1, commit e8fd5ea116f43b8a9c976e1c58ce262c9f76575d; relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior 69d946882f1d00704f2753bbff984321038ebee9, blob nuevo b8ca7d25e59cdc28d108dc1640a57cbfb9f985e5, commit bb7aee751f88d57001053dd5bb8bd7c04092a77f; relectura comparativa exacta.
+01 inalterado; 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa df39852243ba17dd683443521499205a3b5a4a2f; posterior relectura requerida.
+Incidencias: ninguna.
