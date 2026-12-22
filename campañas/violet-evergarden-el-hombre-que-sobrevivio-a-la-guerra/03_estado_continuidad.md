@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 17. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
+Turno 18. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -125,3 +125,10 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum, encogiéndose de hombros, hace un comentario sobre cortejar a Violet durante los próximos cuatro años; Cattleya rechaza colaborar. No hay cortejo en curso, pacto, citas ni acceso especial a Violet. No se atribuye aceptación a ella.
 - Angélica cambia el tema a la recepción benéfica del sábado. Elena confirma músicos reservados y plantea que Manuel inaugure el baile con Angélica. Manuel pregunta a Ifyum si recuerda bailar un vals. Ifyum no ha confirmado asistencia ni habilidad de baile.
 - Sin avance de cronología, mismo domingo en residencia familiar, T1E2.
+
+
+## Novedades turno 18
+- Ifyum confirma que sabe bailar vals y ha asistido a bailes por motivos comerciales. Pregunta directamente a Cattleya por qué parece que todos desean apartarlo de Violet.
+- Cattleya aclara que desconoce lo dicho por otros y habla por sí misma; explica su función de orientar a Violet y su deseo de que la muchacha se adapte a la vida civil. No comparte detalles privados ni presupone conocimiento de la oferta anterior. Manifiesta que no tiene nada personal contra Ifyum. No facilita cortejo ni establece relación con Violet.
+- Almuerzo concluido; comienza café en el jardín familiar. Cattleya, informada por Angélica de la actividad de inventor de Ifyum, pregunta qué fabrica. Recepción del sábado aún pendiente. T1E2, mismo domingo.
+- Fuera de rol: se aclara que las motivaciones protectoras de Hodgins, el pasado militar infantil de Violet y el papel de Cattleya son canónicos, pero su reacción particular a Ifyum es original. No se atribuye a la época una ley matrimonial ficticia no documentada.
