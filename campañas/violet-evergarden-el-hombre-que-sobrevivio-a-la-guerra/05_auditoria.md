@@ -247,3 +247,25 @@ GATE A: APROBADO.
 01 inalterado; 04 no aplica.
 Persistencia de escena y estado: VERIFICADO. Auditoría previa 99136c217ee13e9e58381192ce376dd1ae021e31; relectura posterior requerida.
 Incidencias: ninguna respecto a la persistencia de este turno.
+
+
+## Turno 10 — 2026-12-22 (Chile)
+Campaña: campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Misma mañana, CH, Leiden, T1E1.
+### GATE A
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88. Directorios enumerados; fuentes normativas y archivos de campaña recuperados; sin documento de origen.
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: 9ac68b74729ade365580a653291dea5723134441
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: f7690154c40908d1a9a806728dac6e794df8bbba
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: 485f9b601222992e75e76a6e3888466e3c5689fd
+Búsqueda web nueva: «Violet Evergarden anime official Hodgins cares Violet Gilbert missing emotionally literal episode 1 episode 2 Not Coming Back». Aperturas https://tv.violet-evergarden.jp/character/ y https://tv.violet-evergarden.jp/story/?ep=1; contexto de transición civil, formación militar y tutela de Hodgins. https://pro.imdb.com/title/tt7900956/ confirma premisa de episodio 2. Se mantiene caracterización formal y protectora; no se revela destino de Gilbert. Invitación declinada, eventual almuerzo grupal sin compromiso; solicitud de noticias original de campaña. El fraude permanece como hipótesis del caso de Adrian.
+GATE A: APROBADO.
+### GATE B
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA previo 9ac68b74729ade365580a653291dea5723134441, SHA nuevo 4e806a0156ce720fa84d58917985f07dbb1cb542, commit 0a713f9bc74a119bfa19a711f9d7a5b1630dbd70; relectura exacta.
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA previo f7690154c40908d1a9a806728dac6e794df8bbba, SHA nuevo 32760a548ba8fa76f9be10a80159a8f60c20e161, commit f2810d86de9396fd27fd839f0f090ba053061f6f; relectura exacta.
+Prompt intacto, modificaciones no aplican. Escena y estado VERIFICADOS. Auditoría previa 485f9b601222992e75e76a6e3888466e3c5689fd; relectura posterior requerida. Sin incidencias.
