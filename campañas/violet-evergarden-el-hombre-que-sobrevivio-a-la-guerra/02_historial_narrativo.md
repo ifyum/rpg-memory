@@ -843,3 +843,30 @@ La joven hizo una breve inclinación de cabeza en dirección a Ifyum y se retir�
 - **Temporada 1, episodio 1.** Violet continúa su trabajo postal.
 - **Próximo episodio:** 2 — *Not Coming Back*.
 - **Diferencias:** La negociación ha terminado sin acuerdo. No se ha encargado una investigación sobre Gilbert.
+
+
+---
+
+### Capítulo II — Negocios pendientes
+
+*Residencia Hicaruz, Leiden.*
+
+La conversación con Hodgins había terminado sin acuerdo. Ifyum decidió que no favorecería ninguna investigación sobre Gilbert Bougainvillea y que, por su parte, se opondría a que la compañía postal obtuviera información a través de sus propios negocios.
+
+Al regresar a su residencia, hizo saber a sus abogados que no debían dedicar los recursos de sus empresas a investigar al mayor. Las gestiones relacionadas con Adrian Weiss y los cargamentos militares continuarían.
+
+Aquella decisión afectaba a la colaboración de la casa Hicaruz, pero no determinaba lo que Hodgins pudiera averiguar por sus propios medios.
+
+Edmund se acercó a Ifyum con la correspondencia de la mañana.
+
+**Edmund:** —Señor, el señor Voss ha vuelto a solicitar una reunión sobre el suministro de locomotoras. Está disponible esta tarde, si desea recibirlo.
+
+Era el mismo nombre que Adrian había mencionado al hablar de los contratos cuestionados.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet sigue con sus labores en CH; Hodgins conserva autonomía.
+- **Próximo episodio:** 2 — *Not Coming Back*.
+- **Diferencias:** Ifyum ha retirado la posible colaboración de sus empresas para investigar a Gilbert y se opone a facilitar información desde sus propios negocios. No se establece que controle las fuentes de información ajenas ni que haya impedido efectivamente las búsquedas de otras personas.
