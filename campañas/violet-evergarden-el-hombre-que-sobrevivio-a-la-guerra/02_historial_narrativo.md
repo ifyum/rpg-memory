@@ -948,3 +948,36 @@ Angélica, satisfecha, dejó una invitación sobre la mesa, junto al plato de su
 - **Temporada 1, episodio 2.** Violet continúa aprendiendo el oficio de Doll con Cattleya y sus compañeras.
 - **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*. Violet se prepara para su formación.
 - **Trama original:** la familia organiza una recepción benéfica para el dispensario de Elena; Cattleya asistirá.
+
+
+---
+
+### Capítulo III — Una edad inesperada
+
+Ifyum arqueó una ceja, sorprendido.
+
+**Ifyum:** —¿Adolescente? Pero si estaba en el ejército.
+
+Cattleya asintió, dejando la copa sobre la mesa.
+
+**Cattleya:** —Así es. Es huérfana y desconoce su edad exacta. Por lo que sabemos, ronda los catorce años. Su paso por el ejército fue bastante excepcional.
+
+Manuel dejó los cubiertos.
+
+**Manuel:** —Durante la guerra vi muchachos demasiado jóvenes trabajando para las fuerzas armadas. Supongo que esta joven pasó por algo parecido.
+
+**Cattleya:** —Ahora está aprendiendo a escribir cartas. Y tiene una habilidad extraordinaria con la máquina de escribir.
+
+Angélica miró a su hijo, comprendiendo el origen de su confusión.
+
+**Angélica:** —Con razón te ha sorprendido. No sabías cuántos años tenía.
+
+Elena acercó la fuente de comida a Ifyum.
+
+**Elena:** —Bueno, ¿vendrás el sábado? Me gustaría tener a mi hermano allí cuando inauguremos la colecta del dispensario.
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 2.** Violet continúa su aprendizaje.
+- **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
+- **Trama original:** Ifyum conoce la edad aproximada de Violet; la recepción benéfica permanece pendiente.
