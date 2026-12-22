@@ -103,3 +103,31 @@ GATE A: APROBADO.
 01 inalterado; 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa 9035f604982a49e7c04995b8f51667666135721b; relectura posterior requerida.
 Incidencias: ninguna de persistencia.
+
+
+## Turno 5 — 2026-12-22 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden; T1E1.
+### GATE A
+Normativa enumerada y leída: 
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88; carpeta enumerada, sin 00_documento_origen.md.
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: faabe8bff5744ad5f4a8733bac4816542974ce80
+- 03_estado_continuidad.md: 28cee684fea3b649bbdcec99565955076177593b
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: 783c65c8dc30503776bcc3f528aa68614fcf4ceb
+Consultas web de este turno:
+- «site:tv.violet-evergarden.jp/story Violet Evergarden episode 1 Leiden Auto Memories Doll»; apertura de https://tv.violet-evergarden.jp/story/?ep=1 confirma transición civil y encuentro con profesión epistolar.
+- «Violet Evergarden episode 1 Violet postal worker wants to be Auto Memory Doll Cattleya Hodgins Not Coming Back episode 2»: https://en.wikipedia.org/wiki/Violet_Evergarden y https://www.imdb.com/title/tt7078180/episodes/ confirman trabajo inicial postal, posterior solicitud de incorporarse al departamento; https://pro.imdb.com/title/tt7900956/ y https://www.tvmaze.com/shows/34013/violet-evergarden/episodeguide confirman título alternativo Never Coming Back y secuencia. Apertura de https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0 falló; título Not Coming Back constaba en consulta anterior, título alternativo verificado en turno actual.
+Coherencia: diálogo original con protagonista; Violet responde como empleada postal, no como Doll, ofrece orientar al cliente; no se adelanta su formación.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior faabe8bff5744ad5f4a8733bac4816542974ce80, blob nuevo 97bb90890009c2a62b1a5d174e1dc204a52a93de, commit b3e75d5d99eb2a13cd957feed9f17d7cf039bf5b; relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior 28cee684fea3b649bbdcec99565955076177593b, blob nuevo 0790fe1ee3aab82504bfc7d66d06a09325cffbeb, commit 9a0eaf2f011e4abad50708b37336ad2262181ceb; relectura comparativa exacta.
+01 inalterado, 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa 783c65c8dc30503776bcc3f528aa68614fcf4ceb; posterior relectura requerida.
+Incidencias: primera consulta de directorios mediante fetch_file falló, recuperada mediante GitHub fetch de directorio y lectura íntegra de archivos. Página de Apple TV inaccesible, se contrastó título alternativo con otras fuentes. Sin fallos de persistencia.
