@@ -269,3 +269,26 @@ GATE A: APROBADO.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA previo 9ac68b74729ade365580a653291dea5723134441, SHA nuevo 4e806a0156ce720fa84d58917985f07dbb1cb542, commit 0a713f9bc74a119bfa19a711f9d7a5b1630dbd70; relectura exacta.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA previo f7690154c40908d1a9a806728dac6e794df8bbba, SHA nuevo 32760a548ba8fa76f9be10a80159a8f60c20e161, commit f2810d86de9396fd27fd839f0f090ba053061f6f; relectura exacta.
 Prompt intacto, modificaciones no aplican. Escena y estado VERIFICADOS. Auditoría previa 485f9b601222992e75e76a6e3888466e3c5689fd; relectura posterior requerida. Sin incidencias.
+
+
+## Turno 11 — 2026-12-22 (Chile)
+Campaña: campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden; T1E1.
+### GATE A
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88. Directorios enumerados; normativa, archivos y continuidad recuperados; sin documento de origen.
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: 4e806a0156ce720fa84d58917985f07dbb1cb542
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: 32760a548ba8fa76f9be10a80159a8f60c20e161
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: 5da7125043479cc1c08f83a89e3a87251e1001a6
+Búsquedas nuevas: «Violet Evergarden Gilbert Bougainvillea Claudia Hodgins official character Kyoto Animation military guardian Violet episode one»; apertura https://tv.violet-evergarden.jp/character/ confirma vínculo de tutela de Hodgins por encargo de Gilbert y su amistad militar. https://en.wikipedia.org/wiki/Violet_Evergarden confirma nombre completo. «Violet Evergarden episode 2 Not Coming Back Apple TV»; https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0?l=es&showId=umc.cmc.6bdplgvm5joh2yzm9w6ujooqe confirma título y aprendizaje.
+Coherencia: nombre de Gilbert ya comunicado; Hodgins conserva responsabilidad protectora y rechaza condiciones personales hacia Violet, que tampoco acepta. No se acuerda investigación ni fecha. Elementos de conversación originales.
+GATE A: APROBADO.
+### GATE B
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA previo 4e806a0156ce720fa84d58917985f07dbb1cb542, SHA nuevo 0bc0deff6564bfd95bc8fe06210cf62f5baf96ce, commit 32c7c4ccc2434b08e27678eee6a6e98076156ff6; relectura exacta.
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA previo 32760a548ba8fa76f9be10a80159a8f60c20e161, SHA nuevo e1338bba9083cdc908dadc704b831edc0eaea666, commit a905f9a0ee617695b1abd8062c8bb08e3f5752b9; relectura exacta.
+Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Auditoría previa 5da7125043479cc1c08f83a89e3a87251e1001a6; relectura posterior requerida. Sin incidencias.
