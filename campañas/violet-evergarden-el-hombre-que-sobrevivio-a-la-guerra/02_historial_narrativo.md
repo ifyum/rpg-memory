@@ -907,3 +907,44 @@ Elena sonrió mientras Angélica ordenaba que sirvieran el almuerzo.
 - **Temporada 1, episodio 2.** Violet comienza su aprendizaje como Auto Memory Doll bajo la orientación de Cattleya.
 - **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
 - **Trama original:** primer encuentro de Ifyum con Cattleya por iniciativa de Angélica. La investigación de los cargamentos queda en segundo plano.
+
+
+---
+
+### Capítulo III — El almuerzo
+
+*Residencia de los padres de Ifyum, Leiden. Domingo.*
+
+**Ifyum:** —Cortejar a una joven llamada Violet Evergarden, de una oficina de correos.
+
+Cattleya, que estaba a punto de beber de su copa, se detuvo.
+
+**Cattleya:** —¿Violet? ¡Pero si acaba de incorporarse a nuestro departamento! Es todavía una adolescente y está intentando encontrar su lugar después de la guerra.
+
+**Angélica:** —¿Una adolescente, Ifyum?
+
+Elena dejó escapar un suspiro y continuó sirviéndose el almuerzo.
+
+**Cattleya:** —En fin, parece que Leiden es más pequeña de lo que pensaba.
+
+Manuel entró en el comedor, se sentó junto a su esposa y saludó a la invitada.
+
+**Manuel:** —¿Ya le habéis hablado de la recepción del sábado?
+
+**Angélica:** —Todavía no. Hemos reservado un salón para reunir fondos destinados al dispensario de Elena. Habrá música, baile y bastantes invitados.
+
+**Elena:** —Y, por una vez, padre ha prometido que no hablará de barcos durante toda la velada.
+
+**Manuel:** —No recuerdo haber hecho semejante promesa.
+
+Cattleya rio.
+
+**Cattleya:** —También asistiré. Su madre me ha encargado las invitaciones. Espero que esta vez no tenga que enviarle una carta formal para conseguir que venga, señor Hicaruz.
+
+Angélica, satisfecha, dejó una invitación sobre la mesa, junto al plato de su hijo.
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 2.** Violet continúa aprendiendo el oficio de Doll con Cattleya y sus compañeras.
+- **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*. Violet se prepara para su formación.
+- **Trama original:** la familia organiza una recepción benéfica para el dispensario de Elena; Cattleya asistirá.
