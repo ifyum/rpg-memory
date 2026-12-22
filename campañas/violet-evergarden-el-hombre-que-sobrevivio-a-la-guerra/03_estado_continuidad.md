@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 4. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 5. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano. En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -40,5 +40,11 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 
 ## Novedades turno 4
 - Jugador dispone dejar asuntos de Adrian y contratos a sus abogados; informan que se ocuparán, no adjudicar responsabilidad.
-- Regreso a Leiden y visita a CH para agradecer ayuda, Benedict recibe noticia de Adrian vivo, presenta a Violet Evergarden. Primer encuentro personal, saludo y breve conversación. Ifyum reconoce la prótesis al estrechar mano, sin saber componentes ni origen. Violet pregunta qué permitió hallarlo, luego qué sucede si no llega ninguna carta; espera contestación. No habló de Gilbert ni reveló sus antecedentes. 
+- Regreso a Leiden y visita a CH para agradecer ayuda, Benedict recibe noticia de Adrian vivo, presenta a Violet Evergarden. Primer encuentro personal, saludo y breve conversación. Ifyum reconoce la prótesis al estrechar mano, sin saber componentes ni origen. Violet preguntó qué permitió hallarlo, luego qué sucede si no llega ninguna carta; Ifyum ya respondió. No habló de Gilbert ni reveló sus antecedentes. 
 - El jugador desea interactuar con el elenco canónico de forma natural, sin que subtramas originales desplacen la historia. Esta orientación no cambia el canon ni constituye compromiso interpersonal.
+
+
+## Novedades turno 5
+- Ifyum explicó que sin la carta Clara jamás habría acudido a él, no habría investigado y no se habría producido el reencuentro. Violet interpreta la carta como motivo para iniciar la búsqueda.
+- Ifyum preguntó si Violet era una Doll. Ella aclaró que trabaja en clasificación y reparto de correspondencia bajo Hodgins, no como escritora de cartas; ofreció acompañarlo al departamento de Dolls si quiere contratar sus servicios. Espera respuesta. No se establece contratación ni compromiso.
+- Misma mañana y ubicación, T1E1; no hubo avance de episodio ni cambio del canon. Los asuntos legales siguen delegados y las obligaciones familiares pendientes.
