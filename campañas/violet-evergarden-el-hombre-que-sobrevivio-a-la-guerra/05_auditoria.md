@@ -338,3 +338,23 @@ GATE A: APROBADO.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: blob previo 1325ff92f57d9ceb8606b3837aa661bb41607122, nuevo d6d39310fd3b33f57a1afe2edae31610133409ec, commit 5e7f47b9b59376104af9cddb2f66ed8e77164102; relectura exacta.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: blob previo be2199a2fe1ec367d6ae4b67dc707ce1595ff284, nuevo 79673976537cc734241911dd4a6aaa472b82310a, commit aee9ffacb584dc1e95c19c5e15ab967b75649218; relectura exacta.
 Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Auditoría previa 2993b70e6c0fdfce55acc3ac89b488f634e5e675; relectura posterior requerida. Sin incidencias.
+
+
+## Turno 14 — 2026-12-22 (Chile)
+- Consulta de índice, fuentes normativas y archivos de campaña antes de narrar. Versiones consultadas:
+  - fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+  - fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+  - fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+  - fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+  - fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: d6d39310fd3b33f57a1afe2edae31610133409ec
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: 79673976537cc734241911dd4a6aaa472b82310a
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: 4668beb7cdea5f3354d95f5f3fbdc4f184a485cd
+- Verificación de canon: https://tv.violet-evergarden.jp/character/ (Cattleya, Doll experimentada y formadora); https://pro.imdb.com/title/tt7900956/ (episodio 2); https://en.wikipedia.org/wiki/Violet_Evergarden (resúmenes y título episodio 3). La URL oficial del episodio 2 no respondió, se recurrió a fuentes adicionales. Imagen de referencia del anime: https://ameblo.jp/moody0523/entry-12352117059.html (captura, no alojamiento oficial).
+- Decisiones: acelerar el ritmo, resumir reunión sin acuerdo, pasar al domingo y comenzar T1E2; encuentro original con Cattleya por motivo familiar coherente, sin alterar relaciones centrales.
+- Historial y estado actualizados y verificados por lectura íntegra y comparación exacta de contenido y SHA:
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA anterior d6d39310fd3b33f57a1afe2edae31610133409ec; SHA nuevo f410798dee2a342f46a80178486e723510b69186; commit de21d3c2021eb0555187be979f0a27b3dcfdf3b4
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA anterior 79673976537cc734241911dd4a6aaa472b82310a; SHA nuevo 19e61e95a71ec065ded6fb984b56c57f3505c757; commit e83b52468e6d2187d2ffb52e9b46e145d97c847a
+- Auditoría anterior: 4668beb7cdea5f3354d95f5f3fbdc4f184a485cd.
