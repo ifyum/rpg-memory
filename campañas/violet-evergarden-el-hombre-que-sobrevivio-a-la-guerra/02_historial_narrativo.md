@@ -481,3 +481,44 @@ No explicó por qué formulaba aquella pregunta. Miró a Ifyum con la misma expr
 - **Temporada 1, episodio 1.** Violet se incorpora a la Compañía Postal CH como trabajadora postal antes de aprender el oficio de Auto Memory Doll.
 - **Siguiente episodio:** 2 — *Not Coming Back*, donde comienza su aprendizaje como escritora de cartas.
 - **Diferencias:** Ifyum conoce personalmente a Violet y deja la investigación comercial en manos de sus abogados. El encuentro es original; la trayectoria de Violet sigue su curso canónico.
+
+
+---
+
+### Capítulo II — Las palabras que no llegan
+
+*Compañía Postal CH, Leiden. Continuación de la conversación.*
+
+Ifyum se encogió ligeramente de hombros.
+
+**Ifyum:** —Si no hubiera llegado ninguna carta, ella no habría acudido a mí y yo no habría investigado nada. Así de sencillo. Nada de esto habría sucedido.
+
+Violet bajó la mirada hacia los sobres que tenía entre las manos.
+
+**Violet:** —Comprendo. La carta proporcionó el motivo para iniciar la búsqueda.
+
+No hizo ningún comentario acerca de la alegría de los hermanos al reencontrarse. Parecía estar considerando las consecuencias de que una carta no llegara jamás a su destino.
+
+Ifyum observó el uniforme de la muchacha y los compartimentos llenos de correspondencia.
+
+**Ifyum:** —Mmm… ¿Eres una Doll?
+
+**Violet:** —No, señor Hicaruz. El presidente Hodgins me ha asignado labores de clasificación y reparto de correspondencia.
+
+Desde el piso superior llegaba el sonido irregular de varias máquinas de escribir. Violet dirigió brevemente la vista hacia la escalera.
+
+**Violet:** —Las Auto Memory Dolls trabajan arriba. Pueden redactar cartas en nombre de los clientes.
+
+Volvió a colocar un sobre en su compartimento con movimientos precisos, aunque algo rígidos.
+
+**Violet:** —¿Deseaba contratar los servicios de una de ellas, señor? Si es así, puedo acompañarlo.
+
+Dejó ordenado el pequeño montón de cartas que tenía pendiente antes de esperar su respuesta.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet todavía trabaja como empleada postal; no ha iniciado su formación como Doll.
+- **Próximo episodio:** 2 — *Not Coming Back* (también traducido como *Never Coming Back*). Comenzará a descubrir las dificultades de escribir en nombre de otras personas.
+- **Diferencias:** Violet conoce la conclusión de Ifyum sobre la importancia de la carta de Adrian. Su trayectoria canónica todavía no cambia.
