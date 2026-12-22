@@ -315,3 +315,26 @@ GATE A: APROBADO.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA previo 0bc0deff6564bfd95bc8fe06210cf62f5baf96ce, nuevo 1325ff92f57d9ceb8606b3837aa661bb41607122, commit 1d688b333eabf9fc9797921179cd14c9c613100a; relectura exacta.
 - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA previo e1338bba9083cdc908dadc704b831edc0eaea666, nuevo be2199a2fe1ec367d6ae4b67dc707ce1595ff284, commit 0075ac8c89b53b124e4058d575519e92449793ef; relectura exacta.
 Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Auditoría previa 2e193aedf1f46ef9cc7a3234e2fab220a0623a1a; relectura posterior requerida. Sin incidencias.
+
+
+## Turno 13 — 2026-12-22 (Chile)
+Campaña: campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Día siguiente al viaje, residencia Hicaruz, Leiden; T1E1.
+### GATE A
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88. Directorios enumerados; normativa, prompt, modificaciones, continuidad e historial recuperados; sin documento de origen.
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: 1325ff92f57d9ceb8606b3837aa661bb41607122
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: be2199a2fe1ec367d6ae4b67dc707ce1595ff284
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: 2993b70e6c0fdfce55acc3ac89b488f634e5e675
+Búsqueda nueva «Violet Evergarden anime episode 1 Violet Gilbert Hodgins official character caring for Violet Kyoto Animation»; apertura https://tv.violet-evergarden.jp/character/ confirma dificultad inicial de Violet para comprender emociones, responsabilidad de Hodgins por encargo de Gilbert. Rechazo anterior es original de la campaña, no cita ni acontecimiento del anime.
+Coherencia: el jugador decide no ayudar a buscar a Gilbert y oponerse a facilitar información mediante sus empresas; no se establece control omnisciente de información ni acciones externas. Trama de Adrian mantiene curso; Voss ya estaba pendiente y la nueva solicitud de reunión es original. No se obliga a Ifyum a colaborar ni se modifica personalidad.
+GATE A: APROBADO.
+### GATE B
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: blob previo 1325ff92f57d9ceb8606b3837aa661bb41607122, nuevo d6d39310fd3b33f57a1afe2edae31610133409ec, commit 5e7f47b9b59376104af9cddb2f66ed8e77164102; relectura exacta.
+- campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: blob previo be2199a2fe1ec367d6ae4b67dc707ce1595ff284, nuevo 79673976537cc734241911dd4a6aaa472b82310a, commit aee9ffacb584dc1e95c19c5e15ab967b75649218; relectura exacta.
+Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Auditoría previa 2993b70e6c0fdfce55acc3ac89b488f634e5e675; relectura posterior requerida. Sin incidencias.
