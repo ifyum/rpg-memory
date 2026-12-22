@@ -76,3 +76,30 @@ GATE A: APROBADO.
 - 01 inalterado. 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa 49f6b7321b46d1dd42df9a67f673640114794731; actualización se verifica después.
 Incidencias: ninguna de persistencia.
+
+
+## Turno 4 — 2026-12-22 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: mañana siguiente, regreso a Leiden y visita a CH; T1E1.
+### GATE A
+Normativa recuperada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88. Carpeta enumerada y prompt original, historial, continuidad, modificaciones y auditoría leídos:
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: e91671c3c5bfc34ddebce9176f7f17c95704fab8
+- 03_estado_continuidad.md: b95e55d8bd30c8022b63ad7c66fd29e4be98c876
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: 9035f604982a49e7c04995b8f51667666135721b
+Sin documento histórico 00; sin modificaciones nuevas autorizadas.
+Investigación web: sinopsis oficial episodio 1 (https://tv.violet-evergarden.jp/story/?ep=1) confirma traslado de Violet a Leiden y nueva profesión; transcripción de episodio 1 (https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e01&tv-show=violet-evergarden-2018) corrobora trabajo inicial postal con Benedict; Apple TV (https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0) corrobora título y premisa del episodio 2. Búsqueda visual de Violet con uniforme postal del episodio 1 realizada; referencia visual del anime no necesariamente correspondiente a la escena original.
+Coherencia: Ifyum delega asuntos de Adrian a abogados sin anulación inmediata y se encuentra con Violet por medio de Benedict. Encuentro y diálogo originales; trayectoria laboral de Violet conservada. Fecha absoluta interna no establecida.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior e91671c3c5bfc34ddebce9176f7f17c95704fab8, blob nuevo faabe8bff5744ad5f4a8733bac4816542974ce80, commit 821ca45f538347610f2b80131e4da74dcc1c0c5a; relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior b95e55d8bd30c8022b63ad7c66fd29e4be98c876, blob nuevo 28cee684fea3b649bbdcec99565955076177593b, commit 556eb6c5631d1e4f877b53d4a627c57543243af4; relectura comparativa exacta.
+01 inalterado; 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa 9035f604982a49e7c04995b8f51667666135721b; relectura posterior requerida.
+Incidencias: ninguna de persistencia.
