@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 14. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
+Turno 15. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -107,3 +107,9 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - El jugador acepta con «Okey» la reunión con Voss y solicita implícitamente mayor ritmo al indicar que se aburre. La reunión se resume: propuesta de locomotoras presentada, documentación queda para examen de abogados, sin contrato cerrado ni culpabilidad establecida.
 - Salto de varios días hasta el domingo: Ifyum asiste al almuerzo familiar antes pendiente. Angélica y Elena presentes. Angélica ha contratado correspondencia para familias de veteranos a Cattleya Baudelaire (personaje canónico, Doll experimentada); las presenta. Cattleya muestra trato sociable y humorístico; pregunta a Ifyum qué hace fuera del trabajo. Sin vínculo romántico ni compromiso atribuido al jugador.
 - T1E2 en ejecución, sin alterar los acontecimientos centrales; Violet empieza su aprendizaje bajo Cattleya. Investigación original de cargamentos en segundo plano. Se prioriza interacción con elenco canónico y avance por transiciones en vez de conversaciones repetitivas.
+
+
+## Novedades turno 15
+- Durante el almuerzo, Ifyum manifestó que pretendía cortejar a Violet. Cattleya reconoce el nombre y señala que es adolescente, recién incorporada al departamento de Dolls. Angélica muestra sorpresa; no se concierta cita ni se facilita contacto romántico. No se presume que Cattleya conozca los detalles del rechazo previo.
+- Manuel se incorpora al almuerzo. Angélica y Elena organizan recepción benéfica el sábado siguiente para el dispensario de Elena, con música y baile. Cattleya gestiona invitaciones y asistirá; Angélica entrega una invitación al protagonista. Ifyum no ha aceptado asistir todavía.
+- Domingo, T1E2 en curso; sin cambio central de canon ni avance de las investigaciones.
