@@ -775,3 +775,36 @@ Hodgins guardó silencio unos instantes. La joven acababa de formular una petici
 - **Temporada 1, episodio 1.** Violet continúa trabajando en la compañía postal.
 - **Próximo episodio:** 2 — *Not Coming Back*; comenzará a aprender el oficio de Auto Memory Doll.
 - **Diferencias:** Violet solicita recibir noticias sobre posibles errores en otros expedientes de defunción. No se ha concertado ninguna cena ni contratación.
+
+
+---
+
+### Capítulo II — El precio de una respuesta
+
+*Compañía Postal CH, Leiden.*
+
+**Ifyum:** —Hagamos un trato. Tú me concedes unas citas y yo haré que mis abogados investiguen a ese tal mayor. Solo dame su nombre completo.
+
+Hodgins, que hasta entonces había conservado un tono cordial, se puso serio.
+
+**Hodgins:** —Señor Hicaruz, el mayor se llama Gilbert Bougainvillea. Ya se lo mencioné antes. Es un amigo mío, además del antiguo superior de Violet.
+
+Violet miró alternativamente a los dos hombres.
+
+**Violet:** —No deseo aceptar ese trato, señor Hicaruz. Mi petición era que nos comunicara cualquier información que pudiera encontrar.
+
+**Hodgins:** —Si tiene medios para ayudar a localizar a Gilbert, estaría dispuesto a hablar con sus abogados. Pero no a cambio de citas con Violet.
+
+El presidente recogió la tarjeta comercial del mostrador y se la ofreció a Ifyum.
+
+**Hodgins:** —Tengo mis propios motivos para querer saber qué ocurrió con él. Si su ofrecimiento de investigar sigue en pie, podemos hablar de ello como dos antiguos militares.
+
+Violet retomó las cartas que tenía pendientes. La sola mención de Gilbert seguía ocupando su atención, pero no había aceptado ninguna condición.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet continúa su adaptación a la vida civil.
+- **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como Auto Memory Doll.
+- **Diferencias:** Hodgins está dispuesto a conversar con los abogados de Ifyum sobre Gilbert, sin condiciones personales para Violet. No se ha iniciado la investigación ni concertado ninguna cita.
