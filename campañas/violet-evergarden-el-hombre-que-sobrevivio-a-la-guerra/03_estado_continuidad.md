@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 15. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
+Turno 16. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -113,3 +113,9 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Durante el almuerzo, Ifyum manifestó que pretendía cortejar a Violet. Cattleya reconoce el nombre y señala que es adolescente, recién incorporada al departamento de Dolls. Angélica muestra sorpresa; no se concierta cita ni se facilita contacto romántico. No se presume que Cattleya conozca los detalles del rechazo previo.
 - Manuel se incorpora al almuerzo. Angélica y Elena organizan recepción benéfica el sábado siguiente para el dispensario de Elena, con música y baile. Cattleya gestiona invitaciones y asistirá; Angélica entrega una invitación al protagonista. Ifyum no ha aceptado asistir todavía.
 - Domingo, T1E2 en curso; sin cambio central de canon ni avance de las investigaciones.
+
+
+## Novedades turno 16
+- Ifyum desconocía la edad de Violet hasta que Cattleya le informa de que ronda los catorce años, estimación y no cifra exacta; se sorprende por su condición de veterana. La familia entiende que ignoraba este dato. No se atribuye a Ifyum conocimiento previo ni se decide su respuesta emocional.
+- Elena reitera su invitación a la recepción del sábado. Continúa pendiente la respuesta de Ifyum.
+- El jugador pide recibir avisos de información canónica relevante que desconoce, especialmente edades, relaciones, circunstancias y normas del mundo que afecten sus decisiones. Registrar en modificaciones. T1E2, mismo domingo.
