@@ -425,3 +425,25 @@ Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Aud
   - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA anterior 096208005868ce8204c7696d2b7cdaefebc7eaa4; SHA nuevo e76a2629d900e3f90f230964b8c7ff04d4a10104; commit 6236f0f80f28cedddfe9c884a2e5d0ed6915254f
   - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA anterior e1bf4cdbcd81b1efd66d67cc8f1d902f30d7ecbe; SHA nuevo c1a8df4253a229374d1a234b80e3f5e2e5873f63; commit 635a3d8902f7b5d7ca00427571e10fd0ef20dd48
 - Modificaciones: no aplica. Persistencia VERIFICADA; auditoría previa c48bb271ebd1a7fad21719cf93ebef2b6e2a99e6.
+
+
+## Turno 18 — 2026-12-22 (Chile)
+- Domingo, residencia familiar Hicaruz, T1E2. Directorios fuentes/ y campaña enumerados; índice consultado; no existe archivo 00.
+- Versiones recuperadas:
+  - fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+  - fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+  - fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+  - fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+  - fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+  - campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: e76a2629d900e3f90f230964b8c7ff04d4a10104
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: c1a8df4253a229374d1a234b80e3f5e2e5873f63
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: b6bbf1a59dc27f6bd882a16ad7473b139e864352
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: 433869a5b0c52b951a23c951ffa19d0a0d3a3a24
+- Búsqueda «Violet Evergarden official character Claudia Hodgins Cattleya Baudelaire Gilbert entrusted Violet Kyoto Animation understanding love». https://tv.violet-evergarden.jp/character/ (página oficial abierta: Violet participó de niña en la guerra; Hodgins la cuida por encargo de Gilbert; Cattleya dirige a las Dolls jóvenes); https://www.crunchyroll.com/news/features/2017/7/8/a-look-at-the-world-premiere-of-the-lovely-violet-evergarden (reseña del estreno, transición civil y vínculo con Gilbert). No se afirma ley matrimonial ni que el canon incluya a Ifyum.
+- Coherencia: Ifyum confirma experiencia de vals y pregunta por motivos; Cattleya explica los propios, no revela información reservada. GATE A APROBADO.
+- Escrituras verificadas por relectura:
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: anterior e76a2629d900e3f90f230964b8c7ff04d4a10104; nuevo acf985076a9dc5503875d12a6ffa523e95115a5a; commit 1a92cedf3ae5723b2b5b8a48f60c6a6d882ef266
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: anterior c1a8df4253a229374d1a234b80e3f5e2e5873f63; nuevo 7383cc80234f254e280d451c75bbe22f83addb80; commit ba2f28ce5d62a8eaf0440d07a5936e21d2fceebe
+- Modificaciones no aplica. Persistencia VERIFICADA. Auditoría previa 433869a5b0c52b951a23c951ffa19d0a0d3a3a24.
