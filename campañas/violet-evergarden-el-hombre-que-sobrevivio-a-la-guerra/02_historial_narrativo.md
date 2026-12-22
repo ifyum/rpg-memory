@@ -522,3 +522,48 @@ Dejó ordenado el pequeño montón de cartas que tenía pendiente antes de esper
 - **Temporada 1, episodio 1.** Violet todavía trabaja como empleada postal; no ha iniciado su formación como Doll.
 - **Próximo episodio:** 2 — *Not Coming Back* (también traducido como *Never Coming Back*). Comenzará a descubrir las dificultades de escribir en nombre de otras personas.
 - **Diferencias:** Violet conoce la conclusión de Ifyum sobre la importancia de la carta de Adrian. Su trayectoria canónica todavía no cambia.
+
+
+---
+
+### Capítulo II — Una oferta inesperada
+
+*Compañía Postal CH, Leiden.*
+
+**Ifyum:** —No, en realidad quería preguntarte si te interesaría trabajar para mí.
+
+Violet dejó de ordenar la correspondencia.
+
+**Violet:** —¿Trabajar para usted, señor Hicaruz?
+
+**Ifyum:** —Así es. Te pregunté si eras una Doll por tu forma de hablar, tan fría y precisa. Y, al estrecharte la mano, noté que no era una mano natural. Por un momento casi parecías una muñeca de verdad.
+
+Violet miró sus manos enguantadas. Flexionó los dedos de una de ellas y se los mostró sin aparente incomodidad.
+
+**Violet:** —Son prótesis mecánicas. Perdí ambos brazos durante la guerra.
+
+**Ifyum:** —Ya veo. Yo también serví en el ejército. El hombre al que encontré era un conocido de aquella época.
+
+Al escuchar aquello, Violet enderezó la espalda casi por reflejo.
+
+**Violet:** —¿Usted también es un veterano?
+
+**Ifyum:** —Sí. Ahora me dedico nuevamente a mis empresas y a la ingeniería.
+
+Violet asimiló la información. La ocupación civil del hombre que tenía enfrente le resultaba comprensible, pero no entendía aún el motivo por el que deseaba contratarla.
+
+**Violet:** —Señor Hicaruz, el presidente Hodgins me ha encomendado trabajar en esta compañía. Todavía no he terminado de aprender mis funciones.
+
+Hizo una breve pausa.
+
+**Violet:** —Sin embargo, no comprendo cuál sería mi cometido trabajando para usted. ¿Qué clase de trabajo desea ofrecerme?
+
+Su voz conservaba la misma formalidad del saludo inicial. No había aceptado ni rechazado la propuesta: esperaba conocer en qué consistía.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet sigue trabajando en CH como empleada postal bajo la dirección de Hodgins.
+- **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como escritora de cartas.
+- **Diferencias:** Ifyum le ha ofrecido empleo y ambos saben que el otro sirvió durante la Gran Guerra. La propuesta todavía no ha sido aceptada y no se han fijado las funciones.
