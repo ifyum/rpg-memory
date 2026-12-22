@@ -732,3 +732,46 @@ Esta vez, Hodgins no intervino inmediatamente. Sabía que aquella pregunta no se
 - **Temporada 1, episodio 1.** Violet continúa su adaptación a la vida civil.
 - **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como escritora de cartas.
 - **Diferencias:** Violet y Hodgins conocen ahora el caso de Adrian y las sospechas sobre los suministros militares. No se ha acordado una contratación.
+
+
+---
+
+### Capítulo II — Una posibilidad
+
+*Compañía Postal CH, Leiden.*
+
+**Ifyum:** —Es posible. En el caso de mi amigo, parece que lo hicieron para cometer un fraude. No puedo asegurar que sea el caso de los demás, pero es una posibilidad.
+
+Violet permaneció pensativa.
+
+**Violet:** —Comprendo. Entonces, una notificación de defunción no siempre constituye una prueba concluyente.
+
+**Hodgins:** —Cada caso es diferente, Violet. No conviene sacar conclusiones precipitadas.
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Ya que no queréis ser mi guardaespaldas, ¿puedo invitarte a cenar?
+
+**Violet:** —Le agradezco la invitación, señor Hicaruz, pero debo continuar con mis obligaciones aquí.
+
+Hodgins alzó ligeramente las cejas.
+
+**Hodgins:** —Si desea conocer mejor nuestra compañía, algún día podemos almorzar todos juntos. Benedict conoce varios establecimientos cerca del puerto.
+
+Violet inclinó la cabeza con cortesía. Sin embargo, antes de regresar a su trabajo, volvió a dirigirse a Ifyum.
+
+**Violet:** —Si sus abogados descubren que existen otros expedientes de defunción incorrectos, ¿podría comunicárselo al presidente Hodgins?
+
+**Hodgins:** —Violet…
+
+**Violet:** —No le estoy solicitando que investigue al mayor. Únicamente que nos informe si encuentra nuevos casos.
+
+Hodgins guardó silencio unos instantes. La joven acababa de formular una petición por iniciativa propia, sin haber recibido instrucción alguna.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet continúa trabajando en la compañía postal.
+- **Próximo episodio:** 2 — *Not Coming Back*; comenzará a aprender el oficio de Auto Memory Doll.
+- **Diferencias:** Violet solicita recibir noticias sobre posibles errores en otros expedientes de defunción. No se ha concertado ninguna cena ni contratación.
