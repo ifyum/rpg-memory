@@ -160,3 +160,32 @@ GATE A: APROBADO.
 01 inalterado; 04 no aplica (confirmación de antecedente y acción narrativa).
 Persistencia: VERIFICADO. Auditoría previa e5359b86103d8fdf5537c20879029d0da585f74c; posterior relectura requerida.
 Incidencias: ninguna.
+
+
+## Turno 7 — 2026-12-22 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden; T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88; carpeta enumerada, sin 00_documento_origen.md.
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: 0e90bf6e33393f3ca15ee6efcb8189f1465f9a67
+- 03_estado_continuidad.md: 2c531ca6037ba21ccdf1b0f5bba3b0267fd6a33c
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: 073ea7fc255803cc8e50802acd53cb64d3dfe8be
+Búsquedas web nuevas:
+- «Violet Evergarden episode 1 Hodgins wants Violet peaceful life no longer weapon former soldier postal worker Kyoto Animation»: https://www.crunchyroll.com/news/features/2017/7/8/a-look-at-the-world-premiere-of-the-lovely-violet-evergarden confirma que Hodgins procura que Violet tenga una vida pacífica y le asigna trabajo postal; https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e01&tv-show=violet-evergarden-2018 confirma su mentalidad militar inicial.
+- Apertura https://tv.violet-evergarden.jp/story/?ep=1, sinopsis oficial confirma transición de la guerra a la vida civil, prótesis y contexto de Hodgins.
+- «Violet Evergarden episode 2 Not Coming Back Apple TV Violet ghostwriter»: https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0?l=es&showId=umc.cmc.6bdplgvm5joh2yzm9w6ujooqe confirma título y premisa.
+Coherencia: oferta de empleo de guardia personal solicitada por el jugador; Violet conserva personalidad formal y militar, Hodgins actúa en consonancia con su preocupación por su transición a otro oficio. Encuentro y propuesta de recomendar un veterano adulto originales. No se establece contrato ni compromiso, ni cambio central del canon.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior 0e90bf6e33393f3ca15ee6efcb8189f1465f9a67, blob nuevo d62d0bb067764e741cca543ef12abe204cca8963, commit 47bef4fbeb0fe268d71aaae6d5524ed1bf6f0f6d; relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior 2c531ca6037ba21ccdf1b0f5bba3b0267fd6a33c, blob nuevo 69d946882f1d00704f2753bbff984321038ebee9, commit 8e3687a79288e4d5a84d3b7eb0e0ecb73020d18e; relectura comparativa exacta.
+01 inalterado; 04 no aplica.
+Persistencia: VERIFICADO. Auditoría previa 073ea7fc255803cc8e50802acd53cb64d3dfe8be; posterior relectura requerida.
+Incidencias: ninguna.
