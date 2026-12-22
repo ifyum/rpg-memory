@@ -567,3 +567,62 @@ Su voz conservaba la misma formalidad del saludo inicial. No había aceptado ni 
 - **Temporada 1, episodio 1.** Violet sigue trabajando en CH como empleada postal bajo la dirección de Hodgins.
 - **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como escritora de cartas.
 - **Diferencias:** Ifyum le ha ofrecido empleo y ambos saben que el otro sirvió durante la Gran Guerra. La propuesta todavía no ha sido aceptada y no se han fijado las funciones.
+
+
+---
+
+### Capítulo II — El oficio de proteger
+
+*Compañía Postal CH, Leiden.*
+
+**Ifyum:** —Mi guardia personal. Necesito una persona de confianza, capaz de cuidarme.
+
+Ifyum llevaba apenas unos minutos conversando con Violet, pero su experiencia militar le permitía reconocer ciertos rasgos. La muchacha mantenía una postura disciplinada, respondía con precisión y analizaba cada pregunta antes de contestar. Incluso con sus prótesis, transmitía la seguridad de alguien acostumbrado a desenvolverse bajo presión.
+
+**Ifyum:** —Por tu manera de hablar y de comportarte, diría que tienes una excelente preparación militar.
+
+**Violet:** —Es correcto, señor Hicaruz. Recibí instrucción militar durante la guerra.
+
+Por primera vez desde que habían comenzado a conversar, la propuesta parecía referirse a algo que Violet comprendía con claridad.
+
+**Violet:** —Sin embargo, usted apenas me conoce. ¿Cómo ha determinado que soy una persona de confianza?
+
+**Ifyum:** —La confianza se demuestra con el tiempo. En cuanto a tu capacidad, reconozco la disciplina cuando la veo.
+
+En aquel momento se abrió la puerta de la compañía. Un hombre de cabello rojizo, vestido con un traje de color claro, entró con unos documentos bajo el brazo.
+
+**Hodgins:** —Buenos días, Violet. ¿Tenemos visita?
+
+**Violet:** —Sí, presidente. El señor Ifyum Hicaruz me está ofreciendo trabajo como guardia personal.
+
+Hodgins interrumpió el movimiento con el que iba a quitarse el abrigo. Miró a Ifyum y luego a Violet.
+
+**Hodgins:** —Vaya. No esperaba encontrar una entrevista de trabajo al regresar.
+
+Extendió la mano hacia el aristócrata.
+
+**Hodgins:** —Claudia Hodgins, presidente de esta compañía.
+
+**Ifyum:** —Ifyum Hicaruz. Mucho gusto.
+
+**Hodgins:** —Igualmente. No pongo en duda que Violet tenga capacidad para muchas cosas, señor Hicaruz. Pero acaba de regresar de la guerra y me gustaría que tuviera la oportunidad de aprender un oficio diferente.
+
+**Violet:** —Presidente, ¿considera que no soy apta para ese trabajo?
+
+Hodgins dejó los documentos sobre el mostrador.
+
+**Hodgins:** —No, Violet. No se trata de eso.
+
+Su voz se suavizó antes de dirigirse nuevamente al visitante.
+
+**Hodgins:** —Si necesita protección personal, conozco a varios veteranos adultos que buscan empleo. Podría presentarle a alguno. Dígame, ¿existe algún peligro concreto que le preocupe o simplemente busca a alguien que lo acompañe habitualmente?
+
+Violet escuchó con atención. Para ella, las razones por las que Hodgins prefería verla clasificando cartas antes que desempeñando una labor semejante a las de su antigua vida todavía no resultaban evidentes.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Hodgins procura que Violet se adapte a la vida civil.
+- **Próximo episodio:** 2 — *Not Coming Back*. Violet se iniciará en el oficio de escritora de cartas.
+- **Diferencias:** Ifyum ha planteado qué empleo deseaba ofrecer y ha conocido personalmente a Claudia Hodgins. Violet no ha aceptado el puesto; Hodgins propone recomendarle a un veterano adulto.
