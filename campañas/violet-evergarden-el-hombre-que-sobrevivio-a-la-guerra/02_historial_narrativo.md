@@ -677,3 +677,58 @@ Recuperó su sonrisa y le tendió la tarjeta.
 - **Temporada 1, episodio 1.** Hodgins cuida de Violet por petición de Gilbert; su relación es de tutela y afecto protector.
 - **Próximo episodio:** 2 — *Not Coming Back*. Violet empezará a aprender el trabajo de las Dolls.
 - **Diferencias:** Ifyum conoce ahora la razón por la que Hodgins se ocupa de Violet y el nombre de su antiguo superior, Gilbert Bougainvillea. No se ha acordado el empleo de guardia personal.
+
+
+---
+
+### Capítulo II — Los que no regresaron
+
+*Compañía Postal CH, Leiden. Turno 9.*
+
+**Ifyum:** —Sí. Todo comenzó cuando la hermana de un antiguo compañero del ejército, Adrian Weiss, me hizo llegar una carta. Las autoridades lo habían declarado muerto hacía meses, pero ella acababa de recibir correspondencia suya.
+
+Hodgins dejó la tarjeta comercial sobre el mostrador.
+
+**Ifyum:** —También descubrió que alguien había firmado un recibo utilizando el nombre de su hermano después de que lo declararan fallecido. Un hombre intentaba convencerla de que entregara la carta original y dejara de investigar.
+
+**Violet:** —Pero usted encontró al señor Weiss con vida.
+
+**Ifyum:** —Exactamente. Y entonces descubrimos que había irregularidades en los cargamentos militares. Material ferroviario y suministros sanitarios que figuraban como entregados, pero que nunca llegaron a sus destinatarios. Algunas de mis empresas participaron en aquellos envíos.
+
+La expresión de Hodgins se volvió seria.
+
+**Ifyum:** —A Adrian le ofrecieron corregir su expediente a cambio de que firmara una declaración avalando el inventario. Mis abogados se encargarán de esclarecer todo eso. De momento, no sé hasta dónde llega el asunto, pero ya me he visto involucrado. Por eso busco a alguien de confianza que pueda protegerme.
+
+Hodgins asintió lentamente.
+
+**Hodgins:** —Entiendo. En ese caso, mi ofrecimiento de recomendarle a un veterano sigue en pie.
+
+**Ifyum:** —Y, además, me ha cautivado tu belleza.
+
+Violet lo miró con la misma expresión imperturbable.
+
+**Violet:** —No comprendo qué relación tiene mi apariencia con las funciones de una guardia personal, señor Hicaruz.
+
+**Hodgins:** —Violet es muy joven y está bajo mi cuidado. Preferiría que mantuviéramos esta conversación en el ámbito profesional.
+
+Violet volvió enseguida al asunto de la carta.
+
+**Violet:** —Señor Hicaruz, ha dicho que la muerte del señor Weiss fue comunicada oficialmente. ¿Las autoridades habían recuperado su cuerpo?
+
+Hodgins dirigió la mirada hacia ella. Comprendía por qué aquel detalle había captado su atención.
+
+**Ifyum:** —No. En su expediente no constaba que hubieran recuperado el cuerpo.
+
+Violet dejó inmóviles sus manos sobre el mostrador.
+
+**Violet:** —Entonces, ¿es posible que otros soldados declarados muertos durante la guerra todavía estén vivos?
+
+Esta vez, Hodgins no intervino inmediatamente. Sabía que aquella pregunta no se refería únicamente a Adrian Weiss.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet continúa su adaptación a la vida civil.
+- **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como escritora de cartas.
+- **Diferencias:** Violet y Hodgins conocen ahora el caso de Adrian y las sospechas sobre los suministros militares. No se ha acordado una contratación.
