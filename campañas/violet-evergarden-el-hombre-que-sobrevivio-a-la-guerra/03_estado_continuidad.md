@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 11. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 12. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -88,3 +88,9 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum propuso investigar al mayor a cambio de citas con Violet. Violet declinó el trato, Hodgins lo rechazó y reiteró el nombre completo de Gilbert Bougainvillea, ya mencionado en turno 8.
 - Hodgins ofreció dialogar con Ifyum y sus abogados si este quiere ayudar sin condiciones personales para Violet. No se ordenó ninguna investigación adicional, no hay citas, pacto ni compromiso. No se dio información sobre el paradero de Gilbert.
 - Misma mañana en CH, T1E1; asuntos legales de Adrian delegados, familia y reunión Voss pendientes.
+
+
+## Novedades turno 12
+- Ifyum insistió en sus condiciones; Violet las rechazó definitivamente y Hodgins dio por terminada la negociación. No se acordaron citas ni investigación adicional.
+- Benedict regresó de su reparto y solicitó ayuda a Violet con la correspondencia del siguiente. Violet reanudó sus labores. Hodgins se despidió de Ifyum; no se decide que Ifyum salga de CH, queda a elección del jugador.
+- Misma mañana en CH, T1E1. Permanecen pendientes los asuntos legales de Adrian, la familia y la reunión Voss.
