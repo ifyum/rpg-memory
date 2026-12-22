@@ -870,3 +870,40 @@ Era el mismo nombre que Adrian había mencionado al hablar de los contratos cues
 - **Temporada 1, episodio 1.** Violet sigue con sus labores en CH; Hodgins conserva autonomía.
 - **Próximo episodio:** 2 — *Not Coming Back*.
 - **Diferencias:** Ifyum ha retirado la posible colaboración de sus empresas para investigar a Gilbert y se opone a facilitar información desde sus propios negocios. No se establece que controle las fuentes de información ajenas ni que haya impedido efectivamente las búsquedas de otras personas.
+
+
+---
+
+### Capítulo III — Una visita inesperada
+
+*Residencia Hicaruz, Leiden.*
+
+**Ifyum:** —Okey.
+
+La reunión con Voss se celebró aquella tarde. El comerciante presentó su propuesta de suministro de locomotoras y dejó la documentación para que fuera examinada por los abogados. No se cerró ningún contrato.
+
+Los días siguientes transcurrieron sin novedades que exigieran la intervención personal de Ifyum.
+
+**Domingo — Residencia de los padres de Ifyum.**
+
+Angélica había invitado a su hijo a almorzar. Cuando llegó, encontró a su hermana Elena conversando con una mujer de cabello oscuro junto a la mesa del salón.
+
+**Angélica:** —¡Por fin! Empezaba a pensar que tendría que pedir una cita con tu mayordomo para ver a mi propio hijo.
+
+**Elena:** —Madre, no le des ideas.
+
+La invitada soltó una carcajada. Angélica hizo las presentaciones.
+
+**Angélica:** —Ella es Cattleya Baudelaire, de la Compañía Postal CH. Nos está ayudando con la correspondencia de las familias de veteranos. Cattleya, este es mi hijo, Ifyum.
+
+**Cattleya:** —Mucho gusto. Su madre me ha hablado bastante de usted. Aunque, por lo que veo, es más fácil conseguir una entrevista con un ministro que sentarlo a esta mesa.
+
+Elena sonrió mientras Angélica ordenaba que sirvieran el almuerzo.
+
+**Cattleya:** —Dígame, señor Hicaruz, ¿qué hace un hombre como usted cuando no está trabajando?
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 2.** Violet comienza su aprendizaje como Auto Memory Doll bajo la orientación de Cattleya.
+- **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
+- **Trama original:** primer encuentro de Ifyum con Cattleya por iniciativa de Angélica. La investigación de los cargamentos queda en segundo plano.
