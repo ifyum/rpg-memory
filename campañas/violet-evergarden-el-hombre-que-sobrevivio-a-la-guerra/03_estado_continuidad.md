@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 8. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 9. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -21,7 +21,7 @@ Residencia privada de Leiden con jardín de glicinas, biblioteca, despacho y tal
 Carta de Clara entregada personalmente, copia manuscrita de dos líneas atribuidas a Adrian: «Busca a Hicaruz. Él conocía el inventario antes de que lo corrigieran.» Clara afirma recibir carta escrita hace menos de 15 días; un hombre la presiona para entregar original. Dice que hay recibo firmado en nombre de Adrian hace tres semanas. Oficina de reclamaciones dejó constancia de impugnación con asistencia del abogado; no anuló defunción ni retuvo originales. Ifyum verificó personalmente que Adrian vive. Documentos originales de Clara bajo su custodia.
 
 ## Canon y conocimientos
-Violet ya trabaja en CH inicialmente como empleada postal, ha conocido a Ifyum; Hodgins sigue ocupándose de su transición y ha conocido personalmente a Ifyum. Ifyum conoció a Benedict Blue, Violet y Claudia Hodgins; sabe que Violet perdió ambos brazos durante la guerra y usa prótesis mecánicas, conoce el nombre de Gilbert Bougainvillea como su anterior mayor y amigo de Hodgins, y que este se ocupa de ella por encargo de Gilbert; desconoce lo demás de su pasado y el paradero del mayor. Violet sabe que Ifyum encontró a Adrian siguiendo una carta, no detalles de la investigación. No hubo divergencias centrales de canon. Próximo episodio 2 Not Coming Back; no avanzar todavía. Familia y misterio originales.
+Violet ya trabaja en CH inicialmente como empleada postal, ha conocido a Ifyum; Hodgins sigue ocupándose de su transición y ha conocido personalmente a Ifyum. Ifyum conoció a Benedict Blue, Violet y Claudia Hodgins; sabe que Violet perdió ambos brazos durante la guerra y usa prótesis mecánicas, conoce el nombre de Gilbert Bougainvillea como su anterior mayor y amigo de Hodgins, y que este se ocupa de ella por encargo de Gilbert; desconoce lo demás de su pasado y el paradero del mayor. Violet y Hodgins saben que Ifyum encontró vivo a Adrian siguiendo una carta, que hubo un recibo firmado en su nombre tras su declaración de muerte, que existen sospechas sobre suministros ferroviarios y sanitarios que no llegaron y que se ofreció corregir el expediente a Adrian si avalaba el inventario. Saben que algunas empresas de Ifyum participaron en los suministros y que sus abogados llevan el asunto. No conocen la identidad de los presuntos responsables ni se les han mostrado los documentos. No hubo divergencias centrales de canon. Próximo episodio 2 Not Coming Back; no avanzar todavía. Familia y misterio originales.
 
 ## Pendientes narrativos
 Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos delegada a abogados de Ifyum, documentos pertinentes entregados. Ifyum no se involucra personalmente por ahora. Invitación familiar domingo y cena solicitada por Angélica; asunto comercial Voss esta semana. Elena localizó otra correspondencia desde Rosenbrück en dispensario; envió noticia a residencia Hicaruz. Personajes conservan iniciativas independientes.
@@ -68,3 +68,10 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum preguntó directamente por qué Hodgins desea que Violet trabaje en CH y si estaba enamorado de ella. Hodgins negó rotundamente cualquier interés romántico y aclaró que se ocupa de ella por encargo de su amigo militar, el mayor Gilbert Bougainvillea, y desea que tenga una vida civil.
 - Violet oyó el nombre de su antiguo mayor y preguntó si había novedades; Hodgins dijo que no. No se reveló destino ni paradero de Gilbert. Violet volvió a atender a una clienta.
 - Hodgins ofreció su tarjeta comercial a Ifyum para futuros servicios de correspondencia. Sin contratación ni pacto; oferta de guardia personal no aceptada. Misma mañana, CH, T1E1; asuntos familiares y legales siguen pendientes.
+
+
+## Novedades turno 9
+- Ifyum explicó el caso de Adrian Weiss a Hodgins y Violet, incluidos los indicios documentales y su motivación para buscar protección. Las sospechas siguen sin confirmarse judicialmente; los abogados conservan la investigación delegada.
+- Hodgins mantiene su oferta de recomendar a un veterano adulto. Ifyum añadió un cumplido sobre la apariencia de Violet; ella no lo relacionó con la idoneidad profesional y Hodgins mantuvo límites profesionales y protectores. No se acordó empleo ni relación romántica.
+- Violet preguntó si el cuerpo de Adrian había sido recuperado. Ifyum confirmó que no constaba en el expediente; ella pregunta si otros soldados declarados muertos pueden seguir vivos. Hodgins reconoce la implicación emocional de la pregunta sin revelar información sobre Gilbert. Continuación de T1E1, misma mañana en CH.
+- Invitaciones familiares y reunión comercial Voss siguen pendientes.
