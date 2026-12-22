@@ -131,3 +131,32 @@ GATE A: APROBADO.
 01 inalterado, 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa 783c65c8dc30503776bcc3f528aa68614fcf4ceb; posterior relectura requerida.
 Incidencias: primera consulta de directorios mediante fetch_file falló, recuperada mediante GitHub fetch de directorio y lectura íntegra de archivos. Página de Apple TV inaccesible, se contrastó título alternativo con otras fuentes. Sin fallos de persistencia.
+
+
+## Turno 6 — 2026-12-22 (hora local de Chile)
+Campaña: violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden; T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88; carpeta enumerada, sin 00_documento_origen.md.
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: 97bb90890009c2a62b1a5d174e1dc204a52a93de
+- 03_estado_continuidad.md: 0790fe1ee3aab82504bfc7d66d06a09325cffbeb
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: e5359b86103d8fdf5537c20879029d0da585f74c
+Búsquedas web nuevas:
+- «Violet Evergarden episode 1 Hodgins Violet postal company civilian employment orders major Gilbert prosthetics episode 1 anime»: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e01&tv-show=violet-evergarden-2018 y https://www.imdb.com/title/tt7078180/episodes/ confirman asignación inicial al correo y prótesis; https://www.crunchyroll.com/news/features/2017/7/8/a-look-at-the-world-premiere-of-the-lovely-violet-evergarden confirma empleo postal y transición civil.
+- «site:tv.violet-evergarden.jp/story Violet Evergarden episode 1 Hodgins Leiden»; apertura independiente https://tv.violet-evergarden.jp/story/?ep=1 confirma fin de la guerra y transición de Violet.
+- «Violet Evergarden episode 2 Not Coming Back Apple TV ghostwriter»; apertura https://tv.apple.com/au/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0?showId=umc.cmc.6bdplgvm5joh2yzm9w6ujooqe confirma título y premisa.
+Coherencia: Ifyum confirma su servicio militar, ya establecido como veterano, sin fijar grado o unidad. Oferta original de empleo, sin aceptación ni cambio laboral establecido. Violet conserva situación y conocimientos del primer episodio.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior 97bb90890009c2a62b1a5d174e1dc204a52a93de, blob nuevo 0e90bf6e33393f3ca15ee6efcb8189f1465f9a67, commit d8bc433350cf7ed81e2d4b17356546af98dcc6f0; relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior 0790fe1ee3aab82504bfc7d66d06a09325cffbeb, blob nuevo 2c531ca6037ba21ccdf1b0f5bba3b0267fd6a33c, commit 7d5cf6a5debecab249ad84c5d8425d665e482cb4; relectura comparativa exacta.
+01 inalterado; 04 no aplica (confirmación de antecedente y acción narrativa).
+Persistencia: VERIFICADO. Auditoría previa e5359b86103d8fdf5537c20879029d0da585f74c; posterior relectura requerida.
+Incidencias: ninguna.
