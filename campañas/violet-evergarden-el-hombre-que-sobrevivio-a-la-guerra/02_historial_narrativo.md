@@ -1018,3 +1018,36 @@ Manuel miró a su hijo, buscando complicidad.
 - **Temporada 1, episodio 2.** Violet continúa su aprendizaje como Doll.
 - **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
 - **Trama original:** la preparación de la recepción familiar continúa.
+
+
+---
+
+### Capítulo III — La preocupación de Cattleya
+
+**Ifyum:** —Claro que sí. He ido a varios bailes cuando toca ir por negocios.
+
+Se encogió de hombros y volvió la mirada hacia Cattleya.
+
+**Ifyum:** —Señorita Cattleya, tengo curiosidad. ¿Por qué todos os empeñáis en alejarme de la señorita? ¿Sabéis algo que yo no?
+
+Cattleya dejó la servilleta sobre la mesa.
+
+**Cattleya:** —No sé qué le habrán dicho los demás, pero puedo hablar por mí. Violet ha pasado prácticamente toda su vida en el ejército. Ahora está aprendiendo a vivir fuera de él. No es un asunto que deba resolver un pretendiente.
+
+Su expresión se suavizó.
+
+**Cattleya:** —Hodgins se ha encargado de que tenga trabajo y actualmente soy yo quien orienta su aprendizaje. Hay aspectos de su pasado que le corresponde contar a ella, si algún día quiere hacerlo. No tengo nada personal contra usted.
+
+Manuel, que había escuchado atentamente, intervino.
+
+**Manuel:** —Entiendo. Si la muchacha acaba de regresar de la guerra, querrá algo de tranquilidad.
+
+El almuerzo continuó. Al terminar, Angélica propuso servir el café en el jardín, donde se podía disfrutar del sol de la tarde.
+
+**Cattleya:** —Por cierto, señor Hicaruz, su madre me ha contado que es inventor además de comerciante. ¿Qué clase de cosas fabrica?
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 2.** Cattleya orienta la formación de Violet; Hodgins sigue a cargo de la compañía y de su adaptación a la vida civil.
+- **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
+- **Trama original:** Cattleya explica su preocupación sin revelar detalles privados de Violet.
