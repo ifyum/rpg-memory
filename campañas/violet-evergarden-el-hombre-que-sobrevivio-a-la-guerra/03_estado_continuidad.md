@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 16. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
+Turno 17. Capítulo III. Primeros meses de posguerra, sin fecha exacta canónica establecida; domingo posterior a la reunión Voss, residencia de los padres de Ifyum, Leiden; T1E2.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -119,3 +119,9 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum desconocía la edad de Violet hasta que Cattleya le informa de que ronda los catorce años, estimación y no cifra exacta; se sorprende por su condición de veterana. La familia entiende que ignoraba este dato. No se atribuye a Ifyum conocimiento previo ni se decide su respuesta emocional.
 - Elena reitera su invitación a la recepción del sábado. Continúa pendiente la respuesta de Ifyum.
 - El jugador pide recibir avisos de información canónica relevante que desconoce, especialmente edades, relaciones, circunstancias y normas del mundo que afecten sus decisiones. Registrar en modificaciones. T1E2, mismo domingo.
+
+
+## Novedades turno 17
+- Ifyum, encogiéndose de hombros, hace un comentario sobre cortejar a Violet durante los próximos cuatro años; Cattleya rechaza colaborar. No hay cortejo en curso, pacto, citas ni acceso especial a Violet. No se atribuye aceptación a ella.
+- Angélica cambia el tema a la recepción benéfica del sábado. Elena confirma músicos reservados y plantea que Manuel inaugure el baile con Angélica. Manuel pregunta a Ifyum si recuerda bailar un vals. Ifyum no ha confirmado asistencia ni habilidad de baile.
+- Sin avance de cronología, mismo domingo en residencia familiar, T1E2.
