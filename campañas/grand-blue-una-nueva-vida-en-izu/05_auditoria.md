@@ -93,3 +93,28 @@
 - 01_prompt_original.md y 04_modificaciones.md: no modificados; ninguna instrucción administrativa nueva.
 - 05_auditoria.md: anexado sobre blob previo 2bcc14e740e9b0361e4c93777bcbfb592b3635a8; verificación externa posterior a escritura. Persistencia de narración y estado VERIFICADO; GATE B sujeto a verificación externa de esta entrada.
 - Incidencias: ninguna. No se certifica una duración específica de procesamiento activo.
+
+## Turno 4 — 2026-12-22 (Chile)
+- ID: grand-blue-una-nueva-vida-en-izu. Capítulo I. Desde mañana del día inicial hasta sábado de primavera, 09:00 y final de la mañana. Grand Blue y costa de Izu.
+- Fuentes normativas enumeradas y recuperadas:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592, lectura completa, 59 líneas.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456, lectura completa, 96 líneas.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89, lectura completa, 64 líneas.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7, lectura completa, 168 líneas.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72, lectura completa, 254 líneas.
+- Contexto:
+- campañas/README.md — c61e4984d504ededec205106475fd2fed3984e88; recuperado íntegro, líneas 1–65.
+- campañas/grand-blue-una-nueva-vida-en-izu/01_prompt_original.md — c72de3ba9984efa06c778dde195dea07676f79c9; recuperado íntegro, líneas 1–775.
+- campañas/grand-blue-una-nueva-vida-en-izu/02_historial_narrativo.md — 9beff9ca612d5f8c56d78b923d01f6c4f51175a7; recuperado íntegro, líneas 1–263.
+- campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md — a5ad3b4fbb971ffb2165a6231f8201100224d9bb; recuperado íntegro, líneas 1–16.
+- campañas/grand-blue-una-nueva-vida-en-izu/04_modificaciones.md — e29d5f8b31009b64c817f520266060b7e5428208; recuperado íntegro, líneas 1–4.
+- campañas/grand-blue-una-nueva-vida-en-izu/05_auditoria.md — 74033e6ce1547cac79ec8d59ec49ca82b6af1bea; recuperado íntegro, líneas 1–96.
+- Enumeración de carpeta confirmó cinco documentos y ausencia de 00_documento_origen.md.
+- Búsqueda web nueva: site:grandblue-anime.com/01/character/ Iori Kitahara Grand Blue Nanaka scuba diving instructor official character 2018.
+- Fuentes oficiales abiertas: CHARACTER Iori Kitahara, https://www.grandblue-anime.com/01/character/iori.html, líneas 5–11: recién llegado a tienda del tío por ingreso a Izu University, interés de Peek a Boo, miedo al agua y dificultad para nadar; CHARACTER Nanaka Kotegawa, https://www.grandblue-anime.com/01/character/nanaka.html, líneas 5–11: instructora amable y apegada a Chisa; STORY INTRODUCTION, https://www.grandblue-anime.com/01/story/introduction.html, introducción del traslado de Iori y contexto costero. Fichas incluyen referencias visuales. No se fija fecha exacta de la obra.
+- GATE A: APROBADO. Normativa, índice, contexto y búsqueda recuperados; cronología, compromisos y conocimiento individual contrastados. El salto al sábado se autoriza expresamente. Iori llega durante el intervalo por su cronología canónica; su conversación con Ifyum y el momento concreto son originales. Se desarrolla sesión introductoria supervisada de Ifyum, sin certificación ni compras, y planes independientes de Chisa. No se fija romance.
+- Escrituras:
+- 02_historial_narrativo.md: blob anterior 9beff9ca612d5f8c56d78b923d01f6c4f51175a7, nuevo 7d39977cd9a724524dafc5871c8f2fcf7afff116, commit 03509e5e5d2c5a484a21e2102bae47ef06ac5e31; relectura comparativa idéntica.
+- 03_estado_continuidad.md: blob anterior a5ad3b4fbb971ffb2165a6231f8201100224d9bb, nuevo 9b93324832c347aea4f160cb89fb2dd7de1fd3a6, commit 8c7bb73fb20ad4de2fab7012d96998aa32657aab; relectura comparativa idéntica.
+- Prompt y modificaciones: inalterados, sin corrección administrativa. Auditoría anexada sobre blob 74033e6ce1547cac79ec8d59ec49ca82b6af1bea; verificación externa posterior. Persistencia de escena y estado VERIFICADO; GATE B condicionado a relectura de esta entrada.
+- Incidencias: ninguna. No se certifica una duración específica de procesamiento activo.
