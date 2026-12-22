@@ -218,3 +218,32 @@ GATE A: APROBADO.
 01 inalterado; 04 no aplica.
 Persistencia: VERIFICADO. Auditoría previa df39852243ba17dd683443521499205a3b5a4a2f; posterior relectura requerida.
 Incidencias: ninguna.
+
+
+## Turno 9 — 2026-12-22 (hora local de Chile)
+Campaña: campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra. Fecha narrativa: misma mañana, CH, Leiden, T1E1.
+### GATE A
+Normativa enumerada y leída:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+Índice campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88. Carpeta enumerada, sin documento de origen.
+- 01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+- 02_historial_narrativo.md: 95ce4ed3b2cddf9891758332eee18bc5615e5cc1
+- 03_estado_continuidad.md: b8ca7d25e59cdc28d108dc1640a57cbfb9f985e5
+- 04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+- 05_auditoria.md: 99136c217ee13e9e58381192ce376dd1ae021e31
+Búsqueda web nueva:
+- «Violet Evergarden official anime character Violet Hodgins Gilbert postal company Kyoto Animation»; apertura https://tv.violet-evergarden.jp/character/ confirma formación militar temprana de Violet, dificultades emocionales, encargo de Gilbert a Hodgins y transición civil.
+- Apertura https://tv.violet-evergarden.jp/story/?ep=1 confirma inicio posguerra y prótesis.
+- «Violet Evergarden episode 2 Not Coming Back Apple TV ghostwriter», https://tv.apple.com/us/episode/not-coming-back/umc.cmc.2csskxf8i0t0rfaielmirw9i0?l=es&showId=umc.cmc.6bdplgvm5joh2yzm9w6ujooqe confirma título y aprendizaje.
+Coherencia: se recuperó historial de Adrian, Clara, la defunción y las irregularidades de suministros ya narradas. Hodgins conserva su responsabilidad protectora; Violet mantiene expresión formal y preocupación por desaparecidos. No se revela el destino de Gilbert, no se establece contrato ni romance. No se modifica el canon central. Se continúa desde la intervención efectiva del jugador.
+GATE A: APROBADO.
+### GATE B
+- 02_historial_narrativo.md: blob anterior 95ce4ed3b2cddf9891758332eee18bc5615e5cc1, nuevo 9ac68b74729ade365580a653291dea5723134441, commit 2d517f3b4447b0192be2721322ea306ba65bc7ab, relectura comparativa exacta.
+- 03_estado_continuidad.md: blob anterior b8ca7d25e59cdc28d108dc1640a57cbfb9f985e5, nuevo f7690154c40908d1a9a806728dac6e794df8bbba, commit a9f2bbb1a2e0ca80c57404af5e286dd9c09a84f7, relectura comparativa exacta.
+01 inalterado; 04 no aplica.
+Persistencia de escena y estado: VERIFICADO. Auditoría previa 99136c217ee13e9e58381192ce376dd1ae021e31; relectura posterior requerida.
+Incidencias: ninguna respecto a la persistencia de este turno.
