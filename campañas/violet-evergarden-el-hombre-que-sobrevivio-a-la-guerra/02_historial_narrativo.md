@@ -626,3 +626,54 @@ Violet escuchó con atención. Para ella, las razones por las que Hodgins prefer
 - **Temporada 1, episodio 1.** Hodgins procura que Violet se adapte a la vida civil.
 - **Próximo episodio:** 2 — *Not Coming Back*. Violet se iniciará en el oficio de escritora de cartas.
 - **Diferencias:** Ifyum ha planteado qué empleo deseaba ofrecer y ha conocido personalmente a Claudia Hodgins. Violet no ha aceptado el puesto; Hodgins propone recomendarle a un veterano adulto.
+
+
+---
+
+### Capítulo II — Una promesa
+
+*Compañía Postal CH, Leiden.*
+
+Ifyum alzó una ceja.
+
+**Ifyum:** —¿Y por qué ella? ¿Por qué la quieres aquí? ¿Estás enamorado de ella?
+
+Hodgins parpadeó, sorprendido por la franqueza del aristócrata.
+
+**Hodgins:** —¡No, en absoluto! Es una muchacha que está bajo mi cuidado. Un antiguo compañero del ejército me pidió que me ocupara de ella.
+
+**Ifyum:** —Ah, entonces es una cuestión personal.
+
+**Hodgins:** —En efecto. Se lo prometí a un buen amigo, el mayor Gilbert Bougainvillea.
+
+Al escuchar aquel nombre, Violet volvió inmediatamente la cabeza hacia él.
+
+**Violet:** —Presidente, ¿ha recibido noticias del mayor?
+
+Hodgins perdió momentáneamente la sonrisa.
+
+**Hodgins:** —No, Violet. Todavía no.
+
+Ella bajó la mirada hacia la correspondencia.
+
+**Violet:** —Comprendido.
+
+Hodgins se volvió hacia Ifyum.
+
+**Hodgins:** —La conozco desde la guerra. Nunca pudo llevar una vida normal, y ahora tiene la oportunidad de hacerlo. No espero que comprenda todas mis razones, señor Hicaruz, pero quiero darle esa oportunidad.
+
+El timbre de la entrada anunció la llegada de una clienta que traía una carta y un pequeño paquete. Violet se acercó al mostrador para atenderla.
+
+Hodgins observó cómo la muchacha intentaba desenvolverse en su nuevo oficio y después sacó una tarjeta comercial de su bolsillo.
+
+**Hodgins:** —Por cierto, si necesita enviar correspondencia para sus empresas o para sus asuntos personales, estaremos encantados de atenderlo. Aunque confieso que es la primera vez que alguien viene a una oficina de correos buscando una escolta.
+
+Recuperó su sonrisa y le tendió la tarjeta.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Hodgins cuida de Violet por petición de Gilbert; su relación es de tutela y afecto protector.
+- **Próximo episodio:** 2 — *Not Coming Back*. Violet empezará a aprender el trabajo de las Dolls.
+- **Diferencias:** Ifyum conoce ahora la razón por la que Hodgins se ocupa de Violet y el nombre de su antiguo superior, Gilbert Bougainvillea. No se ha acordado el empleo de guardia personal.
