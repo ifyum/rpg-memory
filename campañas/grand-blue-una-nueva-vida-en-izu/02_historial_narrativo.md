@@ -220,3 +220,43 @@ Nanaka soltó un suspiro y deslizó la tarjeta hacia Ifyum.
 Nanaka: —Tú decides con cuál de las dos actividades prefieres empezar.
 
 <!-- Continuidad: Ifyum revela a Nanaka el motivo de su mudanza (estrés y vida más relajada). Primer encuentro cordial con Chisa. Sin compromisos; ofertas de visita informativa costera de fin de semana y reunión social esta tarde pendientes. -->
+
+<!-- Turno 3 | Capítulo I | primavera, día inicial, mañana | Grand Blue, Izu -->
+
+Ifyum miró las cajas de cerveza que Shinji acababa de dejar junto a la puerta.
+
+Ifyum: —Yo no bebo. ¿A qué hora es la lección de buceo?
+
+Shinji permaneció inmóvil durante unos segundos.
+
+Shinji: —¿Nunca?
+
+Nanaka: —Shinji, no todos tienen que compartir tus aficiones.
+
+Kotobuki: —Eso significa que tendremos más cerveza para nosotros.
+
+Shinji recuperó inmediatamente el entusiasmo.
+
+Shinji: —¡Excelente punto!
+
+Nanaka abrió su agenda y comprobó los horarios del fin de semana.
+
+Nanaka: —El sábado a las nueve de la mañana. Ven aquí, a la tienda. Yo misma me encargaré de tu primera sesión.
+
+Anotó el horario en el reverso de la tarjeta.
+
+Nanaka: —Empezaremos con una introducción al equipo y, si las condiciones del mar lo permiten, una práctica de iniciación supervisada. No necesitas comprar nada de momento.
+
+Chisa regresó de la cocina.
+
+Chisa: —El sábado también quería ir a la costa.
+
+Nanaka: —¡Qué bien! ¡Podríamos almorzar juntas después!
+
+Chisa: —Solo he dicho que quería ir a la costa...
+
+Nanaka le entregó la tarjeta a Ifyum con una sonrisa.
+
+Nanaka: —Aquí tienes. El sábado, a las nueve.
+
+<!-- Continuidad: Ifyum declara que no bebe y pregunta el horario de la lección. Nanaka ofrece sábado a las 09:00 en Grand Blue, con práctica supervisada sujeta a condiciones, y entrega tarjeta. Chisa tiene planes propios de ir a la costa ese sábado. No se confirma pago ni reserva formal. -->
