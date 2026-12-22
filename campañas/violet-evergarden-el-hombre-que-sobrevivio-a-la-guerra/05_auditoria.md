@@ -380,3 +380,26 @@ Prompt intacto; modificaciones no aplican. Escena y continuidad VERIFICADAS. Aud
   - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA anterior f410798dee2a342f46a80178486e723510b69186; SHA nuevo 894a6a60f7adcc6172c8bf6a08d4a4283f769bff; commit 673150f4bc110efbb632f01c0c1f24958afe4c3b
   - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA anterior 19e61e95a71ec065ded6fb984b56c57f3505c757; SHA nuevo c134ef39cc133c9b850d4f9bc60cc11dd2548688; commit c6a07462b8514aaecdeeccd194de3418362d74c2
 - Modificaciones autorizadas: no aplica. Persistencia de narración: VERIFICADO. Auditoría previa: baa1b31a41e719a43f64f8d0af7283d3b604d37e.
+
+
+## Turno 16 — 2026-12-22 (Chile)
+- Domingo, residencia familiar Hicaruz, T1E2. Directorios fuentes/ y campaña enumerados; campañas/README.md consultado. No existe archivo 00.
+- Versiones recuperadas:
+  - fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+  - fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+  - fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+  - fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+  - fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+  - campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/01_prompt_original.md: 244e60515aa3a69de435e21cddde96be59b21486
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: 894a6a60f7adcc6172c8bf6a08d4a4283f769bff
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: c134ef39cc133c9b850d4f9bc60cc11dd2548688
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: 478d821f28817356f7dbd97c2c00f858de9023c8
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/05_auditoria.md: d0a71c3a70e8a9098a23f2286c58f0fae015244c
+- Web: «Violet Evergarden estimated age fourteen episode 5 Violet age unknown child soldier anime Charlotte». https://transcripts.foreverdreaming.org/viewtopic.php?t=100349 (transcripción no oficial, episodio 5: Violet desconoce su edad exacta, estimada en 14); https://aganimereviews.wordpress.com/2019/03/11/violet-evergarden-episode-5-you-write-letters-that-bring-people-together/ (reseña secundaria concordante) y https://xenodude.com/2018/02/11/violet-evergarden-ep-5/ (reseña secundaria). No se confirma edad jurídica. 
+- Coherencia: Ifyum no conocía la edad de Violet; Cattleya aporta la estimación en diálogo original. Se incorpora instrucción de avisar datos pertinentes sin spoilers. GATE A: APROBADO.
+- Escrituras verificadas por contenido y SHA:
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/02_historial_narrativo.md: SHA anterior 894a6a60f7adcc6172c8bf6a08d4a4283f769bff; nuevo 096208005868ce8204c7696d2b7cdaefebc7eaa4; commit 64984d40c09b4d0fe0b7848cf54134a960663255
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/03_estado_continuidad.md: SHA anterior c134ef39cc133c9b850d4f9bc60cc11dd2548688; nuevo e1bf4cdbcd81b1efd66d67cc8f1d902f30d7ecbe; commit 6da255daba97c53364285aa571bc855f808e405d
+  - campañas/violet-evergarden-el-hombre-que-sobrevivio-a-la-guerra/04_modificaciones.md: SHA anterior 478d821f28817356f7dbd97c2c00f858de9023c8; nuevo b6bbf1a59dc27f6bd882a16ad7473b139e864352; commit d4268a0417c0517e2a85ee7bc9ee34be45b7d1e4
+- Persistencia: VERIFICADO. Auditoría anterior d0a71c3a70e8a9098a23f2286c58f0fae015244c.
