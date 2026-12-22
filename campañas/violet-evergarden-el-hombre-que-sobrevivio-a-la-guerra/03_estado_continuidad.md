@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 12. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 13. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, residencia Hicaruz, Leiden; T1E1.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -94,3 +94,10 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum insistió en sus condiciones; Violet las rechazó definitivamente y Hodgins dio por terminada la negociación. No se acordaron citas ni investigación adicional.
 - Benedict regresó de su reparto y solicitó ayuda a Violet con la correspondencia del siguiente. Violet reanudó sus labores. Hodgins se despidió de Ifyum; no se decide que Ifyum salga de CH, queda a elección del jugador.
 - Misma mañana en CH, T1E1. Permanecen pendientes los asuntos legales de Adrian, la familia y la reunión Voss.
+
+
+## Novedades turno 13
+- El jugador establece que Ifyum no desea ayudar a localizar a Gilbert y se propone obstaculizar la obtención de información a través de sus propios negocios. Retira el apoyo de sus empresas y abogados a esa investigación; no se determina control de terceros ni éxito en obstrucción externa. No se pacta relación ni cita.
+- El asunto Adrian y suministros sigue en manos de los abogados. Ifyum vuelve a la residencia; Edmund comunica nueva solicitud comercial de Voss para esta tarde. No se acuerda todavía la reunión.
+- Hodgins y Violet conservan autonomía; no conocen las instrucciones internas de Ifyum ni se presume que su búsqueda haya cesado.
+- Consulta fuera de rol: el rechazo previo es una decisión narrativa de la campaña, no un acontecimiento literal del anime. Fuentes oficiales confirman la responsabilidad protectora de Hodgins y el vínculo de Violet con Gilbert.
