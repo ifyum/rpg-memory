@@ -981,3 +981,40 @@ Elena acercó la fuente de comida a Ifyum.
 - **Temporada 1, episodio 2.** Violet continúa su aprendizaje.
 - **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
 - **Trama original:** Ifyum conoce la edad aproximada de Violet; la recepción benéfica permanece pendiente.
+
+
+---
+
+### Capítulo III — El almuerzo familiar
+
+Ifyum se encogió de hombros.
+
+**Ifyum:** —Bueno, eso significa que tengo cuatro años para cortejarla.
+
+Cattleya enarcó las cejas. Su sonrisa se desvaneció.
+
+**Cattleya:** —No cuente conmigo para eso, señor Hicaruz. Violet tiene su propia vida por delante.
+
+Angélica aprovechó una pausa para retirar la conversación de aquel asunto.
+
+**Angélica:** —Elena, ¿has conseguido a los músicos para el sábado?
+
+**Elena:** —Sí. Aunque todavía tenemos un pequeño problema: padre se comprometió a inaugurar el baile contigo.
+
+**Manuel:** —¿Yo? ¿Cuándo?
+
+**Angélica:** —Hace veintisiete años que me prometes volver a bailar conmigo.
+
+Cattleya no pudo evitar reírse al ver la expresión de Manuel.
+
+**Cattleya:** —¡Vaya! Parece que el señor Hicaruz no es el único hombre de esta familia al que le cuesta cumplir una cita.
+
+Manuel miró a su hijo, buscando complicidad.
+
+**Manuel:** —Ifyum, por favor, dime que al menos tú recuerdas cómo se baila un vals.
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 2.** Violet continúa su aprendizaje como Doll.
+- **Próximo episodio:** 3 — *May You Be an Exemplary Auto Memory Doll*.
+- **Trama original:** la preparación de la recepción familiar continúa.
