@@ -260,3 +260,85 @@ Nanaka le entregó la tarjeta a Ifyum con una sonrisa.
 Nanaka: —Aquí tienes. El sábado, a las nueve.
 
 <!-- Continuidad: Ifyum declara que no bebe y pregunta el horario de la lección. Nanaka ofrece sábado a las 09:00 en Grand Blue, con práctica supervisada sujeta a condiciones, y entrega tarjeta. Chisa tiene planes propios de ir a la costa ese sábado. No se confirma pago ni reserva formal. -->
+
+<!-- Turno 4 | Capítulo I | desde día inicial hasta sábado, primavera | Grand Blue y costa de Izu -->
+
+Ifyum guardó la tarjeta en el bolsillo.
+
+Ifyum: —Muy bien, gracias.
+
+Nanaka: —¡Hasta el sábado!
+
+Los días siguientes transcurrieron sin mayores sobresaltos. Ifyum terminó de organizar su residencia, atendió sus responsabilidades laborales y aprovechó las tardes para conocer mejor los alrededores.
+
+Mientras tanto, Grand Blue recibió a un nuevo residente. El primo de Nanaka y Chisa había llegado a Izu para comenzar su vida universitaria y, para su desgracia, ya había despertado el interés de Peek a Boo.
+
+---
+
+## Sábado — 09:00 horas
+
+El cielo estaba despejado y una brisa fresca recorría la costa.
+
+Cuando Ifyum llegó a Grand Blue, Nanaka estaba preparando el material de iniciación.
+
+Nanaka: —¡Buenos días, Ifyum! Llegas justo a tiempo.
+
+Un joven de cabello oscuro apareció en el pasillo cargando una caja.
+
+Nanaka: —Ah, por cierto. Él es mi primo, Iori. Se ha mudado recientemente.
+
+Iori dejó la caja sobre el suelo y saludó al recién llegado.
+
+Iori: —Iori Kitahara. Encantado.
+
+Ifyum: —Ifyum Hicaruz. Mucho gusto.
+
+Iori: —¿También vienes por el club?
+
+Ifyum: —Por una lección de buceo.
+
+Iori: —¿Voluntariamente?
+
+Nanaka: —Por supuesto. ¿Por qué habría de ser de otra manera?
+
+Iori guardó silencio y miró con desconfianza hacia la trastienda.
+
+Iori: —No, por nada.
+
+Nanaka se ocupó de los trámites y comprobaciones previos de la actividad, y buscó equipo adecuado a la complexión de Ifyum. Después le explicó el funcionamiento general del material y lo acompañó a una zona tranquila de la costa, donde las condiciones permitían realizar la práctica prevista.
+
+Chisa ya se encontraba allí, preparando su propia salida.
+
+Chisa: —Buenos días.
+
+Nanaka: —¡Chisa! Cuando terminemos, ¿vamos a almorzar?
+
+Chisa: —Si no tardas demasiado.
+
+Nanaka sonrió, satisfecha con aquella respuesta.
+
+---
+
+La primera experiencia de Ifyum bajo el agua fue breve y estuvo supervisada de principio a fin por Nanaka.
+
+Al principio, la sensación de llevar el equipo resultaba extraña. Sin embargo, conforme avanzó la sesión, comenzó a familiarizarse con un entorno completamente distinto al de la superficie.
+
+La luz se fragmentaba en pequeños destellos dorados sobre las rocas. Entre las algas aparecían peces de diferentes colores, diminutos habitantes de un mundo que hasta entonces solo había contemplado en fotografías y documentales.
+
+Por un momento, el trabajo, los mensajes pendientes y el ruido cotidiano quedaron lejos.
+
+Al regresar a tierra, Nanaka comprobó que se encontraba cómodo antes de dar por terminada la práctica.
+
+Nanaka: —¿Y bien? ¿Te gustó?
+
+Chisa, que acababa de regresar de su propia actividad, se acercó mientras se retiraba las gafas de buceo.
+
+Chisa: —Hoy había bastantes peces cerca de las rocas.
+
+Nanaka: —¡Lo sabía! Escogimos un buen día para empezar.
+
+La instructora miró hacia un pequeño restaurante cercano.
+
+Nanaka: —Chisa y yo vamos a almorzar. Si no tienes otros planes, puedes acompañarnos. Conoces a poca gente todavía por aquí, ¿verdad?
+
+<!-- Continuidad: Ifyum agradece y acude a la cita del sábado 09:00; Iori llegó en el intervalo y conoce a Ifyum. Primera práctica de iniciación supervisada completada sin certificación. Nanaka invita a almorzar con Chisa; pendiente respuesta. -->
