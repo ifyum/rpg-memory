@@ -67,3 +67,29 @@
 - campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md: blob anterior d14b9d0534485efcb900ae7d58acdb18640659ed; commit 29334f9028d046f038461de19f666bc34458aef1; blob resultante 788037fe2768b24c68ca2f3492a78ef18ffbbce9; relectura comparativa idéntica.
 - 01_prompt_original.md y 04_modificaciones.md: sin cambios; no aplica modificación. 05_auditoria.md: append sobre blob anterior 9df32ada185b9b58b70bcaa6f2abcc41fb05802c, verificación externa posterior a escritura.
 - Persistencia de escena y estado VERIFICADO. GATE B condicionado a verificación externa de esta entrada. Incidencias: ninguna operación fallida. No existe medición fiable del mínimo de procesamiento activo, por lo que no se certifica una duración específica.
+
+## Turno 3 — 2026-12-22 (Chile)
+- ID: grand-blue-una-nueva-vida-en-izu. Capítulo I; primavera, día inicial, mañana; mostrador de Grand Blue, Izu.
+- Normativa enumerada por Contents API y recuperada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt — fb33c797a388f1e0e717201473137d78d3b5c592, líneas 1–59.
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt — a57c089bc4d8f87d36b6845a139b885d1d700456, líneas 1–96.
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt — 430ea9e06742f88696ad3ebe8ad75d3116e92b89, líneas 1–64.
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — 7f14ffe359d4c20efa7121a12594cd0d979314e7, líneas 1–168.
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt — d7debaa959b993dfa4f42ee8d78336fc1bdccb72, líneas 1–254.
+- Contexto recuperado:
+- campañas/README.md — c61e4984d504ededec205106475fd2fed3984e88; archivo recuperado íntegro, 65 líneas.
+- campañas/grand-blue-una-nueva-vida-en-izu/01_prompt_original.md — c72de3ba9984efa06c778dde195dea07676f79c9; archivo recuperado íntegro, 775 líneas.
+- campañas/grand-blue-una-nueva-vida-en-izu/02_historial_narrativo.md — 52c2d4884e0aee9692f80be7671a765ebc40394b; archivo recuperado íntegro, 223 líneas.
+- campañas/grand-blue-una-nueva-vida-en-izu/03_estado_continuidad.md — 788037fe2768b24c68ca2f3492a78ef18ffbbce9; archivo recuperado íntegro, 16 líneas.
+- campañas/grand-blue-una-nueva-vida-en-izu/04_modificaciones.md — e29d5f8b31009b64c817f520266060b7e5428208; archivo recuperado íntegro, 4 líneas.
+- campañas/grand-blue-una-nueva-vida-en-izu/05_auditoria.md — 2bcc14e740e9b0361e4c93777bcbfb592b3635a8; archivo recuperado íntegro, 70 líneas.
+- La enumeración de la carpeta confirmó cinco archivos y ausencia de 00_documento_origen.md.
+- Búsqueda web nueva: Grand Blue Dreaming official anime episode 1 Peek a Boo Tokita Kotobuki Nanaka diving instructor.
+- Fuente oficial abierta: NBCUniversal Anime 2018, Grand Blue, https://nbcuni.co.jp/anime/lineup/2018/index00190000.html, líneas 90–104. Confirma contexto de Izu y comienzo de universidad, roles de Tokita y Kotobuki dentro de Peek a Boo y parentesco de hermanas Kotegawa e Iori; tono social festivo del club. El horario de la clase, invitación y diálogos son elementos originales, no datos canónicos; no se establecen fechas exactas del universo.
+- GATE A: APROBADO. Fuentes y contexto recuperados, búsqueda nueva ejecutada y fuente oficial abierta, situación narrativa contrastada. Ifyum declara que no bebe y solicita horario; Nanaka ofrece sábado 09:00 en tienda y sesión introductoria supervisada conforme al mar. Chisa conserva planes propios. Sin decisiones irreversibles ni compra o reserva formal.
+- Escrituras:
+- 02_historial_narrativo.md: blob anterior 52c2d4884e0aee9692f80be7671a765ebc40394b; commit 9e561f647945052d4f0ce16b562f4057f9e43900; blob nuevo 9beff9ca612d5f8c56d78b923d01f6c4f51175a7; relectura comparativa idéntica.
+- 03_estado_continuidad.md: blob anterior 788037fe2768b24c68ca2f3492a78ef18ffbbce9; commit a3e01faf74d0c6af84ae9b56896967ef8d71fb0b; blob nuevo a5ad3b4fbb971ffb2165a6231f8201100224d9bb; relectura comparativa idéntica.
+- 01_prompt_original.md y 04_modificaciones.md: no modificados; ninguna instrucción administrativa nueva.
+- 05_auditoria.md: anexado sobre blob previo 2bcc14e740e9b0361e4c93777bcbfb592b3635a8; verificación externa posterior a escritura. Persistencia de narración y estado VERIFICADO; GATE B sujeto a verificación externa de esta entrada.
+- Incidencias: ninguna. No se certifica una duración específica de procesamiento activo.
