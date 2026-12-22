@@ -1,9 +1,9 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 5. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 6. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
 
 ## Protagonista
-Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano. En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
+Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
 
 ## Familia y allegados originales
 - Manuel Hicaruz, padre, 64; comercio marítimo, valora unidad familiar, patrimonio separado, invita a su hijo a almorzar domingo.
@@ -21,7 +21,7 @@ Residencia privada de Leiden con jardín de glicinas, biblioteca, despacho y tal
 Carta de Clara entregada personalmente, copia manuscrita de dos líneas atribuidas a Adrian: «Busca a Hicaruz. Él conocía el inventario antes de que lo corrigieran.» Clara afirma recibir carta escrita hace menos de 15 días; un hombre la presiona para entregar original. Dice que hay recibo firmado en nombre de Adrian hace tres semanas. Oficina de reclamaciones dejó constancia de impugnación con asistencia del abogado; no anuló defunción ni retuvo originales. Ifyum verificó personalmente que Adrian vive. Documentos originales de Clara bajo su custodia.
 
 ## Canon y conocimientos
-Violet ya trabaja en CH inicialmente como empleada postal, ha conocido a Ifyum; Hodgins sigue ocupándose de su transición y aún no lo conoce. Ifyum conoció a Benedict Blue y ahora a Violet; no conoce su pasado ni a Gilbert por la escena. Violet sabe que Ifyum encontró a Adrian siguiendo una carta, no detalles de la investigación. No hubo divergencias centrales de canon. Próximo episodio 2 Not Coming Back; no avanzar todavía. Familia y misterio originales.
+Violet ya trabaja en CH inicialmente como empleada postal, ha conocido a Ifyum; Hodgins sigue ocupándose de su transición y aún no lo conoce. Ifyum conoció a Benedict Blue y ahora a Violet; sabe que perdió ambos brazos durante la guerra y usa prótesis mecánicas, pero desconoce el resto de su pasado y a Gilbert. Violet sabe que Ifyum encontró a Adrian siguiendo una carta, no detalles de la investigación. No hubo divergencias centrales de canon. Próximo episodio 2 Not Coming Back; no avanzar todavía. Familia y misterio originales.
 
 ## Pendientes narrativos
 Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos delegada a abogados de Ifyum, documentos pertinentes entregados. Ifyum no se involucra personalmente por ahora. Invitación familiar domingo y cena solicitada por Angélica; asunto comercial Voss esta semana. Elena localizó otra correspondencia desde Rosenbrück en dispensario; envió noticia a residencia Hicaruz. Personajes conservan iniciativas independientes.
@@ -48,3 +48,10 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Ifyum explicó que sin la carta Clara jamás habría acudido a él, no habría investigado y no se habría producido el reencuentro. Violet interpreta la carta como motivo para iniciar la búsqueda.
 - Ifyum preguntó si Violet era una Doll. Ella aclaró que trabaja en clasificación y reparto de correspondencia bajo Hodgins, no como escritora de cartas; ofreció acompañarlo al departamento de Dolls si quiere contratar sus servicios. Espera respuesta. No se establece contratación ni compromiso.
 - Misma mañana y ubicación, T1E1; no hubo avance de episodio ni cambio del canon. Los asuntos legales siguen delegados y las obligaciones familiares pendientes.
+
+
+## Novedades turno 6
+- El jugador confirma que Ifyum sirvió en el ejército durante la Gran Guerra; no se especifica grado, unidad, ni nacionalidad exacta. Conoció a Adrian durante la guerra, conservando los antecedentes previos.
+- Ifyum ofreció empleo a Violet directamente; aclaró que su pregunta sobre Doll se debía a su expresión fría y precisa y a sus manos artificiales, comparándola con una muñeca. No se asume que existan androides humanoides en el canon.
+- Violet explicó que perdió ambos brazos durante la guerra; Ifyum le dijo que él también sirvió y que ahora volvió a sus empresas e ingeniería. Violet recordó su empleo en CH y preguntó qué función tendría con Ifyum. Ninguna aceptación, rechazo, contrato, renuncia, salario ni deber laboral establecido.
+- Misma mañana, T1E1, CH. Sin divergencia central del canon ni nuevos compromisos; asuntos legales y familiares pendientes.
