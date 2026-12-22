@@ -405,3 +405,79 @@ El apellido coincidía con el del hombre que había solicitado reunirse con Ifyu
 - **Estado:** Violet continúa su transición a la vida civil en Leiden. La historia principal mantiene su curso.
 - **Próximo episodio:** 2 — *Not Coming Back*. Violet se enfrenta a las dificultades del oficio de escritora de cartas.
 - **Diferencias:** Ifyum ha encontrado vivo a Adrian Weiss. Surge una posible irregularidad en los contratos de suministros de guerra, independiente del canon.
+
+---
+
+### Capítulo II — Una nueva conocida
+
+*Leiden, al día siguiente.*
+
+Antes de abandonar Rosenbrück, Ifyum acordó con Adrian que sus abogados se ocuparían de revisar la declaración de defunción y las irregularidades de los contratos.
+
+**Ifyum:** —Dejaré el asunto en manos de mis abogados. Tú dedícate a recuperarte.
+
+**Adrian:** —Gracias, Hicaruz. Por todo.
+
+Aquella mañana regresaron los tres a Leiden. Clara acompañó a su hermano a casa y el aristócrata entregó los documentos pertinentes al abogado de la familia para que comenzara las gestiones.
+
+De camino a su residencia, Ifyum decidió pasar por la Compañía Postal CH, donde Benedict lo había ayudado a encontrar la pista de Rosenbrück. 
+
+Al entrar, encontró al cartero junto a varias cajas llenas de correspondencia.
+
+**Benedict:** —Vaya, el señor del hombre desaparecido. ¿Tuvo suerte?
+
+**Ifyum:** —Lo encontramos vivo. Ya está en Leiden con su hermana.
+
+**Benedict:** —¡Ah! Al menos una buena noticia entre tantas cartas.
+
+A unos pasos de ellos, una muchacha rubia estaba colocando sobres en los compartimentos de un mueble. Llevaba el uniforme postal, que le quedaba algo grande, y trabajaba con una concentración absoluta. Al escuchar la conversación, levantó la mirada.
+
+**Violet:** —¿El hombre había desaparecido durante la guerra?
+
+Benedict se volvió hacia ella.
+
+**Benedict:** —Sí. Por cierto, señor Hicaruz, ella es Violet Evergarden. Acaba de empezar a trabajar aquí.
+
+La joven dejó cuidadosamente los sobres sobre la mesa y se puso de pie, con una postura que recordaba más a la de un soldado que a la de una empleada postal.
+
+**Violet:** —Mucho gusto, señor Hicaruz. Soy Violet Evergarden.
+
+**Ifyum:** —Ifyum Hicaruz. Encantado.
+
+Al estrecharle la mano, Ifyum percibió la rigidez de la prótesis bajo el guante. Sus conocimientos de ingeniería le permitieron reconocer que no se trataba de una mano natural, aunque desconocía su construcción interna.
+
+**Benedict:** —No necesitas presentarte como si estuvieras informando a un superior, Violet.
+
+**Violet:** —¿He cometido un error en mi presentación?
+
+**Ifyum:** —No. Ha sido perfectamente educada.
+
+Violet inclinó ligeramente la cabeza.
+
+**Violet:** —Comprendo.
+
+Benedict recogió su bolsa y salió a realizar las entregas que tenía pendientes. Violet retomó su trabajo durante unos instantes, pero volvió a dirigir la mirada hacia Ifyum.
+
+**Violet:** —Señor Hicaruz, ¿puedo hacerle una pregunta?
+
+**Ifyum:** —Por supuesto.
+
+**Violet:** —¿Cómo supo que aquel hombre seguía vivo?
+
+**Ifyum:** —Su hermana recibió una carta. Comprobamos de dónde procedía y viajamos hasta allí.
+
+**Violet:** —Entonces fue encontrado porque alguien recibió noticias de él.
+
+La joven permaneció inmóvil unos segundos.
+
+**Violet:** —¿Y si no llega ninguna carta?
+
+No explicó por qué formulaba aquella pregunta. Miró a Ifyum con la misma expresión seria con la que había ordenado los sobres. Su tono era formal, pero esta vez esperaba una respuesta que no figuraba en las instrucciones de su trabajo.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet se incorpora a la Compañía Postal CH como trabajadora postal antes de aprender el oficio de Auto Memory Doll.
+- **Siguiente episodio:** 2 — *Not Coming Back*, donde comienza su aprendizaje como escritora de cartas.
+- **Diferencias:** Ifyum conoce personalmente a Violet y deja la investigación comercial en manos de sus abogados. El encuentro es original; la trayectoria de Violet sigue su curso canónico.
