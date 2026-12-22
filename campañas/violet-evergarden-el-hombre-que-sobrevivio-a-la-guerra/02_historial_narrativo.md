@@ -808,3 +808,38 @@ Violet retomó las cartas que tenía pendientes. La sola mención de Gilbert seg
 - **Temporada 1, episodio 1.** Violet continúa su adaptación a la vida civil.
 - **Próximo episodio:** 2 — *Not Coming Back*. Comenzará su aprendizaje como Auto Memory Doll.
 - **Diferencias:** Hodgins está dispuesto a conversar con los abogados de Ifyum sobre Gilbert, sin condiciones personales para Violet. No se ha iniciado la investigación ni concertado ninguna cita.
+
+
+---
+
+### Capítulo II — El trato
+
+*Compañía Postal CH, Leiden.*
+
+**Ifyum:** —Soy un hombre de negocios. El trato está sobre la mesa. Tómalo o déjalo.
+
+Violet sostuvo la mirada de Ifyum.
+
+**Violet:** —Entonces lo dejo, señor Hicaruz. Comprendo que no está obligado a realizar esa investigación.
+
+Hodgins asintió. Su expresión había perdido la jovialidad de unos minutos antes.
+
+**Hodgins:** —En ese caso, no tenemos ningún acuerdo.
+
+En ese momento, Benedict regresó de su reparto, dejando una saca de correspondencia junto al mostrador.
+
+**Benedict:** —Violet, cuando termines con esas cartas, necesito que me ayudes con las del segundo reparto.
+
+**Violet:** —Comprendido.
+
+La joven hizo una breve inclinación de cabeza en dirección a Ifyum y se retiró para continuar sus labores. Hodgins permaneció junto al mostrador.
+
+**Hodgins:** —Buenos días, señor Hicaruz.
+
+---
+
+### Seguimiento del canon
+
+- **Temporada 1, episodio 1.** Violet continúa su trabajo postal.
+- **Próximo episodio:** 2 — *Not Coming Back*.
+- **Diferencias:** La negociación ha terminado sin acuerdo. No se ha encargado una investigación sobre Gilbert.
