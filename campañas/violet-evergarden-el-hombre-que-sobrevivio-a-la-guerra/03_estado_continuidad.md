@@ -1,6 +1,6 @@
 # Estado de continuidad — Violet Evergarden / Ifyum Hicaruz
 
-Turno 9. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
+Turno 10. Capítulo II. Primeros meses de posguerra, sin fecha exacta canónica establecida; día siguiente al viaje, Compañía Postal CH, Leiden; T1E1.
 
 ## Protagonista
 Ifyum Hicaruz, 36, 1,75 m, hombre, soltero, aristócrata extranjero establecido en Leidenschaftlich, magnate industrial/comerciante/inventor, formación y capacidades del prompt original, veterano que sirvió en el ejército durante la Gran Guerra (confirmado por el jugador). En la guerra conoció a Adrian Weiss durante trabajos de mantenimiento y reconstrucción. No se fija grado militar ni nacionalidad exacta. No posee poderes.
@@ -75,3 +75,10 @@ Adrian y Clara regresaron a Leiden; investigación sobre defunción y contratos 
 - Hodgins mantiene su oferta de recomendar a un veterano adulto. Ifyum añadió un cumplido sobre la apariencia de Violet; ella no lo relacionó con la idoneidad profesional y Hodgins mantuvo límites profesionales y protectores. No se acordó empleo ni relación romántica.
 - Violet preguntó si el cuerpo de Adrian había sido recuperado. Ifyum confirmó que no constaba en el expediente; ella pregunta si otros soldados declarados muertos pueden seguir vivos. Hodgins reconoce la implicación emocional de la pregunta sin revelar información sobre Gilbert. Continuación de T1E1, misma mañana en CH.
 - Invitaciones familiares y reunión comercial Voss siguen pendientes.
+
+
+## Novedades turno 10
+- Ifyum aclaró que el fraude es la hipótesis para Adrian, no una explicación confirmada de otros casos. No se ha determinado responsabilidad judicial ni relación con Gilbert.
+- Ifyum invitó a Violet a cenar; ella declinó. Hodgins propuso un eventual almuerzo grupal con personal de CH sin fecha ni compromiso. No existe encuentro privado acordado ni relación romántica.
+- Violet pidió que, si los abogados descubren otros expedientes de defunción incorrectos, Ifyum informe a Hodgins. No solicitó investigar directamente a Gilbert; Ifyum todavía no respondió ni asumió compromiso.
+- Misma mañana, CH, T1E1; asuntos legales, familiares y comerciales pendientes.
