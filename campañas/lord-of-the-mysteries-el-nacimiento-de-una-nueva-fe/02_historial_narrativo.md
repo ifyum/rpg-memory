@@ -2846,3 +2846,35 @@ Klein entrelazó los dedos sobre la mesa.
 **Klein:** —Habéis dicho que tampoco pertenecéis a este mundo. ¿Acaso venís del mismo lugar que yo? ¿O fue vuestra llegada completamente distinta?
 
 Por primera vez, ambos se encontraban frente a frente, separados únicamente por una mesa de bronce y las preguntas que ninguno de los dos había resuelto aún.
+
+---
+
+## Turno 39 — El año 2026
+
+*18 de octubre de 1349, sobre la niebla gris.*
+
+**Ifyum:** —No del mismo lugar, pero sí de un mundo similar. Así es el multiverso. De donde yo vengo era el año 2026.
+
+Klein no respondió de inmediato.
+
+La palabra *multiverso* era extraordinaria, pero fue el año lo que quebró por un instante la serenidad del Loco. No pertenecía al calendario de Loen ni a ninguna era histórica que hubiese estudiado desde su llegada. Era la forma de fechar el tiempo de una civilización moderna.
+
+*¿Dos mundos semejantes que desarrollaron calendarios parecidos? ¿O está usando una fecha que cree que reconoceré?*
+
+Klein apoyó lentamente los antebrazos sobre la mesa de bronce. La niebla gris continuó ocultando cualquier alteración de su expresión.
+
+No aceptó la explicación como una verdad demostrada. Ifyum podía estar equivocado, podía estar probándolo o podía poseer conocimientos que él aún no comprendía. Sin embargo, aquella era la primera ocasión desde su llegada en que alguien hablaba abiertamente de otro mundo sin recurrir a profecías, reencarnaciones ni alegorías religiosas.
+
+**Klein:** —2026…
+
+Pronunció el número con naturalidad deliberada, observando la reacción de Ifyum.
+
+**Klein:** —Si nuestros mundos eran semejantes, podréis reconocer algo que aquí no debería significar nada.
+
+Guardó una breve pausa. No mencionó China, su verdadero nombre ni ningún dato que permitiera identificar su vida anterior.
+
+**Klein:** —¿En vuestro mundo existían Internet y teléfonos móviles?
+
+Era una pregunta sencilla, pero también una contraseña entre dos hombres que afirmaban proceder de sociedades imposibles para aquel mundo de vapor, pólvora y ocultismo.
+
+Klein permaneció inmóvil en la cabecera de la mesa. Por primera vez desde que comenzó la conversación, su cautela no ocultaba por completo la expectativa.
