@@ -2878,3 +2878,36 @@ Guardó una breve pausa. No mencionó China, su verdadero nombre ni ningún dato
 Era una pregunta sencilla, pero también una contraseña entre dos hombres que afirmaban proceder de sociedades imposibles para aquel mundo de vapor, pólvora y ocultismo.
 
 Klein permaneció inmóvil en la cabecera de la mesa. Por primera vez desde que comenzó la conversación, su cautela no ocultaba por completo la expectativa.
+
+
+---
+
+## Turno 40 — Chile y Asia
+
+*18 de octubre de 1349, sobre la niebla gris.*
+
+**Ifyum:** —Por eso dije 2026 después de Cristo. Yo venía de Chile y tú de Asia, pero no del mismo mundo.
+
+Los dedos de Klein se detuvieron sobre la mesa de bronce.
+
+Internet y los teléfonos móviles ya no eran necesarios como prueba. Las palabras *después de Cristo*, *Chile* y *Asia* pertenecían a un marco histórico y geográfico que aquel mundo no compartía de esa manera.
+
+Pero Ifyum acababa de revelar algo más inquietante.
+
+Klein nunca le había dicho de qué continente procedía.
+
+Bajo la niebla gris, su expresión permaneció oculta. Su mente, en cambio, evaluó rápidamente las posibilidades: adivinación, lectura de recuerdos, conocimiento obtenido antes del encuentro o alguna autoridad divina que todavía no comprendía.
+
+**Klein:** —Conozco Chile. Y sé perfectamente qué significa “después de Cristo”.
+
+La confirmación fue deliberada. Admitía que sus mundos compartían una geografía y una historia semejantes, pero no revelaba todavía su país ni su verdadera identidad.
+
+Klein se inclinó apenas hacia delante.
+
+**Klein:** —Sin embargo, yo nunca te dije que procedía de Asia.
+
+La niebla gris se movió lentamente alrededor de las columnas del palacio.
+
+**Klein:** —¿Cómo lo sabes? Y, si nuestros mundos compartían Chile, Asia y el mismo calendario, ¿qué te permite afirmar que no eran el mismo mundo?
+
+La expectativa anterior no había desaparecido, pero ahora estaba acompañada por una cautela mucho más aguda. Para Klein, la respuesta podía revelar tanto sobre la naturaleza de Ifyum como sobre el misterio de su propia llegada.
