@@ -2911,3 +2911,34 @@ La niebla gris se movió lentamente alrededor de las columnas del palacio.
 **Klein:** —¿Cómo lo sabes? Y, si nuestros mundos compartían Chile, Asia y el mismo calendario, ¿qué te permite afirmar que no eran el mismo mundo?
 
 La expectativa anterior no había desaparecido, pero ahora estaba acompañada por una cautela mucho más aguda. Para Klein, la respuesta podía revelar tanto sobre la naturaleza de Ifyum como sobre el misterio de su propia llegada.
+
+
+---
+
+## Turno 41 — Seis años de diferencia
+
+*18 de octubre de 1349, sobre la niebla gris.*
+
+**Ifyum:** —¿Por qué pensarías que venimos del mismo mundo? ¿Qué año era en el tuyo? ¿Existía inteligencia artificial en el tuyo?
+
+Klein comprendió entonces que Ifyum no estaba presentando una prueba concreta de universos diferentes. Para él, la existencia del multiverso parecía ser un hecho asumido.
+
+**Klein:** —No dije que estuviéramos en el mismo mundo. Lo consideré como la explicación más sencilla porque ambos conocíamos Chile, Asia, el calendario cristiano, Internet y los teléfonos móviles. Hasta ahora, todo lo que has mencionado también existía en el mío.
+
+Hizo una breve pausa antes de ofrecer el dato solicitado.
+
+**Klein:** —En mi mundo era el año 2020.
+
+La diferencia era de apenas seis años. Suficientemente pequeña para que sus civilizaciones parecieran contemporáneas, pero también suficiente para que ciertos avances tecnológicos pudieran haber cambiado de manera considerable.
+
+**Klein:** —Y sí, existía la inteligencia artificial. Se utilizaba para reconocer imágenes y voces, traducir idiomas, recomendar contenidos, analizar información y automatizar tareas concretas. Pero eran sistemas especializados. No inteligencias conscientes capaces de pensar libremente como una persona.
+
+Klein mantuvo las manos entrelazadas sobre la mesa.
+
+Aquella respuesta revelaba más de su vida anterior de lo que inicialmente había pretendido, pero la comparación podía proporcionarle información imposible de obtener en cualquier otro lugar.
+
+**Klein:** —Si tu mundo llegó hasta 2026, entonces conociste seis años que yo nunca viví.
+
+Su tono permaneció sereno, aunque la pregunta siguiente contenía una curiosidad imposible de ocultar por completo.
+
+**Klein:** —¿Hasta dónde había avanzado la inteligencia artificial en tu mundo? ¿Podías conversar con una como lo harías con una persona?
