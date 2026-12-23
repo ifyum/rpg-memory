@@ -1437,4 +1437,4 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 04_modificaciones.md: no aplica; no se autorizó una modificación permanente de reglas.
 - 01_prompt_original.md: inalterado.
 - Persistencia de narración y continuidad: VERIFICADO.
-- GATE B: pendiente únicamente de la escritura y relectura de esta entrada al momento de su preparación.
+- GATE B: APROBADO. La entrada de auditoría fue escrita y comprobada mediante relectura; su commit se verifica externamente y no se autorreferencia dentro del archivo.
