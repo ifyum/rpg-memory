@@ -274,3 +274,10 @@
 - Ifyum responde a Klein que no procede del mismo lugar, sino de un mundo similar, afirma la existencia del multiverso e indica que en su mundo era el año 2026. Esta afirmación queda como conocimiento/declaración del protagonista; Klein no la adopta automáticamente como verdad cosmológica demostrada.
 - Klein reconoce la forma moderna de fechar el año y reacciona con interés contenido, sin revelar su identidad previa como Zhou Mingrui, su origen chino ni detalles adicionales del ritual. Para comprobar la semejanza entre mundos, pregunta si en el mundo de Ifyum existían Internet y teléfonos móviles.
 - La conversación continúa sobre la niebla gris. No hay alianza, conversión, intercambio de poderes ni acceso adicional al espacio. Ifyum mantiene una proyección limitada con permiso de Klein; reservas con desgaste leve. Fecha, congregaciones, fondos, sacerdotes, dones y demás pendientes permanecen sin cambios.
+
+
+## Turno 40 — Chile y Asia (18/10/1349, noche)
+- Ifyum precisa que se refería al año 2026 después de Cristo, declara proceder de Chile y afirma que Klein procedía de Asia, aunque de un mundo distinto.
+- Klein reconoce Chile y el calendario cristiano, confirmando de forma limitada que su mundo de origen poseía referencias históricas y geográficas semejantes. No revela todavía China, el nombre Zhou Mingrui ni su ocupación anterior.
+- Klein detecta que nunca había comunicado su procedencia asiática y pregunta cómo la conoce Ifyum. También pregunta qué evidencia permite distinguir sus mundos si ambos compartían Chile, Asia y el mismo sistema cronológico.
+- Conversación pendiente sobre la niebla gris. No hay avance temporal, alianza, conversión, cambio de poderes ni acceso adicional. Estado de la Iglesia de la Transformación y reservas sin cambios respecto del turno 39.
