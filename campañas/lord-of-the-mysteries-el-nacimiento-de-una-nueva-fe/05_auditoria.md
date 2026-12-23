@@ -1438,3 +1438,41 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 01_prompt_original.md: inalterado.
 - Persistencia de narración y continuidad: VERIFICADO.
 - GATE B: APROBADO. La entrada de auditoría fue escrita y comprobada mediante relectura; su commit se verifica externamente y no se autorreferencia dentro del archivo.
+
+
+## Turno 40 — Chile y Asia
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución real: 23/12/2026.
+- Fecha y ubicación narrativa: 18/10/1349, noche, espacio sobre la niebla gris.
+### Normativa consultada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+### Contexto recuperado
+- campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+- 01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- 02_historial_narrativo.md: 8662f3129aa997661036a05f6d4ad7b568a5d703
+- 03_estado_continuidad.md: b067851501d3a32af1fe7f51b5ad77bdde414b71
+- 04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- 05_auditoria.md: a28c7c2eb5b6fee25678553dd786c6d432a56d7f
+- Fuentes enumeradas: cinco documentos vigentes; no existe 00_documento_origen.md. Se recuperaron íntegramente los archivos de campaña y el cierre del turno 39.
+### Búsqueda web efectiva
+- Consulta: “Lord of Mysteries Klein Moretti Zhou Mingrui personality cautious secret identity modern China Chile South America knowledge”.
+- Consulta: “Lord of Mysteries Klein Moretti original world Earth modern China internet mobile phone”.
+- Zhou Mingrui — https://lordofmysteries.wiki.gg/wiki/Zhou_Mingrui: confirma origen en China sudoccidental, vida moderna y actitud de conservar su identidad.
+- Klein Moretti/History — https://lordofmysteries.wiki.gg/wiki/Klein_Moretti/History: confirma origen en la Tierra moderna y China.
+- Klein Moretti — https://lordofmysteries.wiki.gg/wiki/Klein_Moretti: confirma identidad de transmigrador y marco general.
+### Coherencia
+- Ifyum revela Chile, 2026 después de Cristo y la procedencia asiática de Klein por diálogo expreso del jugador. No se inventa mecanismo de conocimiento.
+- Klein reconoce Chile y el calendario compartido, pero no revela todavía China ni Zhou Mingrui. Reacciona a que Ifyum conoce Asia sin haberlo oído de él y pregunta por el fundamento de la distinción entre mundos.
+- No se avanza el tiempo ni se altera el estado religioso o sobrenatural.
+- GATE A: APROBADO.
+### Escrituras
+- 02_historial_narrativo.md: blob anterior 8662f3129aa997661036a05f6d4ad7b568a5d703; blob resultante 4179add44858225539853f738c1350228f6dbc7c; commit e8069c3b63522c304a18e517cb6a2307c3357972; relectura idéntica confirmada.
+- 03_estado_continuidad.md: blob anterior b067851501d3a32af1fe7f51b5ad77bdde414b71; blob resultante 096b1e3eadc955da8f3b9aa853f68adc869e1318; commit 721376aaed4f8896e505a4f5d248a2173c940c3e; relectura confirmada.
+- 04_modificaciones.md: no aplica.
+- 01_prompt_original.md: inalterado.
+- Persistencia de narración y continuidad: VERIFICADO.
+- GATE B: pendiente únicamente de escribir y releer esta entrada de auditoría.
