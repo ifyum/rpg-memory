@@ -294,3 +294,9 @@
 - Ifyum confirma que en su mundo se podía conversar con IA, darle instrucciones para operar una PC y adquirir modelos con cuerpo físico a precios difíciles de costear. «Perdile» se interpreta en contexto como «pedirle».
 - Klein reacciona con interés y humor de oficina. Por iniciativa propia habla a Ifyum de Roselle Gustav y de páginas que ha leído donde aparecen recuerdos de su época. No comparte el diario, su idioma, sus pasajes, las circunstancias de su obtención ni información sobre el Club del Tarot. Mantiene reserva sobre su identidad anterior y su país.
 - Klein enuncia la secuencia que recuerda de su tránsito (ritual y despertar en Tingen) y pregunta por el último recuerdo de Ifyum antes de llegar. Sigue pendiente la respuesta. El relato de Ifyum sobre tecnología no resuelve la cuestión del mundo de origen. Permanecen fecha, condiciones de visita y estado religioso del turno anterior.
+
+
+## Turno 43 — La muerte como último recuerdo (18/10/1349, noche)
+- Ifyum responde a la pregunta de Klein sobre su último recuerdo antes de llegar: «Morir. Me dio un ataque al corazón.» Se integra como afirmación expresa del protagonista, sin añadir circunstancias no proporcionadas sobre el lugar, la duración ni el mecanismo del ataque.
+- Klein distingue este tránsito del suyo: él recuerda el ritual y despertar en Tingen, pero no observa su propia muerte; Ifyum sí identifica una muerte súbita como último recuerdo. Klein lo trata como hipótesis, no como prueba de una causa común.
+- Klein pregunta qué experimentó Ifyum después del ataque y si su naturaleza actual apareció antes o después de morir. Queda pendiente la respuesta. No hay avance temporal, alianza, intercambio de poderes, acceso adicional a la niebla gris ni cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
