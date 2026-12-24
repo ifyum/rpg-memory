@@ -2969,4 +2969,45 @@ Dejó que el nombre quedara entre los dos. Le había costado semanas reunir algu
 La mano de Klein se aquietó sobre el bronce.
 
 **Klein:** —Yo recuerdo el ritual. Lo siguiente que recuerdo es abrir los ojos en Tingen. ¿Cuál fue la última cosa que recuerdas haber hecho en Chile antes de llegar aquí?
-undefined
+
+
+## Turno 43 — La muerte como último recuerdo
+
+*18 de octubre de 1349, noche, sobre la niebla gris.*
+
+**Ifyum:** —Morir. Me dio un ataque al corazón.
+
+Klein no respondió de inmediato.
+
+La respuesta había sido breve, pero cambió por completo la forma de la pregunta. Él había esperado que Ifyum mencionara una última acción: un ritual, una conversación, quizá algún accidente. En cambio, había descrito el final de su vida.
+
+Los dedos de Klein se quedaron inmóviles sobre la mesa de bronce.
+
+**Klein:** —¿Morir fue lo último que recuerdas… o recuerdas el momento exacto en que ocurrió?
+
+Su voz no contenía compasión fingida ni incredulidad. Era la cautela de alguien que acababa de descubrir que su propio caso podía tener una diferencia fundamental.
+
+Klein bajó la mirada hacia la superficie de la mesa, aunque la niebla ocultaba cualquier detalle que pudiera encontrarse allí.
+
+**Klein:** —Yo no recuerdo haber muerto. Recuerdo realizar el ritual y, después, abrir los ojos en Tingen. Si mi cuerpo murió en mi mundo, ocurrió entre esos dos recuerdos. Nunca pude observarlo.
+
+Alzó nuevamente la cabeza hacia la proyección de Ifyum.
+
+**Klein:** —Tú, en cambio, recuerdas la causa. Un ataque al corazón. Eso significa que no llegaste aquí siguiendo una instrucción consciente, al menos no según lo que has contado hasta ahora.
+
+La conclusión no era una acusación. Klein la pronunció como una hipótesis que necesitaba ser corregida o confirmada.
+
+Por primera vez desde que la conversación comenzó, la posibilidad de que ambos fueran transmigradores dejó de parecerle una simple semejanza entre dos historias. Había dos puntos de partida distintos: un ritual que él todavía no comprendía y una muerte súbita en Chile, seis años después de su propio tiempo.
+
+**Klein:** —¿Qué ocurrió después del ataque? ¿Oscuridad? ¿Una voz? ¿Alguna presencia que te llamara? ¿O simplemente despertaste en otro lugar?
+
+La pregunta quedó suspendida sobre la niebla gris.
+
+Entonces Klein recordó las páginas de Roselle, las referencias imposibles a una época moderna y el hecho de que aquellas páginas habían sobrevivido durante más de un siglo en ese mundo. La existencia de otro hombre procedente de una era semejante ya no parecía una rareza aislada. Pero tampoco demostraba que el tránsito de todos obedeciera a la misma fuerza.
+
+**Klein:** —Y hay algo más que necesito entender. ¿Tu muerte ocurrió antes de que apareciera tu naturaleza actual? ¿O despertaste ya convertido en la existencia que tengo delante?
+
+La expresión de Klein permaneció oculta bajo la niebla, pero su atención estaba concentrada por completo en Ifyum.
+
+No había dado por probado que compartieran un origen, un destino ni un mecanismo. Solo había encontrado una nueva diferencia que podía ser más importante que todos los teléfonos y sistemas de inteligencia artificial de los que habían hablado.
+
