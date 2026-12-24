@@ -1740,3 +1740,11 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - Corrección autorizada por el jugador: ambos proceden del mismo mundo moderno de origen; Ifyum era humano normal allí y llegó al mundo de destino, donde despertó como deidad. Los fieles de Backlund/Bayam surgieron únicamente después de su llegada.
 - Se anexó la corrección al historial y al estado de continuidad. El prompt original permanece inalterado.
 - Verificación de persistencia: relectura confirmada de historial, estado y auditoría tras las actualizaciones. GATE B: APROBADO.
+
+
+### Turno 48 — Verificación de continuidad y visita a Backlund
+- Se consultaron prompt, historial, estado y modificaciones vigentes en GitHub antes de narrar.
+- Se verificó mediante búsqueda externa la ubicación canónica de Backlund y Bayam dentro del mundo de Lord of the Mysteries.
+- Se respetaron las cifras vigentes: 36 creyentes en Backlund, 10 en Bayam; Edmund Hale y Gabriel Voss como sacerdotes; Mariel de visita en Backlund; capilla de Cherwood aún sin apertura por reparaciones.
+- No se introdujeron fieles en Chile, nuevos dones, ordenaciones, conversiones ni cambios económicos.
+- Historial y estado fueron actualizados; auditoría pendiente de relectura final.
