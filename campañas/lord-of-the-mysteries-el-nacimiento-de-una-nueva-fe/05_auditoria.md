@@ -1586,3 +1586,11 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 05_auditoria.md: se anexó esta entrada después de leer la versión vigente; la verificación externa de su propio commit se realizará mediante la respuesta de GitHub.
 - Persistencia de narración y continuidad: VERIFICADA.
 - GATE B: pendiente hasta comprobar la escritura de esta auditoría.
+
+
+### Corrección de persistencia del turno 43
+- La primera escritura del historial se detectó mediante relectura con un marcador incompleto; no se entregó la escena durante ese estado.
+- Se releyó la versión vigente, se reemplazó por el historial íntegro más la escena completa y se verificó la corrección.
+- 02_historial_narrativo.md: blob corregido d8ecb5e048a3c6ee429e4088e2f893dd229bdccc; commit 8ab8d4862c8487c3035b584f8c8d646d60726178; relectura confirmada.
+- 03_estado_continuidad.md: blob 43d74f86d8614e5e00b2d9e86e55f6ea7e934115; commit efe140780fc02fa0f64054f2bdbfa55defcd3403; relectura confirmada.
+- Estado final de persistencia: VERIFICADO. GATE B: APROBADO.
