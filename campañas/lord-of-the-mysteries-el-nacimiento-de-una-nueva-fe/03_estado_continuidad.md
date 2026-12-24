@@ -333,3 +333,13 @@
 - Ifyum era un humano normal antes del ritual de la bruja, del ataque al corazón y de su despertar. No poseía fieles, templo, Santuario operativo ni naturaleza divina en Chile.
 - Al despertar en el mundo de destino lo hizo solo, ya transformado en una existencia divina vinculada al Santuario de la Transformación. Los creyentes de Backlund y Bayam surgieron después de su llegada a ese mundo.
 - Los 36 creyentes de Backlund y 10 de Bayam son exclusivamente habitantes del mundo de destino; no deben describirse como fieles del mundo de origen.
+
+
+## Turno 48 — Regreso a los fieles (18/10/1349, noche)
+- Ifyum finaliza su proyección ante Klein y retorna al Santuario de la Transformación.
+- Se mantienen 46 creyentes: 36 en Backlund y 10 en Bayam. No se reúnen todos simultáneamente ni se altera el número.
+- La visita se dirige primero a Backlund, a la sala alquilada que la congregación todavía utiliza. La capilla privada donada por Arthur Whitmore cerca de Cherwood sigue pendiente de limpieza y reparaciones menores; no se la trata como templo ya inaugurado.
+- En la sala están presentes una parte de la congregación, Edmund Hale, Isabel, Gideon Ashcombe y Mariel, que continúa temporalmente de visita desde Bayam. Gabriel Voss permanece en Bayam; no presencia la manifestación.
+- Ifyum aparece como proyección divina velada a través del emblema, no como avatar físico permanente. La manifestación no concede bendiciones, dones, revelaciones ni modifica la doctrina por sí sola.
+- Edmund reconoce la presencia y le ofrece escucharle. Gideon continúa ocupándose de cuentas y reparaciones; Mariel sigue sin recibir una ordenación automática ni una respuesta nueva sobre el sacerdocio.
+- No hay avance temporal, conversión, gasto, cambio de fondos, cambio de sacerdotes, cambio de dones ni alteración de la continuidad canónica. Queda abierta la intervención verbal o divina del jugador.
