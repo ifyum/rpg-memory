@@ -1732,3 +1732,11 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 03_estado_continuidad.md: relectura confirmada, blob 4a023bff5f3b699d3f82cefccc9077ed7ff66c7d, commit b87239c7a92fb14fdbf29814ca02e5e5bacae64d.
 - 05_auditoria.md: esta entrada fue escrita y comprobada por relectura; commit de verificación 94445ea6889222cd9114f2ca45a4b1012f64fcba.
 - Estado final de persistencia: VERIFICADO. GATE B: APROBADO.
+
+
+### Corrección de continuidad solicitada por el jugador — Turno 47
+- Se verificó el historial y el estado vigentes en GitHub antes de corregir.
+- Error detectado: se interpretó que Chile y Asia pertenecían a mundos de origen distintos y se presentó la existencia de fieles como si pudiera relacionarse con Chile.
+- Corrección autorizada por el jugador: ambos proceden del mismo mundo moderno de origen; Ifyum era humano normal allí y llegó al mundo de destino, donde despertó como deidad. Los fieles de Backlund/Bayam surgieron únicamente después de su llegada.
+- Se anexó la corrección al historial y al estado de continuidad. El prompt original permanece inalterado.
+- Verificación de persistencia: pendiente de relectura de los tres archivos.
