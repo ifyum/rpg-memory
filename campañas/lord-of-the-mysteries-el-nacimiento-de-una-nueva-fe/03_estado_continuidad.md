@@ -315,3 +315,11 @@
 - Klein explica de forma limitada que también escuchó plegarias al despertar, sin revelar aún el Club del Tarot ni todos los mecanismos de conexión. Pregunta si Ifyum despertó en la misma niebla, si distinguía a los orantes, si podía responderles, si conservaba cuerpo humano y si las plegarias procedían de Chile.
 - La hipótesis de que el ataque al corazón fuera una consecuencia o una fase del ritual se formula como posibilidad, no como hecho. No se añaden causas, nombres ni supervivencia de la bruja.
 - Sin avance temporal, alianza, conversión, intercambio de poderes ni cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
+
+
+## Turno 46 — El Santuario de la Transformación (18/10/1349, noche)
+- Ifyum responde directamente a las preguntas de Klein. Aclara que la niebla de su despertar era el Santuario de la Transformación, su reino espiritual original, distinto de la niebla gris y del refugio de Klein.
+- Despertó solo, sin sirvientes, ángeles ni población inicial, como una conciencia divina sin cuerpo humano. Conservó su identidad y recuerdos como Rubén/Ifyum, y posteriormente pudo manifestar una forma humana.
+- Podía escuchar plegarias vinculadas a él; al principio no distinguía completamente a los orantes ni sabía cómo responder, pero aprendió a identificarlas y contestarlas. No conoce el mecanismo que relacionó el ritual de la bruja, el ataque al corazón y la transformación.
+- Se corrige expresamente cualquier asociación entre Chile y los fieles. Chile fue el mundo de origen de Ifyum. Las comunidades conectadas a él estaban en Backlund (36 creyentes) y Bayam (10 creyentes, incluida Mariel de visita); sus sacerdotes eran Edmund Hale y Gabriel Voss. No se establecen fieles en Chile.
+- No se añaden supervivencia, nombre ni intenciones ocultas de la bruja. Sin avance temporal, alianza, conversión, intercambio de poderes ni cambios adicionales en la Iglesia de la Transformación, fondos o reservas.
