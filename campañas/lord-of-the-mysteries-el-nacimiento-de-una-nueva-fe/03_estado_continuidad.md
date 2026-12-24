@@ -323,3 +323,13 @@
 - Podía escuchar plegarias vinculadas a él; al principio no distinguía completamente a los orantes ni sabía cómo responder, pero aprendió a identificarlas y contestarlas. No conoce el mecanismo que relacionó el ritual de la bruja, el ataque al corazón y la transformación.
 - Se corrige expresamente cualquier asociación entre Chile y los fieles. Chile fue el mundo de origen de Ifyum. Las comunidades conectadas a él estaban en Backlund (36 creyentes) y Bayam (10 creyentes, incluida Mariel de visita); sus sacerdotes eran Edmund Hale y Gabriel Voss. No se establecen fieles en Chile.
 - No se añaden supervivencia, nombre ni intenciones ocultas de la bruja. Sin avance temporal, alianza, conversión, intercambio de poderes ni cambios adicionales en la Iglesia de la Transformación, fondos o reservas.
+
+
+## Corrección de continuidad — origen compartido de los transmigradores
+
+- La frase anterior que separaba Chile y Asia en mundos distintos queda invalidada.
+- Ifyum/Rubén y Klein/Zhou proceden del mismo mundo moderno de origen, la Tierra. Ifyum vivió allí hasta 2026 en Chile; Klein/Zhou vivió allí hasta 2020 en Asia. La diferencia es temporal y geográfica, no de universo de origen.
+- Ambos fueron trasladados desde ese mundo al mundo de Lord of the Mysteries.
+- Ifyum era un humano normal antes del ritual de la bruja, del ataque al corazón y de su despertar. No poseía fieles, templo, Santuario operativo ni naturaleza divina en Chile.
+- Al despertar en el mundo de destino lo hizo solo, ya transformado en una existencia divina vinculada al Santuario de la Transformación. Los creyentes de Backlund y Bayam surgieron después de su llegada a ese mundo.
+- Los 36 creyentes de Backlund y 10 de Bayam son exclusivamente habitantes del mundo de destino; no deben describirse como fieles del mundo de origen.
