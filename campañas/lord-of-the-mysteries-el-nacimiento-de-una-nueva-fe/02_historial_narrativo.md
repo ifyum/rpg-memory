@@ -2969,3 +2969,4 @@ Dejó que el nombre quedara entre los dos. Le había costado semanas reunir algu
 La mano de Klein se aquietó sobre el bronce.
 
 **Klein:** —Yo recuerdo el ritual. Lo siguiente que recuerdo es abrir los ojos en Tingen. ¿Cuál fue la última cosa que recuerdas haber hecho en Chile antes de llegar aquí?
+undefined
