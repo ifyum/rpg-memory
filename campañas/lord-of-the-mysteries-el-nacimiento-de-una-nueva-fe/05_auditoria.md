@@ -1687,3 +1687,41 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 03_estado_continuidad.md: relectura confirmada, blob 56353e789595e838a3b5924aa79f2b8eb5ac6d0e, commit fd3efd9f996604e2f86666b9af334f02a55f5b87.
 - 05_auditoria.md: esta entrada fue escrita y comprobada por relectura; commit de verificación d95aeb0025f8e1dfd5a50257db43aadd54285441.
 - Estado final de persistencia: VERIFICADO. GATE B: APROBADO.
+
+
+## Turno 46 — El Santuario de la Transformación
+
+- ID de campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución real: 24/12/2026. Fecha y ubicación narrativa: 18/10/1349, noche, sobre la niebla gris.
+### Normativa consultada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+### Contexto recuperado
+- campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: b448eef3df0817178f8cd464ea9072c6d5c1f684
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 56353e789595e838a3b5924aa79f2b8eb5ac6d0e
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: f980639687677fd6d0a8a916ae526e6d6ce843f2
+- Se revisó el historial completo y el estado de continuidad. La Iglesia de la Transformación tiene 36 creyentes en Backlund y 10 en Bayam; no se registran fieles en Chile. El prompt define el Santuario de la Transformación como reino espiritual original, distinto de una Sefirah.
+### Búsqueda web efectiva
+- Consulta: “Lord of Mysteries Sefirah Castle gray fog Klein official wiki”.
+- Consulta: “Lord of Mysteries Backlund Bayam locations official wiki”.
+- Sefirah Castle / The Gray Fog — https://lordofmysteries.wiki.gg/wiki/The_Gray_Fog: confirma que la niebla gris y el palacio de Klein pertenecen a Sefirah Castle, por lo que no se equiparan con el Santuario original de Ifyum.
+- Se mantuvo la geografía y las comunidades de la campaña como hechos prioritarios documentados en GitHub, sin sustituirlas por canon externo.
+### Coherencia
+- Ifyum responde por el jugador y corrige la confusión: su niebla era su Santuario, no el refugio de Klein; despertó solo, como conciencia divina, conservó identidad y podía escuchar plegarias.
+- Chile se mantiene como mundo de origen, no como ubicación de fieles. Las comunidades registradas son Backlund y Bayam, con 36 y 10 creyentes respectivamente; Edmund Hale y Gabriel Voss son los sacerdotes establecidos.
+- El mecanismo del ritual de la bruja, el ataque al corazón y la transformación continúa desconocido; no se inventan causas, nombre ni supervivencia de la bruja.
+- GATE A: APROBADO.
+### Escrituras verificadas
+- 02_historial_narrativo.md: blob anterior b448eef3df0817178f8cd464ea9072c6d5c1f684; blob resultante cc762813eae7fa89e141b4be6b85fab06809e0ac; commit 1c2cee208b5f0e822a397a76ab03009e1d6cb166; relectura pendiente hasta completar auditoría.
+- 03_estado_continuidad.md: blob anterior 56353e789595e838a3b5924aa79f2b8eb5ac6d0e; blob resultante 4a023bff5f3b699d3f82cefccc9077ed7ff66c7d; commit b87239c7a92fb14fdbf29814ca02e5e5bacae64d; relectura pendiente hasta completar auditoría.
+- 04_modificaciones.md: no aplica; no se autorizó una modificación permanente de reglas.
+- 01_prompt_original.md: inalterado.
+- 05_auditoria.md: se anexó esta entrada después de leer la versión vigente; la verificación de su propio commit se realizará mediante relectura.
+- Persistencia de narración y continuidad: pendiente de relectura final.
+- GATE B: pendiente.
