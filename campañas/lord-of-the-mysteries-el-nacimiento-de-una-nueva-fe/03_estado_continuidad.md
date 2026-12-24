@@ -300,3 +300,10 @@
 - Ifyum responde a la pregunta de Klein sobre su último recuerdo antes de llegar: «Morir. Me dio un ataque al corazón.» Se integra como afirmación expresa del protagonista, sin añadir circunstancias no proporcionadas sobre el lugar, la duración ni el mecanismo del ataque.
 - Klein distingue este tránsito del suyo: él recuerda el ritual y despertar en Tingen, pero no observa su propia muerte; Ifyum sí identifica una muerte súbita como último recuerdo. Klein lo trata como hipótesis, no como prueba de una causa común.
 - Klein pregunta qué experimentó Ifyum después del ataque y si su naturaleza actual apareció antes o después de morir. Queda pendiente la respuesta. No hay avance temporal, alianza, intercambio de poderes, acceso adicional a la niebla gris ni cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
+
+
+## Turno 44 — El ritual de la bruja (18/10/1349, noche)
+- Ifyum explica que acudió a una masoterapeuta que también era una bruja; ella dijo querer darle una vida mejor y realizó un ritual. Ifyum afirma que el resultado fue su transformación en un dios en este mundo.
+- Klein identifica una semejanza potencial con el ritual de mejora de suerte que precedió a su propio tránsito, pero no presume que ambos rituales procedan de la misma entidad ni que la explicación de Ifyum sea equivalente a una vía canónica de ascensión.
+- Klein solicita aclarar la secuencia entre el ritual, el ataque al corazón y la muerte, así como la causa concreta de la transformación. Pregunta si Ifyum conservó su identidad al despertar como dios. Respuestas pendientes.
+- No se modifica la fecha, la proyección limitada ni el acceso a la niebla gris. Sin alianza, conversión, intercambio de poderes, cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
