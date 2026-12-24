@@ -1594,3 +1594,42 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 02_historial_narrativo.md: blob corregido d8ecb5e048a3c6ee429e4088e2f893dd229bdccc; commit 8ab8d4862c8487c3035b584f8c8d646d60726178; relectura confirmada.
 - 03_estado_continuidad.md: blob 43d74f86d8614e5e00b2d9e86e55f6ea7e934115; commit efe140780fc02fa0f64054f2bdbfa55defcd3403; relectura confirmada.
 - Estado final de persistencia: VERIFICADO. GATE B: APROBADO.
+
+
+## Turno 44 — El ritual de la bruja
+
+- ID de campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución real: 24/12/2026. Fecha y ubicación narrativa: 18/10/1349, noche, sobre la niebla gris.
+### Normativa consultada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+### Contexto recuperado
+- campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: d8ecb5e048a3c6ee429e4088e2f893dd229bdccc
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 43d74f86d8614e5e00b2d9e86e55f6ea7e934115
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 548817d96b16f8455c0d2e0df5c382711535954d
+- No existe 00_documento_origen.md. Se recuperó el cierre del turno 43, incluyendo la pregunta de Klein sobre el momento posterior a la muerte y la aparición de la naturaleza divina de Ifyum.
+### Búsqueda web efectiva
+- Consulta: “Lord of Mysteries Klein Moretti ritual transmigration awakening Tingen cautious gods divinity canon”.
+- Consulta: “Lord of Mysteries Sequence 0 true god becoming god ritual beyonder canon”.
+- LoM Encyclopedia, Paths of the Divine — https://www.lomworld.com/handbook/en?categoryId=3: confirma que las divinidades del mundo de Lord of Mysteries se relacionan con caminos, secuencias y autoridades; la escena conserva la naturaleza divina de Ifyum como elemento original separado.
+- Beyonders — https://lordofmysteries.wiki.gg/wiki/Beyonder: confirma la estructura de secuencias y que la divinidad canónica tiene condiciones propias; Klein no convierte la afirmación de Ifyum en una explicación canónica.
+- Celestial Worthy of Heaven and Earth for Blessings — https://lordofmysteries.wiki.gg/wiki/Celestial_Worthy_of_Heaven_and_Earth_for_Blessings: contextualiza los tránsitos de transmigradores y la relación de Klein con Sefirah Castle sin atribuir a Ifyum ese mismo origen.
+### Coherencia
+- Ifyum afirma que una masoterapeuta que también era una bruja realizó un ritual para darle una vida mejor y que, como consecuencia, se convirtió en un dios. La afirmación se integra como revelación expresa del jugador y elemento original de esta campaña.
+- Klein reconoce el parecido superficial con su ritual de mejora de suerte, pero mantiene cautela y pregunta por la secuencia exacta, la causa de la transformación y la conservación de la identidad de Ifyum.
+- No se añaden nombre, intenciones ocultas, supervivencia ni mecanismo concreto de la bruja; quedan pendientes.
+- GATE A: APROBADO.
+### Escrituras verificadas
+- 02_historial_narrativo.md: blob anterior d8ecb5e048a3c6ee429e4088e2f893dd229bdccc; blob resultante e753761829411cd428dda63faac93e7bacce10ba; commit 38ef6d31ecbbd3e610448fc3ef6d522f42c505b4; relectura pendiente hasta completar auditoría.
+- 03_estado_continuidad.md: blob anterior 43d74f86d8614e5e00b2d9e86e55f6ea7e934115; blob resultante c63f2d2d3e61694e6d06c7db2b516be3a364fef1; commit a7ee011190700049f9e9ecb4dbd66b515fe7522a; relectura pendiente hasta completar auditoría.
+- 04_modificaciones.md: no aplica; no se autorizó una modificación permanente de reglas.
+- 01_prompt_original.md: inalterado.
+- 05_auditoria.md: se anexó esta entrada después de leer la versión vigente; la verificación de su propio commit se realizará mediante relectura.
+- Persistencia de narración y continuidad: pendiente de relectura final.
+- GATE B: pendiente.
