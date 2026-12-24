@@ -3166,3 +3166,60 @@ Ifyum continuó, dejando la distinción completamente clara.
 La referencia a los creyentes se reajustó de forma inequívoca: los fieles de Backlund y Bayam aparecieron únicamente después de su llegada al mundo de Lord of the Mysteries. Nunca fueron seguidores del mundo de origen ni existieron allí.
 
 La frase anterior que afirmaba que Chile y Asia pertenecían a mundos diferentes queda invalidada. La continuidad vigente es: un mismo mundo moderno de origen; dos momentos temporales distintos; un único mundo de destino; Ifyum humano antes del tránsito y deidad únicamente después de despertar en el Santuario de la Transformación.
+
+
+## Turno 48 — Regreso a los fieles (18/10/1349, noche)
+
+La proyección de Ifyum se retiró de la niebla gris sin prolongar la conversación con Klein.
+
+Klein no intentó detenerlo. La última corrección había dejado una conclusión clara: ambos procedían del mismo mundo de origen, pero su encuentro pertenecía al mundo de destino. El misterio podía esperar. Ifyum tenía una Iglesia que ya no era una posibilidad futura, sino una comunidad real con sacerdotes, problemas y personas que dependían de sus decisiones.
+
+La conciencia de Ifyum volvió al Santuario de la Transformación.
+
+Desde allí percibió sus conexiones espirituales como hilos extendidos hacia el mundo material. No eran cuarenta y seis voces hablando al mismo tiempo. Eran vínculos distintos, algunos activos y otros dormidos, concentrados en dos comunidades: treinta y seis creyentes en Backlund y diez en Bayam.
+
+Ifyum dirigió primero su atención hacia Backlund.
+
+La conexión lo condujo a la sala alquilada que la congregación todavía utilizaba. La capilla privada donada por el barón Arthur Whitmore, cerca de Cherwood, aún no estaba preparada para recibirlos: quedaban labores de limpieza y reparaciones menores. Gideon Ashcombe seguía gestionando los asuntos materiales y la transición todavía no se había completado.
+
+Aquella noche no estaban presentes los treinta y seis creyentes. Algunos habían regresado a sus hogares y otros trabajaban hasta tarde. En la sala se encontraba una parte de la comunidad, reunida alrededor de Edmund Hale.
+
+Isabel permanecía junto a él. La mujer todavía conservaba la serenidad de quien había recuperado la salud, aunque observaba con atención cada cambio en la congregación. Gideon tenía varios documentos sobre la mesa: cuentas, reparaciones pendientes y las condiciones prácticas para ocupar la nueva capilla. Mariel también estaba allí, todavía de visita desde Bayam, escuchando en silencio las conversaciones de la comunidad de Backlund.
+
+Edmund había terminado de explicar que la nueva propiedad no se abriría al culto hasta que fuera segura y estuviera mínimamente acondicionada.
+
+**Edmund Hale:** —No debemos apresurarnos. El barón nos ha entregado el edificio para que lo utilicemos, pero no conviene convertirlo en un lugar de reunión antes de revisar cada habitación. Una iglesia no se sostiene únicamente con paredes.
+
+**Gideon Ashcombe:** —Las reparaciones no son graves. Si distribuimos bien los fondos de Backlund, podremos abrir una sala principal sin tocar el dinero reservado para Bayam.
+
+Mariel bajó la mirada al oír la referencia a su comunidad. No intervino. Su visita había servido para conocer la organización de la congregación y aprender cómo podía preparar el futuro templo de Bayam, pero todavía no había recibido una respuesta sobre el sacerdocio.
+
+Entonces la conexión espiritual cambió.
+
+No hubo trueno, luz cegadora ni una voz que obligara a todos los presentes a caer de rodillas. El emblema de la Transformación, dibujado sobre una tela al fondo de la sala, adquirió un brillo tenue. La temperatura pareció descender y una niebla delgada se acumuló cerca del techo.
+
+Edmund fue el primero en comprenderlo.
+
+**Edmund Hale:** —Detened la conversación.
+
+Los demás se volvieron hacia el emblema.
+
+La silueta de Ifyum se manifestó dentro de la niebla, velada y gigantesca, como en las visiones anteriores. No era una aparición física ni un avatar permanente: era una presencia divina proyectada a través de las conexiones de sus fieles.
+
+Isabel tomó la mano de Edmund. Gideon se quedó inmóvil, con los documentos aún abiertos frente a él. Mariel levantó la cabeza con una mezcla de sorpresa y alivio. Para varios creyentes más jóvenes, aquella era la primera vez que contemplaban una manifestación directa de su dios.
+
+Edmund se arrodilló.
+
+**Edmund Hale:** —Señor Ifyum. Habéis venido a nosotros.
+
+Los presentes siguieron su ejemplo, aunque algunos tardaron unos segundos más. No todos reaccionaron con la misma seguridad: unos sintieron reverencia; otros, temor; y un hombre que había asistido recientemente a las reuniones permaneció sentado, incapaz de decidir si estaba presenciando un milagro o una visión compartida.
+
+La conexión con Bayam seguía abierta en segundo plano. Gabriel Voss se encontraba lejos, en la otra comunidad, y no había presenciado aquella manifestación. Los diez creyentes de Bayam continuaban vinculados a Ifyum, pero la visita actual se había dirigido a Backlund.
+
+Edmund mantuvo la cabeza inclinada.
+
+**Edmund Hale:** —La comunidad se encuentra reunida, aunque no todos han podido venir. Si deseáis hablarnos, os escucharemos.
+
+La sala quedó en silencio. La nueva capilla aún no estaba lista, los asuntos de Bayam seguían pendientes y Mariel observaba desde la primera fila, esperando saber si la aparición tenía relación con su comunidad.
+
+Por primera vez desde la conversación con Klein, Ifyum estaba ante sus propios fieles.
