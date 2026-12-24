@@ -307,3 +307,11 @@
 - Klein identifica una semejanza potencial con el ritual de mejora de suerte que precedió a su propio tránsito, pero no presume que ambos rituales procedan de la misma entidad ni que la explicación de Ifyum sea equivalente a una vía canónica de ascensión.
 - Klein solicita aclarar la secuencia entre el ritual, el ataque al corazón y la muerte, así como la causa concreta de la transformación. Pregunta si Ifyum conservó su identidad al despertar como dios. Respuestas pendientes.
 - No se modifica la fecha, la proyección limitada ni el acceso a la niebla gris. Sin alianza, conversión, intercambio de poderes, cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
+
+
+## Turno 45 — Dos nieblas y las plegarias (18/10/1349, noche)
+- Ifyum aclara que desconoce el mecanismo del ritual; solo sabe que la bruja lo realizó y que, dos días después, sufrió un ataque al corazón. Su siguiente recuerdo es despertar en una niebla y escuchar a personas orar.
+- Klein identifica un paralelismo importante con su propio despertar sobre la niebla gris y las plegarias, pero mantiene abierta la posibilidad de que se trate de espacios distintos con funciones semejantes. No confirma que ambos hayan contactado la misma entidad.
+- Klein explica de forma limitada que también escuchó plegarias al despertar, sin revelar aún el Club del Tarot ni todos los mecanismos de conexión. Pregunta si Ifyum despertó en la misma niebla, si distinguía a los orantes, si podía responderles, si conservaba cuerpo humano y si las plegarias procedían de Chile.
+- La hipótesis de que el ataque al corazón fuera una consecuencia o una fase del ritual se formula como posibilidad, no como hecho. No se añaden causas, nombres ni supervivencia de la bruja.
+- Sin avance temporal, alianza, conversión, intercambio de poderes ni cambios en la Iglesia de la Transformación, congregaciones, sacerdotes, dones, fondos o reservas.
