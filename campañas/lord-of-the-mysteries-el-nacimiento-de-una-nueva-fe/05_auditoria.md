@@ -1739,4 +1739,4 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - Error detectado: se interpretó que Chile y Asia pertenecían a mundos de origen distintos y se presentó la existencia de fieles como si pudiera relacionarse con Chile.
 - Corrección autorizada por el jugador: ambos proceden del mismo mundo moderno de origen; Ifyum era humano normal allí y llegó al mundo de destino, donde despertó como deidad. Los fieles de Backlund/Bayam surgieron únicamente después de su llegada.
 - Se anexó la corrección al historial y al estado de continuidad. El prompt original permanece inalterado.
-- Verificación de persistencia: pendiente de relectura de los tres archivos.
+- Verificación de persistencia: relectura confirmada de historial, estado y auditoría tras las actualizaciones. GATE B: APROBADO.
