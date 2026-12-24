@@ -3117,3 +3117,37 @@ Su mirada permaneció fija en Ifyum.
 
 **Klein:** —Y, sobre todo… ¿las plegarias eran de personas de Chile?
 
+
+
+## Turno 46 — El Santuario de la Transformación
+
+*18 de octubre de 1349, noche, sobre la niebla gris.*
+
+Ifyum observó a Klein durante unos instantes. La pregunta sobre Chile había revelado una confusión que convenía corregir de inmediato.
+
+**Ifyum:** —No me refería a esta niebla. Hablaba de mi propio reino espiritual: el Santuario de la Transformación. Se parecía a este lugar porque también estaba cubierto por una niebla extensa, pero no era el mismo espacio ni pertenecía a la misma entidad.
+
+La aclaración eliminaba una posibilidad peligrosa. Ifyum no había despertado en el refugio de Klein ni había aparecido allí antes que él.
+
+**Ifyum:** —Desperté solo. No había sirvientes, ángeles ni otras personas conmigo. Tampoco tenía un cuerpo humano. Era una conciencia dentro de mi propio reino, y comprendí que ya no era el hombre que había muerto. Seguía siendo yo, pero convertido en una existencia divina.
+
+Klein permaneció inmóvil, asimilando la respuesta.
+
+**Ifyum:** —Podía escuchar las plegarias. Al principio no entendía quiénes eran todos los que oraban ni cómo debía responderles. Solo sabía que las voces estaban conectadas conmigo. Con el tiempo aprendí a distinguirlas y a contestar cuando lo consideraba necesario.
+
+La voz de Ifyum se mantuvo tranquila, sin convertir la experiencia en una revelación grandiosa.
+
+**Ifyum:** —Y no, no eran plegarias de Chile. Chile era el lugar del que yo procedía, no el lugar donde estaban mis fieles después de mi transformación. Las comunidades que estaban conectadas conmigo se encontraban en Backlund y Bayam: treinta y seis creyentes en la primera y diez en la segunda. Entre ellos había dos sacerdotes, Edmund Hale y Gabriel Voss.
+
+Klein no interrumpió.
+
+**Ifyum:** —Así que no sé si el ataque al corazón fue una consecuencia del ritual, su precio o una simple coincidencia. Solo conozco la secuencia: ella hizo el ritual; dos días después morí; luego desperté en mi Santuario. No recuerdo haber visto a la bruja después ni haber recibido una explicación.
+
+Ifyum hizo una pausa antes de responder a la última pregunta.
+
+**Ifyum:** —Cuando desperté, seguía siendo Rubén. No fui reemplazado ni perdí mis recuerdos. Mi identidad permaneció intacta. Lo que cambió fue mi naturaleza. Después pude manifestar una forma humana, pero mi existencia original quedó vinculada al Santuario y a las autoridades que poseía.
+
+La niebla gris del palacio continuó moviéndose alrededor de ambos.
+
+**Ifyum:** —Eso es todo lo que sé. No puedo decirte quién provocó realmente la transformación ni por qué el ritual produjo ese resultado. Solo sé que aquella mujer intentó darme una vida mejor y que, de una manera que todavía desconozco, terminé convirtiéndome en un dios.
+
