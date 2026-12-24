@@ -2942,3 +2942,30 @@ Aquella respuesta revelaba más de su vida anterior de lo que inicialmente habí
 Su tono permaneció sereno, aunque la pregunta siguiente contenía una curiosidad imposible de ocultar por completo.
 
 **Klein:** —¿Hasta dónde había avanzado la inteligencia artificial en tu mundo? ¿Podías conversar con una como lo harías con una persona?
+
+
+---
+
+## Turno 42 — Una pista anterior a los dos
+
+*18 de octubre de 1349, sobre la niebla gris.*
+
+**Ifyum:** —Sí. Podías conversar con una y hasta pedirle que manejara tu PC. También había modelos con cuerpo, aunque todavía eran demasiado caros si no eras rico.
+
+**Klein:** —¿Podías decirle «abre este archivo y averigua qué falla» y verla mover el cursor?
+
+Klein levantó un dedo como si fuera a hacer otra pregunta. Al final lo dejó caer sobre la mesa.
+
+**Klein:** —Hubiera sido estupendo tener una de esas en la oficina. Hasta que mi jefe descubriera cuánto trabajo más podía encargarme.
+
+Se le escapó una risa breve. En cuanto a los cuerpos, le sorprendía menos que alguien hubiera conseguido fabricarlos que la naturalidad con que Ifyum hablaba de su precio. En el lugar del que venía, al parecer, alguien podía mirar uno de esos cuerpos y preguntarse si le alcanzaba el sueldo.
+
+**Klein:** —Hay algo que puedo contarte. He leído páginas escritas en este mundo por un hombre que recordaba cosas de mi época. Aquí lo conocían como Roselle Gustav. Murió hace más de un siglo.
+
+Dejó que el nombre quedara entre los dos. Le había costado semanas reunir algunas de aquellas páginas. Aun así, podía compartir la existencia del diario sin ponerlo en manos de su visitante.
+
+**Klein:** —Llevo tiempo buscando en sus escritos alguna pista para volver. Hasta ahora solo tenía lo que él dejó y mi propio recuerdo. Ahora puedo preguntarle a alguien que sigue aquí.
+
+La mano de Klein se aquietó sobre el bronce.
+
+**Klein:** —Yo recuerdo el ritual. Lo siguiente que recuerdo es abrir los ojos en Tingen. ¿Cuál fue la última cosa que recuerdas haber hecho en Chile antes de llegar aquí?
