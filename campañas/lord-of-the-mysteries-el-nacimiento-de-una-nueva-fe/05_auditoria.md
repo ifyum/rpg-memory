@@ -1547,3 +1547,42 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 03_estado_continuidad.md: blob anterior 1b48323344c79d2b2c0e91f134106b2ecc08d533, blob actualizado c9072f428fc4306710ce2cafc00386637f2fdfb3, commit 1c1296f6d044d4d725e117848fd2279256759aff. Igualdad íntegra confirmada mediante relectura.
 - 04_modificaciones.md: no aplica. 01_prompt_original.md inalterado.
 - Persistencia de narración y continuidad: VERIFICADA. El cierre del control de persistencia requiere la relectura de esta auditoría y queda comprobable mediante su commit.
+
+
+## Turno 43 — La muerte como último recuerdo
+
+- ID de campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución real: 24/12/2026. Fecha y ubicación narrativa: 18/10/1349, noche, sobre la niebla gris.
+### Normativa consultada
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+### Contexto recuperado
+- campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 822d3304ed9bae219598f58b516245a60dce2bb5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: c9072f428fc4306710ce2cafc00386637f2fdfb3
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 3c948db608a6c28b5b1cfe60e8232b4f87ab4dea
+- No existe 00_documento_origen.md. Se recuperaron los turnos 38–42 y el estado vigente antes de redactar.
+### Búsqueda web efectiva
+- Consulta: “Lord of Mysteries Zhou Mingrui last memory before transmigration heart attack ritual”.
+- Consulta: “Lord of Mysteries chapter 1 Zhou Mingrui wakes after luck enhancement ritual heart attack”.
+- Luck Enhancement Ritual — https://lordofmysteries.wiki.gg/wiki/Luck_Enhancement_Ritual: confirma que Zhou realiza el ritual de mejora de suerte y posteriormente transmigra; no establece que observe su propia muerte.
+- Episode 1 — https://lordofmysteries.wiki.gg/wiki/Episode_1: resume el despertar de Zhou en el cuerpo de Klein y el recuerdo del ritual; no aporta una explicación canónica para el tránsito de Ifyum.
+- Resultado aplicado: la muerte por ataque al corazón se conserva como revelación expresa del jugador y divergencia original; no se atribuye al canon ni se inventa un mecanismo posterior.
+### Coherencia
+- Ifyum afirma que murió por un ataque al corazón. Klein distingue ese recuerdo de su propio ritual y despertar en Tingen, sin asumir una causa común.
+- Klein pregunta qué experimentó Ifyum después de morir y cuándo apareció su naturaleza actual; esas respuestas quedan pendientes.
+- No hay avance temporal, alianza, conversión, intercambio de poderes, acceso adicional a la niebla gris ni cambios en congregaciones, sacerdotes, dones, fondos o reservas.
+- GATE A: APROBADO.
+### Escrituras verificadas
+- 02_historial_narrativo.md: blob anterior 822d3304ed9bae219598f58b516245a60dce2bb5; blob resultante 880a8462c5a0a532ca1a5183f24f4003a4c238d3; commit 01083bd04c74b0bf32fa0324ca18887d6e07d2c7; relectura posterior confirmada.
+- 03_estado_continuidad.md: blob anterior c9072f428fc4306710ce2cafc00386637f2fdfb3; blob resultante 43d74f86d8614e5e00b2d9e86e55f6ea7e934115; commit efe140780fc02fa0f64054f2bdbfa55defcd3403; relectura posterior confirmada.
+- 04_modificaciones.md: no aplica; no se autorizó una modificación permanente de reglas.
+- 01_prompt_original.md: inalterado.
+- 05_auditoria.md: se anexó esta entrada después de leer la versión vigente; la verificación externa de su propio commit se realizará mediante la respuesta de GitHub.
+- Persistencia de narración y continuidad: VERIFICADA.
+- GATE B: pendiente hasta comprobar la escritura de esta auditoría.
