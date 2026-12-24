@@ -1518,3 +1518,32 @@ GATE A: APROBADO. Consultas efectivas de normativa, contexto y web; alcance limi
 - 01_prompt_original.md: inalterado.
 - Persistencia de narración y continuidad: VERIFICADO.
 - GATE B: APROBADO. La auditoría fue escrita y comprobada mediante relectura; el commit de la comprobación se verifica externamente.
+
+
+## Turno 42 — Una pista anterior a los dos
+- Campaña: lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe.
+- Ejecución: 24/12/2026. Fecha y ubicación narrativa: 18/10/1349, noche, sobre la niebla gris.
+### Normativa y contexto consultados
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- campañas/README.md: c61e4984d504ededec205106475fd2fed3984e88
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/01_prompt_original.md: 4e872638b8818c3e66a61fc4f13a68b0c462b534
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/02_historial_narrativo.md: 5cfdb18c5d7d9ff256e1bd9262e2bc42c643fcb5
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/03_estado_continuidad.md: 1b48323344c79d2b2c0e91f134106b2ecc08d533
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/04_modificaciones.md: 8dc22e383aed731a1e03329d1d660d024f6ea43a
+- campañas/lord-of-the-mysteries-el-nacimiento-de-una-nueva-fe/05_auditoria.md: 80857ce875dff5a0339aca2cc053543e97c5a532
+- Directorios enumerados; no existe 00_documento_origen.md. Contexto pertinente: conversación de los turnos 38–41 y modificaciones vigentes.
+### Búsqueda web efectiva
+- «Lord of Mysteries Klein Moretti Zhou Mingrui engineering modern China One Year Anniversary author interview». Zhou Mingrui — https://lordofmysteries.wiki.gg/wiki/Zhou_Mingrui, confirma su origen moderno y trasfondo técnico. No se revela su identidad.
+- «official computer use AI screenshots mouse keyboard Anthropic October 2024 humanoid robot price Unitree G1 official». Unitree G1 — https://www.unitree.com/mobile/g1/, ejemplo externo de robot humanoide de precio elevado. Anthropic, «Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku» — https://www.anthropic.com/news/3-5-models-and-computer-use, ficha abierta que describe operar una interfaz con clics y escritura. Las capacidades del mundo de Ifyum se toman de su propio diálogo.
+- «Lord of Mysteries chapter 4 5 Roselle diary written simplified Chinese Klein Moretti Webnovel Tarot Roselle 200 years». Tarot Club/Gathering — https://lordofmysteries.wiki.gg/wiki/Tarot_Club/Gathering, confirma acceso de Klein a páginas del diario antes del tramo narrado. Transmigrators — https://lordofmysteries.wiki.gg/wiki/Transmigrators, corrobora autoría de Roselle y procedencia moderna. No se atribuyen a Klein descubrimientos posteriores.
+### Coherencia
+- GATE A: APROBADO. Se conserva la voz de Ifyum y se corrige un error de transcripción («perdile» por «pedirle»). La alusión a Roselle es una revelación original de Klein dentro de esta conversación, apoyada en su conocimiento canónico de las páginas. Se mantiene abierta la causa del tránsito de Ifyum.
+### Escrituras
+- 02_historial_narrativo.md: blob anterior 5cfdb18c5d7d9ff256e1bd9262e2bc42c643fcb5, blob actualizado 822d3304ed9bae219598f58b516245a60dce2bb5, commit a88e151c5af886b26df0367eee56b3b1f83310dc. Igualdad íntegra confirmada mediante relectura.
+- 03_estado_continuidad.md: blob anterior 1b48323344c79d2b2c0e91f134106b2ecc08d533, blob actualizado c9072f428fc4306710ce2cafc00386637f2fdfb3, commit 1c1296f6d044d4d725e117848fd2279256759aff. Igualdad íntegra confirmada mediante relectura.
+- 04_modificaciones.md: no aplica. 01_prompt_original.md inalterado.
+- Persistencia de narración y continuidad: VERIFICADA. El cierre del control de persistencia requiere la relectura de esta auditoría y queda comprobable mediante su commit.
