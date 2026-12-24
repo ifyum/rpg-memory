@@ -3011,3 +3011,53 @@ La expresión de Klein permaneció oculta bajo la niebla, pero su atención esta
 
 No había dado por probado que compartieran un origen, un destino ni un mecanismo. Solo había encontrado una nueva diferencia que podía ser más importante que todos los teléfonos y sistemas de inteligencia artificial de los que habían hablado.
 
+
+
+## Turno 44 — El ritual de la bruja
+
+*18 de octubre de 1349, noche, sobre la niebla gris.*
+
+Ifyum dejó escapar un suspiro antes de responder.
+
+**Ifyum:** —Bueno… resulta que fui con una masoterapeuta —no sé si así se llama—. También era una bruja. Dijo que quería darme una vida mejor e hizo un ritual para conseguirlo. Así fue como terminé convertido en un dios aquí.
+
+Durante unos segundos, Klein permaneció completamente inmóvil.
+
+No había sido la palabra *ataque* lo que más le había llamado la atención. Tampoco la muerte. Había sido *ritual*.
+
+Una mujer de su mundo había realizado un ritual con el propósito declarado de mejorar la vida de Ifyum, y el resultado había sido su transformación en una existencia divina. La semejanza con su propio ritual de buena suerte era demasiado evidente para descartarla, pero las diferencias eran igual de inquietantes.
+
+Klein apoyó lentamente una mano sobre la mesa.
+
+**Klein:** —¿Una masoterapeuta que también era una bruja?
+
+Repitió el término con cuidado, como si intentara situarlo dentro de una clasificación que no existía en las iglesias ni en las organizaciones místicas de Loen.
+
+**Klein:** —¿El ritual ocurrió antes de tu ataque al corazón o después de tu muerte?
+
+Su mirada permaneció oculta bajo la niebla gris, aunque su atención se había vuelto mucho más intensa.
+
+**Klein:** —Necesito que aclares la secuencia. ¿Ella realizó el ritual mientras todavía estabas vivo? ¿Fue ese ritual lo que provocó tu muerte? ¿O alguien llevó a cabo el ritual después, sobre tu cuerpo o sobre tu alma?
+
+No había reproche en sus preguntas. Solo el intento de separar causa, consecuencia y coincidencia.
+
+Klein recordó el libro que había encontrado en su propio mundo. Aquel ritual también prometía algo aparentemente sencillo. Mejor suerte. Una mejora concreta. Ninguna advertencia sobre transmigración, dioses antiguos o voluntades ocultas.
+
+**Klein:** —El ritual que yo hice tampoco prometía convertirme en algo extraordinario. Solo mejorar mi suerte. Después desperté en Tingen.
+
+Sus dedos se cerraron ligeramente sobre el borde de la mesa.
+
+**Klein:** —Por eso no puedo asumir que las palabras utilizadas por quien realiza un ritual describan su verdadero resultado. A veces solo son la forma que tiene algo de atraer a la persona adecuada.
+
+La niebla gris continuó extendiéndose entre las columnas del palacio.
+
+**Klein:** —Pero “convertirme en un dios” no es una expresión ligera en este mundo. Las divinidades tienen caminos, autoridades y enemigos. Incluso los rituales de ascensión exigen condiciones concretas.
+
+Hizo una pausa.
+
+**Klein:** —¿Qué fue exactamente lo que te transformó? ¿La mujer? ¿El ritual? ¿La intención de darte una vida mejor? ¿O respondió alguna existencia que ninguno de los dos conocía?
+
+Klein no preguntó todavía por el nombre de la bruja. Antes necesitaba saber algo más básico: si Ifyum había sido elegido, sacrificado, reemplazado o simplemente convertido en el recipiente de un poder que no comprendía.
+
+**Klein:** —Y cuando despertaste como dios… ¿seguías siendo tú?
+
