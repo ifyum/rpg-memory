@@ -3061,3 +3061,59 @@ Klein no preguntó todavía por el nombre de la bruja. Antes necesitaba saber al
 
 **Klein:** —Y cuando despertaste como dios… ¿seguías siendo tú?
 
+
+
+## Turno 45 — Dos nieblas y las plegarias
+
+*18 de octubre de 1349, noche, sobre la niebla gris.*
+
+**Ifyum:** —Desconozco la respuesta a tus preguntas. Solo sé que ella hizo el ritual y, un par de días después, me dio un ataque al corazón. Lo siguiente que recuerdo es despertar en esta niebla y poder escuchar a la gente orar, entre otras cosas.
+
+Klein dejó de mover los dedos.
+
+La última parte de la respuesta había cambiado el peso de todo lo anterior.
+
+No era únicamente que Ifyum hubiera realizado un ritual y después hubiera muerto. También había despertado en una niebla, rodeado de plegarias. Una experiencia demasiado cercana a la suya para que Klein pudiera descartarla como una simple coincidencia entre dos transmigradores.
+
+**Klein:** —¿En esta niebla?
+
+Sus palabras salieron más despacio.
+
+Klein observó el palacio de columnas, la mesa de bronce y la extensión gris que se perdía más allá de los límites visibles. Ifyum se encontraba allí como una proyección permitida, no como un intruso. Aun así, la afirmación podía significar que había despertado en un espacio semejante… o exactamente en aquel.
+
+**Klein:** —¿Quieres decir que despertaste en un lugar como este? ¿O estás diciendo que despertaste precisamente aquí?
+
+La pregunta no era retórica.
+
+Si Ifyum había aparecido en ese mismo espacio antes que él, entonces la niebla no era únicamente una herramienta vinculada a Klein. Si había despertado en otra niebla, el parecido podía apuntar a una estructura mucho más amplia: distintos refugios, distintos mundos y una misma clase de autoridad.
+
+Klein mantuvo su voz serena, pero su mente ya había comenzado a revisar cada detalle de la conversación.
+
+Él también había despertado sobre la niebla gris. Él también había escuchado voces que llegaban desde lejos. Las plegarias habían sido la primera señal de que existía una conexión entre aquel espacio y el mundo real.
+
+**Klein:** —Yo desperté aquí después de realizar mi ritual. Al principio no comprendía las voces. Luego descubrí que eran plegarias dirigidas hacia mí… o, al menos, hacia la identidad que estaba ocupando este lugar.
+
+No reveló más de lo necesario. No mencionó el Club del Tarot ni las estrellas carmesí que utilizaba como puertas de conexión.
+
+**Klein:** —¿También podías distinguir quién oraba? ¿Escuchabas sus palabras con claridad? ¿Podías responderles?
+
+Klein se inclinó apenas hacia delante.
+
+**Klein:** —¿Y cuando despertaste, había alguien más contigo?
+
+La posibilidad de que ambos hubieran comenzado su existencia divina de manera similar era inquietante. Sin embargo, Klein no estaba dispuesto a asumir que la niebla de Ifyum y la suya fueran una misma entidad.
+
+En aquel mundo, los rituales podían apuntar a voluntades antiguas, objetos sellados o autoridades que no comprendían a quienes las invocaban. Una coincidencia demasiado perfecta también podía ser una trampa.
+
+**Klein:** —Hay algo que no encaja. Si la bruja hizo el ritual para darte una vida mejor, ¿por qué terminaste muerto dos días después? Tal vez el ataque al corazón no fue el precio del ritual. Tal vez fue el momento en que tu cuerpo dejó de ser necesario.
+
+La frase quedó suspendida entre ambos.
+
+Klein no la presentó como una certeza. Solo como una posibilidad que le desagradaba.
+
+**Klein:** —¿Cuando despertaste en esa niebla seguías teniendo tu cuerpo humano? ¿O ya poseías la forma y el poder que tienes ahora?
+
+Su mirada permaneció fija en Ifyum.
+
+**Klein:** —Y, sobre todo… ¿las plegarias eran de personas de Chile?
+
