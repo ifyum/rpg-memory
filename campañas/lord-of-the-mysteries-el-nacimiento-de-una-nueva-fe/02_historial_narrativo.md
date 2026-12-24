@@ -3151,3 +3151,18 @@ La niebla gris del palacio continuó moviéndose alrededor de ambos.
 
 **Ifyum:** —Eso es todo lo que sé. No puedo decirte quién provocó realmente la transformación ni por qué el ritual produjo ese resultado. Solo sé que aquella mujer intentó darme una vida mejor y que, de una manera que todavía desconozco, terminé convirtiéndome en un dios.
 
+
+
+## Corrección de continuidad — Turno 47 (18/10/1349, noche)
+
+La interpretación anterior sobre el origen de los dos transmigradores queda corregida por una aclaración expresa de Ifyum.
+
+**Ifyum:** —No. Ahí está el error. Chile y Asia no eran mundos distintos. Ambos veníamos del mismo mundo: el mundo moderno del que te hablé. Yo era un humano normal en Chile; tú eras un humano normal en Asia. La diferencia era el año, no el mundo: yo viví hasta 2026 y tú hasta 2020.
+
+Ifyum continuó, dejando la distinción completamente clara.
+
+**Ifyum:** —Los dos llegamos desde ese mismo mundo de origen al mundo en el que estamos ahora. Yo no tenía fieles, templo ni naturaleza divina antes de morir. No podía tener creyentes en Chile porque allí todavía era Rubén, una persona común. Desperté solo en mi Santuario después de la muerte y la transformación.
+
+La referencia a los creyentes se reajustó de forma inequívoca: los fieles de Backlund y Bayam aparecieron únicamente después de su llegada al mundo de Lord of the Mysteries. Nunca fueron seguidores del mundo de origen ni existieron allí.
+
+La frase anterior que afirmaba que Chile y Asia pertenecían a mundos diferentes queda invalidada. La continuidad vigente es: un mismo mundo moderno de origen; dos momentos temporales distintos; un único mundo de destino; Ifyum humano antes del tránsito y deidad únicamente después de despertar en el Santuario de la Transformación.
