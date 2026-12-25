@@ -34,3 +34,10 @@
 - El CBI conoce el alias IFYUM, no la identidad civil, nacionalidad, profesión o motivos definitivos. Jane distingue identidad simbólica, atribución pública y verdad aún desconocida. Red John continúa siendo una investigación separada.
 - Regla permanente reforzada sobre iniciativa deductiva de Jane; ver modificaciones autorizadas, turno 5.
 - Siguiente episodio canónico T1E19 «A Dozen Red Roses».
+
+## Turno 6 — Finales de abril de 2009
+- Salto aproximado de cuatro semanas, después de T1E19 «A Dozen Red Roses» y T1E20 «Red Sauce», antes de T1E21 «Miss Red». Casos canónicos independientes mantenidos.
+- Episodio original 4 «La herencia del silencio»: nuevo homicidio múltiple en la residencia ficticia del dirigente criminal Vincent Ravelle, fallecido; monograma rojo IFYUM reaparece. Los hechos violentos ocurren fuera de escena, sin reconstrucción operativa.
+- Claudia Ravelle, hija adulta de Vincent (30 años), afirma que Richard Bellamy le exige asumir responsabilidades con la asociación de su padre. Jane reconoce en su frase «otra vez» una alusión a presiones anteriores. Cho confirma vínculos de Ravelle con la asociación que relacionaba a Salazar y Hale. Grace obtiene identificación expresa de Bellamy por Rosa Álvarez como empresario al que se refería previamente. Lisbon recibe declaraciones, ofrece asistencia y dirige verificación independiente. No hay culpabilidad establecida ni conexión demostrada entre Bellamy y los homicidios.
+- Minelli dispone investigaciones separadas, sin atribución definitiva de motivo ni autoría común. Jane mantiene hipótesis revisables sobre la identidad simbólica y curiosidad hacia Ifyum. Red John sigue independiente. El CBI no conoce su identidad civil, nacionalidad ni profesión.
+- Próximo canónico T1E21 «Miss Red»; no se autorizan modificaciones nuevas del prompt.
