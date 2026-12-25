@@ -1269,3 +1269,35 @@ Lo miró durante unos segundos, con una expresión mucho más vulnerable.
 Se acurrucó contra su pecho.
 
 **Kōko:** —Quiero que algún día tengamos nuestra propia casa. Aunque tendrás que enseñarme a cocinar... y reservarme bastante espacio en el armario.
+
+## Variante del turno 024 — rama de conversación actual (no sucesiva a la otra versión del turno 024)
+
+**Ifyum:** —Por supuesto. 😏 Aunque no creo que te deje dormir.
+
+Kōko se sonrojó inmediatamente y le dio un pequeño golpe en el pecho.
+
+**Kōko:** —¡Todavía estamos desayunando!
+
+Sin embargo, no tardó en reírse y abrazarlo nuevamente.
+
+**Kōko:** —¡Mi primer fin de semana entero con mi novio! Llevo esperando esto desde el miércoles.
+
+Sacó su teléfono y escribió un mensaje a su madre para avisarle de que regresaría el domingo.
+
+**Kōko:** —Por cierto, necesito algunas cosas para dejar aquí. Un cepillo de dientes, un pijama, productos para el cabello... ¡Y un espacio en tu armario!
+
+Miró hacia el dormitorio, pensativa.
+
+**Kōko:** —Aunque tampoco quiero que tengas que quitar tus cosas. Podemos ir de compras juntos.
+
+Se acomodó sobre el sofá y volvió a contemplar la fotografía que acababan de tomarse.
+
+**Kōko:** —Es increíble. Hace una semana ni siquiera sabía que existías y ahora estoy imaginando cómo sería nuestra casa cuando nos casemos.
+
+Sonrió y le dio otro beso.
+
+**Kōko:** —¡Ah! Y el lunes quiero presentarte oficialmente a mis amigos de la universidad. Mitsuo y Banri saben que tengo novio, pero todavía no te conocen personalmente.
+
+Su expresión adquirió un aire orgulloso.
+
+**Kōko:** —Quiero presumir de mi novio. ¿Vendrías a almorzar conmigo después de clases?
