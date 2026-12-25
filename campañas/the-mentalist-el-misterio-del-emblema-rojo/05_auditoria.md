@@ -121,3 +121,26 @@
 - `campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md`: anterior fdbc8ded2784d76ae01beb2367f8bf74226f8907; commit 9f9d69603138e1ab80b8be35b4f916ebcd5b1404; blob a8260bd79b5599009990c4d2738a881d5af4f293; relectura idéntica: sí.
 - Prompt original preservado. Persistencia de modificaciones, historial y continuidad VERIFICADA por relectura comparativa. Auditoría a verificar tras escritura.
 - Incidencia preexistente: documento de reglas universales termina con frase incompleta; no se inventó su continuación.
+
+
+## Turno 6 — 2026-12-24 — La herencia del silencio
+- Campaña: the-mentalist-el-misterio-del-emblema-rojo; California, finales de abril de 2009 (fecha narrativa aproximada, entre T1E20 y T1E21).
+- Normativa consultada:
+- fuentes/IDENTIFICACIÓN-Y-AISLAMIENTO-DE-CAMPAÑAS.txt: blob fb33c797a388f1e0e717201473137d78d3b5c592
+- fuentes/PROTOCOLO-DE-CONSERVACIÓN-DEL-PROMPT-MAESTRO-ORIGINAL.txt: blob a57c089bc4d8f87d36b6845a139b885d1d700456
+- fuentes/PROTOCOLO-DE-EJECUCIÓN-Y-AUDITORÍA-POR-TURNO.txt: blob 430ea9e06742f88696ad3ebe8ad75d3116e92b89
+- fuentes/REGLAS-OBLIGATORIAS-PARA-LA-CREACIÓN-DE-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: blob 7f14ffe359d4c20efa7121a12594cd0d979314e7
+- fuentes/REGLAS-UNIVERSALES-PARA-PROMPTS-DE-ROL-Y-NOVELAS-INTERACTIVAS.txt: blob d7debaa959b993dfa4f42ee8d78336fc1bdccb72
+- Contexto recuperado: índice campañas/README.md, directorio de campaña y documentos vigentes (lectura completa; historial reciente pertinente examinado):
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/01_prompt_original.md: blob 3868395a91793c365c94f4b0621a543af7c0f952
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md: blob d9f4529b42b92949204394d24447966562aeb43e
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md: blob a8260bd79b5599009990c4d2738a881d5af4f293
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/04_modificaciones.md: blob 97e25e22cedf8815b6233579e62a54931e4f5c77
+- 05_auditoria.md: blob 6f714b81801bdea74ee0fd3d771c2197048baf26. No existe documento de origen migrado. Emblema visual original consultado en copia de fuente del proyecto.
+- Búsqueda web nueva: «The Mentalist season 1 episode 19 A Dozen Red Roses episode 20 Red Sauce episode 21 Miss Red Apple TV». https://www.primevideo.com/detail/0MZ27X55B8J5R468ZCH5PZ45FP?tr=pt (Prime Video, lista T1: Hollywood, antiguo mafioso bajo protección, caso de empresario tecnológico; emisiones del 7/04, 28/04 y 5/05 de 2009), https://www.hbomax.com/cl/es/show/612dfd59-5e1c-40af-bcfe-3084869f284b/s1/e19-dozen-red-roses/55c885b5-8a89-40b6-8f19-e6aae9ca814e (HBO Max, T1E19 y rol de Jane), https://en.wikipedia.org/wiki/The_Mentalist_season_1 (cronología de primera temporada). Fechas de emisión empleadas como marco aproximado, no fechas internas certificadas.
+- Narración: cuarto expediente original, consecuencias de homicidios fuera de escena; personajes nuevos Vincent y Claudia Ravelle, continuidad de Rosa, Bellamy, Salazar y Hale; Jane deduce una nueva línea a partir de testimonios. No se atribuye motivación definitiva al protagonista ni relación con Red John. GATE A: APROBADO; lectura y búsqueda efectivas.
+- Escrituras:
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/02_historial_narrativo.md: anterior d9f4529b42b92949204394d24447966562aeb43e; commit d12bd9db9606086984ebbf3add04e4cbfd0c2139; blob 61d3c6294bc8a6a39ed8f1b3a49a67030e4bffb7; relectura idéntica: sí.
+- campañas/the-mentalist-el-misterio-del-emblema-rojo/03_estado_continuidad.md: anterior a8260bd79b5599009990c4d2738a881d5af4f293; commit 818fd27fd5dbf0d7635f11e4c1055a031862ad8b; blob 9f52fc650424fbbe5d372ed2d56b83f1f2c5b8e7; relectura idéntica: sí.
+- 04_modificaciones: no aplica; prompt original intacto. Persistencia narrativa y continuidad VERIFICADA. Auditoría a verificar tras escritura.
+- Incidencia: primera consulta de directorio con fetch_file no funcionó; recuperado mediante fetch de URL de contenidos. Reglas universales conservan última frase incompleta, incidencia preexistente.
