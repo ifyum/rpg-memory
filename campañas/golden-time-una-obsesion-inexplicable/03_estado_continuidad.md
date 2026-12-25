@@ -73,3 +73,7 @@ Ifyum bromeó cariñosamente con Kōko, la abrazó y expresó amor; ella corresp
 
 ## Turno 023 — 10/04/2010, aproximadamente 09:40
 Ifyum expresó que no desea hablar con su familia y prefiere estar con Kōko. Ella recibió afectuosamente la declaración, aceptó quedarse en el apartamento y sugirió avisar luego a la madre de que está bien; Ifyum no ha enviado respuesta ni realizado la llamada prometida. Desayunaron juntos. Kōko pospuso propuesta de paseo por ahora, tomó primera fotografía conjunta en el sofá con su teléfono y declaró intención de usarla de fondo. Reveló que trajo ropa para mañana y preguntó si puede pernoctar esa noche; respuesta de Ifyum pendiente, sin nueva intimidad ni convivencia acordada. Familia chilena no informada del noviazgo en escena; recordatorio del sábado sigue sin respuesta.
+
+
+## Turno 024 — 10/04/2010, 11:45
+Ifyum acepta pernoctación de Kōko y bromea cariñosamente. Ella corresponde con beso, expresa deseo de visitas frecuentes y avisa a su madre de pernoctación. Pide un cajón para sus cosas, sin aceptación aún ni convivencia permanente. Expresa ilusión matrimonial y temor a perder relación. Llamada familiar de Ifyum sigue pendiente. No se establece intimidad nueva.
