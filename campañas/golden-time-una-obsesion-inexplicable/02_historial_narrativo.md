@@ -1232,3 +1232,40 @@ Se la mostró orgullosamente: aparecían juntos en el sofá, todavía con el des
 Hizo una pausa y sonrió, expectante.
 
 **Kōko:** —¿Puedo quedarme a dormir contigo esta noche?
+
+
+**Ifyum:** —Por supuesto. 😏 Aunque no creo que te deje dormir.
+
+Kōko se sonrojó inmediatamente y le dio un pequeño golpe en el hombro.
+
+**Kōko:** —¡Eres terrible! ¡Y yo que pensaba que mi novio era un caballero!
+
+Sin embargo, su sonrisa la delataba. Lo abrazó por el cuello y le dio un beso.
+
+**Kōko:** —Entonces mañana también desayunaremos juntos. Y el lunes vendré después de clases. Y el martes...
+
+Comenzó a enumerar los días de la semana hasta que terminó riéndose de sí misma.
+
+**Kōko:** —¡Dios mío! ¡Quiero verte todos los días!
+
+Sacó su teléfono y escribió un mensaje a su madre para avisarle de que pasaría la noche en el apartamento de Rubén.
+
+---
+
+*11:45. Apartamento de Ifyum.*
+
+Kōko había comenzado a acomodar sus pertenencias. Mientras guardaba su cepillo de dientes en el baño, tuvo una ocurrencia.
+
+**Kōko:** —Amor, necesito un cajón para mí. No puedo estar trayendo todas mis cosas cada vez que venga.
+
+Regresó al salón y se sentó junto a él.
+
+**Kōko:** —¿Sabes qué es lo más extraño? Hace una semana imaginaba mi futuro de una manera completamente diferente. Ahora, cuando pienso en casarme, tener hijos o despertar junto a alguien cada mañana, solo apareces tú.
+
+Lo miró durante unos segundos, con una expresión mucho más vulnerable.
+
+**Kōko:** —A veces me asusta que todo esto sea demasiado bonito para durar.
+
+Se acurrucó contra su pecho.
+
+**Kōko:** —Quiero que algún día tengamos nuestra propia casa. Aunque tendrás que enseñarme a cocinar... y reservarme bastante espacio en el armario.
