@@ -670,3 +670,148 @@ Sin embargo, por primera vez, la investigación había descubierto una relación
 
 ---
 **Seguimiento del canon:** Temporada 1, episodio original 3 «El nombre que falta», situado tras T1E18 «Russet Potatoes» y antes de T1E19 «A Dozen Red Roses». El expediente Ifyum continúa abierto. Se confirma un vínculo previo entre Salazar y Hale y la contradicción de Bellamy; no se establece su culpabilidad ni el motivo de Ifyum. Red John permanece como investigación independiente. El próximo caso canónico llevará al equipo a Hollywood a investigar la muerte de un productor cinematográfico.
+
+---
+
+## Temporada 1 — Episodio original 4: La herencia del silencio
+
+*California, finales de abril de 2009. Han transcurrido unas cuatro semanas desde el tercer caso.*
+
+El CBI había regresado de Hollywood y concluido otra investigación relacionada con un antiguo mafioso que se encontraba bajo protección de testigos. Ninguno de aquellos casos había aportado una conexión demostrable con el expediente Ifyum.
+
+Hasta que llegó una nueva llamada.
+
+### I. La mansión
+
+El propietario de una lujosa residencia, Vincent Ravelle, conocido dirigente de una organización criminal, se encontraba entre los fallecidos de un nuevo homicidio múltiple.
+
+Lisbon y Jane llegaron cuando las autoridades locales ya estaban trabajando en el lugar. En una pared reconocieron el monograma rojo de los tres casos anteriores.
+
+Lisbon: —Otra vez.
+
+Jane: —Sí.
+
+Cho: —Ravelle llevaba años apareciendo en investigaciones por extorsión y otros delitos. Tenía empresas a su nombre y una fundación benéfica.
+
+Rigsby: —Esta vez no estamos hablando de un simple integrante de una organización. Ravelle era uno de sus dirigentes.
+
+Van Pelt: —Su hija está aquí. Se llama Claudia. No vivía con él.
+
+Jane observó las fotografías familiares de la casa. En varias de ellas, Ravelle aparecía acompañado de políticos locales, empresarios y figuras de la comunidad.
+
+Jane: —¿Un hombre respetable?
+
+Cho: —Eso decía su abogado.
+
+Jane: —Qué profesión tan maravillosa.
+
+Lisbon: —Jane.
+
+Jane: —Voy a hablar con su hija.
+
+### II. Claudia Ravelle
+
+Claudia, de treinta años, estaba sentada en una sala de espera. Había dejado sobre una mesa una fotografía de su padre y de su madre, fallecida años atrás.
+
+Claudia: —Supongo que todos están contentos.
+
+Lisbon: —¿Quiénes?
+
+Claudia: —Los que leen los periódicos. Los que creen conocer a mi padre.
+
+Jane: —¿Y usted lo conocía?
+
+Claudia: —Era mi padre.
+
+Jane: —No he preguntado eso.
+
+La mujer levantó la mirada. Parecía a punto de protestar, pero finalmente suspiró.
+
+Claudia: —Conocía una parte de él. Había conversaciones que nunca quería tener.
+
+Jane: —¿Sobre su negocio?
+
+Claudia: —Sobre sus amigos. Nunca voy a pagar otra vez por lo que él hizo.
+
+Jane se quedó unos segundos en silencio.
+
+Jane: —¿Otra vez?
+
+Claudia apartó la mirada.
+
+Lisbon: —Señorita Ravelle, ¿alguien le ha pedido dinero?
+
+Claudia: —Un socio de mi padre. Richard Bellamy. Dice que ahora tengo responsabilidades con la asociación de mi padre.
+
+Lisbon miró a Jane. Los dos reconocieron inmediatamente el nombre.
+
+Jane: —Vincent le había hablado de Bellamy, ¿verdad?
+
+Claudia: —No quería que tuviera relación con él. Eso era lo único en lo que insistía.
+
+Jane: —Entonces no era un amigo de la familia.
+
+Claudia: —No.
+
+Jane no insistió. Lisbon solicitó una declaración formal y ofreció asistencia a Claudia.
+
+### III. Cuatro expedientes
+
+En Sacramento, Cho confirmó un vínculo histórico entre Ravelle y la asociación comercial que ya había relacionado a Eduardo Salazar y Thomas Hale.
+
+Grace, por su parte, volvió a hablar con Rosa Álvarez. Rosa identificó a Bellamy como el empresario al que se había referido en su primera declaración.
+
+Rigsby: —Eso confirma que Bellamy estaba relacionado con tres de nuestros expedientes.
+
+Cho: —Y que dos mujeres diferentes lo acusan de ejercer presión sobre ellas. No demuestra que participe en los homicidios.
+
+Jane, sentado en el sofá, dejó su taza de té.
+
+Jane: —Tenemos dos misterios. Cuando empezamos, todos queríamos que fueran uno solo.
+
+Van Pelt: —¿Ifyum y Bellamy?
+
+Jane: —Exactamente. Aunque no hubiéramos encontrado un solo emblema, seguiríamos teniendo motivos para investigar a Bellamy.
+
+Lisbon: —¿Crees que Ifyum conoce esa relación?
+
+Jane: —Es posible. Pero también puede desconocerla por completo. Hay una diferencia entre pertenecer a un mismo mundo y actuar por una misma razón.
+
+Rigsby: —¿Qué ha cambiado en tu interpretación de Ifyum?
+
+Jane: —Al principio consideré un agravio personal. Después, una convicción de justicia. Ahora tenemos que contemplar también la posibilidad de que ambas explicaciones sean demasiado sencillas. Sigue apareciendo un nombre propio, no una declaración política ni una exigencia.
+
+Van Pelt: —¿Crees que está intentando transmitir algo?
+
+Jane: —Sí. Pero hasta ahora lo único inequívoco que comunica ese dibujo es un nombre. El significado se lo hemos atribuido nosotros.
+
+Lisbon: —Y que alguien se atribuya esas muertes no nos dice por qué ocurrieron.
+
+Jane asintió.
+
+### IV. Una investigación paralela
+
+Virgil Minelli recibió a Lisbon en su despacho. El interés de los medios había aumentado y la investigación sobre las organizaciones criminales comenzaba a adquirir una dimensión institucional.
+
+Minelli: —¿Qué tenemos sobre Bellamy?
+
+Lisbon: —Dos declaraciones y relaciones empresariales que debemos esclarecer. Nada que permita atribuirle los homicidios.
+
+Minelli: —Bien. Los dos asuntos se investigarán por separado hasta que haya pruebas que los unan.
+
+Más tarde, Jane encontró a Grace ordenando los expedientes.
+
+Van Pelt: —¿Crees que alguna vez conoceremos el significado de Ifyum?
+
+Jane: —Espero que sí, Grace.
+
+Van Pelt: —¿Por qué te interesa tanto?
+
+Jane contempló el monograma.
+
+Jane: —Porque alguien puede mentir durante toda su vida con su nombre auténtico. Y quizá decir algo verdadero con uno inventado.
+
+Sobre la mesa se encontraba el expediente de Red John, todavía abierto. Jane lo recogió antes de marcharse.
+
+---
+**Seguimiento del canon:** Temporada 1, episodio original 4 «La herencia del silencio», situado después de T1E20 «Red Sauce» y antes de T1E21 «Miss Red». Cuatro casos asociados al emblema; se confirma la relación de Ravelle con la asociación comercial y Rosa identifica a Bellamy como la persona de su declaración previa. Su posible responsabilidad se investiga por separado. La identidad civil y motivación de Ifyum siguen sin establecerse. El siguiente episodio canónico gira en torno a la muerte del fundador de una empresa de software.
