@@ -77,3 +77,6 @@ Ifyum expresó que no desea hablar con su familia y prefiere estar con Kōko. El
 
 ## Turno 024 — 10/04/2010, 11:45
 Ifyum acepta pernoctación de Kōko y bromea cariñosamente. Ella corresponde con beso, expresa deseo de visitas frecuentes y avisa a su madre de pernoctación. Pide un cajón para sus cosas, sin aceptación aún ni convivencia permanente. Expresa ilusión matrimonial y temor a perder relación. Llamada familiar de Ifyum sigue pendiente. No se establece intimidad nueva.
+
+## Turno 024 — variante de la conversación actual, 10/04/2010, durante el desayuno
+Esta variante parte del turno 023 y no sucede después de la versión 024 previamente archivada. Ifyum acepta pernoctación; Kōko avisa a su madre que regresará domingo, propone dejar artículos personales, espacio en armario y compras conjuntas; expresa ilusión matrimonial y propone presentar a Ifyum a Mitsuo y Banri el lunes durante almuerzo. Aceptación pendiente. Llamada familiar sigue pendiente. No avanzar hasta respuesta del jugador. Conservar ambas variantes sin mezclarlas.
