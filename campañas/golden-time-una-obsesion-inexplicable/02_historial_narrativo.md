@@ -1711,3 +1711,48 @@ Rubén se lo explicó. Ella lo repitió dos veces, concentrándose en la pronunc
 Volvió a pronunciarlo, esta vez con una solemnidad exagerada.
 
 **Kōko:** —¡Ya está! Cuando tus padres vuelvan a llamar, me gustaría saludarlos, aunque sea un momento. ¿Te parecería bien?
+
+
+## Turno 030 — rama de la conversación actual
+
+*Sábado, 17 de abril de 2010. 21:45. Nakano.*
+
+**Ifyum:** —Kōko... La verdad es que no quiero a mis padres. Mi infancia fue solitaria. Cambiaron cuando se hicieron viejos, pero ya era tarde para que los perdonara.
+
+La sonrisa de Kōko se desvaneció.
+
+Durante unos segundos permaneció en silencio, con la mano de Rubén entre las suyas. Recordó lo que él había dicho durante la cena con sus padres acerca de los motivos que lo habían llevado a establecerse en Japón.
+
+**Kōko:** —Así que era por eso...
+
+Bajó la mirada.
+
+**Kōko:** —Pensé que simplemente eras muy independiente. No sabía que había algo así detrás.
+
+Su entusiasmo por conocer a los padres de Rubén había nacido de la ilusión de formar parte de su vida. Ahora comprendía que aquella presentación no tenía necesariamente para él el mismo significado que para ella.
+
+**Kōko:** —Perdona por haber insistido. Me hacía ilusión conocerlos, pero no quiero obligarte a recordar cosas que preferirías dejar atrás.
+
+Se acomodó a su lado y lo abrazó.
+
+**Kōko:** —Cuando era pequeña, otros niños se metían conmigo. Mitsuo solía defenderme. Supongo que por eso me aferré tanto a él durante tantos años.
+
+Hizo una pausa.
+
+**Kōko:** —Aunque no es lo mismo que lo que tú viviste.
+
+Kōko levantó el rostro y lo miró directamente a los ojos. Se le humedecieron ligeramente las pestañas.
+
+**Kōko:** —¿Recuerdas cuando les dijiste a mis padres que querías tener hijos conmigo? He pensado mucho en eso desde aquella cena.
+
+Apretó suavemente su mano.
+
+**Kōko:** —Si algún día los tenemos, quiero que crezcan sabiendo que los queremos. Que puedan venir a contarnos cualquier cosa y que tengan buenos recuerdos de su infancia.
+
+La joven permaneció abrazada a él. Por una vez, no comenzó a enumerar planes de boda ni a imaginar fechas concretas.
+
+**Kōko:** —Me gustaría conocer también al Rubén de antes de Japón. Si quieres hablarme de él, claro.
+
+Le acarició la barba con los dedos.
+
+**Kōko:** —¿Qué te gustaba hacer cuando eras niño, amor?
