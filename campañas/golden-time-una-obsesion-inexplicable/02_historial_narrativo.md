@@ -1836,3 +1836,34 @@ Después señaló la vitrina.
 **Kōko:** —Oye, ¿me enseñarías alguna de tus figuras favoritas? Quiero saber quiénes son. Y, si todavía recuerdas alguna de esas aventuras que inventabas de niño, me encantaría escucharla.
 
 Se acomodó junto a él, sin apartar la mirada de las figuras. Por primera vez desde que había entrado en el apartamento, sintió curiosidad por aquellos personajes más allá de su valor como objetos de colección.
+
+
+## Turno 033 — rama de la conversación actual
+
+*Sábado, 17 de abril de 2010. 21:57. Nakano.*
+
+**Ifyum:** —No, es que éramos pobres. Esos juguetes no eran como las figuras que tengo ahora. No eran originales; eran juguetes baratos, hechos en China y cosas así.
+
+**Kōko:** —Ah... Ya entiendo.
+
+La joven volvió a mirar la vitrina. Había confundido dos etapas completamente diferentes de la vida de su novio.
+
+Kōko había crecido en una familia acomodada. La posibilidad de que un niño tuviera que conformarse con juguetes baratos por falta de dinero era una realidad bastante alejada de su propia experiencia.
+
+**Kōko:** —Perdona, amor. Pensé que te referías a algo parecido a lo que coleccionas ahora.
+
+Entrelazó sus dedos con los de él.
+
+**Kōko:** —Y aquí estoy yo, quejándome cuando no encuentro un bolso del color que quiero...
+
+Se rio suavemente de sí misma.
+
+**Kōko:** —Aunque me alegra que ahora puedas comprarte las cosas que te gustan con tu propio trabajo.
+
+Se recostó contra él y guardó silencio durante un rato. La conversación había despertado en ella una curiosidad mucho más profunda por los años que no había compartido con Rubén.
+
+**Kōko:** —¿Sabes qué? Quiero que mañana me enseñes Akihabara tal como tú la conoces. No hace falta que vayamos a ningún sitio elegante. Me gustaría pasar el día haciendo las cosas que normalmente haces tú cuando tienes tiempo libre.
+
+Le sonrió, bastante entusiasmada con aquella perspectiva.
+
+**Kōko:** —Y si encontramos alguna tienda de juguetes, prometo no confundirlos otra vez con tus figuras de colección.
