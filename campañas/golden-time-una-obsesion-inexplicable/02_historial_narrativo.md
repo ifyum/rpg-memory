@@ -1634,3 +1634,80 @@ En la pantalla aparecía el nombre de su padre.
 Kōko dejó de reír y dirigió la mirada hacia el teléfono. Recordó el correo familiar del sábado anterior y que Rubén había preferido no hablar con ellos.
 
 Sin intervenir, esperó a ver si su novio atendía la llamada.
+
+
+## Turno 029 — rama de la conversación actual
+
+*Sábado, 17 de abril de 2010. 20:02. Apartamento de Ifyum.*
+
+Rubén tomó el teléfono y atendió la llamada. Cambió naturalmente al español.
+
+**Ifyum:** —Hola, papá. Estoy con mi novia. Llámenme más tarde.
+
+Hubo un breve silencio al otro lado de la línea.
+
+**Manuel:** —¿Tu novia? No sabía que estabas saliendo con alguien.
+
+Su sorpresa dio paso a un tono más tranquilo.
+
+**Manuel:** —Bueno, está bien. Tu madre estaba preocupada porque no contestabas. Me alegra saber que estás bien. Hablamos después.
+
+La llamada terminó. Rubén dejó el teléfono sobre la mesa y continuó cenando.
+
+Kōko, que no había comprendido la conversación en español, lo miró con curiosidad.
+
+**Kōko:** —¿Era tu padre?
+
+**Ifyum:** —Sí. Le dije que estaba con mi novia y que llamaran más tarde.
+
+La expresión de Kōko se iluminó.
+
+**Kōko:** —¡Entonces tu familia ya sabe que existo!
+
+**Mitsuo:** —Hasta hace un momento, al parecer, no.
+
+Kōko le dirigió una mirada fulminante.
+
+**Kōko:** —¡Ahora lo saben, que es lo importante!
+
+Banri rio y volvió a concentrarse en su plato.
+
+---
+
+*Chile. Aquella mañana.*
+
+Manuel dejó el teléfono junto a su taza de café y se dirigió a María Angélica.
+
+**Manuel:** —Está bien. Dice que está con su novia y que llamemos más tarde.
+
+**María Angélica:** —¿Novia? ¿Desde cuándo?
+
+**Manuel:** —No me lo dijo.
+
+Su esposa parecía aliviada y sorprendida a partes iguales. Durante varios días había temido que su hijo estuviera atravesando algún problema en Japón. La noticia explicaba, al menos posiblemente, su reciente ausencia.
+
+**María Angélica:** —Bueno, cuando volvamos a hablar con él, quiero saber quién es.
+
+---
+
+*21:40. Nakano.*
+
+Mitsuo y Banri se despidieron tras ayudar a recoger la mesa. La visita había transcurrido mucho mejor de lo que Mitsuo esperaba. Por primera vez en mucho tiempo, podía estar con Kōko sin que cada conversación terminara girando alrededor de su antigua promesa matrimonial.
+
+**Mitsuo:** —Gracias por la cena, Rubén. Ha sido una buena tarde.
+
+**Banri:** —¡Y la próxima vez traemos nosotros algo de comer!
+
+Kōko los acompañó hasta la puerta y regresó al salón cuando se marcharon.
+
+Se sentó junto a Rubén, le tomó la mano y permaneció un momento contemplando sus dedos entrelazados.
+
+**Kōko:** —Amor, ¿cómo se dice «mucho gusto» en español?
+
+Rubén se lo explicó. Ella lo repitió dos veces, concentrándose en la pronunciación, y sonrió cuando consiguió hacerlo razonablemente bien.
+
+**Kōko:** —Mucho gusto.
+
+Volvió a pronunciarlo, esta vez con una solemnidad exagerada.
+
+**Kōko:** —¡Ya está! Cuando tus padres vuelvan a llamar, me gustaría saludarlos, aunque sea un momento. ¿Te parecería bien?
