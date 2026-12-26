@@ -1472,3 +1472,82 @@ Miró a Rubén con una sonrisa y sacó su teléfono. En la pantalla seguía apar
 Kōko volvió a mirar a Rubén, expectante.
 
 **Kōko:** —¿Te gustaría que vinieran algún fin de semana?
+
+
+## Turno 027 — rama de la conversación actual
+
+*Lunes, 12 de abril de 2010. 12:55.*
+
+**Ifyum:** —Yo no tengo problema, pero yo cocino, jajaja.
+
+Kōko infló las mejillas, ofendida.
+
+**Kōko:** —¡Amor! ¡Tampoco soy tan mala!
+
+Rubén la miró por encima de sus gafas.
+
+**Ifyum:** —¿Y el curry del jueves?
+
+**Kōko:** —¡Estaba delicioso!
+
+**Ifyum:** —Era instantáneo.
+
+Mitsuo empezó a reírse.
+
+**Mitsuo:** —¡Eso explica muchas cosas! Kōko, en todos los años que te conozco, jamás te he visto preparar una comida.
+
+**Kōko:** —¡Pues voy a aprender! Y cuando lo consiga, no pienso darte nada.
+
+Banri levantó una mano, divertido.
+
+**Banri:** —Yo agradezco cualquier comida casera. Desde que vivo solo, los huevos cocidos se han convertido en una parte considerable de mi alimentación.
+
+**Mitsuo:** —Eso es quedarse corto.
+
+Kōko empezó a organizar la reunión con entusiasmo. Los muchachos tenían libre el sábado siguiente y acordaron visitarlos por la tarde, con la intención de cenar juntos. Rubén podría elegir el menú y Kōko se encargaría de ayudarlo.
+
+Terminaron de almorzar y cada uno pagó su parte. En la entrada del restaurante, Kōko se despidió de su novio con un beso.
+
+**Kōko:** —Te enviaré un mensaje cuando termine en la universidad.
+
+---
+
+*15:10. Facultad de Derecho.*
+
+En el vestíbulo, Mitsuo se encontró con un grupo de estudiantes interesados en el club de cine y se quedó conversando con ellos. Banri, por su parte, acompañó a Kōko mientras ella examinaba los folletos de otros clubes.
+
+Dos estudiantes que pasaron cerca intercambiaron un comentario en voz baja.
+
+**Estudiante:** —¿Es ella? La que estaba almorzando con aquel hombre.
+
+Kōko giró la cabeza, pero las muchachas ya se alejaban hacia las escaleras.
+
+**Banri:** —¿Las conoces?
+
+**Kōko:** —Están en una de mis clases. Ni siquiera recuerdo sus nombres.
+
+Aparentó indiferencia, aunque permaneció mirando las escaleras unos segundos más.
+
+**Kōko:** —Qué aburrida debe de ser su vida para que la mía les resulte tan interesante.
+
+Banri prefirió no insistir. Le mostró otro folleto y ambos continuaron recorriendo el vestíbulo.
+
+---
+
+*18:05. Apartamento de Ifyum.*
+
+La reunión laboral había terminado sin inconvenientes y Rubén acababa de cerrar las aplicaciones de trabajo cuando escuchó la cerradura.
+
+**Kōko:** —¡Ya llegué!
+
+Entró con una bolsa de compras, dejó su bolso y se acercó para abrazarlo. Había comprado algunas cosas para el desayuno de futuras visitas y, para sorpresa de Rubén, llevaba también un pequeño libro de recetas básicas.
+
+**Kōko:** —Me he tomado muy en serio lo del sábado. No quiero que Mitsuo siga burlándose de mí.
+
+Dejó el libro sobre la mesa y pasó varias páginas.
+
+**Kōko:** —Además, si quiero que algún día tengamos una familia, no puedo vivir calentando comida preparada.
+
+Había marcado una receta de tortilla japonesa con una nota adhesiva. Miró hacia la cocina y después a su novio.
+
+**Kōko:** —¿Me enseñarías a hacer esta? Quiero prepararte el desayuno la próxima vez que me quede a dormir aquí.
