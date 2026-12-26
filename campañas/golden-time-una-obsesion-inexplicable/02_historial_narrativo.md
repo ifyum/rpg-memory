@@ -1551,3 +1551,86 @@ Dejó el libro sobre la mesa y pasó varias páginas.
 Había marcado una receta de tortilla japonesa con una nota adhesiva. Miró hacia la cocina y después a su novio.
 
 **Kōko:** —¿Me enseñarías a hacer esta? Quiero prepararte el desayuno la próxima vez que me quede a dormir aquí.
+
+
+## Turno 028 — rama de la conversación actual
+
+*Lunes, 12 de abril de 2010. Apartamento de Ifyum.*
+
+**Ifyum:** —Algo sencillo: pasta y una salsa. 🤷‍♂️
+
+Kōko miró el libro de recetas y después los utensilios de la cocina.
+
+**Kōko:** —¡Perfecto! Si aprendo eso, el sábado podré ayudarte de verdad.
+
+Rubén sacó un paquete de pasta y los ingredientes para preparar una salsa de tomate. Le mostró cómo organizar los ingredientes antes de comenzar y dejó que ella se encargara de las tareas más sencillas.
+
+Al principio, Kōko se preocupaba tanto por hacerlo todo correctamente que consultaba el libro incluso cuando Rubén acababa de explicarle qué debía hacer.
+
+**Kōko:** —¿Así está bien?
+
+**Ifyum:** —Sí. No necesitas medirlo absolutamente todo.
+
+**Kōko:** —¡Pero quiero que quede perfecto!
+
+La primera cena que prepararon juntos no fue particularmente sofisticada, aunque resultó bastante decente. Kōko probó su plato y sonrió, satisfecha.
+
+**Kōko:** —¡Lo conseguí! Y esta vez no puedes acusarme de haber comprado comida instantánea.
+
+---
+
+*Del martes 13 al viernes 16 de abril.*
+
+Durante los días siguientes, Ifyum continuó trabajando normalmente. Morita le asignó una revisión adicional para la semana siguiente, mientras que Kōko asistió a sus clases y comenzó a organizar sus apuntes.
+
+Ella visitó el apartamento algunas tardes. Practicó la salsa de tomate, aunque todavía necesitaba ayuda, y reservó tiempo para estudiar. Mitsuo continuó interesado en el club de cine y Banri siguió explorando las actividades universitarias.
+
+El miércoles, María Angélica volvió a escribirle a su hijo desde Chile. La ausencia de respuesta a sus mensajes comenzaba a preocuparla. No sabía que la vida de Rubén había cambiado considerablemente durante aquellos días.
+
+---
+
+*Sábado, 17 de abril de 2010. 17:30. Nakano.*
+
+Kōko llegó antes que sus amigos y ayudó a organizar la mesa. Habían comprado ingredientes para preparar pasta con salsa de tomate para los cuatro.
+
+**Kōko:** —Amor, hoy voy a demostrarles que he progresado.
+
+**Ifyum:** —Tú puedes ayudar con la salsa. Yo me encargo del resto.
+
+**Kōko:** —¡Trato hecho!
+
+Poco antes de las seis sonó el timbre. Mitsuo y Banri llegaron con unas bebidas sin alcohol y un pequeño paquete de dulces.
+
+Al entrar, Banri se detuvo frente a la vitrina de figuras.
+
+**Banri:** —¡Vaya! ¿Cuánto tiempo lleva coleccionando todo esto?
+
+**Ifyum:** —Varios años.
+
+Mitsuo observó los dos monitores del escritorio y la consola junto al televisor.
+
+**Mitsuo:** —Ahora entiendo por qué no le importa trabajar desde casa.
+
+**Kōko:** —¡Y eso no es todo! ¡También tiene un montón de videojuegos!
+
+Durante la tarde, los muchachos probaron la consola mientras Kōko ayudaba a preparar la cena. Por momentos, abandonaba la cocina para acercarse a Rubén y darle un beso, hasta que Mitsuo protestó entre risas porque no conseguía concentrarse en la partida.
+
+A las ocho, los cuatro estaban sentados alrededor de la mesa.
+
+**Banri:** —Está muy buena.
+
+Kōko se enderezó inmediatamente.
+
+**Kōko:** —¡Yo ayudé con la salsa!
+
+**Mitsuo:** —¿De verdad?
+
+**Kōko:** —¡Sí, de verdad!
+
+En medio de la conversación, el teléfono de Rubén comenzó a vibrar sobre la mesa. Una llamada internacional.
+
+En la pantalla aparecía el nombre de su padre.
+
+Kōko dejó de reír y dirigió la mirada hacia el teléfono. Recordó el correo familiar del sábado anterior y que Rubén había preferido no hablar con ellos.
+
+Sin intervenir, esperó a ver si su novio atendía la llamada.
