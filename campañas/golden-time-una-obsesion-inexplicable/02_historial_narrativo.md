@@ -1799,3 +1799,40 @@ Esbozó una sonrisa, recuperando poco a poco su habitual expresividad.
 Apoyó la cabeza contra su hombro.
 
 **Kōko:** —Y por ahora... déjame abrazarte un ratito más.
+
+
+## Turno 032 — rama de la conversación actual
+
+*Sábado, 17 de abril de 2010. 21:55. Nakano.*
+
+Ifyum rodeó a Kōko con los brazos y la estrechó contra él.
+
+**Ifyum:** —De niño no tenía amigos. Entonces jugaba con juguetes, los hacía hablar e inventaba historias porque estaba muy solo.
+
+Kōko levantó la cabeza de su hombro. Se le humedecieron nuevamente los ojos.
+
+**Kōko:** —¿Les inventabas sus propias personalidades? ¿Y aventuras?
+
+Miró hacia la vitrina donde Rubén guardaba sus figuras. Hasta entonces las había considerado simplemente parte de sus aficiones.
+
+**Kōko:** —Me habría gustado conocerte cuando eras pequeño. Aunque, con nuestra diferencia de edad, habría sido un poco complicado...
+
+Hizo la cuenta mentalmente y soltó una risita.
+
+**Kōko:** —Bueno, imposible.
+
+Volvió a abrazarlo, acariciándole la espalda.
+
+**Kōko:** —Yo también imaginaba muchísimas cosas cuando era niña. Era capaz de planificar toda mi vida sin tener la menor idea de cómo sería realmente.
+
+Permaneció unos segundos pensativa.
+
+**Kōko:** —Pero tú inventabas mundos enteros. Eso me parece precioso, amor. Me da tristeza saber que te sentías tan solo, pero también me gustaría conocer esas historias.
+
+Kōko se apartó lo suficiente para mirarlo a los ojos y le dio un beso en la mejilla.
+
+Después señaló la vitrina.
+
+**Kōko:** —Oye, ¿me enseñarías alguna de tus figuras favoritas? Quiero saber quiénes son. Y, si todavía recuerdas alguna de esas aventuras que inventabas de niño, me encantaría escucharla.
+
+Se acomodó junto a él, sin apartar la mirada de las figuras. Por primera vez desde que había entrado en el apartamento, sintió curiosidad por aquellos personajes más allá de su valor como objetos de colección.
