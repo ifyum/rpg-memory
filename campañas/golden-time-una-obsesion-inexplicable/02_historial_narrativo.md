@@ -1403,3 +1403,72 @@ Banri dirigió una mirada curiosa a Rubén.
 **Banri:** —¿Y usted qué pensó cuando Kaga le pidió el número? Debió de ser bastante inesperado.
 
 Kōko se tapó la boca para contener la risa. Conocía perfectamente la respuesta, pero quería escucharla de nuevo de labios de su novio.
+
+
+## Turno 026 — rama de la conversación actual
+
+*Lunes, 12 de abril de 2010. Restaurante cercano a la universidad.*
+
+**Ifyum:** —Bueno, pensé que era una broma o una cámara escondida, porque ella es muy bella y, por la diferencia de edad, realmente pensé que quizá era de esa gente que hace bromas para YouTube.
+
+Banri soltó una carcajada. Mitsuo bajó la mirada hacia su plato, intentando contener la suya.
+
+**Kōko:** —¡Y encima me preguntó si lo había mirado bien!
+
+**Mitsuo:** —¿En serio necesitabas que te lo preguntara?
+
+**Kōko:** —¡Sí! ¡Fue indignante! Estaba intentando declararle mi interés y él estaba buscando una cámara.
+
+A pesar de su indignación fingida, Kōko sonreía. Se acercó a Rubén y apoyó la cabeza en su hombro.
+
+**Kōko:** —Pero me dio su número. Eso es lo importante.
+
+Mitsuo contempló aquella escena con una mezcla de incredulidad y diversión. Conocía a Kōko desde la infancia y sabía perfectamente lo persistente que podía llegar a ser.
+
+**Mitsuo:** —Rubén, usted no sabe la cantidad de planes que esta mujer es capaz de hacer en una sola tarde.
+
+**Kōko:** —¡Él también hace planes conmigo! Además, el viernes cenó con mis padres.
+
+Mitsuo dejó los palillos sobre la mesa.
+
+**Mitsuo:** —¿Ya conoció a tus padres?
+
+**Kōko:** —Por supuesto.
+
+**Banri:** —¡Vaya! Sí que han avanzado rápido.
+
+Kōko asintió orgullosamente, como si aquello fuera un logro personal. Mitsuo, en cambio, observó por unos segundos a Rubén. Lo desconcertaba que un hombre que parecía llevar una vida tan distinta a la de ellos hubiese aceptado la intensidad de su amiga de infancia.
+
+El camarero trajo los platos y la conversación se desvió hacia los estudios y el trabajo.
+
+**Banri:** —Por cierto, ¿a qué se dedica?
+
+**Ifyum:** —Soy desarrollador de software. Trabajo desde mi apartamento.
+
+**Mitsuo:** —¿Y puede trabajar desde cualquier sitio?
+
+**Ifyum:** —Siempre que tenga conexión a Internet y pueda cumplir con mi trabajo, sí.
+
+**Kōko:** —¡Por eso puede venir a almorzar conmigo!
+
+Banri sonrió, aunque recordó que apenas había visto a Kōko conversar con otras estudiantes durante aquellos primeros días. Cuando Mitsuo sacó unos folletos relacionados con las actividades universitarias, aprovechó la ocasión.
+
+**Banri:** —Kaga, esta tarde podríamos pasar por los puestos de los clubes. Todavía hay varios que están buscando integrantes.
+
+**Mitsuo:** —Yo voy a buscar información sobre el de cine.
+
+Kōko examinó uno de los folletos con curiosidad.
+
+**Kōko:** —Supongo que puedo acompañarlos un rato. Pero tengo otros planes después.
+
+Miró a Rubén con una sonrisa y sacó su teléfono. En la pantalla seguía apareciendo la fotografía de los dos en el sofá.
+
+**Kōko:** —Amor, estaba pensando... algún día me gustaría invitarlos a tu apartamento. ¡Todavía no saben que tienes una colección de figuras y videojuegos!
+
+**Mitsuo:** —Espera, espera. ¿Ya estás organizando reuniones en su casa?
+
+**Kōko:** —¡Por eso le estoy preguntando!
+
+Kōko volvió a mirar a Rubén, expectante.
+
+**Kōko:** —¿Te gustaría que vinieran algún fin de semana?
