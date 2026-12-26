@@ -1756,3 +1756,46 @@ La joven permaneció abrazada a él. Por una vez, no comenzó a enumerar planes 
 Le acarició la barba con los dedos.
 
 **Kōko:** —¿Qué te gustaba hacer cuando eras niño, amor?
+
+
+## Turno 031 — rama de la conversación actual
+
+*Sábado, 17 de abril de 2010. 21:50. Nakano.*
+
+**Ifyum:** —Estaba solo. Me sentía solo antes de que llegaras tú. No sabes lo solo que me sentía. He estado solo toda mi vida.
+
+Kōko dejó de acariciarle la barba y lo escuchó atentamente.
+
+**Ifyum:** —Desde que llegué, no llegué a conocer a nadie de verdad. Mi vida giraba alrededor de mi trabajo. Me había convencido de que estaba bien estando solo. Entiéndeme... Te amo, Kōko.
+
+La joven intentó responder, pero la voz se le quebró antes de que pudiera pronunciar una palabra. Se inclinó hacia él y lo abrazó con fuerza.
+
+**Kōko:** —Yo también te amo, Rubén.
+
+Se quedó así durante unos instantes. Cuando finalmente se apartó, tenía los ojos llenos de lágrimas.
+
+**Kōko:** —Sabes, cuando te conocí, estaba completamente decidida a conseguir tu número. Pero no tenía ni idea de todo lo que me acabas de contar.
+
+Soltó una pequeña risa entre lágrimas.
+
+**Kōko:** —¡Y yo estaba tan preocupada porque quizá no quisieras salir conmigo!
+
+Le tomó el rostro entre las manos y le dio un beso lento y cariñoso.
+
+**Kōko:** —Me alegra muchísimo haberte conocido. Y me hace feliz que hayas querido hacerme un lugar en tu vida.
+
+Miró alrededor del apartamento. La vitrina de figuras, los ordenadores, los mandos de la consola y los platos que habían utilizado durante la cena formaban parte de una vida que apenas comenzaba a conocer.
+
+**Kōko:** —Quiero conocer todos esos pequeños detalles tuyos. Qué juegos te gustan, qué haces los domingos, qué lugares de Tokio disfrutas visitar...
+
+Volvió a acomodarse junto a él.
+
+**Kōko:** —¡Por cierto! Todavía no hemos hecho aquel paseo que habíamos planeado el sábado pasado.
+
+Esbozó una sonrisa, recuperando poco a poco su habitual expresividad.
+
+**Kōko:** —Mañana me gustaría que fuéramos a Akihabara juntos. Quiero que me enseñes tus tiendas favoritas. Esta vez tú eliges adónde vamos.
+
+Apoyó la cabeza contra su hombro.
+
+**Kōko:** —Y por ahora... déjame abrazarte un ratito más.
