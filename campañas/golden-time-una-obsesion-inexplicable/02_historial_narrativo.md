@@ -1301,3 +1301,105 @@ Sonrió y le dio otro beso.
 Su expresión adquirió un aire orgulloso.
 
 **Kōko:** —Quiero presumir de mi novio. ¿Vendrías a almorzar conmigo después de clases?
+
+## Turno 025 — rama de la conversación actual, continuación de la variante 024
+
+*Sábado, 10 de abril de 2010. Apartamento de Ifyum, Nakano.*
+
+**Ifyum:** —Por supuesto que iré a almorzar contigo después de clases.
+
+Kōko levantó la cabeza de su hombro y sonrió de inmediato.
+
+**Kōko:** —¡Perfecto! A las doce y media. Hay un restaurante cerca de la universidad. Te enviaré la dirección.
+
+Cogió el teléfono y comenzó a escribir a Mitsuo. Se le escapó una risita mientras redactaba el mensaje.
+
+**Kōko:** —Lleva toda la semana preguntándose quién es mi novio. ¡Me muero por verle la cara!
+
+**Ifyum:** —¿Todavía no le has dicho nada de mí?
+
+**Kōko:** —¡Que espere hasta el lunes! Quiero presentarte personalmente.
+
+La joven dejó el teléfono sobre la mesa y volvió a abrazarlo.
+
+El resto del sábado transcurrió con tranquilidad. Compartieron el almuerzo, vieron televisión y Kōko se interesó por los videojuegos de Rubén. Descubrió que observarlo jugar le resultaba entretenido, aunque no comprendiera demasiado bien lo que sucedía en la pantalla.
+
+Pasaron la noche juntos. El domingo desayunaron en el apartamento y, por la tarde, Kōko regresó a su casa para preparar los materiales de la universidad.
+
+Antes de marcharse, comprobó dos veces que llevaba consigo la llave.
+
+**Kōko:** —Mañana nos vemos, amor.
+
+En Chile, entretanto, María Angélica había advertido que su hijo no realizó la llamada prometida. Le envió otro correo, esta vez preguntándole simplemente si estaba bien. Manuel le pidió que esperara un poco antes de volver a insistir. Ninguno sabía todavía que Rubén tenía novia.
+
+---
+
+*Lunes, 12 de abril de 2010. 12:25. Cerca de la facultad de Derecho.*
+
+Ifyum había trabajado desde las nueve, adelantando una revisión de código para disponer de tiempo durante el almuerzo. Tenía una reunión a las tres de la tarde, de modo que podría comer con tranquilidad y regresar después a su apartamento.
+
+Kōko lo esperaba frente al restaurante, vestida con una blusa clara, una falda elegante y un pequeño bolso. En cuanto lo reconoció entre los transeúntes, abandonó la conversación con los dos muchachos que la acompañaban.
+
+**Kōko:** —¡Amor!
+
+Corrió hacia él, lo abrazó por la cintura y le dio un beso.
+
+A pocos pasos, Mitsuo Yanagisawa dejó de hablar.
+
+El joven de cabello rubio miró a Kōko, luego al hombre corpulento de barba oscura y gafas rectangulares al que acababa de besar. Durante un instante pareció convencido de que debía existir alguna confusión.
+
+Banri Tada, a su lado, observó la escena con sorpresa y después esbozó una sonrisa algo incómoda.
+
+**Kōko:** —¡Ven! Quiero presentarte a mis amigos.
+
+Lo tomó de la mano y se acercaron a los estudiantes.
+
+**Kōko:** —Él es Rubén. Mi novio. Amor, ellos son Mitsuo y Tada Banri.
+
+**Ifyum:** —Mucho gusto. También pueden llamarme Ifyum.
+
+**Banri:** —¡Ah, sí! Mucho gusto. Kaga nos ha hablado de usted... bueno, principalmente nos ha hablado de lo enamorada que está.
+
+**Mitsuo:** —Espera. ¿Él es...?
+
+Kōko entrecerró los ojos.
+
+**Kōko:** —Mi novio, Mitsuo. ¿Cuántas veces tendré que decirlo?
+
+**Mitsuo:** —¡Una basta! Es solo que me imaginaba a alguien de nuestra edad.
+
+**Ifyum:** —Tengo treinta y seis.
+
+Mitsuo abrió ligeramente la boca. Banri, que ya había comenzado a inclinarse para saludar, se quedó a medio gesto.
+
+**Kōko:** —¡Y tiene trabajo, vive solo, sabe cocinar y habla tres idiomas!
+
+**Mitsuo:** —Kōko, no tienes que presentarlo como si estuvieras vendiendo un automóvil.
+
+**Kōko:** —¡Cállate!
+
+Banri se rio y abrió la puerta del restaurante.
+
+Una vez sentados, los cuatro pidieron el almuerzo. Mitsuo y Banri hablaron brevemente sobre las actividades de bienvenida de los clubes universitarios y las posibilidades de participar en el club de cine. Kōko escuchó durante un rato, aunque cada vez que encontraba una oportunidad volvía a acercarse a Rubén o a tocarle la mano.
+
+Mitsuo acabó por apoyar los codos sobre la mesa.
+
+**Mitsuo:** —Le voy a confesar algo, Rubén. Hace dos semanas pensaba que tendría que cambiarme de universidad otra vez para librarme de ella.
+
+**Kōko:** —¡Mitsuo!
+
+**Mitsuo:** —¡Es verdad! Y de repente deja de perseguirme, me dice que tiene novio y ahora está aquí, completamente enamorada de usted.
+
+No había celos en su expresión. Más bien parecía desconcertado ante la desaparición de un problema que lo había acompañado durante años.
+
+**Banri:** —¿Y cómo se conocieron?
+
+**Kōko:** —Compartimos una mesa por casualidad. Yo le pedí su número.
+
+**Mitsuo:** —Eso sí me lo creo.
+
+Banri dirigió una mirada curiosa a Rubén.
+
+**Banri:** —¿Y usted qué pensó cuando Kaga le pidió el número? Debió de ser bastante inesperado.
+
+Kōko se tapó la boca para contener la risa. Conocía perfectamente la respuesta, pero quería escucharla de nuevo de labios de su novio.
